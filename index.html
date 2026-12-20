@@ -99,6 +99,12 @@
   .notice { flex: 1 1 100%; margin: 0; background: var(--hl); border-radius: 12px; padding: 10px 14px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
   .notice .grow { flex: 1 1 200px; }
   .notice button { min-height: 40px; }
+  .ask { background: var(--accent-soft); }
+  .ask .btn { min-height: 44px; padding: 0 16px; }
+  .ask .acts { display: flex; gap: 8px; margin-left: auto; }
+  #listen .ask { background: #10231d; color: #cfe7de; border: 1px solid #2f6f5e; }
+  #listen .ask .btn { background: #0b0b0b; color: #d9efe7; border-color: #2f6f5e; }
+  #listen .ask .btn.primary { background: #2f6f5e; color: #fff; }
   .intro { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
   .intro b { color: var(--ink); }
   .para { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 16px 0; }
@@ -217,11 +223,12 @@
       <span id="time">0:00</span>
     </div>
     <div class="notice" id="notice" hidden></div>
+    <div class="notice ask" data-ask hidden></div>
   </div></div>
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。再生した文・タップした文に<b>しおり🔖</b>が付き、レベルを変えても同じ場所に表示されます（スクロールでは動きません）。下のボタンで前の段落・段落の先頭・次の段落・しおりへ移動できます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。再生を止めると、そこへ<b>しおり🔖</b>を移すか確認します。しおりはレベルを変えても同じ場所に表示され、スクロールや語句の選択では動きません。下のボタンで前の段落・段落の先頭・次の段落・しおりへ移動できます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <footer id="src"></footer>
   </main>
@@ -250,6 +257,7 @@
       <span>速さ</span><button data-rate="0.75">0.75</button><button data-rate="0.9">0.9</button><button data-rate="1">1.0</button><button data-rate="1.15">1.15</button>
     </div>
     <div class="ls-time" id="lsTime"></div>
+    <div class="notice ask" data-ask hidden></div>
     <p class="ls-note">🔋 このまま<b>電源ボタンで画面を消しても</b>、音声は最後まで続きます（しばらく触らなければ自動でも消えます）。ロック画面やイヤホンのボタンでも、再生・停止・前後の文の操作ができます。</p>
   </div>
 </div>
@@ -286,8 +294,9 @@ const audioUrls = id => LEVELS.map(lv => `works/${id}/audio/full-${LV_FILE[lv]}.
 const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
 // ---------- bookmarks (しおり) ----------
-// bm = { [workId]: { level, p, s, at } }. Set only by a sentence that is played or tapped
-// (never by scrolling or switching level), and shown at the same place in every level.
+// bm = { [workId]: { level, p, s, at } }. Moved only after the reader says yes: when playback
+// stops somewhere else, they are asked. Scrolling, switching level and looking words up never move it.
+// It is shown at the same place in every level.
 const bmAll = () => store.json('bm') || {};
 function bmMark() {
   if (!story || !map[cur]) return;
@@ -329,6 +338,20 @@ function bmIndex() {
   const s = mapSent(b.p, b.s, b.level, level);
   return map.findIndex(([p, q]) => p === b.p && q === s);
 }
+// Ask before moving the bookmark to where playback stopped.
+let askKey = '', quietPause = false;
+const spotKey = () => { const [p, s] = map[cur] || [0, 0]; return `${story.id}:${p}:${mapSent(p, s, level, 'adv')}`; };
+function offerBm() {
+  if (!story || !map[cur] || !audio.paused || $('#reader').hidden) return;
+  if (cur === bmIndex() || askKey === spotKey()) { hideAsk(); return; }
+  const [p, s] = map[cur];
+  document.querySelectorAll('[data-ask]').forEach(el => {
+    el.innerHTML = `<span class="grow">🔖 しおりを<b>段落${p + 1}・${s + 1}文目</b>に移しますか？</span>
+      <span class="acts"><button class="btn primary" data-bmyes>移す</button><button class="btn" data-bmno>そのまま</button></span>`;
+    el.hidden = false;
+  });
+}
+function hideAsk() { document.querySelectorAll('[data-ask]').forEach(el => el.hidden = true); }
 function paintBm() {
   const k = bmIndex();
   sentEls.forEach((e, i) => e.classList.toggle('bm', i === k));
@@ -475,10 +498,11 @@ function renderReader(position) {
   setCur(i, false); seekTo(T[i][0]);
   store.set(id + '-lv', level);
   updateMediaSession(); hidePop(); paintPP(); paintBm();
+  if (audio.paused) offerBm(); else hideAsk();   // the question names a sentence of this level
 }
 
 // ---------- player ----------
-function setCur(i, scroll, mark) {
+function setCur(i, scroll) {
   i = Math.max(0, Math.min(T.length - 1, i));
   const prev = sentEls[cur];
   if (prev) prev.classList.remove('cur', 'playing');
@@ -491,7 +515,6 @@ function setCur(i, scroll, mark) {
   const [p, s] = map[cur] || [0, 0];
   $('#pos').textContent = `段落${p + 1}・${s + 1}文目`;
   if (listening) paintListen();
-  if (mark || !audio.paused) bmMark();
 }
 let userScrollAt = 0, progScrollAt = 0;
 for (const ev of ['wheel', 'touchmove']) addEventListener(ev, () => userScrollAt = Date.now(), { passive: true });
@@ -513,7 +536,7 @@ function seekTo(t) {
 function playFrom(i) {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   userScrollAt = 0;
-  setCur(i, true, true);
+  setCur(i, true);
   armStop();
   seekTo(T[cur][0]);
   audio.play().catch(() => {});
@@ -556,10 +579,10 @@ function tick() {
 }
 let raf = 0;
 const loop = () => { tick(); raf = audio.paused ? 0 : requestAnimationFrame(loop); };
-audio.addEventListener('play', () => { $('#notice').hidden = true; bmMark(); paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
-audio.addEventListener('pause', paintPP);
+audio.addEventListener('play', () => { $('#notice').hidden = true; hideAsk(); paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
+audio.addEventListener('pause', () => { paintPP(); if (quietPause) quietPause = false; else offerBm(); });
 audio.addEventListener('timeupdate', tick);
-audio.addEventListener('ended', () => { stopAt = null; paintPP(); if (listening) $('#lsText').textContent = '― 最後まで聞きました ―'; });
+audio.addEventListener('ended', () => { stopAt = null; paintPP(); offerBm(); if (listening) $('#lsText').textContent = '― 最後まで聞きました ―'; });
 let seeking = false;
 $('#seek').addEventListener('input', e => { seeking = true; $('#time').textContent = `${fmt(+e.target.value)} / ${fmt(+e.target.max)}`; });
 $('#seek').addEventListener('change', e => { seeking = false; jumpTo(+e.target.value); });
@@ -603,7 +626,7 @@ function setListen(on) {
   document.body.style.overflow = on ? 'hidden' : '';
   hidePop();
   if (on) { stopAt = null; paintListen(); paintPP(); if (audio.paused) playFrom(cur); }
-  else if (sentEls[cur]) { if (audio.paused) stopAt = null; else armStop(); scrollToSent(sentEls[cur], 40, false); }
+  else if (sentEls[cur]) { if (audio.paused) { stopAt = null; offerBm(); } else armStop(); scrollToSent(sentEls[cur], 40, false); }
   updateWake();
 }
 async function updateWake() {
@@ -667,7 +690,7 @@ function jumpPara(d) {
 }
 
 function speak(text) {
-  pauseAudio();
+  if (!audio.paused) { quietPause = true; pauseAudio(); }
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
@@ -708,7 +731,9 @@ document.addEventListener('click', e => {
   if (t.closest('#cont')) { cont = !cont; store.set('cont', cont ? '1' : '0'); paintCont(); if (!audio.paused) armStop(); return; }
   const r = t.closest('[data-rate]');
   if (r) { rate = +r.dataset.rate; store.set('rate', rate); audio.playbackRate = rate; paintRate(); return; }
-  if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false, true); seekTo(T[0][0]); scrollTo(0, 0); return; }
+  if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false); seekTo(T[0][0]); scrollTo(0, 0); offerBm(); return; }
+  if (t.closest('[data-bmyes]')) { bmMark(); askKey = ''; hideAsk(); return; }
+  if (t.closest('[data-bmno]')) { askKey = spotKey(); hideAsk(); return; }
   if (t.closest('#jPrev')) { jumpPara(-1); return; }
   if (t.closest('#jTop')) { jumpPara(0); return; }
   if (t.closest('#jNext')) { jumpPara(1); return; }
@@ -758,8 +783,6 @@ function onSelect() {
   const node = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
   const para = node && node.closest('.en'); if (!para) return;
   const pi = [...document.querySelectorAll('.para')].indexOf(para.closest('.para'));
-  const sEl = node.closest('.s');
-  if (sEl && audio.paused && +sEl.dataset.i !== cur) { setCur(+sEl.dataset.i, false, true); seekTo(T[cur][0]); }
   const lower = text.toLowerCase();
   const notes = story.paragraphs[pi].glossary[level].filter(g => lower.includes(g.m.toLowerCase()) || (lower.length >= 4 && g.m.toLowerCase().includes(lower)));
   pop._sentence = null;
