@@ -1,0 +1,3015 @@
+{
+ "id": "akahige-1-1",
+ "title": "赤ひげ診療譚 — 第一話 狂女の話 (一)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "その門の前に来たとき、保本登はしばらく立停って、番小屋のほうをぼんやりと眺めていた。宿酔で胸がむかむかし、頭がひどく重かった。",
+   "easy": [
+    "Yasumoto Noboru came to the gate.",
+    "He stopped there for a while and looked at the gatekeeper's little house without really seeing it.",
+    "He had drunk too much the night before.",
+    "He felt sick, and his head was very heavy."
+   ],
+   "mid": [
+    "When he came to the gate, Yasumoto Noboru stopped for a while and stared absently at the gatekeeper's hut.",
+    "He had a hangover; he felt sick to his stomach, and his head was very heavy."
+   ],
+   "adv": [
+    "When he reached the gate, Yasumoto Noboru stopped and stood for a while, gazing vacantly at the gatekeeper's lodge.",
+    "He was hung over; his stomach churned, and his head felt as heavy as lead."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "gatekeeper",
+      "t": "gatekeeper",
+      "n": "門番。原文の「番小屋」は門番のいる小屋。"
+     },
+     {
+      "m": "without really seeing it",
+      "t": "without ~ing",
+      "n": "〜せずに。原文の「ぼんやりと眺めていた」。"
+     },
+     {
+      "m": "had drunk too much",
+      "t": "drink too much",
+      "n": "飲みすぎる。原文の「宿酔（ふつかよい）」。"
+     },
+     {
+      "m": "felt sick",
+      "t": "feel sick",
+      "n": "気分が悪い、吐き気がする。原文の「胸がむかむかし」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stared absently",
+      "t": "absently",
+      "n": "ぼんやりと。"
+     },
+     {
+      "m": "hut",
+      "t": "hut",
+      "n": "小屋。"
+     },
+     {
+      "m": "hangover",
+      "t": "hangover",
+      "n": "二日酔い。原文の「宿酔」。"
+     },
+     {
+      "m": "sick to his stomach",
+      "t": "sick to one's stomach",
+      "n": "胃がむかむかする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "gazing vacantly",
+      "t": "vacantly",
+      "n": "うつろに、ぼんやりと。"
+     },
+     {
+      "m": "lodge",
+      "t": "lodge",
+      "n": "番小屋、門衛所。"
+     },
+     {
+      "m": "hung over",
+      "t": "be hung over",
+      "n": "二日酔いである。"
+     },
+     {
+      "m": "churned",
+      "t": "churn",
+      "n": "（胃が）むかむかする。"
+     },
+     {
+      "m": "as heavy as lead",
+      "t": "as heavy as lead",
+      "n": "鉛のように重い。原文の「ひどく重かった」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「ここだな」と彼は口の中でつぶやいた、「小石川養生所か」",
+   "easy": [
+    "\"This is the place,\" he said quietly to himself.",
+    "\"This is the Koishikawa Clinic.\""
+   ],
+   "mid": [
+    "\"So this is the place,\" he murmured to himself.",
+    "\"The Koishikawa Clinic.\""
+   ],
+   "adv": [
+    "\"So this is it,\" he muttered under his breath.",
+    "\"The Koishikawa Yojosho, eh?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "said quietly to himself",
+      "t": "say to oneself",
+      "n": "ひとりごとを言う。原文の「口の中でつぶやいた」。"
+     },
+     {
+      "m": "Koishikawa Clinic",
+      "t": "clinic",
+      "n": "診療所。小石川養生所は江戸幕府が貧しい人のために作った無料の病院。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "murmured to himself",
+      "t": "murmur",
+      "n": "つぶやく。"
+     },
+     {
+      "m": "Koishikawa Clinic",
+      "t": "clinic",
+      "n": "診療所。小石川養生所＝江戸の無料の施療所。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "under his breath",
+      "t": "under one's breath",
+      "n": "小声で。原文の「口の中で」。"
+     },
+     {
+      "m": "Yojosho",
+      "t": "Yojosho",
+      "n": "養生所。江戸幕府が貧民のために小石川に設けた施療所。"
+     },
+     {
+      "m": ", eh",
+      "t": "eh",
+      "n": "（念を押す・確かめる）〜か。原文の「〜か」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "だが頭の中ではちぐさのことを考えていた。彼の眼は門番小屋を眺めながら、同時にちぐさのおもかげを追っていたのだ。背丈の高い、ゆったりしたからだつきや、全身のやわらかいながれるような線や、眼鼻だちのぱちっとした、おもながで色の白い顔、――ちょっとどこかに手が触れても、すぐに頬が赤らみ、眼のうるんでくる顔などが、まるで彼を招きよせでもするように、ありありと眼にうかぶのであった。",
+   "easy": [
+    "But he was thinking about Chigusa.",
+    "His eyes were looking at the little house.",
+    "But in his mind, he was seeing Chigusa's face.",
+    "She was tall, and her body was soft and relaxed.",
+    "Her whole body had soft, smooth lines.",
+    "Her face was long and white, and her eyes and nose were clear and pretty.",
+    "When someone touched her even a little, her cheeks quickly turned red and her eyes became wet.",
+    "He could see all of this clearly, as if she were calling him to come to her."
+   ],
+   "mid": [
+    "But in his head he was thinking about Chigusa.",
+    "His eyes were looking at the gatekeeper's hut, but at the same time they were following his memory of her.",
+    "Her tall, relaxed figure, the soft, flowing lines of her whole body, her long, pale face with its clear, sharp features — a face that blushed and whose eyes grew wet as soon as anyone touched her even lightly — all of it appeared clearly before his eyes, as if she were calling him to come to her."
+   ],
+   "adv": [
+    "But his mind was on Chigusa.",
+    "Even as his eyes rested on the gatekeeper's lodge, they were following the image of her.",
+    "Her tall figure with its easy, generous build; the soft, flowing lines of her whole body; her long, fair face with its clear-cut features — a face that flushed at once, its eyes growing moist, at the slightest touch of a hand — all rose vividly before his eyes, as if she were beckoning him to her."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in his mind",
+      "t": "in one's mind",
+      "n": "心の中で。原文の「おもかげを追っていた」。"
+     },
+     {
+      "m": "relaxed",
+      "t": "relaxed",
+      "n": "ゆったりした。原文の「ゆったりしたからだつき」。"
+     },
+     {
+      "m": "smooth lines",
+      "t": "line",
+      "n": "（体の）線。原文の「ながれるような線」。"
+     },
+     {
+      "m": "clear and pretty",
+      "t": "clear",
+      "n": "はっきりした。原文の「眼鼻だちのぱちっとした」。"
+     },
+     {
+      "m": "turned red",
+      "t": "turn red",
+      "n": "赤くなる。原文の「頬が赤らみ」。"
+     },
+     {
+      "m": "as if she were calling him",
+      "t": "as if ~ were",
+      "n": "まるで〜であるかのように。"
+     },
+     {
+      "m": "clearly",
+      "t": "clearly",
+      "n": "はっきりと。原文の「ありありと」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "his memory of her",
+      "t": "memory",
+      "n": "思い出、記憶。原文の「おもかげ」。"
+     },
+     {
+      "m": "figure",
+      "t": "figure",
+      "n": "体つき、姿。"
+     },
+     {
+      "m": "flowing",
+      "t": "flowing",
+      "n": "流れるような。"
+     },
+     {
+      "m": "pale",
+      "t": "pale",
+      "n": "色白の。原文の「色の白い」。"
+     },
+     {
+      "m": "features",
+      "t": "features",
+      "n": "顔立ち。原文の「眼鼻だち」。"
+     },
+     {
+      "m": "blushed",
+      "t": "blush",
+      "n": "（顔が）赤くなる。"
+     },
+     {
+      "m": "appeared clearly before his eyes",
+      "t": "before one's eyes",
+      "n": "目の前に。原文の「ありありと眼にうかぶ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "his mind was on",
+      "t": "one's mind is on ~",
+      "n": "〜のことを考えている。"
+     },
+     {
+      "m": "the image of her",
+      "t": "image",
+      "n": "面影。原文の「おもかげ」。"
+     },
+     {
+      "m": "generous build",
+      "t": "build",
+      "n": "体格。generous＝豊かな、ゆったりした。"
+     },
+     {
+      "m": "fair",
+      "t": "fair",
+      "n": "色白の。"
+     },
+     {
+      "m": "clear-cut features",
+      "t": "clear-cut",
+      "n": "くっきりした。原文の「眼鼻だちのぱちっとした」。"
+     },
+     {
+      "m": "flushed",
+      "t": "flush",
+      "n": "顔が赤らむ。"
+     },
+     {
+      "m": "moist",
+      "t": "moist",
+      "n": "潤んだ。原文の「眼のうるんでくる」。"
+     },
+     {
+      "m": "vividly",
+      "t": "vividly",
+      "n": "ありありと。"
+     },
+     {
+      "m": "beckoning him",
+      "t": "beckon",
+      "n": "手招きする。原文の「招きよせでもするように」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「たった三年じゃないか」と彼はまたつぶやいた、「どうして待てなかったんだ、ちぐさ、どうしてだ」",
+   "easy": [
+    "\"It was only three years,\" he said quietly again.",
+    "\"Why couldn't you wait for me, Chigusa? Why?\""
+   ],
+   "mid": [
+    "\"It was only three years,\" he muttered again.",
+    "\"Why couldn't you wait, Chigusa? Why?\""
+   ],
+   "adv": [
+    "\"It was only three years,\" he muttered again.",
+    "\"Why couldn't you wait, Chigusa? Tell me why.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "only three years",
+      "t": "only",
+      "n": "たった〜。原文の「たった三年じゃないか」。"
+     },
+     {
+      "m": "wait for me",
+      "t": "wait for ~",
+      "n": "〜を待つ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "muttered",
+      "t": "mutter",
+      "n": "つぶやく。"
+     },
+     {
+      "m": "Why couldn't you wait",
+      "t": "couldn't",
+      "n": "〜できなかった。原文の「どうして待てなかったんだ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "muttered",
+      "t": "mutter",
+      "n": "ぶつぶつ言う、つぶやく。"
+     },
+     {
+      "m": "Tell me why",
+      "t": "tell me why",
+      "n": "なぜなのか言ってくれ。原文の「どうしてだ」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "一人の青年が来て、門のほうへゆきながら、振向いて彼を見た。服装と髪のかたちで、医師だということはすぐにわかる。登はわれに返り、その青年のあとから門番小屋へ近づいていった。彼が門番に名を告げていると、青年が戻って来て、保本さんですかと問いかけた。彼はうなずいた。",
+   "easy": [
+    "A young man came and walked toward the gate.",
+    "He turned around and looked at Noboru.",
+    "From his clothes and his hair, Noboru knew right away that he was a doctor.",
+    "Noboru stopped dreaming and followed the young man to the little house.",
+    "Noboru told the gatekeeper his name.",
+    "Then the young man came back and asked, \"Are you Mr. Yasumoto?\"",
+    "Noboru nodded."
+   ],
+   "mid": [
+    "A young man came along, and as he walked toward the gate, he turned around and looked at him.",
+    "From his clothes and hairstyle, it was easy to tell right away that he was a doctor.",
+    "Noboru snapped back to reality and followed the young man to the gatekeeper's hut.",
+    "While he was telling the gatekeeper his name, the young man came back and asked, \"Are you Mr. Yasumoto?\"",
+    "Noboru nodded."
+   ],
+   "adv": [
+    "A young man came along and, as he walked on toward the gate, turned to look at him.",
+    "From his dress and the way he wore his hair, it was plain at once that he was a doctor.",
+    "Noboru came to himself and followed the young man toward the gatekeeper's lodge.",
+    "While he was giving his name to the gatekeeper, the young man came back and asked, \"Are you Mr. Yasumoto?\"",
+    "Noboru nodded."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "turned around",
+      "t": "turn around",
+      "n": "振り向く。原文の「振向いて」。"
+     },
+     {
+      "m": "right away",
+      "t": "right away",
+      "n": "すぐに。"
+     },
+     {
+      "m": "stopped dreaming",
+      "t": "stop ~ing",
+      "n": "〜するのをやめる。原文の「われに返り」。"
+     },
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "came along",
+      "t": "come along",
+      "n": "やって来る。"
+     },
+     {
+      "m": "hairstyle",
+      "t": "hairstyle",
+      "n": "髪型。原文の「髪のかたち」。江戸時代の医者は独特の髪型をしていた。"
+     },
+     {
+      "m": "easy to tell",
+      "t": "tell",
+      "n": "見分ける、わかる。"
+     },
+     {
+      "m": "snapped back to reality",
+      "t": "snap back to reality",
+      "n": "我に返る。原文の「われに返り」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dress",
+      "t": "dress",
+      "n": "服装。"
+     },
+     {
+      "m": "it was plain at once",
+      "t": "plain",
+      "n": "明らかな。原文の「すぐにわかる」。"
+     },
+     {
+      "m": "came to himself",
+      "t": "come to oneself",
+      "n": "我に返る。"
+     },
+     {
+      "m": "giving his name",
+      "t": "give one's name",
+      "n": "名を名乗る。原文の「名を告げて」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "「わかってる」と青年は門番に云った、「おれが案内するからいい」",
+   "easy": [
+    "\"I know,\" the young man said to the gatekeeper.",
+    "\"I will show him the way.\""
+   ],
+   "mid": [
+    "\"I know,\" the young man said to the gatekeeper.",
+    "\"It's fine, I'll show him the way.\""
+   ],
+   "adv": [
+    "\"I know,\" the young man told the gatekeeper.",
+    "\"That's all right — I'll take him in myself.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "show him the way",
+      "t": "show ~ the way",
+      "n": "〜を案内する。原文の「おれが案内する」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "It's fine",
+      "t": "it's fine",
+      "n": "大丈夫だ、それでいい。原文の「〜からいい」。"
+     },
+     {
+      "m": "show him the way",
+      "t": "show ~ the way",
+      "n": "〜に道を教える、案内する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "That's all right",
+      "t": "that's all right",
+      "n": "それでかまわない。"
+     },
+     {
+      "m": "take him in myself",
+      "t": "take ~ in",
+      "n": "〜を中へ連れて行く。myself＝自分で。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そして登に会釈して、どうぞと気取った一揖をし、並んで歩きだした。",
+   "easy": [
+    "Then he nodded to Noboru.",
+    "He bowed in a slightly showy way and said, \"Please come.\"",
+    "They began to walk side by side."
+   ],
+   "mid": [
+    "Then he nodded to Noboru, said \"Please,\" with a slightly showy bow, and began walking beside him."
+   ],
+   "adv": [
+    "Then, with a nod to Noboru and a somewhat affected bow — \"After you\" — he fell into step beside him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nodded to",
+      "t": "nod to ~",
+      "n": "〜に会釈する。原文の「会釈して」。"
+     },
+     {
+      "m": "showy",
+      "t": "showy",
+      "n": "気取った、見せびらかすような。"
+     },
+     {
+      "m": "side by side",
+      "t": "side by side",
+      "n": "並んで。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "showy bow",
+      "t": "bow",
+      "n": "おじぎ。原文の「気取った一揖（いちゆう）」。"
+     },
+     {
+      "m": "beside him",
+      "t": "beside ~",
+      "n": "〜の横に。原文の「並んで」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "affected",
+      "t": "affected",
+      "n": "気取った、わざとらしい。"
+     },
+     {
+      "m": "After you",
+      "t": "after you",
+      "n": "（道を譲って）どうぞお先に。原文の「どうぞ」。"
+     },
+     {
+      "m": "fell into step",
+      "t": "fall into step",
+      "n": "歩調を合わせて歩き出す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「私は津川玄三という者です」と青年があいそよく云った、「あなたの来るのを待っていたんですよ」",
+   "easy": [
+    "\"My name is Tsugawa Genzo,\" the young man said kindly.",
+    "\"I have been waiting for you.\""
+   ],
+   "mid": [
+    "\"My name is Tsugawa Genzo,\" the young man said in a friendly way.",
+    "\"I've been waiting for you to come.\""
+   ],
+   "adv": [
+    "\"My name is Tsugawa Genzo,\" the young man said pleasantly.",
+    "\"I've been waiting for you to arrive.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "I have been waiting for you",
+      "t": "have been ~ing",
+      "n": "（ずっと）〜している（現在完了進行形）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in a friendly way",
+      "t": "in a ~ way",
+      "n": "〜なやり方で。原文の「あいそよく」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "pleasantly",
+      "t": "pleasantly",
+      "n": "愛想よく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は黙って相手を見た。",
+   "easy": [
+    "Noboru looked at him and said nothing."
+   ],
+   "mid": [
+    "Noboru looked at him in silence."
+   ],
+   "adv": [
+    "Noboru looked at him without a word."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "said nothing",
+      "t": "say nothing",
+      "n": "何も言わない。原文の「黙って」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in silence",
+      "t": "in silence",
+      "n": "黙って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "without a word",
+      "t": "without a word",
+      "n": "一言も言わずに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「ええ」と津川は微笑した、「あなたが来れば私はここから出られるんです、つまりあなたと交代するわけなんですよ」",
+   "easy": [
+    "\"Yes,\" Tsugawa said with a smile.",
+    "\"When you come, I can leave this place.",
+    "You are going to take my job here.\""
+   ],
+   "mid": [
+    "\"That's right,\" Tsugawa said with a smile.",
+    "\"When you come, I can get out of here.",
+    "In other words, you're replacing me.\""
+   ],
+   "adv": [
+    "\"Yes,\" Tsugawa smiled.",
+    "\"Once you're here, I'm free to leave.",
+    "In other words, you're taking over from me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "with a smile",
+      "t": "with a smile",
+      "n": "にっこりして。原文の「微笑した」。"
+     },
+     {
+      "m": "take my job",
+      "t": "take one's job",
+      "n": "〜の仕事を引き継ぐ。原文の「交代する」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "get out of here",
+      "t": "get out of ~",
+      "n": "〜から出る。"
+     },
+     {
+      "m": "In other words",
+      "t": "in other words",
+      "n": "つまり。原文の「つまり」。"
+     },
+     {
+      "m": "replacing me",
+      "t": "replace",
+      "n": "〜と交代する、〜の後任になる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "I'm free to leave",
+      "t": "be free to ~",
+      "n": "自由に〜できる。原文の「ここから出られる」。"
+     },
+     {
+      "m": "taking over from me",
+      "t": "take over from ~",
+      "n": "〜から引き継ぐ。原文の「交代する」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "登は訝しそうに云った、「私はただ呼ばれて来ただけなんだが」",
+   "easy": [
+    "Noboru did not understand.",
+    "He said, \"They only asked me to come here.\""
+   ],
+   "mid": [
+    "Noboru looked puzzled and said, \"I was just asked to come here.\""
+   ],
+   "adv": [
+    "Noboru said doubtfully, \"I was only summoned here, that's all.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "did not understand",
+      "t": "understand",
+      "n": "わかる。原文の「訝しそうに」（不思議そうに）。"
+     },
+     {
+      "m": "asked me to come",
+      "t": "ask ~ to …",
+      "n": "〜に…するよう頼む。原文の「呼ばれて来た」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "puzzled",
+      "t": "puzzled",
+      "n": "困惑した、不思議そうな。原文の「訝しそうに」。"
+     },
+     {
+      "m": "I was just asked",
+      "t": "be asked to ~",
+      "n": "〜するよう頼まれる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "doubtfully",
+      "t": "doubtfully",
+      "n": "いぶかしげに。"
+     },
+     {
+      "m": "summoned",
+      "t": "summon",
+      "n": "呼び出す。"
+     },
+     {
+      "m": "that's all",
+      "t": "that's all",
+      "n": "それだけのことだ。原文の「ただ〜だけなんだが」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「長崎へ遊学されていたそうですね」と津川は話をそらした、「どのくらいいっておられたんですか」",
+   "easy": [
+    "Tsugawa started to talk about something else.",
+    "\"I heard you studied in Nagasaki,\" he said.",
+    "\"How long were you there?\""
+   ],
+   "mid": [
+    "\"I heard you were studying in Nagasaki,\" Tsugawa said, changing the subject.",
+    "\"How long were you there?\""
+   ],
+   "adv": [
+    "\"I hear you've been studying in Nagasaki,\" Tsugawa said, turning the conversation.",
+    "\"How long were you there?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "something else",
+      "t": "something else",
+      "n": "何かほかのこと。原文の「話をそらした」。"
+     },
+     {
+      "m": "Nagasaki",
+      "t": "Nagasaki",
+      "n": "長崎。江戸時代、オランダ医学（蘭方）を学べる数少ない場所だった。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "changing the subject",
+      "t": "change the subject",
+      "n": "話題を変える。原文の「話をそらした」。"
+     },
+     {
+      "m": "studying in Nagasaki",
+      "t": "study",
+      "n": "学ぶ。原文の「遊学」＝よその土地へ行って学ぶこと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "turning the conversation",
+      "t": "turn the conversation",
+      "n": "話をそらす。"
+     },
+     {
+      "m": "I hear",
+      "t": "I hear ~",
+      "n": "〜だそうですね（伝聞）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「三年とちょっとです」",
+   "easy": [
+    "\"A little more than three years.\""
+   ],
+   "mid": [
+    "\"A little more than three years.\""
+   ],
+   "adv": [
+    "\"A little over three years.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "A little more than",
+      "t": "a little more than ~",
+      "n": "〜とちょっと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "A little more than",
+      "t": "a little more than ~",
+      "n": "〜より少し多く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "A little over",
+      "t": "a little over ~",
+      "n": "〜ちょっと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登はそう答えながら、三年、という言葉にまたちぐさのことを連想し、するどく眉をしかめた。",
+   "easy": [
+    "When he said \"three years,\" he thought of Chigusa again.",
+    "He frowned hard."
+   ],
+   "mid": [
+    "As he answered, the words \"three years\" made him think of Chigusa again, and he frowned hard."
+   ],
+   "adv": [
+    "Even as he answered, the words \"three years\" called Chigusa to mind once more, and he frowned sharply."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "thought of",
+      "t": "think of ~",
+      "n": "〜のことを思い浮かべる。原文の「連想し」。"
+     },
+     {
+      "m": "frowned",
+      "t": "frown",
+      "n": "顔をしかめる。原文の「眉をしかめた」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "made him think of",
+      "t": "make ~ think of …",
+      "n": "〜に…を思い出させる。原文の「連想し」。"
+     },
+     {
+      "m": "frowned hard",
+      "t": "frown",
+      "n": "眉をしかめる。hard＝強く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "called Chigusa to mind",
+      "t": "call ~ to mind",
+      "n": "〜を思い出させる。原文の「連想し」。"
+     },
+     {
+      "m": "frowned sharply",
+      "t": "sharply",
+      "n": "鋭く、急に。原文の「するどく眉をしかめた」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「ここはひどいですよ」と津川が云っていた、「どんなにひどいかということは、いてみなければわかりませんがね、なにしろ患者は蚤と虱のたかった、腫物だらけの、臭くて蒙昧な貧民ばかりだし、給与は最低だし、おまけに昼夜のべつなく赤髯にこき使われるんですからね、それこそ医者なんかになろうとした自分を呪いたくなりますよ、ひどいもんです、まったくここはひどいですよ」",
+   "easy": [
+    "\"This place is terrible,\" Tsugawa said.",
+    "\"You cannot understand how terrible it is until you live here.",
+    "All the patients are poor people.",
+    "They have fleas and lice on their bodies, and they have many sores on their skin.",
+    "They smell bad, and they don't know anything.",
+    "The pay is the lowest.",
+    "And Red Beard makes you work very hard, day and night.",
+    "You will hate yourself because you wanted to be a doctor.",
+    "It's terrible. This place is really terrible.\""
+   ],
+   "mid": [
+    "\"This place is terrible,\" Tsugawa was saying.",
+    "\"You can't understand how terrible it is until you've been here.",
+    "The patients are all poor, ignorant people covered with fleas, lice and boils, and they smell bad; the pay is the lowest possible; and on top of that, Red Beard works you hard day and night.",
+    "It makes you want to curse yourself for trying to become a doctor.",
+    "It's awful. This place is really awful.\""
+   ],
+   "adv": [
+    "\"This place is dreadful,\" Tsugawa was saying.",
+    "\"You can't know how dreadful until you've lived here.",
+    "The patients are nothing but poor, ignorant wretches, crawling with fleas and lice, covered in boils and stinking; the pay is the lowest there is; and on top of that, Red Beard works you to the bone night and day.",
+    "It's enough to make you curse yourself for ever wanting to be a doctor.",
+    "It's dreadful. This place is truly dreadful.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "until you live here",
+      "t": "until ~",
+      "n": "〜するまで（は…ない）。原文の「いてみなければわかりません」。"
+     },
+     {
+      "m": "patients",
+      "t": "patient",
+      "n": "患者。"
+     },
+     {
+      "m": "fleas and lice",
+      "t": "flea / louse",
+      "n": "ノミとシラミ（lice は louse の複数形）。原文の「蚤と虱」。"
+     },
+     {
+      "m": "sores",
+      "t": "sore",
+      "n": "できもの、ただれ。原文の「腫物」。"
+     },
+     {
+      "m": "they don't know anything",
+      "t": "know",
+      "n": "知っている。原文の「蒙昧な」（無知な）。"
+     },
+     {
+      "m": "The pay",
+      "t": "pay",
+      "n": "給料。原文の「給与」。"
+     },
+     {
+      "m": "Red Beard",
+      "t": "Red Beard",
+      "n": "赤ひげ。医長・新出去定のあだ名。"
+     },
+     {
+      "m": "day and night",
+      "t": "day and night",
+      "n": "昼も夜も。原文の「昼夜のべつなく」。"
+     },
+     {
+      "m": "hate yourself",
+      "t": "hate oneself",
+      "n": "自分を嫌う。原文の「自分を呪いたくなります」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ignorant",
+      "t": "ignorant",
+      "n": "無知な。原文の「蒙昧な」。"
+     },
+     {
+      "m": "boils",
+      "t": "boil",
+      "n": "おでき。原文の「腫物」。"
+     },
+     {
+      "m": "the lowest possible",
+      "t": "the + 最上級 + possible",
+      "n": "考えうる限り最も〜。原文の「最低」。"
+     },
+     {
+      "m": "on top of that",
+      "t": "on top of that",
+      "n": "そのうえ。原文の「おまけに」。"
+     },
+     {
+      "m": "works you hard",
+      "t": "work ~ hard",
+      "n": "〜をこき使う。"
+     },
+     {
+      "m": "curse yourself",
+      "t": "curse",
+      "n": "呪う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dreadful",
+      "t": "dreadful",
+      "n": "ひどい、恐ろしい。原文の「ひどい」。"
+     },
+     {
+      "m": "wretches",
+      "t": "wretch",
+      "n": "哀れな人、みじめな人。"
+     },
+     {
+      "m": "crawling with",
+      "t": "be crawling with ~",
+      "n": "〜がうじゃうじゃたかっている。原文の「たかった」。"
+     },
+     {
+      "m": "stinking",
+      "t": "stink",
+      "n": "悪臭を放つ。原文の「臭くて」。"
+     },
+     {
+      "m": "the lowest there is",
+      "t": "the + 最上級 + there is",
+      "n": "ありうる中で最も〜。"
+     },
+     {
+      "m": "works you to the bone",
+      "t": "work ~ to the bone",
+      "n": "〜を骨身を削るほど働かせる。原文の「こき使われる」。"
+     },
+     {
+      "m": "It's enough to make you",
+      "t": "enough to ~",
+      "n": "〜させるに十分だ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "登はなにも云わなかった。",
+   "easy": [
+    "Noboru did not say anything."
+   ],
+   "mid": [
+    "Noboru said nothing."
+   ],
+   "adv": [
+    "Noboru made no reply."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "did not say anything",
+      "t": "not ~ anything",
+      "n": "何も〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "said nothing",
+      "t": "say nothing",
+      "n": "何も言わない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "made no reply",
+      "t": "make a reply",
+      "n": "返事をする。原文の「なにも云わなかった」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――おれは呼ばれて来ただけだ。",
+   "easy": [
+    "\"I was only asked to come here,\" he thought."
+   ],
+   "mid": [
+    "I was just called here, that's all."
+   ],
+   "adv": [
+    "I was simply sent for, nothing more."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "only asked to come",
+      "t": "only",
+      "n": "ただ〜だけ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "just called here",
+      "t": "just",
+      "n": "ただ〜だけ。原文の「呼ばれて来ただけだ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sent for",
+      "t": "send for ~",
+      "n": "〜を呼び寄せる。"
+     },
+     {
+      "m": "nothing more",
+      "t": "nothing more",
+      "n": "それ以上のことではない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "まさかこんな「養生所」などという施療所へ押しこめられる筈はない。長崎で修業して来たから、なにか参考に訊かれるのだろう。この男は誤解しているのだ、と登は思った。",
+   "easy": [
+    "Surely they would not make him work in a free hospital like this.",
+    "He had studied in Nagasaki, so maybe they wanted to ask him some questions.",
+    "\"This man is wrong,\" Noboru thought."
+   ],
+   "mid": [
+    "There was no way they would lock him up in a free clinic like this \"Yojosho.\"",
+    "He had trained in Nagasaki, so they probably wanted to ask him for some advice.",
+    "This man has misunderstood, Noboru thought."
+   ],
+   "adv": [
+    "Surely they could not mean to shut him away in a charity clinic like this \"Yojosho.\"",
+    "Since he had trained in Nagasaki, they probably wanted his opinion on something.",
+    "The fellow has got it wrong, Noboru thought."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Surely",
+      "t": "surely",
+      "n": "まさか（〜ないだろう）。原文の「まさか〜筈はない」。"
+     },
+     {
+      "m": "free hospital",
+      "t": "free",
+      "n": "無料の。原文の「施療所」。"
+     },
+     {
+      "m": "ask him some questions",
+      "t": "ask ~ a question",
+      "n": "〜に質問する。原文の「参考に訊かれる」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "There was no way",
+      "t": "there is no way ~",
+      "n": "〜するはずがない。"
+     },
+     {
+      "m": "lock him up",
+      "t": "lock ~ up",
+      "n": "〜を閉じ込める。原文の「押しこめられる」。"
+     },
+     {
+      "m": "trained",
+      "t": "train",
+      "n": "修業する、訓練を受ける。"
+     },
+     {
+      "m": "misunderstood",
+      "t": "misunderstand",
+      "n": "誤解する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "could not mean to",
+      "t": "mean to ~",
+      "n": "〜するつもりである。"
+     },
+     {
+      "m": "shut him away",
+      "t": "shut ~ away",
+      "n": "〜を閉じ込める。原文の「押しこめられる」。"
+     },
+     {
+      "m": "charity clinic",
+      "t": "charity",
+      "n": "慈善。原文の「施療所」。"
+     },
+     {
+      "m": "wanted his opinion",
+      "t": "opinion",
+      "n": "意見。原文の「参考に訊かれる」。"
+     },
+     {
+      "m": "has got it wrong",
+      "t": "get it wrong",
+      "n": "誤解する、取り違える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "門から五十歩ばかり、小砂利を敷いた霜どけ道をいくと、その建物につき当った。すっかり古びていて、玄関の庇は歪み、屋根瓦はずれ、両翼の棟はでこぼこに波を打っていた。津川玄三は脇玄関へいき、履物を入れる箱を教え、そこから登といっしょにあがった。",
+   "easy": [
+    "They walked about fifty steps from the gate on a path of small stones.",
+    "The frost on the path was melting.",
+    "Then they came to the building.",
+    "It was very old.",
+    "The roof over the front door was bent, and the roof tiles were out of place.",
+    "The roofs of the two side buildings went up and down like waves.",
+    "Tsugawa went to the side door and showed him a box for his shoes.",
+    "Then they went inside together."
+   ],
+   "mid": [
+    "About fifty steps from the gate, along a gravel path wet with melting frost, they came to the building.",
+    "It was very old; the roof over the entrance was bent, the roof tiles had slipped out of place, and the roofs of the two wings were wavy and uneven.",
+    "Tsugawa Genzo went to the side entrance, showed him the box for shoes, and went inside with him from there."
+   ],
+   "adv": [
+    "Some fifty paces from the gate, along a path of fine gravel slushy with thawing frost, they came up against the building.",
+    "It was thoroughly dilapidated: the eaves over the entrance sagged, the roof tiles had slipped, and the ridges of the two wings rose and fell in uneven waves.",
+    "Tsugawa Genzo went round to the side entrance, showed him the box for footwear, and stepped up into the building with him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "steps",
+      "t": "step",
+      "n": "歩。原文の「五十歩」。"
+     },
+     {
+      "m": "frost",
+      "t": "frost",
+      "n": "霜。原文の「霜どけ道」。"
+     },
+     {
+      "m": "melting",
+      "t": "melt",
+      "n": "溶ける。"
+     },
+     {
+      "m": "roof tiles",
+      "t": "tile",
+      "n": "瓦。"
+     },
+     {
+      "m": "out of place",
+      "t": "out of place",
+      "n": "ずれて、本来の場所から外れて。"
+     },
+     {
+      "m": "like waves",
+      "t": "wave",
+      "n": "波。原文の「波を打っていた」。"
+     },
+     {
+      "m": "a box for his shoes",
+      "t": "box",
+      "n": "箱。日本の建物では靴を脱いで上がる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gravel",
+      "t": "gravel",
+      "n": "砂利。原文の「小砂利」。"
+     },
+     {
+      "m": "melting frost",
+      "t": "frost",
+      "n": "霜。"
+     },
+     {
+      "m": "entrance",
+      "t": "entrance",
+      "n": "玄関。"
+     },
+     {
+      "m": "slipped out of place",
+      "t": "slip",
+      "n": "ずれる。"
+     },
+     {
+      "m": "wings",
+      "t": "wing",
+      "n": "（建物の）翼、棟。原文の「両翼の棟」。"
+     },
+     {
+      "m": "uneven",
+      "t": "uneven",
+      "n": "でこぼこの。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "paces",
+      "t": "pace",
+      "n": "歩、歩幅。"
+     },
+     {
+      "m": "slushy",
+      "t": "slushy",
+      "n": "（雪や霜が溶けて）ぬかるんだ。"
+     },
+     {
+      "m": "thawing",
+      "t": "thaw",
+      "n": "溶ける。原文の「霜どけ」。"
+     },
+     {
+      "m": "dilapidated",
+      "t": "dilapidated",
+      "n": "荒れ果てた、古びた。"
+     },
+     {
+      "m": "eaves",
+      "t": "eaves",
+      "n": "軒、ひさし。原文の「庇」。"
+     },
+     {
+      "m": "sagged",
+      "t": "sag",
+      "n": "たわむ、歪む。"
+     },
+     {
+      "m": "ridges",
+      "t": "ridge",
+      "n": "棟（屋根の頂上の線）。"
+     },
+     {
+      "m": "footwear",
+      "t": "footwear",
+      "n": "履物。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "廊下を曲っていくと溜り場があって、そこに人がいっぱいいた。診察を待つ患者たちであろう、中年以上の男女と子供たちで、みんな貧しいみなりをしているし、あたりはごみ溜か、腐敗した果物でもぶちまけたような、刺戟的な匂いが充満していた。",
+   "easy": [
+    "They turned a corner in the hallway.",
+    "There was a waiting room, and it was full of people.",
+    "They were probably patients waiting to see a doctor.",
+    "There were men and women, most of them middle-aged or older, and there were children too.",
+    "They all wore poor clothes.",
+    "The room had a strong, bad smell, like garbage or rotten fruit on the floor."
+   ],
+   "mid": [
+    "When they turned a corner in the hallway, there was a waiting room full of people.",
+    "They were probably patients waiting to see a doctor — middle-aged and older men and women, and children — all in poor clothes, and the whole place was filled with a sharp smell, like a garbage pile or rotten fruit thrown all over the floor."
+   ],
+   "adv": [
+    "Down the corridor and around a corner was a waiting area, crowded with people.",
+    "They were presumably patients waiting to be seen — men and women of middle age and older, and children, every one of them shabbily dressed — and the place reeked with a sharp, pungent smell, as of a rubbish heap or of rotten fruit dumped out on the floor."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hallway",
+      "t": "hallway",
+      "n": "廊下。"
+     },
+     {
+      "m": "waiting room",
+      "t": "waiting room",
+      "n": "待合室。原文の「溜り場」。"
+     },
+     {
+      "m": "middle-aged",
+      "t": "middle-aged",
+      "n": "中年の。"
+     },
+     {
+      "m": "poor clothes",
+      "t": "poor",
+      "n": "粗末な。原文の「貧しいみなり」。"
+     },
+     {
+      "m": "garbage",
+      "t": "garbage",
+      "n": "ごみ。原文の「ごみ溜」。"
+     },
+     {
+      "m": "rotten",
+      "t": "rotten",
+      "n": "腐った。原文の「腐敗した」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "full of people",
+      "t": "full of ~",
+      "n": "〜でいっぱい。"
+     },
+     {
+      "m": "waiting to see a doctor",
+      "t": "see a doctor",
+      "n": "医者に診てもらう。原文の「診察を待つ」。"
+     },
+     {
+      "m": "was filled with",
+      "t": "be filled with ~",
+      "n": "〜で満ちている。原文の「充満していた」。"
+     },
+     {
+      "m": "sharp smell",
+      "t": "sharp",
+      "n": "（においが）鼻をつく。原文の「刺戟的な匂い」。"
+     },
+     {
+      "m": "thrown all over the floor",
+      "t": "throw",
+      "n": "ぶちまける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "corridor",
+      "t": "corridor",
+      "n": "廊下。"
+     },
+     {
+      "m": "presumably",
+      "t": "presumably",
+      "n": "おそらく。原文の「〜であろう」。"
+     },
+     {
+      "m": "to be seen",
+      "t": "see",
+      "n": "（医者が）診る。be seen＝診察を受ける。"
+     },
+     {
+      "m": "shabbily dressed",
+      "t": "shabbily",
+      "n": "みすぼらしく。"
+     },
+     {
+      "m": "reeked",
+      "t": "reek",
+      "n": "悪臭を放つ。"
+     },
+     {
+      "m": "pungent",
+      "t": "pungent",
+      "n": "刺激の強い、鼻をつく。"
+     },
+     {
+      "m": "rubbish heap",
+      "t": "rubbish",
+      "n": "ごみ。heap＝山。原文の「ごみ溜」。"
+     },
+     {
+      "m": "dumped out",
+      "t": "dump",
+      "n": "どさっと捨てる。原文の「ぶちまけた」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「かよい療治の連中です」と津川は鼻のさきを手で払いながら云った、「みんな無料で診察し投薬するんです、生きているより死んだほうがましな連中ですがね」そしてひどく渋い顔をし、片万へ手を振った、「こちらです」",
+   "easy": [
+    "\"They come here from their homes to see a doctor,\" Tsugawa said.",
+    "He waved his hand in front of his nose.",
+    "\"We check them and give them medicine for free.",
+    "But it would be better for them to die.\"",
+    "Then he made a very unhappy face and waved his hand to one side.",
+    "\"This way.\""
+   ],
+   "mid": [
+    "\"Those are the outpatients,\" Tsugawa said, waving his hand in front of his nose.",
+    "\"We examine them and give them medicine all for free — people who would be better off dead.\"",
+    "Then he made a very sour face and waved his hand to one side.",
+    "\"This way.\""
+   ],
+   "adv": [
+    "\"Those are the outpatients,\" Tsugawa said, brushing a hand in front of his nose.",
+    "\"We examine them all and dose them for nothing — people who'd be better off dead than alive.\"",
+    "Then, with a thoroughly sour look, he waved a hand to one side: \"This way.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "from their homes",
+      "t": "home",
+      "n": "家。原文の「かよい療治」（通いで治療を受けること）。"
+     },
+     {
+      "m": "waved his hand",
+      "t": "wave one's hand",
+      "n": "手を振る。原文の「手で払いながら」。"
+     },
+     {
+      "m": "for free",
+      "t": "for free",
+      "n": "無料で。"
+     },
+     {
+      "m": "it would be better for them to die",
+      "t": "it would be better ~",
+      "n": "〜のほうがましだろう。原文の「死んだほうがましな連中」。"
+     },
+     {
+      "m": "unhappy face",
+      "t": "face",
+      "n": "顔。make a face＝顔をしかめる。原文の「渋い顔」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "outpatients",
+      "t": "outpatient",
+      "n": "外来患者。原文の「かよい療治の連中」。"
+     },
+     {
+      "m": "examine",
+      "t": "examine",
+      "n": "診察する。"
+     },
+     {
+      "m": "better off dead",
+      "t": "better off",
+      "n": "（〜のほうが）ましな状態だ。"
+     },
+     {
+      "m": "sour face",
+      "t": "sour",
+      "n": "不機嫌な、渋い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "outpatients",
+      "t": "outpatient",
+      "n": "外来患者。"
+     },
+     {
+      "m": "brushing a hand",
+      "t": "brush",
+      "n": "払う。原文の「鼻のさきを手で払いながら」。"
+     },
+     {
+      "m": "dose them",
+      "t": "dose",
+      "n": "薬を与える。原文の「投薬する」。"
+     },
+     {
+      "m": "for nothing",
+      "t": "for nothing",
+      "n": "無料で。"
+     },
+     {
+      "m": "better off dead than alive",
+      "t": "better off",
+      "n": "〜のほうがましだ。"
+     },
+     {
+      "m": "sour look",
+      "t": "sour",
+      "n": "渋い、苦々しい。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "渡り廊下をいって、右へ曲ったとっつきの部屋の前で、津川は立停って自分の名をなのった。部屋の中から、はいれという声が聞えた。よくひびく韻の深い声であった。",
+   "easy": [
+    "They walked along a long hallway and turned right.",
+    "Tsugawa stopped in front of the first room and said his name.",
+    "A voice inside said, \"Come in.\"",
+    "It was a strong, deep voice."
+   ],
+   "mid": [
+    "They went along a connecting hallway, and in front of the first room after turning right, Tsugawa stopped and said his name.",
+    "A voice from inside the room said, \"Come in.\"",
+    "It was a strong, deep voice that rang clearly."
+   ],
+   "adv": [
+    "They went along a covered passage, and at the first room around the corner to the right, Tsugawa stopped and announced himself.",
+    "From within, a voice said, \"Come in.\"",
+    "It was a voice that carried well, deep and resonant."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "turned right",
+      "t": "turn right",
+      "n": "右に曲がる。"
+     },
+     {
+      "m": "in front of",
+      "t": "in front of ~",
+      "n": "〜の前で。"
+     },
+     {
+      "m": "deep voice",
+      "t": "deep",
+      "n": "（声が）低く太い。原文の「韻の深い声」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "connecting hallway",
+      "t": "connecting",
+      "n": "つながっている。原文の「渡り廊下」。"
+     },
+     {
+      "m": "rang clearly",
+      "t": "ring",
+      "n": "響く。原文の「よくひびく」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "covered passage",
+      "t": "passage",
+      "n": "通路。covered＝屋根のある。原文の「渡り廊下」。"
+     },
+     {
+      "m": "announced himself",
+      "t": "announce oneself",
+      "n": "名乗る。"
+     },
+     {
+      "m": "carried well",
+      "t": "carry",
+      "n": "（声が）よく通る。"
+     },
+     {
+      "m": "resonant",
+      "t": "resonant",
+      "n": "よく響く。原文の「韻の深い」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「赤髯です」と津川はささやき、登に一種の眼くばせをして、それから障子をあけた。",
+   "easy": [
+    "\"That is Red Beard,\" Tsugawa said in a low voice.",
+    "He gave Noboru a special look.",
+    "Then he opened the paper door."
+   ],
+   "mid": [
+    "\"That's Red Beard,\" Tsugawa whispered, gave Noboru a knowing look, and then slid open the paper door."
+   ],
+   "adv": [
+    "\"That's Red Beard,\" Tsugawa whispered, giving Noboru a meaningful glance, and then he slid open the shoji."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in a low voice",
+      "t": "in a low voice",
+      "n": "低い声で。原文の「ささやき」。"
+     },
+     {
+      "m": "special look",
+      "t": "look",
+      "n": "目つき。原文の「一種の眼くばせ」。"
+     },
+     {
+      "m": "paper door",
+      "t": "paper door",
+      "n": "障子（紙を張った引き戸）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "whispered",
+      "t": "whisper",
+      "n": "ささやく。"
+     },
+     {
+      "m": "knowing look",
+      "t": "knowing",
+      "n": "意味ありげな、わけ知り顔の。原文の「眼くばせ」。"
+     },
+     {
+      "m": "slid open",
+      "t": "slide open",
+      "n": "（引き戸を）開ける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "meaningful glance",
+      "t": "glance",
+      "n": "ちらっと見ること。meaningful＝意味ありげな。"
+     },
+     {
+      "m": "shoji",
+      "t": "shoji",
+      "n": "障子。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そこは六帖を二つつなげたような、縦に長い部屋で、向うに腰高窓があり、左右は三段の戸納になっていた。古くて飴色になった樫材のがっちりしたもので、上の二段は戸納、下段は左右とも抽出になっている。もちろん薬がしまってあるのだろう、抽出の一つ一つに、薬品の名を書いた札が貼ってあった。――窓は北向きで、煤けた障子が冷たい光に染まっており、その光が、こちらへ背を向けた老人の、逞しく広い背や、灰色になった蓬髪をうつしだしていた。",
+   "easy": [
+    "The room was long and narrow, like two six-mat rooms put together.",
+    "There was a window at the far end.",
+    "On the left and right, there were shelves with three levels.",
+    "They were made of strong, old wood, and they were brown like candy.",
+    "The top two levels had doors, and the bottom level had drawers.",
+    "There was probably medicine inside.",
+    "Each drawer had a small paper with the name of a medicine.",
+    "The window faced north.",
+    "Its paper was dirty, and cold light came through it.",
+    "An old man sat with his back to them.",
+    "In the light, Noboru could see his wide, strong back and his messy gray hair."
+   ],
+   "mid": [
+    "It was a long, narrow room, like two six-mat rooms put together, with a waist-high window at the far end and storage with three levels on the left and right.",
+    "It was made of strong old oak that had turned the color of candy; the top two levels were cupboards, and the bottom level on both sides was drawers.",
+    "Of course, medicines must have been kept there, because each drawer had a label with the name of a medicine on it.",
+    "The window faced north, and its dirty paper screens were colored by a cold light, which showed the wide, strong back and the messy gray hair of an old man who sat with his back to them."
+   ],
+   "adv": [
+    "It was a long, narrow room, like two six-mat rooms joined end to end, with a waist-high window at the far end and three tiers of storage along both sides.",
+    "These were solid fixtures of old oak gone the color of amber; the upper two tiers were cupboards, and the bottom tier, on both sides, was drawers.",
+    "Medicines were kept there, no doubt, for each drawer bore a label with the name of a drug.",
+    "The window faced north, its sooty paper panes stained with cold light, and that light picked out the broad, powerful back and the shaggy grey hair of an old man who sat with his back to them."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "narrow",
+      "t": "narrow",
+      "n": "細長い、狭い。原文の「縦に長い」。"
+     },
+     {
+      "m": "six-mat",
+      "t": "mat",
+      "n": "畳。six-mat room＝六畳間。"
+     },
+     {
+      "m": "at the far end",
+      "t": "far end",
+      "n": "向こう端。原文の「向うに」。"
+     },
+     {
+      "m": "shelves",
+      "t": "shelf",
+      "n": "棚（複数形 shelves）。"
+     },
+     {
+      "m": "brown like candy",
+      "t": "candy",
+      "n": "あめ。原文の「飴色」。"
+     },
+     {
+      "m": "drawers",
+      "t": "drawer",
+      "n": "引き出し。原文の「抽出」。"
+     },
+     {
+      "m": "faced north",
+      "t": "face",
+      "n": "〜に面する。"
+     },
+     {
+      "m": "with his back to them",
+      "t": "with one's back to ~",
+      "n": "〜に背を向けて。"
+     },
+     {
+      "m": "messy gray hair",
+      "t": "messy",
+      "n": "ぼさぼさの。原文の「灰色になった蓬髪」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "put together",
+      "t": "put together",
+      "n": "つなげる、合わせる。"
+     },
+     {
+      "m": "waist-high",
+      "t": "waist-high",
+      "n": "腰の高さの。原文の「腰高窓」。"
+     },
+     {
+      "m": "oak",
+      "t": "oak",
+      "n": "樫（かし）。原文の「樫材」。"
+     },
+     {
+      "m": "cupboards",
+      "t": "cupboard",
+      "n": "戸棚。原文の「戸納」。"
+     },
+     {
+      "m": "label",
+      "t": "label",
+      "n": "札、ラベル。"
+     },
+     {
+      "m": "paper screens",
+      "t": "screen",
+      "n": "障子。原文の「煤けた障子」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "joined end to end",
+      "t": "end to end",
+      "n": "端と端をつなげて。"
+     },
+     {
+      "m": "tiers",
+      "t": "tier",
+      "n": "段。"
+     },
+     {
+      "m": "fixtures",
+      "t": "fixture",
+      "n": "作り付けの家具。"
+     },
+     {
+      "m": "amber",
+      "t": "amber",
+      "n": "琥珀色。原文の「飴色」。"
+     },
+     {
+      "m": "bore a label",
+      "t": "bear",
+      "n": "（札などを）付けている。bore は過去形。"
+     },
+     {
+      "m": "sooty",
+      "t": "sooty",
+      "n": "すすけた。"
+     },
+     {
+      "m": "panes",
+      "t": "pane",
+      "n": "（窓の）一枚。"
+     },
+     {
+      "m": "picked out",
+      "t": "pick out",
+      "n": "浮かび上がらせる。原文の「うつしだしていた」。"
+     },
+     {
+      "m": "shaggy",
+      "t": "shaggy",
+      "n": "もじゃもじゃの。原文の「蓬髪（ほうはつ）」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "津川玄三が坐って挨拶をし、保本登を同道したことを告げた。老人は黙ったまま、小机に向かってなにか書いていた。鼠色の筒袖の袷に、同じ色の妙な袴をはいている。袴というよりも「たっつけ」というほうがいいだろう、腰まわりにちょっと襞はあるが、脛のほうは細く、足首のところはきっちり紐でしめてあった。",
+   "easy": [
+    "Tsugawa sat down and said hello.",
+    "He told the old man, \"I brought Yasumoto Noboru.\"",
+    "The old man did not say anything.",
+    "He kept writing something at a small desk.",
+    "He wore a gray kimono with narrow sleeves.",
+    "His trousers were the same color, and they looked strange.",
+    "They looked like work trousers more than a hakama.",
+    "They had some folds at the waist, but they were narrow at the legs.",
+    "They were tied tightly with strings at the ankles."
+   ],
+   "mid": [
+    "Tsugawa Genzo sat down, greeted him, and told him that he had brought Yasumoto Noboru.",
+    "The old man said nothing and kept writing something at a small desk.",
+    "He wore a gray lined kimono with narrow sleeves and strange trousers of the same color.",
+    "They looked more like the work trousers called tattsuke than a hakama; there were a few folds around the waist, but the legs were narrow and tied tightly with strings at the ankles."
+   ],
+   "adv": [
+    "Tsugawa Genzo knelt, made his greeting, and announced that he had brought Yasumoto Noboru.",
+    "The old man said nothing and went on writing something at a low desk.",
+    "He wore a lined, narrow-sleeved kimono of mouse grey and a curious hakama of the same color.",
+    "It might better have been called tattsuke than hakama: there were a few pleats about the waist, but the legs were narrow and bound tightly with cords at the ankles."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "said hello",
+      "t": "say hello",
+      "n": "あいさつする。"
+     },
+     {
+      "m": "kept writing",
+      "t": "keep ~ing",
+      "n": "〜し続ける。"
+     },
+     {
+      "m": "sleeves",
+      "t": "sleeve",
+      "n": "袖。原文の「筒袖」。"
+     },
+     {
+      "m": "trousers",
+      "t": "trousers",
+      "n": "ズボン。"
+     },
+     {
+      "m": "hakama",
+      "t": "hakama",
+      "n": "袴（はかま）。着物の上にはく、ひだのある衣服。"
+     },
+     {
+      "m": "folds",
+      "t": "fold",
+      "n": "ひだ、折り目。原文の「襞」。"
+     },
+     {
+      "m": "ankles",
+      "t": "ankle",
+      "n": "足首。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "greeted him",
+      "t": "greet",
+      "n": "あいさつする。"
+     },
+     {
+      "m": "lined kimono",
+      "t": "lined",
+      "n": "裏地のついた。原文の「袷（あわせ）」。"
+     },
+     {
+      "m": "tattsuke",
+      "t": "tattsuke",
+      "n": "たっつけ袴。すそを細く絞った、動きやすい作業用の袴。"
+     },
+     {
+      "m": "tied tightly",
+      "t": "tie",
+      "n": "結ぶ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "knelt",
+      "t": "kneel",
+      "n": "ひざまずく、座る（過去形 knelt）。"
+     },
+     {
+      "m": "mouse grey",
+      "t": "mouse grey",
+      "n": "鼠色。"
+     },
+     {
+      "m": "curious",
+      "t": "curious",
+      "n": "奇妙な。原文の「妙な」。"
+     },
+     {
+      "m": "might better have been called",
+      "t": "might better ~",
+      "n": "〜したほうがよかったかもしれない。"
+     },
+     {
+      "m": "pleats",
+      "t": "pleat",
+      "n": "ひだ。"
+     },
+     {
+      "m": "bound",
+      "t": "bind",
+      "n": "縛る（過去分詞 bound）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "その部屋には火桶がなかった。北に向いているので、陽のあたることもないのだろう、薬臭い空気はひどく冷えていて、坐った膝の下から、寒さが全身にのぼってくるように感じられた。やがて、老人は筆を措いて、こちらへ向き直った。額の広く禿げあがった、角張った顔つきで、口のまわりから顎へかけてびっしり髯が生えている。俗に「長命眉毛」といわれる、長くて濃い眉毛の下に、ちから強い眼が光っていた。「へ」の字なりにむすんだ唇と、その眼とは、犬儒派のような皮肉さと同時に、小児のようにあからさまな好奇心があらわれていた。",
+   "easy": [
+    "There was no heater in the room.",
+    "The room faced north, so the sun probably never came in.",
+    "The air smelled of medicine and was very cold.",
+    "Noboru sat on the floor, and the cold came up from under his knees into his whole body.",
+    "After a while, the old man put down his brush and turned to them.",
+    "His face was square, and his wide forehead had no hair.",
+    "He had a thick beard around his mouth and on his chin.",
+    "His eyebrows were long and thick.",
+    "People call them \"long-life eyebrows.\"",
+    "Under them, his eyes were strong and bright.",
+    "His mouth was closed tight, with the corners turned down.",
+    "His mouth and eyes showed two things at the same time.",
+    "He seemed to laugh coldly at people, but he also looked curious, like a child."
+   ],
+   "mid": [
+    "There was no brazier in the room.",
+    "Because it faced north, the sun probably never shone into it; the air smelled of medicine and was very cold, and he felt the cold climb from under his knees through his whole body.",
+    "Soon the old man put down his brush and turned toward them.",
+    "He had a square face with a wide, bald forehead, and a thick beard grew from around his mouth down to his chin.",
+    "Under long, thick eyebrows of the kind people call \"long-life eyebrows,\" his strong eyes were shining.",
+    "His lips, closed in an upside-down V, and those eyes showed both the sarcasm of a cynic and the open curiosity of a child."
+   ],
+   "adv": [
+    "There was no brazier in the room.",
+    "Facing north as it did, it probably never saw the sun; the air, heavy with the smell of medicine, was bitterly cold, and as he sat he felt the chill rise from beneath his knees until it filled his whole body.",
+    "Presently the old man laid down his brush and turned to face them.",
+    "He had a square-set face with a broad forehead receding into baldness, and a dense beard grew all around his mouth and down over his chin.",
+    "Under long, bushy eyebrows — the kind popularly called \"long-life brows\" — his eyes shone with force.",
+    "His lips, pressed together in a downturned curve, and those eyes showed at once a cynic's irony and a child's frank curiosity."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "heater",
+      "t": "heater",
+      "n": "暖房器具。原文の「火桶（ひおけ）」＝木の火鉢。"
+     },
+     {
+      "m": "smelled of medicine",
+      "t": "smell of ~",
+      "n": "〜のにおいがする。原文の「薬臭い」。"
+     },
+     {
+      "m": "knees",
+      "t": "knee",
+      "n": "ひざ。"
+     },
+     {
+      "m": "put down his brush",
+      "t": "brush",
+      "n": "筆。原文の「筆を措いて」。"
+     },
+     {
+      "m": "forehead",
+      "t": "forehead",
+      "n": "額。原文の「額の広く禿げあがった」。"
+     },
+     {
+      "m": "beard",
+      "t": "beard",
+      "n": "あごひげ。原文の「髯」。"
+     },
+     {
+      "m": "long-life eyebrows",
+      "t": "eyebrow",
+      "n": "眉毛。原文の「長命眉毛」＝長寿のしるしとされる長い眉。"
+     },
+     {
+      "m": "with the corners turned down",
+      "t": "corner",
+      "n": "（口の）端。原文の「『へ』の字なりにむすんだ唇」。"
+     },
+     {
+      "m": "laugh coldly at people",
+      "t": "laugh at ~",
+      "n": "〜をあざ笑う。原文の「犬儒派のような皮肉さ」。"
+     },
+     {
+      "m": "curious",
+      "t": "curious",
+      "n": "好奇心のある。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "brazier",
+      "t": "brazier",
+      "n": "火鉢。原文の「火桶」。"
+     },
+     {
+      "m": "shone into",
+      "t": "shine",
+      "n": "（日が）差し込む。shone は過去形。"
+     },
+     {
+      "m": "bald",
+      "t": "bald",
+      "n": "はげた。"
+     },
+     {
+      "m": "upside-down V",
+      "t": "upside-down",
+      "n": "逆さまの。原文の「『へ』の字なり」。"
+     },
+     {
+      "m": "sarcasm",
+      "t": "sarcasm",
+      "n": "皮肉。"
+     },
+     {
+      "m": "cynic",
+      "t": "cynic",
+      "n": "皮肉屋。原文の「犬儒派」＝世の中を冷笑する古代ギリシャの一派。"
+     },
+     {
+      "m": "open curiosity",
+      "t": "curiosity",
+      "n": "好奇心。原文の「あからさまな好奇心」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Facing north as it did",
+      "t": "~ as it did",
+      "n": "（実際）そうだったので。分詞構文の強調。"
+     },
+     {
+      "m": "bitterly cold",
+      "t": "bitterly",
+      "n": "ひどく、身を切るように。"
+     },
+     {
+      "m": "Presently",
+      "t": "presently",
+      "n": "やがて。"
+     },
+     {
+      "m": "square-set",
+      "t": "square-set",
+      "n": "角張った、がっしりした。"
+     },
+     {
+      "m": "receding into baldness",
+      "t": "recede",
+      "n": "（髪の生え際が）後退する。原文の「禿げあがった」。"
+     },
+     {
+      "m": "dense",
+      "t": "dense",
+      "n": "密な、びっしりした。"
+     },
+     {
+      "m": "bushy",
+      "t": "bushy",
+      "n": "ふさふさした。"
+     },
+     {
+      "m": "popularly called",
+      "t": "popularly",
+      "n": "一般に、俗に。原文の「俗に」。"
+     },
+     {
+      "m": "downturned",
+      "t": "downturned",
+      "n": "下に曲がった。"
+     },
+     {
+      "m": "a cynic's irony",
+      "t": "irony",
+      "n": "皮肉。原文の「犬儒派のような皮肉さ」。"
+     },
+     {
+      "m": "frank curiosity",
+      "t": "frank",
+      "n": "率直な、あからさまな。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "――なるほど赤髯だな、と登は思った。",
+   "easy": [
+    "\"Now I see why they call him Red Beard,\" Noboru thought."
+   ],
+   "mid": [
+    "I see why they call him Red Beard, Noboru thought."
+   ],
+   "adv": [
+    "So that is why they call him Red Beard, thought Noboru."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Now I see why",
+      "t": "I see why ~",
+      "n": "なぜ〜かわかった。原文の「なるほど」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "I see why",
+      "t": "I see why ~",
+      "n": "なるほど、だから〜なのか。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "So that is why",
+      "t": "that is why ~",
+      "n": "それで〜なのだ。原文の「なるほど」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "実際には白茶けた灰色なのだが、その逞しい顔つきが、「赤髯」という感じを与えるらしい。年は四十から六十のあいだで、四十代の精悍さと、六十代のおちつきとが少しの不自然さもなく一躰になっているようにみえた。",
+   "easy": [
+    "Really, his beard was light gray, not red.",
+    "But his strong face made people think of a \"red beard.\"",
+    "He was between forty and sixty years old.",
+    "He had the energy of a man in his forties.",
+    "He also had the calmness of a man in his sixties.",
+    "The two things fit together naturally in him."
+   ],
+   "mid": [
+    "Actually his beard was a pale gray, but his strong face seemed to give people the feeling of a \"red beard.\"",
+    "He was somewhere between forty and sixty, and the energy of a man in his forties and the calmness of a man in his sixties seemed to be combined in him quite naturally."
+   ],
+   "adv": [
+    "In fact the beard was a faded, whitish grey, but his rugged features evidently gave the impression of a \"red beard.\"",
+    "He might have been anywhere between forty and sixty; the vigor of a man in his forties and the composure of a man in his sixties seemed to be joined in him without the least awkwardness."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "light gray",
+      "t": "light",
+      "n": "（色が）薄い。原文の「白茶けた灰色」。"
+     },
+     {
+      "m": "made people think of",
+      "t": "make ~ think of …",
+      "n": "〜に…を思わせる。原文の「感じを与える」。"
+     },
+     {
+      "m": "in his forties",
+      "t": "in one's forties",
+      "n": "40代で。"
+     },
+     {
+      "m": "calmness",
+      "t": "calmness",
+      "n": "落ち着き。原文の「おちつき」。"
+     },
+     {
+      "m": "fit together",
+      "t": "fit together",
+      "n": "うまく合わさる。原文の「一躰になっている」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Actually",
+      "t": "actually",
+      "n": "実際は。原文の「実際には」。"
+     },
+     {
+      "m": "pale gray",
+      "t": "pale",
+      "n": "淡い。"
+     },
+     {
+      "m": "somewhere between",
+      "t": "somewhere between ~",
+      "n": "だいたい〜の間。"
+     },
+     {
+      "m": "combined",
+      "t": "combine",
+      "n": "結びつける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "faded, whitish grey",
+      "t": "whitish",
+      "n": "白っぽい。faded＝色あせた。原文の「白茶けた灰色」。"
+     },
+     {
+      "m": "rugged features",
+      "t": "rugged",
+      "n": "いかつい、がっしりした。"
+     },
+     {
+      "m": "evidently",
+      "t": "evidently",
+      "n": "どうやら。原文の「〜らしい」。"
+     },
+     {
+      "m": "vigor",
+      "t": "vigor",
+      "n": "活力。原文の「精悍さ」。"
+     },
+     {
+      "m": "composure",
+      "t": "composure",
+      "n": "落ち着き。"
+     },
+     {
+      "m": "without the least awkwardness",
+      "t": "not the least ~",
+      "n": "少しも〜ない。原文の「少しの不自然さもなく」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は辞儀をし、名をなのった。",
+   "easy": [
+    "Noboru bowed and said his name."
+   ],
+   "mid": [
+    "Noboru bowed and told him his name."
+   ],
+   "adv": [
+    "Noboru bowed and gave his name."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bowed",
+      "t": "bow",
+      "n": "おじぎをする。原文の「辞儀をし」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "bowed",
+      "t": "bow",
+      "n": "おじぎをする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "gave his name",
+      "t": "give one's name",
+      "n": "名乗る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「新出去定だ」と赤髯が云った。",
+   "easy": [
+    "\"I am Niide Kyojo,\" Red Beard said."
+   ],
+   "mid": [
+    "\"I'm Niide Kyojo,\" said Red Beard."
+   ],
+   "adv": [
+    "\"Niide Kyojo,\" said Red Beard."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Niide Kyojo",
+      "t": "Niide Kyojo",
+      "n": "新出去定（にいできょじょう）。養生所の医長。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Niide Kyojo",
+      "t": "Niide Kyojo",
+      "n": "新出去定。「赤ひげ」の本名。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Niide Kyojo",
+      "t": "Niide Kyojo",
+      "n": "新出去定。名字と名だけを言うぶっきらぼうな名乗り。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そして登を凝視した。まるで錐でも揉みこむような、するどい無遠慮な眼つきで、じっと彼の顔をみつめ、それから、きめつけるように云った。",
+   "easy": [
+    "Then he looked hard at Noboru.",
+    "His eyes were sharp, like a tool for making holes.",
+    "He looked at Noboru's face for a long time, and he was not polite about it.",
+    "Then he spoke as if everything was already decided."
+   ],
+   "mid": [
+    "Then he stared hard at Noboru.",
+    "With sharp, rude eyes, as if he were drilling into him, he looked straight at his face for a long time, and then spoke firmly, as if the matter were already settled."
+   ],
+   "adv": [
+    "Then he fixed his gaze on Noboru.",
+    "With a sharp, unabashed look, as though he were boring into him with a gimlet, he studied his face intently, and then spoke as if pronouncing a verdict."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "looked hard at",
+      "t": "look hard at ~",
+      "n": "〜をじっと見る。原文の「凝視した」。"
+     },
+     {
+      "m": "a tool for making holes",
+      "t": "tool",
+      "n": "道具。原文の「錐（きり）」。"
+     },
+     {
+      "m": "not polite",
+      "t": "polite",
+      "n": "礼儀正しい。原文の「無遠慮な」。"
+     },
+     {
+      "m": "already decided",
+      "t": "decide",
+      "n": "決める。原文の「きめつけるように」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stared hard at",
+      "t": "stare at ~",
+      "n": "〜をじっと見つめる。"
+     },
+     {
+      "m": "drilling into him",
+      "t": "drill",
+      "n": "穴をあける。原文の「錐でも揉みこむような」。"
+     },
+     {
+      "m": "rude",
+      "t": "rude",
+      "n": "無礼な。原文の「無遠慮な」。"
+     },
+     {
+      "m": "already settled",
+      "t": "settle",
+      "n": "決着させる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "fixed his gaze on",
+      "t": "fix one's gaze on ~",
+      "n": "〜をじっと見据える。"
+     },
+     {
+      "m": "unabashed",
+      "t": "unabashed",
+      "n": "遠慮のない、臆面もない。"
+     },
+     {
+      "m": "boring into him",
+      "t": "bore into ~",
+      "n": "〜に穴をあける、突き刺すように見る。"
+     },
+     {
+      "m": "gimlet",
+      "t": "gimlet",
+      "n": "錐（きり）。"
+     },
+     {
+      "m": "intently",
+      "t": "intently",
+      "n": "じっと、熱心に。"
+     },
+     {
+      "m": "pronouncing a verdict",
+      "t": "pronounce a verdict",
+      "n": "判決を言い渡す。原文の「きめつけるように」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「おまえは今日から見習としてここに詰める、荷物はこっちで取りにやるからいい」",
+   "easy": [
+    "\"From today, you will work and live here as a student doctor.",
+    "We will send someone to bring your things, so you don't need to go back for them.\""
+   ],
+   "mid": [
+    "\"From today you will stay here as a trainee.",
+    "We'll send someone to get your things, so you don't need to worry about them.\""
+   ],
+   "adv": [
+    "\"From today you are an apprentice here, and you will live on the premises.",
+    "We'll send for your belongings, so don't trouble yourself about them.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "student doctor",
+      "t": "student doctor",
+      "n": "見習いの医者。原文の「見習」。"
+     },
+     {
+      "m": "your things",
+      "t": "things",
+      "n": "持ち物。原文の「荷物」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "trainee",
+      "t": "trainee",
+      "n": "研修生、見習い。"
+     },
+     {
+      "m": "you don't need to worry about",
+      "t": "worry about ~",
+      "n": "〜を心配する。原文の「〜からいい」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "apprentice",
+      "t": "apprentice",
+      "n": "見習い、徒弟。"
+     },
+     {
+      "m": "on the premises",
+      "t": "premises",
+      "n": "敷地、構内。原文の「ここに詰める」。"
+     },
+     {
+      "m": "belongings",
+      "t": "belongings",
+      "n": "所持品。"
+     },
+     {
+      "m": "don't trouble yourself",
+      "t": "trouble oneself",
+      "n": "わざわざ気にする、手間をかける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「しかし、私は」と登は吃った、「しかし待って下さい、私はただここへ呼ばれただけで」",
+   "easy": [
+    "\"But I...\" Noboru could not speak well.",
+    "\"Please wait. They only asked me to come here, and...\""
+   ],
+   "mid": [
+    "\"But I—\" Noboru stuttered.",
+    "\"But please wait, I was just called here, and...\""
+   ],
+   "adv": [
+    "\"But I—\" Noboru stammered.",
+    "\"But wait, please. I was simply asked to come here, and...\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "could not speak well",
+      "t": "speak well",
+      "n": "うまく話す。原文の「吃った（どもった）」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stuttered",
+      "t": "stutter",
+      "n": "どもる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "stammered",
+      "t": "stammer",
+      "n": "口ごもる、どもる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「用はそれだけだ」と去定は遮り、津川に向かって云った、「部屋へ伴れていってやれ」",
+   "easy": [
+    "\"That is all,\" Kyojo said, and stopped him.",
+    "Then he said to Tsugawa, \"Take him to his room.\""
+   ],
+   "mid": [
+    "\"That's all,\" Kyojo interrupted, and then said to Tsugawa, \"Take him to his room.\""
+   ],
+   "adv": [
+    "\"That is all,\" Kyojo cut in, and turning to Tsugawa, he said, \"Show him to his room.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "That is all",
+      "t": "that is all",
+      "n": "話はそれだけだ。原文の「用はそれだけだ」。"
+     },
+     {
+      "m": "stopped him",
+      "t": "stop",
+      "n": "（話を）止める。原文の「遮り」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "interrupted",
+      "t": "interrupt",
+      "n": "（話を）遮る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "cut in",
+      "t": "cut in",
+      "n": "話に割り込む、遮る。"
+     },
+     {
+      "m": "Show him to his room",
+      "t": "show ~ to …",
+      "n": "〜を…へ案内する。原文の「部屋へ伴れていってやれ」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}
