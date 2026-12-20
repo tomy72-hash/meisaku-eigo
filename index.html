@@ -25,42 +25,72 @@
   html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
     font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
-    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
-  button, select { font: inherit; color: inherit; }
-  .btn, select { font-size: 14px; min-height: 40px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 10px;
-    background: var(--card); cursor: pointer; }
+    padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  button, select, input { font: inherit; color: inherit; }
+  .btn { font-size: 15px; min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--card); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
   .btn.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
   .btn:disabled { opacity: .6; cursor: default; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .wrap { max-width: 820px; margin: 0 auto; padding: 0 16px; }
+  [hidden] { display: none !important; }
 
-  /* library */
-  .hero { background: var(--accent); color: var(--on-accent); padding: 28px 0 24px; }
+  /* ---------- library ---------- */
+  .hero { background: var(--accent); color: var(--on-accent); padding: calc(28px + env(safe-area-inset-top)) 0 24px; }
   .hero h1 { margin: 0; font-size: 30px; line-height: 1.15; }
   .hero p { margin: 8px 0 0; opacity: .9; font-size: 15px; }
+  .resume { margin: 18px auto 0; background: var(--hl); color: var(--ink); border-radius: 14px; padding: 14px 16px;
+    display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+  .resume .what { flex: 1 1 200px; font-size: 15px; line-height: 1.5; }
+  .resume .what b { font-size: 17px; }
+  .resume .what small { display: block; color: var(--muted); font-size: 13px; }
   .works { display: grid; gap: 14px; margin: 18px auto 24px; }
   .work { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
   .work h2 { margin: 0; font-size: 22px; line-height: 1.3; }
   .work .meta { color: var(--muted); font-size: 13px; }
   .work p { margin: 8px 0 12px; font-size: 15px; }
   .work .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .status { font-size: 13px; color: var(--muted); }
+  .status, .bmline { font-size: 13px; color: var(--muted); }
+  .bmline { margin: -4px 0 10px; }
   .install { background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 12px 14px; font-size: 14px; margin-bottom: 24px; }
 
-  /* reader */
-  header { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
-  .bar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 10px 0; }
-  .bar h1 { font-size: 17px; margin: 0; flex: 1 1 160px; line-height: 1.3; }
+  /* ---------- reader header (scrolls away) ---------- */
+  .rhead { padding-top: env(safe-area-inset-top); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 10px 0 8px; }
+  .bar h1 { font-size: 18px; margin: 0; flex: 1 1 150px; line-height: 1.3; }
   .bar h1 small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
-  .back { font-size: 20px; min-width: 40px; padding: 4px 8px; }
+  .back { font-size: 22px; min-width: 44px; justify-content: center; }
   .tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
-  .tabs button { border: 0; background: none; padding: 8px 16px; min-height: 40px; font-size: 14px; cursor: pointer; color: var(--muted); }
+  .tabs button { border: 0; background: none; padding: 8px 18px; min-height: 44px; font-size: 15px; cursor: pointer; color: var(--muted); }
   .tabs button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
-  .ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); white-space: nowrap; }
-  .intro { font-size: 14px; color: var(--muted); margin: 14px 0 0; }
+
+  /* ---------- player bar (always on top) ---------- */
+  #pbar { position: sticky; top: 0; z-index: 15; background: var(--card); border-bottom: 1px solid var(--line);
+    box-shadow: 0 2px 10px rgba(0,0,0,.06); padding-top: env(safe-area-inset-top); }
+  .pb { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 16px; }
+  .ctrls { display: flex; align-items: center; gap: 8px; }
+  .pbtn { width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); cursor: pointer;
+    display: inline-grid; place-items: center; padding: 0; }
+  .pbtn svg { width: 24px; height: 24px; fill: currentColor; }
+  .pbtn.big { width: 64px; height: 64px; background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .pbtn.big svg { width: 30px; height: 30px; }
+  .tog { height: 52px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); padding: 0 14px; font-size: 15px; cursor: pointer; }
+  .tog[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
+  .speeds { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .speeds span { align-self: center; padding: 0 10px; font-size: 13px; color: var(--muted); }
+  .speeds button { border: 0; border-left: 1px solid var(--line); background: var(--bg); min-width: 54px; height: 48px; font-size: 16px; cursor: pointer; }
+  .speeds button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+  .posrow { flex: 1 1 100%; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+  .posrow #pos { color: var(--ink); font-weight: 600; white-space: nowrap; }
+  .posrow input { flex: 1; accent-color: var(--accent); height: 28px; }
+  .posrow #time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* ---------- reader body ---------- */
+  .notice { flex: 1 1 100%; margin: 0; background: var(--hl); border-radius: 12px; padding: 10px 14px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+  .notice .grow { flex: 1 1 200px; }
+  .notice button { min-height: 40px; }
+  .intro { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
   .intro b { color: var(--ink); }
-  .full { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 12px 0 0; font-size: 14px; }
-  .full audio { height: 40px; flex: 1 1 260px; }
   .para { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 16px 0; }
   .para-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .para-head h2 { font-size: 14px; color: var(--muted); margin: 0; font-weight: 600; }
@@ -68,8 +98,11 @@
   details.ja summary { cursor: pointer; color: var(--muted); font-size: 13px; min-height: 32px; }
   details.ja p { margin: 6px 0 0; line-height: 1.9; }
   .en { font-size: 18px; line-height: 1.95; margin: 10px 0 0; }
-  .s { cursor: pointer; border-radius: 4px; transition: background .15s; -webkit-tap-highlight-color: transparent; }
+  .s { cursor: pointer; border-radius: 4px; transition: background .15s; -webkit-tap-highlight-color: transparent;
+   }
+  .s.cur { background: var(--accent-soft); }
   .s.playing { background: var(--hl); }
+  .s.bm::before { content: "🔖"; font-size: .8em; margin-right: 2px; }
   @media (hover: hover) { .s:hover { background: var(--accent-soft); } .g:hover { background: var(--termbg); } }
   .play { display: inline-block; width: 1.25em; text-align: center; color: var(--accent); font-size: .75em; vertical-align: .12em; user-select: none; -webkit-user-select: none; }
   .g { border-bottom: 2px dotted var(--term); cursor: help; }
@@ -78,10 +111,14 @@
     border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.18); padding: 10px 12px; font-size: 15px; line-height: 1.65; display: none; }
   #pop .t { font-weight: 700; color: var(--term); margin-bottom: 2px; }
   #pop .acts { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
-  #pop .acts button { font-size: 13px; min-height: 38px; padding: 4px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); cursor: pointer; }
+  #pop .acts button { font-size: 14px; min-height: 40px; padding: 4px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); cursor: pointer; }
   footer { padding: 8px 0 40px; font-size: 12px; color: var(--muted); }
-  [hidden] { display: none !important; }
-  @media (max-width: 600px) { header { position: static; } .en { font-size: 17px; } .hero h1 { font-size: 26px; } }
+  @media (max-width: 600px) {
+    .en { font-size: 17px; } .hero h1 { font-size: 26px; }
+    .pb { gap: 8px 10px; padding: 8px 12px; }
+    .ctrls { flex: 1 1 auto; justify-content: space-between; }
+    .speeds { flex: 1 1 100%; } .speeds button { flex: 1; min-width: 0; }
+  }
   @media (prefers-reduced-motion: reduce) { .s { transition: none; } }
 </style>
 </head>
@@ -93,32 +130,41 @@
     <p>青空文庫の名作を、簡単・中級・上級の3レベルの英訳と音声で読む</p>
   </div></div>
   <div class="wrap">
+    <div class="resume" id="resume" hidden></div>
     <div class="works" id="works"></div>
     <div class="install" id="installTip" hidden></div>
   </div>
 </section>
 
 <section id="reader" hidden>
-  <header><div class="wrap bar">
+  <div class="rhead"><div class="wrap bar">
     <button class="btn back" id="back" aria-label="作品一覧へ戻る">‹</button>
     <h1 id="rTitle"></h1>
     <div class="tabs" role="group" aria-label="レベル">
       <button data-lv="easy">簡単</button><button data-lv="mid">中級</button><button data-lv="adv">上級</button>
     </div>
-    <div class="ctl">
-      速さ
-      <select id="rate" aria-label="再生速度">
-        <option value="0.75">0.75×</option><option value="0.9">0.9×</option>
-        <option value="1" selected>1.0×</option><option value="1.15">1.15×</option>
-      </select>
+  </div></div>
+
+  <div id="pbar"><div class="wrap pb">
+    <div class="ctrls">
+      <button class="pbtn" id="prev" aria-label="前の文"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button class="pbtn big" id="pp" aria-label="再生"><svg viewBox="0 0 24 24"><path id="ppIcon" d="M7 4v16l13-8z"/></svg></button>
+      <button class="pbtn" id="next" aria-label="次の文"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+      <button class="tog" id="cont" aria-pressed="true" title="オン：最後まで続けて読む／オフ：1文ずつ止まる">連続再生</button>
     </div>
-  </div></header>
+    <div class="speeds" role="group" aria-label="再生速度">
+      <span>速さ</span><button data-rate="0.75">0.75</button><button data-rate="0.9">0.9</button><button data-rate="1">1.0</button><button data-rate="1.15">1.15</button>
+    </div>
+    <div class="posrow">
+      <span id="pos"></span>
+      <input type="range" id="seek" min="0" max="1" step="0.1" value="0" aria-label="再生位置">
+      <span id="time">0:00</span>
+    </div>
+    <div class="notice" id="notice" hidden></div>
+  </div></div>
+
   <main class="wrap">
-    <p class="intro"><b>英文をタップ</b>すると1文ずつ読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。</p>
-    <div class="full">
-      <span id="fullLabel"></span>
-      <audio id="fullAudio" controls preload="none"></audio>
-    </div>
+    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。読んだ場所は<b>しおり</b>として自動で記録されます。</p>
     <div id="paras"></div>
     <footer id="src"></footer>
   </main>
@@ -129,38 +175,56 @@
 
 <script>
 {
-const LV_NAME = { easy: '簡単（A2）', mid: '中級（B1–B2）', adv: '上級（C1〜）' };
+const LV_NAME = { easy: '簡単', mid: '中級', adv: '上級' };
 const LV_FILE = { easy: '1-easy', mid: '2-intermediate', adv: '3-advanced' };
 const LEVELS = ['easy', 'mid', 'adv'];
-const AUDIO_CACHE = 'eigo-audio-v1';
+const AUDIO_CACHE = 'eigo-audio-v2';
+const PLAY = 'M7 4v16l13-8z', PAUSE = 'M6 4h4v16H6zM14 4h4v16h-4z';
 
 const $ = (q, el = document) => el.querySelector(q);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
-const player = $('#player'), pop = $('#pop');
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+  json(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch { return null; } },
+};
+const audio = $('#player'), pop = $('#pop');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-let works = [], story = null, level = 'easy', queue = [], playingEl = null;
-const dataCache = {};
+let works = [], story = null, timings = null, level = 'easy';
+let T = [], map = [], sentEls = [], cur = 0, stopAt = null, cont = store.get('cont') !== '0';
+let rate = +(store.get('rate') || 1);
+const cache = {};
 
 async function loadJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
-async function getStory(id) { return dataCache[id] ??= await loadJSON(`works/${id}/data.json`); }
+const getStory = id => cache['d' + id] ??= loadJSON(`works/${id}/data.json`);
+const getTimings = id => cache['t' + id] ??= loadJSON(`works/${id}/timings.json`);
+const audioUrls = id => LEVELS.map(lv => `works/${id}/audio/full-${LV_FILE[lv]}.mp3`);
+const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
-// All audio files a work needs (sentences + full readings).
-function audioUrls(id, s) {
-  const urls = LEVELS.map(lv => `works/${id}/audio/full-${LV_FILE[lv]}.mp3`);
-  s.paragraphs.forEach((p, pi) => LEVELS.forEach(lv => p[lv].forEach((_, si) => urls.push(`works/${id}/audio/p${pi + 1}-${lv}-${si + 1}.mp3`))));
-  return urls;
+// ---------- bookmarks (しおり) ----------
+// bm = { [workId]: { level, p, s, at } }, saved automatically.
+const bmAll = () => store.json('bm') || {};
+function bmSave() {
+  if (!story || !map[cur]) return;
+  const all = bmAll();
+  all[story.id] = { level, p: map[cur][0], s: map[cur][1], at: Date.now() };
+  store.set('bm', JSON.stringify(all));
+  store.set('bm-last', story.id);
+  sentEls.forEach((e, i) => e.classList.toggle('bm', i === cur));
 }
+const bmLabel = b => `${LV_NAME[b.level] || ''}・段落${b.p + 1}の${b.s + 1}文目`;
+const when = t => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`; };
 
 // ---------- offline saving ----------
 async function savedCount(id) {
   if (!('caches' in window)) return null;
-  const s = await getStory(id), urls = audioUrls(id, s), c = await caches.open(AUDIO_CACHE);
+  const urls = audioUrls(id), c = await caches.open(AUDIO_CACHE);
   let n = 0; for (const u of urls) if (await c.match(new URL(u, location.href).href)) n++;
   return { n, total: urls.length };
 }
 async function saveOffline(id, btn, status) {
-  const s = await getStory(id), urls = audioUrls(id, s), c = await caches.open(AUDIO_CACHE);
+  const urls = audioUrls(id), c = await caches.open(AUDIO_CACHE);
   btn.disabled = true;
   let done = 0, failed = 0;
   for (const u of urls) {
@@ -171,35 +235,44 @@ async function saveOffline(id, btn, status) {
     }
     done++; status.textContent = `保存中… ${done} / ${urls.length}`;
   }
+  try { await Promise.all([getStory(id), getTimings(id)]); } catch { failed++; }
   btn.disabled = false;
-  status.textContent = failed ? `${failed}件を保存できませんでした。電波のよい所でもう一度押してください。` : 'オフライン保存済み（音声もすべて）';
+  status.textContent = failed ? `${failed}件を保存できませんでした。電波のよい所でもう一度押してください。` : 'オフライン保存済み';
   btn.textContent = failed ? 'もう一度保存' : '保存し直す';
 }
 
 // ---------- library ----------
-async function showLibrary() {
-  stop(); hidePop();
+function showLibrary() {
+  pauseAudio(); hidePop();
   $('#reader').hidden = true; $('#library').hidden = false;
   document.title = '名作で英語 — 3レベル英訳';
-  $('#works').innerHTML = works.map(w => `
-    <article class="work">
+  const all = bmAll(), lastId = store.get('bm-last'), last = all[lastId], lastWork = works.find(w => w.id === lastId);
+  const res = $('#resume');
+  if (last && lastWork) {
+    res.innerHTML = `<div class="what">🔖 続きから読む<br><b>${esc(lastWork.title)}</b>　${esc(bmLabel(last))}<small>${esc(when(last.at))} に読んだところ</small></div>
+      <a class="btn primary" href="#${esc(lastId)}">続きから</a>`;
+    res.hidden = false;
+  } else res.hidden = true;
+  $('#works').innerHTML = works.map(w => {
+    const b = all[w.id];
+    return `<article class="work">
       <h2>${esc(w.title)}</h2>
       <div class="meta">${esc(w.author)} ／ ${esc(w.part)}</div>
       <p>${esc(w.desc)}</p>
+      ${b ? `<div class="bmline">🔖 しおり：${esc(bmLabel(b))}</div>` : ''}
       <div class="row">
-        <a class="btn primary" href="#${esc(w.id)}" style="text-decoration:none;display:inline-flex;align-items:center">読む</a>
+        <a class="btn primary" href="#${esc(w.id)}">${b ? '続きから読む' : '読む'}</a>
         <button class="btn" data-save="${esc(w.id)}">オフライン用に保存</button>
         <span class="status" data-status="${esc(w.id)}"></span>
       </div>
-    </article>`).join('');
-  for (const w of works) {
-    savedCount(w.id).then(r => {
-      if (!r) return;
-      const st = $(`[data-status="${w.id}"]`), b = $(`[data-save="${w.id}"]`);
-      if (r.n === r.total) { st.textContent = 'オフライン保存済み'; b.textContent = '保存し直す'; }
-      else if (r.n) st.textContent = `一部保存済み（${r.n} / ${r.total}）`;
-    }).catch(() => {});
-  }
+    </article>`;
+  }).join('');
+  for (const w of works) savedCount(w.id).then(r => {
+    if (!r) return;
+    const st = $(`[data-status="${w.id}"]`), b = $(`[data-save="${w.id}"]`);
+    if (r.n === r.total) { st.textContent = 'オフライン保存済み'; b.textContent = '保存し直す'; }
+    else if (r.n) st.textContent = `一部保存済み（${r.n} / ${r.total}）`;
+  }).catch(() => {});
   showInstallTip();
 }
 
@@ -207,17 +280,13 @@ let deferredPrompt = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; showInstallTip(); });
 function showInstallTip() {
   const tip = $('#installTip');
-  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  if (standalone) { tip.hidden = true; return; }
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) { tip.hidden = true; return; }
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   if (deferredPrompt) {
     tip.innerHTML = 'ホーム画面に追加すると、アプリのように開けます。<br><button class="btn primary" id="installBtn" style="margin-top:8px">ホーム画面に追加</button>';
     $('#installBtn').onclick = async () => { deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; tip.hidden = true; };
-  } else if (ios) {
-    tip.innerHTML = '<b>ホーム画面に追加するには：</b>Safari の共有ボタン（□に↑）→「ホーム画面に追加」をタップします。';
-  } else {
-    tip.innerHTML = '<b>ホーム画面に追加するには：</b>ブラウザのメニュー（︙）→「ホーム画面に追加」または「アプリをインストール」を選びます。';
-  }
+  } else if (ios) tip.innerHTML = '<b>ホーム画面に追加するには：</b>Safari の共有ボタン（□に↑）→「ホーム画面に追加」をタップします。';
+  else tip.innerHTML = '<b>ホーム画面に追加するには：</b>ブラウザのメニュー（︙）→「ホーム画面に追加」または「アプリをインストール」を選びます。';
   tip.hidden = false;
 }
 
@@ -237,53 +306,172 @@ function markTerms(text, gl, pIdx) {
 }
 
 async function showReader(id) {
-  stop(); hidePop();
-  try { story = await getStory(id); } catch { location.hash = ''; return; }
+  pauseAudio(); hidePop();
+  try { [story, timings] = await Promise.all([getStory(id), getTimings(id)]); }
+  catch { location.hash = ''; return; }
   $('#library').hidden = true; $('#reader').hidden = false;
-  level = store.get(id + '-lv') || 'easy';
+  const b = bmAll()[id];
+  level = b?.level || store.get(id + '-lv') || 'easy';
   document.title = `${story.title} — 名作で英語`;
   $('#rTitle').innerHTML = `${esc(story.title)}<small>${esc(story.author)}</small>`;
-  renderReader();
-  scrollTo(0, 0);
+  renderReader(b ? { p: b.p, s: b.s } : null);
+  const n = $('#notice');
+  if (b && cur > 0) {
+    n.innerHTML = `<span class="grow">🔖 前回の続き（${esc(bmLabel(b))}）を表示しています。▶で再生します。</span><button class="btn" id="fromTop">最初から</button>`;
+    n.hidden = false;
+    requestAnimationFrame(() => scrollToSent(sentEls[cur], 40, false));
+  } else { n.hidden = true; scrollTo(0, 0); }
 }
 
-function renderReader() {
+// Build the text for the current level; position = {p, s} to keep (paragraph, sentence).
+function renderReader(position) {
   const id = story.id;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lv === level));
-  $('#fullLabel').textContent = `通しで聞く（${LV_NAME[level]}）`;
-  const fa = $('#fullAudio'); fa.src = `works/${id}/audio/full-${LV_FILE[level]}.mp3`; fa.playbackRate = +$('#rate').value;
+  T = timings[level]; map = [];
+  story.paragraphs.forEach((p, pi) => p[level].forEach((_, si) => map.push([pi, si])));
   $('#paras').innerHTML = story.paragraphs.map((p, pi) => {
     const gl = p.glossary[level];
-    const sents = p[level].map((t, si) =>
-      `<span class="s" data-src="works/${id}/audio/p${pi + 1}-${level}-${si + 1}.mp3"><span class="play">▶</span>${markTerms(t, gl, pi)}</span>`).join(' ');
+    const sents = p[level].map((t, si) => `<span class="s"><span class="play">▶</span>${markTerms(t, gl, pi)}</span>`).join(' ');
     return `<section class="para">
-      <div class="para-head"><h2>段落 ${pi + 1}</h2><button class="btn" data-all="${pi}">▶ 段落を続けて再生</button></div>
+      <div class="para-head"><h2>段落 ${pi + 1}</h2><button class="btn" data-from="${pi}">▶ ここから</button></div>
       <details class="ja"><summary>原文を表示</summary><p>${esc(p.ja)}</p></details>
       <p class="en">${sents}</p></section>`;
   }).join('');
+  sentEls = [...document.querySelectorAll('#paras .s')];
+  sentEls.forEach((e, i) => e.dataset.i = i);
   $('#src').textContent = `出典：${story.source}。音声は合成音声です。`;
-  hidePop(); stop();
+  let i = 0;
+  if (position) {
+    const exact = map.findIndex(([p, s]) => p === position.p && s === position.s);
+    i = exact >= 0 ? exact : Math.max(0, map.findIndex(([p]) => p === position.p));
+  }
+  audio.src = `works/${id}/audio/full-${LV_FILE[level]}.mp3`;
+  audio.playbackRate = rate; audio.preservesPitch = true;
+  $('#seek').max = T.length ? (T[T.length - 1][1] + 0.8).toFixed(1) : 1;
+  setCur(i, false); seekTo(T[i][0]);
+  store.set(id + '-lv', level);
+  updateMediaSession(); hidePop(); paintPP();
 }
 
-// ---------- audio ----------
-function stop() { player.pause(); queue = []; if (playingEl) playingEl.classList.remove('playing'); playingEl = null; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
-function playEl(el) {
-  if (playingEl) playingEl.classList.remove('playing');
-  playingEl = el; el.classList.add('playing');
-  player.src = el.dataset.src; player.playbackRate = +$('#rate').value; player.preservesPitch = true;
-  player.play().catch(() => {});
+// ---------- player ----------
+function setCur(i, scroll) {
+  i = Math.max(0, Math.min(T.length - 1, i));
+  const prev = sentEls[cur];
+  if (prev) prev.classList.remove('cur', 'playing');
+  cur = i;
+  const el = sentEls[cur];
+  if (el) {
+    el.classList.add(audio.paused ? 'cur' : 'playing');
+    if (scroll) autoScroll(el);
+  }
+  const [p, s] = map[cur] || [0, 0];
+  $('#pos').textContent = `段落${p + 1}・${s + 1}文目`;
+  bmSave();
 }
-player.addEventListener('ended', () => {
-  if (playingEl) playingEl.classList.remove('playing');
-  playingEl = null;
-  if (queue.length) setTimeout(() => queue.length && playEl(queue.shift()), 350);
-});
-$('#rate').addEventListener('change', e => { player.playbackRate = +e.target.value; $('#fullAudio').playbackRate = +e.target.value; });
+let userScrollAt = 0, progScrollAt = 0;
+for (const ev of ['wheel', 'touchmove']) addEventListener(ev, () => userScrollAt = Date.now(), { passive: true });
+// Scroll so the sentence sits just below the sticky player bar (scroll-margin does not apply to inline text).
+function scrollToSent(el, gap, smooth) {
+  progScrollAt = Date.now();
+  const bar = $('#pbar').offsetHeight, top = el.getBoundingClientRect().top + scrollY - bar - gap;
+  scrollTo({ top: Math.max(0, top), behavior: smooth && !reduceMotion ? 'smooth' : 'auto' });
+}
+function autoScroll(el) {
+  if (Date.now() - userScrollAt < 4000) return;
+  const r = el.getBoundingClientRect(), top = $('#pbar').getBoundingClientRect().bottom;
+  if (r.top < top + 8 || r.bottom > innerHeight - 24) scrollToSent(el, 80, true);
+}
+function seekTo(t) {
+  const go = () => { try { audio.currentTime = t; } catch {} };
+  if (audio.readyState >= 1) go(); else audio.addEventListener('loadedmetadata', go, { once: true });
+}
+function playFrom(i) {
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  userScrollAt = 0;
+  setCur(i, true);
+  stopAt = cont ? null : T[cur][1] + 0.25;
+  seekTo(T[cur][0]);
+  audio.play().catch(() => {});
+}
+function togglePlay() {
+  if (!audio.paused) { pauseAudio(); return; }
+  const t = audio.currentTime;
+  const inside = T[cur] && t >= T[cur][0] - 0.05 && t < T[cur][1];
+  if (inside) { stopAt = cont ? null : T[cur][1] + 0.25; audio.play().catch(() => {}); }
+  else playFrom(t >= (T[cur]?.[1] ?? 0) && cur < T.length - 1 && !cont ? cur + 1 : cur);
+}
+function pauseAudio() { if (!audio.paused) audio.pause(); }
+function step(d) {
+  if (d < 0 && audio.currentTime - T[cur][0] > 1.5) return playFrom(cur);   // first press: restart sentence
+  playFrom(cur + d);
+}
+function paintPP() {
+  const playing = !audio.paused;
+  $('#ppIcon').setAttribute('d', playing ? PAUSE : PLAY);
+  $('#pp').setAttribute('aria-label', playing ? '一時停止' : '再生');
+  const el = sentEls[cur];
+  if (el) { el.classList.toggle('playing', playing); el.classList.toggle('cur', !playing); }
+}
+function tick() {
+  const t = audio.currentTime;
+  let i = cur;
+  while (i + 1 < T.length && t >= T[i + 1][0] - 0.05) i++;
+  while (i > 0 && t < T[i][0] - 0.05) i--;
+  if (i !== cur) setCur(i, true);
+  if (stopAt !== null && t >= stopAt) { stopAt = null; audio.pause(); }
+  if (!seeking) $('#seek').value = t.toFixed(1);
+  $('#time').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
+}
+let raf = 0;
+const loop = () => { tick(); raf = audio.paused ? 0 : requestAnimationFrame(loop); };
+audio.addEventListener('play', () => { $('#notice').hidden = true; paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
+audio.addEventListener('pause', () => { paintPP(); bmSave(); });
+audio.addEventListener('timeupdate', tick);
+audio.addEventListener('ended', () => { stopAt = null; paintPP(); });
+let seeking = false;
+$('#seek').addEventListener('input', e => { seeking = true; $('#time').textContent = `${fmt(+e.target.value)} / ${fmt(+e.target.max)}`; });
+$('#seek').addEventListener('change', e => { seeking = false; stopAt = null; seekTo(+e.target.value); setTimeout(tick, 50); });
+
+function paintRate() { document.querySelectorAll('[data-rate]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.rate === rate)); }
+function paintCont() { $('#cont').setAttribute('aria-pressed', cont); }
+paintRate(); paintCont();
+
+// Lock screen / headphone controls.
+function updateMediaSession() {
+  if (!('mediaSession' in navigator) || !story) return;
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: `${story.title}（${LV_NAME[level]}）`, artist: story.author, album: '名作で英語',
+    artwork: [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
+  });
+  const h = {
+    play: () => togglePlay(), pause: () => pauseAudio(),
+    previoustrack: () => step(-1), nexttrack: () => step(1),
+    seekto: d => { seekTo(d.seekTime); setTimeout(tick, 50); },
+  };
+  for (const [k, f] of Object.entries(h)) { try { navigator.mediaSession.setActionHandler(k, f); } catch {} }
+}
+
+
+// While not playing, the bookmark follows what is on screen.
+let scrollTimer = 0;
+addEventListener('scroll', () => {
+  if ($('#reader').hidden || !audio.paused || Date.now() - progScrollAt < 1500) return;
+  clearTimeout(scrollTimer);
+  scrollTimer = setTimeout(() => {
+    const top = $('#pbar').getBoundingClientRect().bottom + 8;
+    const i = sentEls.findIndex(e => e.getBoundingClientRect().top >= top - 4);
+    if (i >= 0 && i !== cur && audio.paused) { setCur(i, false); seekTo(T[i][0]); }
+  }, 700);
+}, { passive: true });
+addEventListener('pagehide', bmSave);
+document.addEventListener('visibilitychange', () => { if (document.hidden) bmSave(); });
+
 function speak(text) {
-  stop();
+  pauseAudio();
   if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'en-US'; u.rate = +$('#rate').value;
+  u.lang = 'en-US'; u.rate = rate;
   const vs = speechSynthesis.getVoices();
   const v = vs.find(v => /en[-_]US/i.test(v.lang) && v.localService) || vs.find(v => /^en/i.test(v.lang));
   if (v) u.voice = v;
@@ -302,30 +490,43 @@ const termHtml = g => `<div class="t">${esc(g.t)}</div><div>${esc(g.n)}</div>`;
 
 document.addEventListener('click', e => {
   if (pop.contains(e.target)) return;
-  const save = e.target.closest('[data-save]');
+  const t = e.target;
+  const save = t.closest('[data-save]');
   if (save) { saveOffline(save.dataset.save, save, $(`[data-status="${save.dataset.save}"]`)); return; }
-  if (e.target.closest('#back')) { location.hash = ''; return; }
-  const tab = e.target.closest('.tabs button');
-  if (tab) { level = tab.dataset.lv; store.set(story.id + '-lv', level); renderReader(); return; }
-  const all = e.target.closest('[data-all]');
-  if (all) { stop(); queue = [...document.querySelectorAll('.para')[+all.dataset.all].querySelectorAll('.s')]; playEl(queue.shift()); return; }
+  if (t.closest('#back')) { location.hash = ''; return; }
+  if (t.closest('#pp')) { togglePlay(); return; }
+  if (t.closest('#prev')) { step(-1); return; }
+  if (t.closest('#next')) { step(1); return; }
+  if (t.closest('#cont')) { cont = !cont; store.set('cont', cont ? '1' : '0'); paintCont(); if (!audio.paused) stopAt = cont ? null : T[cur][1] + 0.25; return; }
+  const r = t.closest('[data-rate]');
+  if (r) { rate = +r.dataset.rate; store.set('rate', rate); audio.playbackRate = rate; paintRate(); return; }
+  if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false); seekTo(T[0][0]); scrollTo(0, 0); return; }
+  const tab = t.closest('.tabs button');
+  if (tab && tab.dataset.lv !== level) {
+    const wasPlaying = !audio.paused, [p, s] = map[cur];
+    pauseAudio(); level = tab.dataset.lv; renderReader({ p, s: -1 });
+    if (wasPlaying) playFrom(cur);
+    return;
+  }
+  const from = t.closest('[data-from]');
+  if (from) { playFrom(map.findIndex(([p]) => p === +from.dataset.from)); return; }
   if (String(getSelection()).trim()) return;
-  const term = e.target.closest('.g');
+  const term = t.closest('.g');
   if (term) {
     hidePop(); term.classList.add('on');
     const g = story.paragraphs[term.dataset.p].glossary[level][term.dataset.g];
     pop._sentence = term.closest('.s');
-    showPop(termHtml(g) + `<div class="acts"><button data-say="${esc(term.textContent)}">🔊 この語句を聞く</button><button data-sentence>▶ 文全体</button></div>`, term.getBoundingClientRect());
+    showPop(termHtml(g) + `<div class="acts"><button data-say="${esc(term.textContent)}">🔊 この語句を聞く</button><button data-sentence>▶ この文から</button></div>`, term.getBoundingClientRect());
     return;
   }
   hidePop();
-  const s = e.target.closest('.s');
-  if (s) { stop(); playEl(s); }
+  const s = t.closest('.s');
+  if (s) playFrom(+s.dataset.i);
 });
 pop.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if ('say' in b.dataset) speak(b.dataset.say);
-  if ('sentence' in b.dataset && pop._sentence) { stop(); playEl(pop._sentence); }
+  if ('sentence' in b.dataset && pop._sentence) { hidePop(); playFrom(+pop._sentence.dataset.i); }
 });
 
 // Text selection in the English text: read the selection aloud + matching notes.
@@ -333,7 +534,7 @@ let selTimer = 0;
 document.addEventListener('selectionchange', () => { clearTimeout(selTimer); selTimer = setTimeout(onSelect, 450); });
 function onSelect() {
   if ($('#reader').hidden) return;
-  const sel = getSelection(), text = String(sel).replace(/\s+/g, ' ').replace(/▶/g, '').trim();
+  const sel = getSelection(), text = String(sel).replace(/\s+/g, ' ').replace(/▶|🔖/g, '').trim();
   if (!text || !sel.rangeCount) return;
   const node = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
   const para = node && node.closest('.en'); if (!para) return;
@@ -358,6 +559,7 @@ addEventListener('hashchange', route);
   if ('speechSynthesis' in window) speechSynthesis.getVoices();
 })();
 
+// The service worker reloads open pages itself when a new version takes over.
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 </script>

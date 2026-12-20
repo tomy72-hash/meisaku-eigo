@@ -2,23 +2,31 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v1';
+const VERSION = 'v4';
 const SHELL = `eigo-shell-${VERSION}`;
-const AUDIO = 'eigo-audio-v1';   // kept across app updates so saved audio is not lost
+const AUDIO = 'eigo-audio-v2';   // kept across app updates so saved audio is not lost (v2: one full file per level)
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
   'works/index.json', 'works/bocchan/data.json', 'works/kumo-no-ito/data.json',
+  'works/bocchan/timings.json', 'works/kumo-no-ito/timings.json',
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
+  // cache: 'reload' skips the browser's HTTP cache so a new version really gets the new files.
+  e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith('eigo-shell-') && k !== SHELL) await caches.delete(k);
+    let upgraded = false;
+    for (const k of await caches.keys()) {
+      if (k.startsWith('eigo-shell-') && k !== SHELL) upgraded = true;
+      if ((k.startsWith('eigo-shell-') && k !== SHELL) || (k.startsWith('eigo-audio-') && k !== AUDIO)) await caches.delete(k);
+    }
     await self.clients.claim();
+    // An older version was open: reload those pages so they show this version right away.
+    if (upgraded) for (const c of await self.clients.matchAll({ type: 'window' })) c.navigate(c.url).catch(() => {});
   })());
 });
 
@@ -33,7 +41,7 @@ async function shell(req, e) {
   const cache = await caches.open(SHELL);
   const hit = await cache.match(req, { ignoreSearch: true }) ||
     (req.mode === 'navigate' ? await cache.match('index.html') : undefined);
-  const update = fetch(req).then(r => { if (r.ok) cache.put(req, r.clone()); return r; }).catch(() => undefined);
+  const update = fetch(req, { cache: 'no-cache' }).then(r => { if (r.ok) cache.put(req, r.clone()); return r; }).catch(() => undefined);
   if (hit) { e.waitUntil(update); return hit; }
   return (await update) || new Response('オフラインです', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
