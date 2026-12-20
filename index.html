@@ -162,7 +162,14 @@
     padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); }
   .jumpbar button { flex: 1; max-width: 190px; min-height: 48px; border-radius: 12px; border: 1px solid var(--line);
     background: var(--bg); color: var(--ink); font-size: 15px; cursor: pointer; padding: 0 6px; }
+  .jumpbar button { display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
+  .jumpbar .ic { font-size: 1.1em; line-height: 1; }
   .jumpbar button:disabled { opacity: .4; cursor: default; }
+  @media (max-width: 520px) {   /* four buttons on a phone: icon above a short label */
+    .jumpbar { gap: 6px; padding-left: 8px; padding-right: 8px; }
+    .jumpbar button { flex-direction: column; gap: 2px; font-size: 12.5px; padding: 4px 2px; min-height: 52px; }
+    .jumpbar .ic { font-size: 18px; }
+  }
   #reader main { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
   @media (max-width: 600px) { .long { display: none; } }
   @media (prefers-reduced-motion: reduce) { .s { transition: none; } }
@@ -214,14 +221,15 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。再生した文・タップした文に<b>しおり🔖</b>が付き、レベルを変えても同じ場所に表示されます（スクロールでは動きません）。下のボタンで段落の先頭・前の段落・しおりへ移動できます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。再生した文・タップした文に<b>しおり🔖</b>が付き、レベルを変えても同じ場所に表示されます（スクロールでは動きません）。下のボタンで前の段落・段落の先頭・次の段落・しおりへ移動できます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <footer id="src"></footer>
   </main>
   <nav class="jumpbar" aria-label="段落の移動">
-    <button id="jPrev">↑ 前の段落</button>
-    <button id="jTop">⤒ 段落の先頭</button>
-    <button id="jBm">🔖 しおりへ</button>
+    <button id="jPrev"><span class="ic">↑</span><span>前の段落</span></button>
+    <button id="jTop"><span class="ic">⤒</span><span>段落の先頭</span></button>
+    <button id="jNext"><span class="ic">↓</span><span>次の段落</span></button>
+    <button id="jBm"><span class="ic">🔖</span><span>しおりへ</span></button>
   </nav>
 </section>
 
@@ -654,6 +662,7 @@ function jumpPara(d) {
   // "previous": from inside a paragraph, a reader means the one above it, not this one's top
   const j = i + d;
   if (j < 0) { progScrollAt = Date.now(); scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); return; }
+  if (j >= paras.length) return;
   scrollToPara(paras[j]);
 }
 
@@ -702,6 +711,7 @@ document.addEventListener('click', e => {
   if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false, true); seekTo(T[0][0]); scrollTo(0, 0); return; }
   if (t.closest('#jPrev')) { jumpPara(-1); return; }
   if (t.closest('#jTop')) { jumpPara(0); return; }
+  if (t.closest('#jNext')) { jumpPara(1); return; }
   if (t.closest('#jBm')) { const k = bmIndex(); if (k >= 0) { userScrollAt = Date.now(); scrollToSent(sentEls[k], 40, true); } return; }
   const tab = t.closest('.tabs button');
   if (tab && tab.dataset.lv !== level) {
