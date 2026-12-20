@@ -343,7 +343,7 @@ function bmIndex() {
   return map.findIndex(([p, q]) => p === b.p && q === s);
 }
 // Ask before moving the bookmark to where playback stopped.
-let askKey = '', quietPause = false;
+let askKey = '';
 const spotKey = () => { const [p, s] = map[cur] || [0, 0]; return `${story.id}:${p}:${mapSent(p, s, level, 'adv')}`; };
 function offerBm() {
   if (!story || !map[cur] || !audio.paused || $('#reader').hidden) return;
@@ -354,6 +354,27 @@ function offerBm() {
       <span class="acts"><button class="btn primary" data-bmyes>移す</button><button class="btn" data-bmno>そのまま</button></span>`;
     el.hidden = false;
   });
+}
+function showInterrupted() {
+  if (!story || $('#reader').hidden) return;
+  document.querySelectorAll('[data-ask]').forEach(el => {
+    el.innerHTML = `<span class="grow">⏸ 音声が中断されました（電話・通知・電波などによる停止）。</span>
+      <span class="acts"><button class="btn primary" data-resume>▶ 続きから</button></span>`;
+    el.hidden = false;
+  });
+}
+// A network or decoding error stops playback: reload the file and carry on from the same place.
+let recoverTries = 0, lastGood = 0, wantPlay = false;
+audio.addEventListener('play', () => wantPlay = true);
+audio.addEventListener('playing', () => { if (audio.currentTime > lastGood + 5) recoverTries = 0; });
+function recoverAudio() {
+  if (!story || !wantPlay) return;                     // nothing was playing: nothing to resume
+  if (recoverTries >= 3) { wantPlay = false; showInterrupted(); return; }
+  recoverTries++;
+  const t = Math.max(lastGood, T[cur]?.[0] || 0);
+  audio.load(); audio.playbackRate = rate;
+  seekTo(t);
+  setTimeout(() => audio.play().catch(() => { wantPlay = false; showInterrupted(); }), 300);
 }
 function hideAsk() { document.querySelectorAll('[data-ask]').forEach(el => el.hidden = true); }
 function paintBm() {
@@ -392,7 +413,8 @@ async function saveOffline(id, btn, status) {
 // ---------- library ----------
 function showLibrary() {
   if (listening) setListen(false);
-  pauseAudio(); hidePop();
+  if (pendingReload && audio.paused) { location.reload(); return; }
+  pauseAudio('quiet'); hidePop();
   $('#reader').hidden = true; $('#library').hidden = false;
   document.title = '名作で英語 — 3レベル英訳';
   const all = bmAll(), lastId = store.get('bm-last'), last = all[lastId], lastWork = works.find(w => w.id === lastId);
@@ -456,7 +478,7 @@ function markTerms(text, gl, pIdx) {
 }
 
 async function showReader(id) {
-  pauseAudio(); hidePop();
+  pauseAudio('quiet'); hidePop();
   try { [story, timings] = await Promise.all([getStory(id), getTimings(id)]); }
   catch { location.hash = ''; return; }
   $('#library').hidden = true; $('#reader').hidden = false;
@@ -556,7 +578,10 @@ function togglePlay() {
 function armStop() { stopAt = (cont || listening || !T[cur]) ? null : T[cur][1] + STOP_PAD; }
 // After a jump (seek bar, lock screen): forget the old stop point, find the sentence, then re-arm.
 function jumpTo(t) { stopAt = null; seekTo(t); setTimeout(() => { tick(); armStop(); }, 60); }
-function pauseAudio() { if (!audio.paused) audio.pause(); }
+// Why playback stopped. Our own pauses set it first; a pause with no reason came from the
+// phone or the network (an interruption), and is not a moment to ask about the bookmark.
+let pauseWhy = null;
+function pauseAudio(why = 'user') { if (!audio.paused) { pauseWhy = why; audio.pause(); } }
 function step(d) {
   if (d < 0 && audio.currentTime - T[cur][0] > 1.5) return playFrom(cur);   // first press: restart sentence
   playFrom(cur + d);
@@ -572,11 +597,12 @@ function paintPP() {
 }
 function tick() {
   const t = audio.currentTime;
+  if (!audio.paused) lastGood = t;
   let i = cur;
   while (i + 1 < T.length && t >= T[i + 1][0] - 0.05) i++;
   while (i > 0 && t < T[i][0] - 0.05) i--;
   if (i !== cur) setCur(i, true);
-  if (stopAt !== null && t >= stopAt) { stopAt = null; audio.pause(); }
+  if (stopAt !== null && t >= stopAt) { stopAt = null; pauseAudio('sentence'); }
   if (!seeking) $('#seek').value = t.toFixed(1);
   $('#time').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
   if (listening) $('#lsTime').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
@@ -584,7 +610,15 @@ function tick() {
 let raf = 0;
 const loop = () => { tick(); raf = audio.paused ? 0 : requestAnimationFrame(loop); };
 audio.addEventListener('play', () => { $('#notice').hidden = true; hideAsk(); paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
-audio.addEventListener('pause', () => { paintPP(); if (quietPause) quietPause = false; else offerBm(); });
+audio.addEventListener('pause', () => {
+  const why = pauseWhy; pauseWhy = null;
+  if (audio.error) return;                                 // recoverAudio handles it
+  wantPlay = false;
+  paintPP();
+  if (audio.ended || why === 'quiet') return;            // 'ended' asks on its own
+  if (why) offerBm(); else showInterrupted();
+});
+audio.addEventListener('error', recoverAudio);
 audio.addEventListener('timeupdate', tick);
 audio.addEventListener('ended', () => { stopAt = null; paintPP(); offerBm(); if (listening) $('#lsText').textContent = '― 最後まで聞きました ―'; });
 let seeking = false;
@@ -694,7 +728,7 @@ function jumpPara(d) {
 }
 
 function speak(text) {
-  if (!audio.paused) { quietPause = true; pauseAudio(); }
+  pauseAudio('quiet');
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
@@ -737,6 +771,7 @@ document.addEventListener('click', e => {
   const r = t.closest('[data-rate]');
   if (r) { rate = +r.dataset.rate; store.set('rate', rate); audio.playbackRate = rate; paintRate(); return; }
   if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false); seekTo(T[0][0]); scrollTo(0, 0); offerBm(); return; }
+  if (t.closest('[data-resume]')) { hideAsk(); togglePlay(); return; }
   if (t.closest('[data-bmyes]')) { bmMark(); askKey = ''; hideAsk(); return; }
   if (t.closest('[data-bmno]')) { askKey = spotKey(); hideAsk(); return; }
   if (t.closest('#jPrev')) { jumpPara(-1); return; }
@@ -749,7 +784,7 @@ document.addEventListener('click', e => {
     const wasPlaying = !audio.paused, [p, s] = map[cur], from = level, to = tab.dataset.lv;
     const top = barBottom() + 8, a = Math.max(0, sentEls.findIndex(e => e.getBoundingClientRect().bottom > top));
     const [ap, as] = map[a], off = sentEls[a].getBoundingClientRect().top;
-    pauseAudio(); level = to;
+    pauseAudio(wasPlaying ? 'quiet' : 'user'); level = to;
     renderReader({ p, s: mapSent(p, s, from, to) });
     const na = map.findIndex(([q, r]) => q === ap && r === mapSent(ap, as, from, to));
     progScrollAt = Date.now();
@@ -810,7 +845,19 @@ addEventListener('hashchange', route);
 })();
 
 // The service worker reloads open pages itself when a new version takes over.
-if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+// A new version took over: reload to show it, but never while the audio is playing.
+let pendingReload = false;
+function reloadSoon() {
+  // Only from the library, or once the app is in the background, so no reading place is lost.
+  if (!audio.paused || listening || !$('#reader').hidden) { pendingReload = true; return; }
+  location.reload();
+}
+if ('serviceWorker' in navigator) {
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) reloadSoon(); });
+  document.addEventListener('visibilitychange', () => { if (pendingReload && document.hidden && audio.paused) location.reload(); });
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
 }
 </script>
 </body>

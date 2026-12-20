@@ -2,7 +2,7 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v16';
+const VERSION = 'v17';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v4';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v4: silence trimmed, timings match the voice)
 const SHELL_FILES = [
@@ -19,14 +19,10 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    let upgraded = false;
-    for (const k of await caches.keys()) {
-      if (k.startsWith('eigo-shell-') && k !== SHELL) upgraded = true;
+    for (const k of await caches.keys())
       if ((k.startsWith('eigo-shell-') && k !== SHELL) || (k.startsWith('eigo-audio-') && k !== AUDIO)) await caches.delete(k);
-    }
+    // Open pages see 'controllerchange' and reload themselves when it will not cut off the audio.
     await self.clients.claim();
-    // An older version was open: reload those pages so they show this version right away.
-    if (upgraded) for (const c of await self.clients.matchAll({ type: 'window' })) c.navigate(c.url).catch(() => {});
   })());
 });
 
