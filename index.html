@@ -51,6 +51,12 @@
   .work p { margin: 8px 0 12px; font-size: 15px; }
   .work .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .btn.del { color: #a33a2b; }
+  a.gcard { display: block; color: inherit; text-decoration: none; }
+  a.gcard:active { background: var(--hl); }
+  .ghead { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+  .ghead h1 { margin: 0; font-size: 26px; line-height: 1.2; }
+  .ghead .meta { color: var(--muted); font-size: 13px; }
+  .gabout { margin: 0; font-size: 15px; }
   .storage { font-size: 13px; color: var(--muted); margin: 4px 2px 12px; }
   .status, .bmline { font-size: 13px; color: var(--muted); }
   .bmline { margin: -4px 0 10px; }
@@ -192,7 +198,7 @@
 <body>
 
 <section id="library" hidden>
-  <div class="hero"><div class="wrap">
+  <div class="hero" id="hero"><div class="wrap">
     <h1>名作で英語</h1>
     <p>青空文庫の名作を、簡単・中級・上級の3レベルの英訳と音声で読む</p>
   </div></div>
@@ -418,7 +424,13 @@ async function paintSaved(id) {
 }
 async function paintStorage() {
   const rs = await Promise.all(works.map(w => paintSaved(w.id)));
-  const total = rs.reduce((n, r) => n + (r?.bytes || 0), 0), el = $('#storage');
+  const size = {}; works.forEach((w, i) => size[w.id] = rs[i]?.bytes || 0);
+  const total = works.reduce((n, w) => n + size[w.id], 0), el = $('#storage');
+  for (const g of groups()) {
+    const e = $(`[data-gsize="${g.id}"]`); if (!e) continue;
+    const n = g.parts.filter(w => size[w.id]).length, b = g.parts.reduce((t, w) => t + size[w.id], 0);
+    e.textContent = n ? `オフライン保存：${n}章（${mb(b)}）` : '';
+  }
   el.textContent = total ? `この端末に保存している音声：合計 ${mb(total)}` : '';
   el.hidden = !total;
 }
@@ -450,7 +462,19 @@ async function saveOffline(id, btn, status) {
 }
 
 // ---------- library ----------
-function showLibrary() {
+// Works that share a title are the chapters of one book; the first one's id names the book.
+function groups() {
+  const out = [];
+  for (const w of works) {
+    let g = out.find(x => x.title === w.title);
+    if (!g) out.push(g = { id: w.id, title: w.title, author: w.author, about: w.about || '', parts: [] });
+    if (!g.about && w.about) g.about = w.about;
+    g.parts.push(w);
+  }
+  return out;
+}
+const groupOf = id => groups().find(g => g.parts.some(w => w.id === id));
+function showLibrary(groupId) {
   if (listening) setListen(false);
   if (pendingReload && audio.paused) { location.reload(); return; }
   pauseAudio('quiet'); hidePop();
@@ -463,21 +487,45 @@ function showLibrary() {
       <a class="btn primary" href="#${esc(lastId)}">続きから</a>`;
     res.hidden = false;
   } else res.hidden = true;
-  $('#works').innerHTML = works.map(w => {
-    const b = all[w.id];
-    return `<article class="work">
-      <h2>${esc(w.title)}</h2>
-      <div class="meta">${esc(w.author)} ／ ${esc(w.part)}</div>
-      <p>${esc(w.desc)}</p>
-      ${b ? `<div class="bmline">🔖 しおり：${esc(bmLabel(b))}</div>` : ''}
-      <div class="row">
-        <a class="btn primary" href="#${esc(w.id)}">${b ? '続きから読む' : '読む'}</a>
-        <button class="btn" data-save="${esc(w.id)}">オフライン用に保存</button>
-        <button class="btn del" data-del="${esc(w.id)}" hidden>🗑 削除</button>
-        <span class="status" data-status="${esc(w.id)}"></span>
+  const g = groupId && groups().find(x => x.id === groupId);
+  $('#hero').hidden = !!g; res.hidden = res.hidden || !!g;
+  $('#storage').hidden = true;
+  if (g) {
+    // One title: its chapters.
+    document.title = `${g.title} — 名作で英語`;
+    $('#works').innerHTML = `<div class="ghead">
+        <button class="btn back" data-home aria-label="作品一覧へ戻る">‹</button>
+        <div><h1>${esc(g.title)}</h1><div class="meta">${esc(g.author)} ／ 全${g.parts.length}章</div></div>
       </div>
-    </article>`;
-  }).join('');
+      ${g.about ? `<p class="gabout">${esc(g.about)}</p>` : ''}` + g.parts.map(w => {
+      const b = all[w.id];
+      return `<article class="work">
+        <h2>${esc(w.part)}</h2>
+        <p>${esc(w.desc)}</p>
+        ${b ? `<div class="bmline">🔖 しおり：${esc(bmLabel(b))}</div>` : ''}
+        <div class="row">
+          <a class="btn primary" href="#${esc(w.id)}">${b ? '続きから読む' : '読む'}</a>
+          <button class="btn" data-save="${esc(w.id)}">オフライン用に保存</button>
+          <button class="btn del" data-del="${esc(w.id)}" hidden>🗑 削除</button>
+          <span class="status" data-status="${esc(w.id)}"></span>
+        </div>
+      </article>`;
+    }).join('');
+    scrollTo(0, 0);
+  } else {
+    // Home: one card per title.
+    $('#works').innerHTML = groups().map(g => {
+      const marks = g.parts.filter(w => all[w.id]).sort((a, b) => all[b.id].at - all[a.id].at);
+      const m = marks[0];
+      return `<a class="work gcard" href="#w/${esc(g.id)}">
+        <h2>${esc(g.title)}</h2>
+        <div class="meta">${esc(g.author)} ／ 全${g.parts.length}章</div>
+        ${g.about ? `<p>${esc(g.about)}</p>` : ''}
+        ${m ? `<div class="bmline">🔖 しおり：${esc(m.part)}　${esc(bmLabel(all[m.id]))}</div>` : ''}
+        <div class="row"><span class="btn primary">章を選ぶ ›</span><span class="status" data-gsize="${esc(g.id)}"></span></div>
+      </a>`;
+    }).join('');
+  }
   paintStorage().catch(() => {});
   showInstallTip();
   updateWake();
@@ -799,7 +847,8 @@ document.addEventListener('click', e => {
   if (save) { saveOffline(save.dataset.save, save, $(`[data-status="${save.dataset.save}"]`)); return; }
   const del = t.closest('[data-del]');
   if (del) { deleteOffline(del.dataset.del); return; }
-  if (t.closest('#back')) { location.hash = ''; return; }
+  if (t.closest('#back')) { const g = story && groupOf(story.id); location.hash = g ? `w/${g.id}` : ''; return; }
+  if (t.closest('[data-home]')) { location.hash = ''; return; }
   if (t.closest('#pp') || t.closest('#lsPP')) { togglePlay(); return; }
   if (t.closest('#lsPrev')) { step(-1); return; }
   if (t.closest('#lsNext')) { step(1); return; }
@@ -877,7 +926,11 @@ function onSelect() {
 }
 
 // ---------- routing ----------
-function route() { const id = location.hash.slice(1); if (id && works.some(w => w.id === id)) showReader(id); else showLibrary(); }
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id && works.some(w => w.id === id)) showReader(id);
+  else showLibrary(id.startsWith('w/') ? id.slice(2) : null);
+}
 addEventListener('hashchange', route);
 
 (async () => {
