@@ -7,15 +7,16 @@
   {
    "ja": "ある日の事でございます。御釈迦様は極楽の蓮池のふちを、独りでぶらぶら御歩きになっていらっしゃいました。池の中に咲いている蓮の花は、みんな玉のようにまっ白で、そのまん中にある金色の蕊からは、何とも云えない好い匂が、絶間なくあたりへ溢れて居ります。極楽は丁度朝なのでございましょう。",
    "easy": [
-    "One day, the Buddha was walking alone by a pond in Heaven.",
-    "White lotus flowers were growing in the pond.",
+    "One day, the Buddha was walking slowly by himself along the edge of a pond in Heaven.",
+    "White lotus flowers were growing in the pond. They were as white as pearls.",
     "Each flower had a gold center, and it gave off a wonderful smell.",
-    "It was morning in Heaven."
+    "The smell never stopped. It was sweeter than words can say.",
+    "It was probably morning in Heaven."
    ],
    "mid": [
     "It happened one day.",
     "The Buddha was strolling alone along the edge of the lotus pond in Paradise.",
-    "The lotus flowers blooming in the pond were all as white as pearls, and from their golden centers came a sweet scent that filled the air without end.",
+    "The lotus flowers blooming in the pond were all as white as pearls, and from their golden centers came a sweet scent, more wonderful than words can say, that filled the air without end.",
     "It must have been morning in Paradise."
    ],
    "adv": [
@@ -39,6 +40,31 @@
       "m": "a gold center",
       "t": "center",
       "n": "（花の）中心。原文の「蕊（しべ）」を、やさしい語で言いかえている。"
+     },
+     {
+      "m": "walking slowly by himself",
+      "t": "by oneself",
+      "n": "ひとりで。walk slowly＝ゆっくり歩く。原文の「独りでぶらぶら」。"
+     },
+     {
+      "m": "as white as pearls",
+      "t": "as ~ as …",
+      "n": "「…のように〜」。pearl＝真珠。原文の「玉のようにまっ白」。"
+     },
+     {
+      "m": "never stopped",
+      "t": "never ~",
+      "n": "一度も〜ない。ここでは「途切れることがなかった」。原文の「絶間なく」。"
+     },
+     {
+      "m": "sweeter than words can say",
+      "t": "than words can say",
+      "n": "言葉で言えないほど。原文の「何とも云えない」。"
+     },
+     {
+      "m": "probably",
+      "t": "probably",
+      "n": "たぶん、おそらく。原文の「〜なのでございましょう」の推量。"
      }
     ],
     "mid": [
@@ -66,6 +92,11 @@
       "m": "It must have been",
       "t": "must have + 過去分詞",
       "n": "「〜だったに違いない／〜だったのでしょう」。過去のことへの確信のある推量。"
+     },
+     {
+      "m": "more wonderful than words can say",
+      "t": "than words can say",
+      "n": "言葉では言い表せないほど。原文の「何とも云えない」。"
      }
     ],
     "adv": [
@@ -116,9 +147,10 @@
    "ja": "やがて御釈迦様はその池のふちに御佇みになって、水の面を蔽っている蓮の葉の間から、ふと下の容子を御覧になりました。この極楽の蓮池の下は、丁度地獄の底に当って居りますから、水晶のような水を透き徹して、三途の河や針の山の景色が、丁度覗き眼鏡を見るように、はっきりと見えるのでございます。",
    "easy": [
     "Soon the Buddha stopped by the pond.",
-    "He looked down between the lotus leaves.",
+    "Lotus leaves covered the water, and he happened to look down between them.",
     "Hell was right under the pond.",
-    "The water was very clear, so he could see the river of the dead and the mountain of needles."
+    "The water was as clear as crystal, so he could clearly see the river of the dead and the mountain of needles.",
+    "It was like looking through the lens of a toy picture box."
    ],
    "mid": [
     "Before long, the Buddha stopped at the edge of the pond and happened to look down through the gaps between the lotus leaves covering the water.",
@@ -137,9 +169,9 @@
       "n": "〜のちょうど真下に。right は「ちょうど、まさに」を強める。right here（ちょうどここに）。"
      },
      {
-      "m": "so he could see",
+      "m": "so he could clearly see",
       "t": "~, so …",
-      "n": "「〜なので…」。前の文が理由、so の後が結果。"
+      "n": "「〜なので…できた」。前半が理由、so の後が結果。clearly＝はっきりと。"
      },
      {
       "m": "the river of the dead",
@@ -150,6 +182,21 @@
       "m": "needles",
       "t": "needle",
       "n": "針。the mountain of needles＝針の山。"
+     },
+     {
+      "m": "happened to look",
+      "t": "happen to ~",
+      "n": "たまたま〜する。原文の「ふと」。"
+     },
+     {
+      "m": "as clear as crystal",
+      "t": "as clear as crystal",
+      "n": "水晶のように澄んだ。原文の「水晶のような水」。"
+     },
+     {
+      "m": "toy picture box",
+      "t": "picture box",
+      "n": "のぞいて絵を見るおもちゃの箱。原文の「覗き眼鏡」。"
      }
     ],
     "mid": [
@@ -232,14 +279,14 @@
    "ja": "するとその地獄の底に、犍陀多と云う男が一人、ほかの罪人と一しょに蠢いている姿が、御眼に止まりました。この犍陀多と云う男は、人を殺したり家に火をつけたり、いろいろ悪事を働いた大泥坊でございますが、それでもたった一つ、善い事を致した覚えがございます。と申しますのは、ある時この男が深い林の中を通りますと、小さな蜘蛛が一匹、路ばたを這って行くのが見えました。そこで犍陀多は早速足を挙げて、踏み殺そうと致しましたが、「いや、いや、これも小さいながら、命のあるものに違いない。その命を無暗にとると云う事は、いくら何でも可哀そうだ。」と、こう急に思い返して、とうとうその蜘蛛を殺さずに助けてやったからでございます。",
    "easy": [
     "At the bottom of Hell, the Buddha saw a man named Kandata.",
-    "He was moving around with other bad people.",
-    "Kandata was a great thief.",
+    "He was moving around in pain with other bad people.",
+    "Kandata was a great thief who did many bad things.",
     "He killed people and set houses on fire.",
     "But he did one good thing.",
-    "One day, he was walking in a forest and saw a small spider.",
-    "He lifted his foot to kill it.",
-    "But then he thought, \"No, no. This spider is small, but it is alive. It is wrong to kill it for no reason.\"",
-    "So he did not kill the spider."
+    "One day, he was walking through a deep forest and saw a small spider crawling along the road.",
+    "He quickly lifted his foot to kill it.",
+    "But then he suddenly changed his mind and thought, \"No, no. This spider is small, but it is alive. It is wrong to kill it for no reason.\"",
+    "So in the end he did not kill the spider."
    ],
    "mid": [
     "Then, at the bottom of Hell, the Buddha noticed a man named Kandata squirming among the other sinners.",
@@ -277,6 +324,26 @@
       "m": "for no reason",
       "t": "for no reason",
       "n": "理由もなく、むやみに。原文の「無暗に」。"
+     },
+     {
+      "m": "in pain",
+      "t": "in pain",
+      "n": "苦しんで。原文の「蠢いている」様子を表している。"
+     },
+     {
+      "m": "deep forest",
+      "t": "deep forest",
+      "n": "深い森。"
+     },
+     {
+      "m": "crawling",
+      "t": "crawl",
+      "n": "はう。虫などが地面をはって進む。"
+     },
+     {
+      "m": "changed his mind",
+      "t": "change one's mind",
+      "n": "考えを変える。原文の「急に思い返して」。"
      }
     ],
     "mid": [
@@ -393,11 +460,11 @@
   {
    "ja": "御釈迦様は地獄の容子を御覧になりながら、この犍陀多には蜘蛛を助けた事があるのを御思い出しになりました。そうしてそれだけの善い事をした報には、出来るなら、この男を地獄から救い出してやろうと御考えになりました。幸い、側を見ますと、翡翠のような色をした蓮の葉の上に、極楽の蜘蛛が一匹、美しい銀色の糸をかけて居ります。御釈迦様はその蜘蛛の糸をそっと御手に御取りになって、玉のような白蓮の間から、遥か下にある地獄の底へ、まっすぐにそれを御下しなさいました。",
    "easy": [
-    "The Buddha remembered that Kandata once saved a spider.",
-    "He wanted to help Kandata get out of Hell because of that good thing.",
-    "Next to him, a spider of Heaven was making a beautiful silver thread on a green lotus leaf.",
+    "As he looked at Hell, the Buddha remembered that Kandata once saved a spider.",
+    "Because of that good thing, he wanted to help Kandata get out of Hell, if he could.",
+    "Luckily, next to him, a spider of Heaven was making a beautiful silver thread on a lotus leaf as green as jade.",
     "The Buddha gently took the thread in his hand.",
-    "He let it down, straight down to the bottom of Hell."
+    "Between the white lotus flowers, he let it down, straight down to the bottom of Hell, far, far below."
    ],
    "mid": [
     "As he watched the scene in Hell, the Buddha recalled that Kandata had once saved a spider.",
@@ -432,6 +499,21 @@
       "m": "let it down",
       "t": "let ~ down",
       "n": "〜を下ろす。（別の意味で）let someone down＝人をがっかりさせる。"
+     },
+     {
+      "m": "if he could",
+      "t": "if one can",
+      "n": "できることなら。原文の「出来るなら」。"
+     },
+     {
+      "m": "as green as jade",
+      "t": "as ~ as …",
+      "n": "翡翠（jade）のように緑の。原文の「翡翠のような色」。"
+     },
+     {
+      "m": "far, far below",
+      "t": "far below",
+      "n": "はるか下に。far を重ねて遠さを強めている。原文の「遥か下」。"
      }
     ],
     "mid": [
