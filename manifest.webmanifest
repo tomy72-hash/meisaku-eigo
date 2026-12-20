@@ -1,0 +1,16 @@
+{
+  "name": "名作で英語 — 3レベル英訳",
+  "short_name": "名作で英語",
+  "description": "青空文庫の名作を、簡単・中級・上級の3レベルの英訳と音声で読む英語学習アプリ。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#2f6f5e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

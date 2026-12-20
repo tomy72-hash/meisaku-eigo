@@ -1,0 +1,529 @@
+{
+ "id": "kumo-no-ito",
+ "title": "蜘蛛の糸 — 第一章",
+ "author": "芥川龍之介",
+ "source": "青空文庫（底本「芥川龍之介全集2」ちくま文庫、筑摩書房）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "ある日の事でございます。御釈迦様は極楽の蓮池のふちを、独りでぶらぶら御歩きになっていらっしゃいました。池の中に咲いている蓮の花は、みんな玉のようにまっ白で、そのまん中にある金色の蕊からは、何とも云えない好い匂が、絶間なくあたりへ溢れて居ります。極楽は丁度朝なのでございましょう。",
+   "easy": [
+    "One day, the Buddha was walking alone by a pond in Heaven.",
+    "White lotus flowers were growing in the pond.",
+    "Each flower had a gold center, and it gave off a wonderful smell.",
+    "It was morning in Heaven."
+   ],
+   "mid": [
+    "It happened one day.",
+    "The Buddha was strolling alone along the edge of the lotus pond in Paradise.",
+    "The lotus flowers blooming in the pond were all as white as pearls, and from their golden centers came a sweet scent that filled the air without end.",
+    "It must have been morning in Paradise."
+   ],
+   "adv": [
+    "It came to pass one day that the Lord Buddha was taking a leisurely, solitary stroll along the edge of the Lotus Pond in Paradise.",
+    "The blossoms that floated upon the pond were each as purely white as a pearl, and from the golden stamens at their hearts there poured, ceaselessly, a fragrance beyond all description.",
+    "In Paradise, it would seem, it was just then morning."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "One day",
+      "t": "one day",
+      "n": "「ある日」。物語の書き出しの定番。過去の話では one day、未来なら「いつか」の意味にもなる。"
+     },
+     {
+      "m": "gave off",
+      "t": "give off ~",
+      "n": "（におい・光・熱などを）発する、出す。give off a smell＝においを放つ。"
+     },
+     {
+      "m": "a gold center",
+      "t": "center",
+      "n": "（花の）中心。原文の「蕊（しべ）」を、やさしい語で言いかえている。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "strolling",
+      "t": "stroll",
+      "n": "ぶらぶら歩く、散歩する（walk slowly for pleasure）。原文の「ぶらぶら御歩きになる」に当たる。"
+     },
+     {
+      "m": "as white as pearls",
+      "t": "as ~ as …",
+      "n": "「…のように〜」という比喩。as white as snow なども定番。原文の「玉のようにまっ白」。"
+     },
+     {
+      "m": "from their golden centers came a sweet scent",
+      "t": "倒置（場所＋動詞＋主語）",
+      "n": "本来は A sweet scent came from their golden centers. 場所の語句を前に出し、主語を後ろに回して、香りに焦点を当てている。"
+     },
+     {
+      "m": "without end",
+      "t": "without end",
+      "n": "終わりなく、絶え間なく。原文の「絶間なく」。"
+     },
+     {
+      "m": "It must have been",
+      "t": "must have + 過去分詞",
+      "n": "「〜だったに違いない／〜だったのでしょう」。過去のことへの確信のある推量。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "It came to pass",
+      "t": "It came to pass that ~",
+      "n": "「〜ということがあった」。聖書や昔話風の古い言い回しで、語りの格調を出す。"
+     },
+     {
+      "m": "leisurely",
+      "t": "leisurely",
+      "n": "ゆったりした、のんびりした（形容詞）。-ly だが副詞ではなく形容詞としてよく使う。"
+     },
+     {
+      "m": "solitary",
+      "t": "solitary",
+      "n": "ひとりきりの。alone より文語的。原文の「独りで」。"
+     },
+     {
+      "m": "stamens",
+      "t": "stamen",
+      "n": "雄しべ（複数形 stamens）。原文の「蕊」を植物学的に正確に訳した語。"
+     },
+     {
+      "m": "there poured",
+      "t": "there + 動詞 + 主語",
+      "n": "there poured … a fragrance＝香りが注ぎ出ていた。存在・出現を表す動詞で there 構文を使う文語的な表現。"
+     },
+     {
+      "m": "ceaselessly",
+      "t": "ceaselessly",
+      "n": "絶え間なく。cease（やむ）＋ less ＋ ly。without end より硬い語。"
+     },
+     {
+      "m": "beyond all description",
+      "t": "beyond (all) description",
+      "n": "言葉では言い表せないほど。原文の「何とも云えない」。"
+     },
+     {
+      "m": "it would seem",
+      "t": "it would seem",
+      "n": "「〜のようだ、〜らしい」。挿入して控えめな推量を表す。原文の「〜なのでございましょう」の語り口を反映。"
+     }
+    ]
+   }
+  },
+  {
+   "ja": "やがて御釈迦様はその池のふちに御佇みになって、水の面を蔽っている蓮の葉の間から、ふと下の容子を御覧になりました。この極楽の蓮池の下は、丁度地獄の底に当って居りますから、水晶のような水を透き徹して、三途の河や針の山の景色が、丁度覗き眼鏡を見るように、はっきりと見えるのでございます。",
+   "easy": [
+    "Soon the Buddha stopped by the pond.",
+    "He looked down between the lotus leaves.",
+    "Hell was right under the pond.",
+    "The water was very clear, so he could see the river of the dead and the mountain of needles."
+   ],
+   "mid": [
+    "Before long, the Buddha stopped at the edge of the pond and happened to look down through the gaps between the lotus leaves covering the water.",
+    "Directly below this pond lay the very bottom of Hell.",
+    "Through the crystal-clear water, he could see the River of the Dead and the Mountain of Needles as clearly as if he were looking through a peep-show lens."
+   ],
+   "adv": [
+    "Presently the Buddha paused at the water's edge and, through the lotus leaves that veiled its surface, chanced to glance at the scene below.",
+    "For the depths of this pond in Paradise lie directly above the very floor of Hell, and through water as limpid as crystal, the Sanzu River and the Mountain of Needles could be seen with perfect clarity, as though through the lens of a peep-box."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "right under",
+      "t": "right under ~",
+      "n": "〜のちょうど真下に。right は「ちょうど、まさに」を強める。right here（ちょうどここに）。"
+     },
+     {
+      "m": "so he could see",
+      "t": "~, so …",
+      "n": "「〜なので…」。前の文が理由、so の後が結果。"
+     },
+     {
+      "m": "the river of the dead",
+      "t": "the river of the dead",
+      "n": "死者の川＝三途の川。the dead は「死んだ人々」（the＋形容詞＝〜な人々）。"
+     },
+     {
+      "m": "needles",
+      "t": "needle",
+      "n": "針。the mountain of needles＝針の山。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Before long",
+      "t": "before long",
+      "n": "まもなく、やがて。soon とほぼ同じ。"
+     },
+     {
+      "m": "happened to look",
+      "t": "happen to + 動詞",
+      "n": "たまたま〜する、ふと〜する。原文の「ふと御覧になりました」。"
+     },
+     {
+      "m": "Directly below this pond lay",
+      "t": "倒置（場所＋lay＋主語）",
+      "n": "本来は The very bottom of Hell lay directly below this pond. lay は lie（ある、位置する）の過去形。"
+     },
+     {
+      "m": "the very bottom",
+      "t": "the very ~",
+      "n": "まさにその〜。the very bottom＝いちばん底そのもの。very は名詞の前で強調の形容詞になる。"
+     },
+     {
+      "m": "crystal-clear",
+      "t": "crystal-clear",
+      "n": "水晶のように透き通った。ハイフンでつないだ複合形容詞。"
+     },
+     {
+      "m": "as if he were",
+      "t": "as if + 仮定法過去",
+      "n": "まるで〜しているかのように。主語が he でも were を使うのが正式。"
+     },
+     {
+      "m": "peep-show lens",
+      "t": "peep-show",
+      "n": "のぞきからくり（箱の穴から中の絵を見る見世物）。原文の「覗き眼鏡」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Presently",
+      "t": "presently",
+      "n": "やがて、まもなく（文語・英国英語）。現代米語では「現在」の意味でも使うので文脈に注意。"
+     },
+     {
+      "m": "veiled",
+      "t": "veil",
+      "n": "ベールのように覆う、覆い隠す。原文の「水の面を蔽っている」。"
+     },
+     {
+      "m": "chanced to glance",
+      "t": "chance to + 動詞",
+      "n": "たまたま〜する。happen to より文語的。glance＝ちらりと見る。"
+     },
+     {
+      "m": "For the depths",
+      "t": "文頭の For",
+      "n": "「というのも〜だからである」。理由を後から補う文語的な接続詞。because より硬く、文頭に置くと古風な語りになる。"
+     },
+     {
+      "m": "limpid",
+      "t": "limpid",
+      "n": "（水などが）澄みきった。clear の文学的な言い方。"
+     },
+     {
+      "m": "Sanzu River",
+      "t": "the Sanzu River",
+      "n": "三途の川。上級訳では日本語の固有名をそのまま残し、異文化の雰囲気を保っている。"
+     },
+     {
+      "m": "as though through",
+      "t": "as though ~",
+      "n": "まるで〜のように。as if と同じだが、やや文語的。"
+     }
+    ]
+   }
+  },
+  {
+   "ja": "するとその地獄の底に、犍陀多と云う男が一人、ほかの罪人と一しょに蠢いている姿が、御眼に止まりました。この犍陀多と云う男は、人を殺したり家に火をつけたり、いろいろ悪事を働いた大泥坊でございますが、それでもたった一つ、善い事を致した覚えがございます。と申しますのは、ある時この男が深い林の中を通りますと、小さな蜘蛛が一匹、路ばたを這って行くのが見えました。そこで犍陀多は早速足を挙げて、踏み殺そうと致しましたが、「いや、いや、これも小さいながら、命のあるものに違いない。その命を無暗にとると云う事は、いくら何でも可哀そうだ。」と、こう急に思い返して、とうとうその蜘蛛を殺さずに助けてやったからでございます。",
+   "easy": [
+    "At the bottom of Hell, the Buddha saw a man named Kandata.",
+    "He was moving around with other bad people.",
+    "Kandata was a great thief.",
+    "He killed people and set houses on fire.",
+    "But he did one good thing.",
+    "One day, he was walking in a forest and saw a small spider.",
+    "He lifted his foot to kill it.",
+    "But then he thought, \"No, no. This spider is small, but it is alive. It is wrong to kill it for no reason.\"",
+    "So he did not kill the spider."
+   ],
+   "mid": [
+    "Then, at the bottom of Hell, the Buddha noticed a man named Kandata squirming among the other sinners.",
+    "Kandata was a notorious thief who had done many evil things, such as killing people and setting houses on fire.",
+    "Even so, he had done one good deed in his life.",
+    "Once, as he was passing through a deep forest, he saw a little spider crawling along the side of the path.",
+    "He quickly raised his foot to crush it, but suddenly changed his mind: \"No, no. Small as it is, this thing is alive. Taking its life for no reason would be too cruel.\"",
+    "And so in the end he let the spider live."
+   ],
+   "adv": [
+    "And there, at the bottom of Hell, writhing among the other condemned souls, a man called Kandata caught the Buddha's eye.",
+    "This Kandata was a hardened robber who had committed every manner of crime — murder and arson among them — and yet he could lay claim to a single good deed.",
+    "Once, while making his way through a dense forest, he had spotted a tiny spider creeping along the roadside.",
+    "At once he lifted his foot to stamp it out, but then, on sudden reflection, he thought: \"No, no — small though it may be, this too is surely a living creature. To snuff out its life for no reason at all would be a pity indeed.\"",
+    "And so, in the end, he spared the spider."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "named Kandata",
+      "t": "named ~",
+      "n": "〜という名前の。a man named Kandata＝犍陀多という名の男。"
+     },
+     {
+      "m": "set houses on fire",
+      "t": "set ~ on fire",
+      "n": "〜に火をつける。原文の「家に火をつけたり」。"
+     },
+     {
+      "m": "to kill it",
+      "t": "to + 動詞（目的）",
+      "n": "「〜するために」。lifted his foot to kill it＝殺すために足を上げた。"
+     },
+     {
+      "m": "for no reason",
+      "t": "for no reason",
+      "n": "理由もなく、むやみに。原文の「無暗に」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "noticed a man named Kandata squirming",
+      "t": "notice + 人 + -ing",
+      "n": "〜が…しているのに気づく。see / hear / notice などの知覚動詞＋目的語＋現在分詞。"
+     },
+     {
+      "m": "sinners",
+      "t": "sinner",
+      "n": "（宗教上の）罪人。法律上の犯罪者は criminal。"
+     },
+     {
+      "m": "notorious",
+      "t": "notorious",
+      "n": "悪名高い。famous の悪い意味版。"
+     },
+     {
+      "m": "Even so",
+      "t": "even so",
+      "n": "それでも、そうだとしても。原文の「それでも」。"
+     },
+     {
+      "m": "good deed",
+      "t": "deed",
+      "n": "行い。a good deed＝善行。"
+     },
+     {
+      "m": "crawling",
+      "t": "crawl",
+      "n": "這う。虫や赤ちゃんが這う動き。"
+     },
+     {
+      "m": "changed his mind",
+      "t": "change one's mind",
+      "n": "考えを変える、思い直す。"
+     },
+     {
+      "m": "Small as it is",
+      "t": "形容詞 + as + S + V",
+      "n": "「〜ではあるけれども」という譲歩。Small as it is＝小さいながら。Though it is small と同じ意味。"
+     },
+     {
+      "m": "let the spider live",
+      "t": "let + 人/物 + 動詞の原形",
+      "n": "〜に…させてやる。let it live＝生かしてやる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "writhing",
+      "t": "writhe",
+      "n": "（苦痛で）身をよじる、もだえる。squirm より苦しみの響きが強い。"
+     },
+     {
+      "m": "condemned souls",
+      "t": "condemned souls",
+      "n": "地獄に堕とされた魂。condemn＝有罪を宣告する、地獄行きを宣告する。"
+     },
+     {
+      "m": "caught the Buddha's eye",
+      "t": "catch one's eye",
+      "n": "〜の目に留まる。原文の「御眼に止まりました」。"
+     },
+     {
+      "m": "hardened",
+      "t": "hardened",
+      "n": "常習の、根っからの。a hardened criminal＝札付きの犯罪者。"
+     },
+     {
+      "m": "every manner of",
+      "t": "every manner of ~",
+      "n": "あらゆる種類の〜。all kinds of の文語的な言い方。"
+     },
+     {
+      "m": "arson",
+      "t": "arson",
+      "n": "放火（罪）。murder（殺人）と並ぶ法律用語。"
+     },
+     {
+      "m": "lay claim to",
+      "t": "lay claim to ~",
+      "n": "〜を（自分のものだと）主張できる。ここでは「善行が一つだけあると言える」。"
+     },
+     {
+      "m": "stamp it out",
+      "t": "stamp out",
+      "n": "踏みつぶす、踏み消す。比喩で「（犯罪などを）根絶する」の意味もある。"
+     },
+     {
+      "m": "on sudden reflection",
+      "t": "on reflection",
+      "n": "よく考えてみると。on sudden reflection＝ふと思い直して。"
+     },
+     {
+      "m": "small though it may be",
+      "t": "形容詞 + though + S + may be",
+      "n": "たとえ〜であっても。Small as it is よりさらに文語的な譲歩。"
+     },
+     {
+      "m": "snuff out",
+      "t": "snuff out",
+      "n": "（ろうそくの火を）消す → 命を絶つ、という比喩。"
+     },
+     {
+      "m": "spared",
+      "t": "spare",
+      "n": "（命を）助ける、見逃す。spare someone's life＝命を助ける。"
+     }
+    ]
+   }
+  },
+  {
+   "ja": "御釈迦様は地獄の容子を御覧になりながら、この犍陀多には蜘蛛を助けた事があるのを御思い出しになりました。そうしてそれだけの善い事をした報には、出来るなら、この男を地獄から救い出してやろうと御考えになりました。幸い、側を見ますと、翡翠のような色をした蓮の葉の上に、極楽の蜘蛛が一匹、美しい銀色の糸をかけて居ります。御釈迦様はその蜘蛛の糸をそっと御手に御取りになって、玉のような白蓮の間から、遥か下にある地獄の底へ、まっすぐにそれを御下しなさいました。",
+   "easy": [
+    "The Buddha remembered that Kandata once saved a spider.",
+    "He wanted to help Kandata get out of Hell because of that good thing.",
+    "Next to him, a spider of Heaven was making a beautiful silver thread on a green lotus leaf.",
+    "The Buddha gently took the thread in his hand.",
+    "He let it down, straight down to the bottom of Hell."
+   ],
+   "mid": [
+    "As he watched the scene in Hell, the Buddha recalled that Kandata had once saved a spider.",
+    "As a reward for that good deed, he decided to rescue the man from Hell if he could.",
+    "Luckily, when he looked beside him, he saw a spider of Paradise spinning a beautiful silver thread on a lotus leaf the color of jade.",
+    "The Buddha gently took the spider's thread in his hand and lowered it straight down between the pearl-white lotus flowers, all the way to the bottom of Hell far below."
+   ],
+   "adv": [
+    "Gazing upon the scene in Hell, the Buddha called to mind that this Kandata had once spared a spider's life.",
+    "And he resolved that, in recompense for even so small a kindness, he would deliver the man from Hell if it lay within his power.",
+    "As it happened, when he looked to one side, he saw a spider of Paradise spinning a lovely thread of silver across a lotus leaf the hue of jade.",
+    "Gently the Buddha took the spider's thread in his hand and, between the pearl-like white lotuses, let it down, straight as a plumb line, to the floor of Hell far, far below."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "remembered that",
+      "t": "remember that ~",
+      "n": "〜ということを思い出す。"
+     },
+     {
+      "m": "help Kandata get out",
+      "t": "help + 人 + 動詞の原形",
+      "n": "人が〜するのを手伝う。help him get out＝彼が抜け出すのを助ける。"
+     },
+     {
+      "m": "thread",
+      "t": "thread",
+      "n": "糸。th の発音に注意（/θréd/）。"
+     },
+     {
+      "m": "let it down",
+      "t": "let ~ down",
+      "n": "〜を下ろす。（別の意味で）let someone down＝人をがっかりさせる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "recalled",
+      "t": "recall",
+      "n": "思い出す。remember よりやや硬い語。"
+     },
+     {
+      "m": "As a reward for",
+      "t": "as a reward for ~",
+      "n": "〜のごほうびとして、〜の報いとして。原文の「報には」。"
+     },
+     {
+      "m": "rescue the man from",
+      "t": "rescue A from B",
+      "n": "AをBから救い出す。"
+     },
+     {
+      "m": "spinning",
+      "t": "spin",
+      "n": "（糸を）紡ぐ。クモが糸を出す・巣を張るときにも使う。spin a web＝巣を張る。"
+     },
+     {
+      "m": "the color of jade",
+      "t": "名詞 + the color of ~",
+      "n": "〜色をした…。a leaf the color of jade＝翡翠色の葉。jade＝翡翠。"
+     },
+     {
+      "m": "lowered",
+      "t": "lower",
+      "n": "下ろす、下げる（動詞）。形容詞 low の動詞形。"
+     },
+     {
+      "m": "all the way",
+      "t": "all the way",
+      "n": "はるばる、ずっと（〜まで）。距離の長さを強調する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Gazing upon",
+      "t": "gaze upon ~",
+      "n": "〜をじっと見つめる。分詞構文で「〜を見つめながら」。"
+     },
+     {
+      "m": "called to mind",
+      "t": "call ~ to mind",
+      "n": "〜を思い出す。文語的。"
+     },
+     {
+      "m": "resolved",
+      "t": "resolve",
+      "n": "決意する。decide より強く、改まった語。"
+     },
+     {
+      "m": "in recompense for",
+      "t": "in recompense for ~",
+      "n": "〜の報いとして。reward の文語的な言い方。"
+     },
+     {
+      "m": "so small a kindness",
+      "t": "so + 形容詞 + a + 名詞",
+      "n": "それほど小さな親切。such a small kindness と同じ意味の、より格調ある語順。"
+     },
+     {
+      "m": "deliver the man from",
+      "t": "deliver A from B",
+      "n": "AをBから救う。宗教的な響きがある（主の祈り deliver us from evil）。"
+     },
+     {
+      "m": "lay within his power",
+      "t": "lie within one's power",
+      "n": "〜の力の及ぶ範囲にある。原文の「出来るなら」。lay は lie の過去形。"
+     },
+     {
+      "m": "As it happened",
+      "t": "as it happened",
+      "n": "たまたま、ちょうど都合よく。原文の「幸い」。"
+     },
+     {
+      "m": "hue",
+      "t": "hue",
+      "n": "色合い。color の文学的な言い方。"
+     },
+     {
+      "m": "straight as a plumb line",
+      "t": "plumb line",
+      "n": "下げ振り（垂直を測る錘つきの糸）。まっすぐ下へ、を強調する比喩。"
+     }
+    ]
+   }
+  }
+ ]
+}
