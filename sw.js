@@ -2,14 +2,19 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v17';
+const VERSION = 'v18';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v4';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v4: silence trimmed, timings match the voice)
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
-  'works/index.json', 'works/bocchan/data.json', 'works/kumo-no-ito/data.json',
-  'works/bocchan/timings.json', 'works/kumo-no-ito/timings.json',
+  'works/index.json',
+  'works/bocchan/data.json', 'works/bocchan/timings.json',
+  'works/bocchan-1-2/data.json', 'works/bocchan-1-2/timings.json',
+  'works/bocchan-1-3/data.json', 'works/bocchan-1-3/timings.json',
+  'works/bocchan-1-4/data.json', 'works/bocchan-1-4/timings.json',
+  'works/bocchan-1-5/data.json', 'works/bocchan-1-5/timings.json',
+  'works/kumo-no-ito/data.json', 'works/kumo-no-ito/timings.json',
 ];
 
 self.addEventListener('install', e => {

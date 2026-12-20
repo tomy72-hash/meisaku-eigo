@@ -1,0 +1,1371 @@
+{
+ "id": "bocchan-1-5",
+ "title": "坊っちゃん — 第一章 (5)",
+ "author": "夏目漱石",
+ "source": "青空文庫（底本「ちくま日本文学全集　夏目漱石」筑摩書房）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "三年間まあ人並に勉強はしたが別段たちのいい方でもないから、席順はいつでも下から勘定する方が便利であった。しかし不思議なもので、三年立ったらとうとう卒業してしまった。自分でも可笑しいと思ったが苦情を云う訳もないから大人しく卒業しておいた。",
+   "easy": [
+    "I studied for three years, about as much as other students.",
+    "But I was not very smart. It was always easier to count my rank in class from the bottom.",
+    "But strangely, after three years, I finished school.",
+    "Even I thought it was funny, but I had no reason to complain. So I just quietly graduated."
+   ],
+   "mid": [
+    "For three years I studied about as much as anyone else, but I wasn't especially smart, so it was always easier to count my class rank from the bottom.",
+    "Strangely enough, though, after three years I actually graduated.",
+    "Even I thought it was funny, but I had no reason to complain, so I quietly graduated."
+   ],
+   "adv": [
+    "For three years I studied about as hard as the next man, but being none too bright, I always found it handier to count my place in class from the bottom.",
+    "Strange to say, though, at the end of the three years I actually graduated.",
+    "Even I thought it comical, but having no grounds for complaint, I meekly graduated."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "about as much as",
+      "t": "about as ~ as …",
+      "n": "…とだいたい同じくらい〜。原文の「人並に」。"
+     },
+     {
+      "m": "smart",
+      "t": "smart",
+      "n": "頭がいい。原文の「たちのいい方」。"
+     },
+     {
+      "m": "from the bottom",
+      "t": "from the bottom",
+      "n": "下から。原文の「席順はいつでも下から勘定する方が便利」。"
+     },
+     {
+      "m": "strangely",
+      "t": "strangely",
+      "n": "不思議なことに。"
+     },
+     {
+      "m": "no reason to complain",
+      "t": "complain",
+      "n": "文句を言う。原文の「苦情を云う訳もない」。"
+     },
+     {
+      "m": "quietly",
+      "t": "quietly",
+      "n": "おとなしく。原文の「大人しく」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "as much as anyone else",
+      "t": "as much as anyone",
+      "n": "人並みに。"
+     },
+     {
+      "m": "class rank",
+      "t": "rank",
+      "n": "順位。原文の「席順」。"
+     },
+     {
+      "m": "Strangely enough",
+      "t": "strangely enough",
+      "n": "不思議なことに。原文の「不思議なもので」。"
+     },
+     {
+      "m": "actually graduated",
+      "t": "actually",
+      "n": "実際に（意外にも）。原文の「とうとう卒業してしまった」。"
+     },
+     {
+      "m": "had no reason to complain",
+      "t": "have no reason to ~",
+      "n": "〜する理由がない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "as the next man",
+      "t": "the next man",
+      "n": "普通の人、人並み。原文の「人並に」。"
+     },
+     {
+      "m": "none too bright",
+      "t": "none too ~",
+      "n": "あまり〜でない。"
+     },
+     {
+      "m": "handier",
+      "t": "handy",
+      "n": "便利な。原文の「便利であった」。"
+     },
+     {
+      "m": "Strange to say",
+      "t": "strange to say",
+      "n": "不思議なことに。"
+     },
+     {
+      "m": "comical",
+      "t": "comical",
+      "n": "おかしな、こっけいな。原文の「可笑しい」。"
+     },
+     {
+      "m": "grounds for complaint",
+      "t": "grounds for ~",
+      "n": "〜の根拠、理由。"
+     },
+     {
+      "m": "meekly",
+      "t": "meekly",
+      "n": "おとなしく、素直に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "卒業してから八日目に校長が呼びに来たから、何か用だろうと思って、出掛けて行ったら、四国辺のある中学校で数学の教師が入る。月給は四十円だが、行ってはどうだという相談である。おれは三年間学問はしたが実を云うと教師になる気も、田舎へ行く考えも何もなかった。もっとも教師以外に何をしようと云うあてもなかったから、この相談を受けた時、行きましょうと即席に返事をした。これも親譲りの無鉄砲が祟ったのである。",
+   "easy": [
+    "Eight days after I graduated, the principal called me.",
+    "I thought he wanted something, so I went to see him.",
+    "He told me that a middle school in Shikoku needed a math teacher.",
+    "He said, \"The pay is forty yen a month. Would you like to go?\"",
+    "I studied for three years, but to tell the truth, I did not want to be a teacher. I did not want to go to the countryside, either.",
+    "But I had no other plans, so I answered right away, \"I'll go.\"",
+    "This was also because of the reckless nature I got from my parents."
+   ],
+   "mid": [
+    "Eight days after I graduated, the principal sent for me. I went, thinking he must want something, and he told me that a middle school somewhere in Shikoku needed a math teacher.",
+    "The monthly salary was forty yen, and he asked if I would like to go.",
+    "I had studied for three years, but to be honest, I had no intention of becoming a teacher or of going to the countryside.",
+    "Still, I had no other plans besides teaching, so when he made the offer, I answered right away, \"I'll go.\"",
+    "This was another case of the recklessness I inherited from my parents getting me into trouble."
+   ],
+   "adv": [
+    "On the eighth day after graduation the principal sent for me; supposing he must want something, I went along, and it turned out that a middle school somewhere in Shikoku had need of a mathematics teacher.",
+    "The salary was forty yen a month — how would I like to go? That was the proposal.",
+    "I had studied for three years, but to tell the truth I had no thought of becoming a teacher, nor the least idea of going off to the country.",
+    "Then again, I had no prospects of doing anything other than teaching, so when the offer was put to me, I replied on the spot: \"I'll go.\"",
+    "This too was the recklessness I inherited from my parents coming home to roost."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "principal",
+      "t": "principal",
+      "n": "校長。"
+     },
+     {
+      "m": "went to see him",
+      "t": "go to see ~",
+      "n": "〜に会いに行く。"
+     },
+     {
+      "m": "math teacher",
+      "t": "math",
+      "n": "数学（mathematics の略）。"
+     },
+     {
+      "m": "The pay is forty yen a month",
+      "t": "pay",
+      "n": "給料。a month＝1か月につき。原文の「月給は四十円」。"
+     },
+     {
+      "m": "to tell the truth",
+      "t": "to tell the truth",
+      "n": "実を言うと。"
+     },
+     {
+      "m": "countryside",
+      "t": "countryside",
+      "n": "田舎。"
+     },
+     {
+      "m": "either",
+      "t": "either",
+      "n": "（否定文で）〜もまた。"
+     },
+     {
+      "m": "right away",
+      "t": "right away",
+      "n": "すぐに。原文の「即席に」。"
+     },
+     {
+      "m": "reckless nature",
+      "t": "reckless",
+      "n": "向こう見ずな。原文の「親譲りの無鉄砲」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sent for me",
+      "t": "send for ~",
+      "n": "〜を呼びにやる。原文の「呼びに来た」。"
+     },
+     {
+      "m": "monthly salary",
+      "t": "salary",
+      "n": "給料。原文の「月給」。"
+     },
+     {
+      "m": "to be honest",
+      "t": "to be honest",
+      "n": "正直に言うと。"
+     },
+     {
+      "m": "had no intention of",
+      "t": "have no intention of ~ing",
+      "n": "〜するつもりはない。"
+     },
+     {
+      "m": "besides teaching",
+      "t": "besides ~",
+      "n": "〜のほかに。"
+     },
+     {
+      "m": "made the offer",
+      "t": "make an offer",
+      "n": "申し出をする。原文の「この相談」。"
+     },
+     {
+      "m": "getting me into trouble",
+      "t": "get ~ into trouble",
+      "n": "〜を困ったことに巻き込む。原文の「祟った」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sent for me",
+      "t": "send for ~",
+      "n": "〜を呼び寄せる。"
+     },
+     {
+      "m": "it turned out that",
+      "t": "it turns out that ~",
+      "n": "〜であることがわかる。"
+     },
+     {
+      "m": "had need of",
+      "t": "have need of ~",
+      "n": "〜を必要とする。"
+     },
+     {
+      "m": "proposal",
+      "t": "proposal",
+      "n": "提案。原文の「相談」。"
+     },
+     {
+      "m": "Then again",
+      "t": "then again",
+      "n": "とはいえ。原文の「もっとも」。"
+     },
+     {
+      "m": "prospects",
+      "t": "prospect",
+      "n": "見込み、あて。原文の「あてもなかった」。"
+     },
+     {
+      "m": "on the spot",
+      "t": "on the spot",
+      "n": "その場で。原文の「即席に」。"
+     },
+     {
+      "m": "coming home to roost",
+      "t": "come home to roost",
+      "n": "（悪い行いが）自分に跳ね返ってくる。原文の「祟った」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "引き受けた以上は赴任せねばならぬ。この三年間は四畳半に蟄居して小言はただの一度も聞いた事がない。喧嘩もせずに済んだ。おれの生涯のうちでは比較的呑気な時節であった。しかしこうなると四畳半も引き払わなければならん。生れてから東京以外に踏み出したのは、同級生と一所に鎌倉へ遠足した時ばかりである。今度は鎌倉どころではない。大変な遠くへ行かねばならぬ。地図で見ると海浜で針の先ほど小さく見える。どうせ碌な所ではあるまい。どんな町で、どんな人が住んでるか分らん。分らんでも困らない。心配にはならぬ。ただ行くばかりである。もっとも少々面倒臭い。",
+   "easy": [
+    "I said yes, so I had to go and work there.",
+    "For three years I lived in my small room. Nobody scolded me even once.",
+    "I did not fight with anyone, either.",
+    "It was an easy, quiet time in my life.",
+    "But now I had to leave the small room, too.",
+    "I had left Tokyo only once in my life. It was a school trip to Kamakura with my classmates.",
+    "This time I was going much farther than Kamakura.",
+    "It was very, very far away.",
+    "On the map, the town was by the sea. It looked as small as the point of a needle.",
+    "It was probably not a good place.",
+    "I did not know what kind of town it was or what kind of people lived there.",
+    "But that was not a problem.",
+    "I was not worried.",
+    "I would just go.",
+    "Well, it was a little bit of a bother."
+   ],
+   "mid": [
+    "Now that I had accepted, I had to go and take the job.",
+    "For these three years I had shut myself up in a four-and-a-half-mat room, and I hadn't heard a single word of scolding.",
+    "I hadn't had any fights, either.",
+    "It was a relatively easygoing time in my life.",
+    "But now I had to give up even that little room.",
+    "Since I was born, the only time I had ever left Tokyo was on a school trip to Kamakura with my classmates.",
+    "This time it was much farther than Kamakura.",
+    "I had to go very, very far away.",
+    "On the map it was on the coast and looked as small as the tip of a needle.",
+    "It probably wasn't a nice place.",
+    "I didn't know what kind of town it was or what kind of people lived there.",
+    "Not knowing didn't bother me.",
+    "I wasn't worried.",
+    "I would just go.",
+    "Still, it was a bit of a hassle."
+   ],
+   "adv": [
+    "Having accepted, I was in duty bound to take up the post.",
+    "These three years, shut away in my four-and-a-half-mat room, I had not heard a single word of reproof.",
+    "I had got by without a single quarrel, too.",
+    "It had been a comparatively carefree period in my life.",
+    "Now, however, I would have to give up the four and a half mats as well.",
+    "The only time since I was born that I had set foot outside Tokyo was on a school outing to Kamakura with my classmates.",
+    "This time it was a far cry from Kamakura.",
+    "I had to go a tremendously long way.",
+    "On the map it lay on the coast and looked no bigger than the point of a needle.",
+    "It was bound to be a wretched sort of place.",
+    "I had no idea what kind of town it was or what sort of people lived there.",
+    "Not knowing was no hardship.",
+    "It gave me no cause for worry.",
+    "I would simply go, and that was that.",
+    "Though it was, I admit, something of a bother."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "said yes",
+      "t": "say yes",
+      "n": "引き受ける。原文の「引き受けた以上は」。"
+     },
+     {
+      "m": "scolded me",
+      "t": "scold",
+      "n": "叱る。原文の「小言」。"
+     },
+     {
+      "m": "even once",
+      "t": "not ~ even once",
+      "n": "一度も（〜ない）。原文の「ただの一度も」。"
+     },
+     {
+      "m": "school trip",
+      "t": "school trip",
+      "n": "遠足、修学旅行。原文の「遠足」。"
+     },
+     {
+      "m": "much farther than",
+      "t": "much + 比較級",
+      "n": "〜よりずっと…。原文の「鎌倉どころではない」。"
+     },
+     {
+      "m": "by the sea",
+      "t": "by the sea",
+      "n": "海辺に。原文の「海浜」。"
+     },
+     {
+      "m": "the point of a needle",
+      "t": "needle",
+      "n": "針。原文の「針の先ほど」。"
+     },
+     {
+      "m": "what kind of",
+      "t": "what kind of ~",
+      "n": "どんな種類の〜。"
+     },
+     {
+      "m": "worried",
+      "t": "worried",
+      "n": "心配して。原文の「心配にはならぬ」。"
+     },
+     {
+      "m": "a bother",
+      "t": "bother",
+      "n": "面倒なこと。原文の「面倒臭い」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Now that I had accepted",
+      "t": "now that ~",
+      "n": "今や〜なので。"
+     },
+     {
+      "m": "shut myself up",
+      "t": "shut oneself up",
+      "n": "閉じこもる。原文の「蟄居して」。"
+     },
+     {
+      "m": "a single word of scolding",
+      "t": "a single ~",
+      "n": "（否定で）一つの〜も。原文の「小言はただの一度も」。"
+     },
+     {
+      "m": "relatively easygoing",
+      "t": "easygoing",
+      "n": "のんきな。原文の「比較的呑気な時節」。"
+     },
+     {
+      "m": "give up",
+      "t": "give up ~",
+      "n": "〜を手放す。原文の「引き払わなければならん」。"
+     },
+     {
+      "m": "on the coast",
+      "t": "coast",
+      "n": "海岸。"
+     },
+     {
+      "m": "the tip of a needle",
+      "t": "tip",
+      "n": "先端。"
+     },
+     {
+      "m": "didn't bother me",
+      "t": "bother",
+      "n": "悩ませる。"
+     },
+     {
+      "m": "a bit of a hassle",
+      "t": "hassle",
+      "n": "面倒なこと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in duty bound",
+      "t": "be in duty bound to ~",
+      "n": "〜する義務がある。原文の「赴任せねばならぬ」。"
+     },
+     {
+      "m": "take up the post",
+      "t": "take up ~",
+      "n": "（職に）就く。"
+     },
+     {
+      "m": "shut away",
+      "t": "shut away",
+      "n": "閉じこもって。原文の「蟄居して」。"
+     },
+     {
+      "m": "reproof",
+      "t": "reproof",
+      "n": "叱責、小言。"
+     },
+     {
+      "m": "got by",
+      "t": "get by",
+      "n": "なんとかやっていく。"
+     },
+     {
+      "m": "carefree",
+      "t": "carefree",
+      "n": "のんきな。"
+     },
+     {
+      "m": "set foot outside",
+      "t": "set foot ~",
+      "n": "〜に足を踏み入れる。原文の「踏み出した」。"
+     },
+     {
+      "m": "school outing",
+      "t": "outing",
+      "n": "遠足。"
+     },
+     {
+      "m": "a far cry from",
+      "t": "a far cry from ~",
+      "n": "〜とはまるで違う。原文の「鎌倉どころではない」。"
+     },
+     {
+      "m": "tremendously",
+      "t": "tremendously",
+      "n": "ものすごく。"
+     },
+     {
+      "m": "no bigger than",
+      "t": "no bigger than ~",
+      "n": "〜ほどの大きさしかない。"
+     },
+     {
+      "m": "wretched",
+      "t": "wretched",
+      "n": "みじめな、ひどい。原文の「碌な所ではあるまい」。"
+     },
+     {
+      "m": "no hardship",
+      "t": "hardship",
+      "n": "苦難。no hardship＝何の苦にもならない。"
+     },
+     {
+      "m": "that was that",
+      "t": "that's that",
+      "n": "それでおしまい。原文の「ただ行くばかりである」。"
+     },
+     {
+      "m": "something of a bother",
+      "t": "something of a ~",
+      "n": "ちょっとした〜。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "ja": "家を畳んでからも清の所へは折々行った。清の甥というのは存外結構な人である。おれが行くたびに、居りさえすれば、何くれと款待なしてくれた。清はおれを前へ置いて、いろいろおれの自慢を甥に聞かせた。今に学校を卒業すると麹町辺へ屋敷を買って役所へ通うのだなどと吹聴した事もある。独りで極めて一人で喋舌るから、こっちは困まって顔を赤くした。それも一度や二度ではない。折々おれが小さい時寝小便をした事まで持ち出すには閉口した。甥は何と思って清の自慢を聞いていたか分らぬ。ただ清は昔風の女だから、自分とおれの関係を封建時代の主従のように考えていた。自分の主人なら甥のためにも主人に相違ないと合点したものらしい。甥こそいい面の皮だ。",
+   "easy": [
+    "After we left our house, I still visited Kiyo sometimes.",
+    "Kiyo's nephew was a nicer man than I expected.",
+    "When he was home, he was always kind to me and gave me a warm welcome.",
+    "Kiyo talked about me proudly to her nephew, right in front of me.",
+    "One time she said, \"After he finishes school, he will buy a big house near Kojimachi and work for the government.\"",
+    "She decided everything and talked by herself, so my face turned red.",
+    "This happened many times.",
+    "Sometimes she even told him that I wet the bed when I was little. I really hated that.",
+    "I don't know what her nephew thought about her stories.",
+    "Kiyo was an old-fashioned woman. She thought of me as her master, like in the old days of the samurai.",
+    "And she thought, \"He is my master, so he is my nephew's master, too.\"",
+    "I felt sorry for her nephew."
+   ],
+   "mid": [
+    "Even after we gave up the house, I sometimes visited Kiyo.",
+    "Kiyo's nephew turned out to be a surprisingly nice man.",
+    "Every time I visited, if he was home, he treated me very kindly.",
+    "In front of me, Kiyo would brag about me to her nephew in all sorts of ways.",
+    "Once she even announced that after I graduated, I would buy a big house near Kojimachi and work at a government office.",
+    "She decided everything by herself and did all the talking, so I was embarrassed and turned red.",
+    "And it happened more than once or twice.",
+    "It was really too much when she sometimes even brought up the fact that I had wet the bed as a little boy.",
+    "I don't know what her nephew thought as he listened to Kiyo bragging about me.",
+    "Kiyo was an old-fashioned woman, and she thought of her relationship with me as that of a servant and master in feudal times.",
+    "She seemed to believe that if I was her master, I must be her nephew's master too.",
+    "The poor nephew was the one who suffered."
+   ],
+   "adv": [
+    "Even after the household was broken up, I went to see Kiyo from time to time.",
+    "Kiyo's nephew proved to be an unexpectedly decent sort.",
+    "Whenever I called, if only he happened to be in, he would make me welcome in every way he could.",
+    "With me sitting right there, Kiyo would regale her nephew with all manner of things to my credit.",
+    "Once she even went so far as to proclaim that when I had finished school I would buy a mansion somewhere around Kojimachi and go to work at a government office.",
+    "She settled it all herself and did all the talking herself, so I was left squirming, red in the face.",
+    "Nor did it happen just once or twice.",
+    "What I could not stand was when she brought up even the fact that I used to wet the bed as a small child.",
+    "What the nephew made of it all as he listened to Kiyo's boasting, I cannot say.",
+    "Kiyo, though, being a woman of the old school, thought of the relationship between herself and me as that of retainer and lord in feudal times.",
+    "She seems to have concluded that if I was her master, I must needs be her nephew's master too.",
+    "It was the nephew who was the real victim."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nicer man than I expected",
+      "t": "than I expected",
+      "n": "思っていたより。原文の「存外結構な人」。"
+     },
+     {
+      "m": "gave me a warm welcome",
+      "t": "welcome",
+      "n": "歓迎。原文の「款待なしてくれた」。"
+     },
+     {
+      "m": "proudly",
+      "t": "proudly",
+      "n": "自慢げに。原文の「おれの自慢を甥に聞かせた」。"
+     },
+     {
+      "m": "right in front of me",
+      "t": "in front of ~",
+      "n": "〜の目の前で。right で強調。原文の「おれを前へ置いて」。"
+     },
+     {
+      "m": "work for the government",
+      "t": "government",
+      "n": "政府。原文の「役所へ通う」。"
+     },
+     {
+      "m": "my face turned red",
+      "t": "turn red",
+      "n": "赤くなる。原文の「顔を赤くした」。"
+     },
+     {
+      "m": "wet the bed",
+      "t": "wet the bed",
+      "n": "おねしょをする。原文の「寝小便をした」。"
+     },
+     {
+      "m": "old-fashioned",
+      "t": "old-fashioned",
+      "n": "昔風の。"
+     },
+     {
+      "m": "master",
+      "t": "master",
+      "n": "主人。原文の「主従」の「主」。"
+     },
+     {
+      "m": "samurai",
+      "t": "samurai",
+      "n": "侍。ここでは「封建時代」を表している。"
+     },
+     {
+      "m": "felt sorry for",
+      "t": "feel sorry for ~",
+      "n": "〜を気の毒に思う。原文の「甥こそいい面の皮だ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gave up the house",
+      "t": "give up ~",
+      "n": "〜を手放す。原文の「家を畳んで」。"
+     },
+     {
+      "m": "turned out to be",
+      "t": "turn out to be ~",
+      "n": "〜であることがわかる。"
+     },
+     {
+      "m": "treated me very kindly",
+      "t": "treat",
+      "n": "もてなす、扱う。"
+     },
+     {
+      "m": "brag about me",
+      "t": "brag about ~",
+      "n": "〜を自慢する。"
+     },
+     {
+      "m": "announced",
+      "t": "announce",
+      "n": "言いふらす。原文の「吹聴した」。"
+     },
+     {
+      "m": "government office",
+      "t": "government office",
+      "n": "役所。"
+     },
+     {
+      "m": "did all the talking",
+      "t": "do all the talking",
+      "n": "ひとりでしゃべる。"
+     },
+     {
+      "m": "embarrassed",
+      "t": "embarrassed",
+      "n": "恥ずかしい、きまりが悪い。"
+     },
+     {
+      "m": "It was really too much",
+      "t": "too much",
+      "n": "あんまりだ。原文の「閉口した」。"
+     },
+     {
+      "m": "brought up",
+      "t": "bring up ~",
+      "n": "（話題を）持ち出す。"
+     },
+     {
+      "m": "wet the bed",
+      "t": "wet the bed",
+      "n": "おねしょをする。"
+     },
+     {
+      "m": "feudal times",
+      "t": "feudal",
+      "n": "封建的な。原文の「封建時代」。"
+     },
+     {
+      "m": "The poor nephew was the one who suffered",
+      "t": "the one who ~",
+      "n": "〜した人（こそ…だ）。原文の「甥こそいい面の皮だ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the household was broken up",
+      "t": "break up ~",
+      "n": "（家庭を）解散する。原文の「家を畳んで」。"
+     },
+     {
+      "m": "proved to be",
+      "t": "prove to be ~",
+      "n": "〜であることがわかる。"
+     },
+     {
+      "m": "decent sort",
+      "t": "sort",
+      "n": "（口語）〜な人。decent＝まともな、感じのよい。"
+     },
+     {
+      "m": "make me welcome",
+      "t": "make ~ welcome",
+      "n": "〜を歓迎する。"
+     },
+     {
+      "m": "regale her nephew with",
+      "t": "regale ~ with …",
+      "n": "…で〜を楽しませる（長々と話して聞かせる）。"
+     },
+     {
+      "m": "to my credit",
+      "t": "to one's credit",
+      "n": "〜の名誉となる。"
+     },
+     {
+      "m": "went so far as to",
+      "t": "go so far as to ~",
+      "n": "〜しさえする。"
+     },
+     {
+      "m": "proclaim",
+      "t": "proclaim",
+      "n": "宣言する、言いふらす。原文の「吹聴した」。"
+     },
+     {
+      "m": "squirming",
+      "t": "squirm",
+      "n": "（恥ずかしさで）もじもじする。"
+     },
+     {
+      "m": "made of it",
+      "t": "make ~ of …",
+      "n": "…を〜と思う。"
+     },
+     {
+      "m": "a woman of the old school",
+      "t": "of the old school",
+      "n": "昔気質の。"
+     },
+     {
+      "m": "retainer and lord",
+      "t": "retainer",
+      "n": "家来、家臣。原文の「主従」。"
+     },
+     {
+      "m": "must needs",
+      "t": "must needs ~",
+      "n": "（古風）必ず〜であるはず。"
+     },
+     {
+      "m": "the real victim",
+      "t": "victim",
+      "n": "犠牲者。原文の「いい面の皮」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "ja": "いよいよ約束が極まって、もう立つと云う三日前に清を尋ねたら、北向きの三畳に風邪を引いて寝ていた。おれの来たのを見て起き直るが早いか、坊っちゃんいつ家をお持ちなさいますと聞いた。卒業さえすれば金が自然とポッケットの中に湧いて来ると思っている。そんなにえらい人をつらまえて、まだ坊っちゃんと呼ぶのはいよいよ馬鹿気ている。おれは単簡に当分うちは持たない。田舎へ行くんだと云ったら、非常に失望した容子で、胡麻塩の鬢の乱れをしきりに撫でた。あまり気の毒だから「行く事は行くがじき帰る。来年の夏休みにはきっと帰る」と慰めてやった。それでも妙な顔をしているから「何を見やげに買って来てやろう、何が欲しい」と聞いてみたら「越後の笹飴が食べたい」と云った。越後の笹飴なんて聞いた事もない。第一方角が違う。「おれの行く田舎には笹飴はなさそうだ」と云って聞かしたら「そんなら、どっちの見当です」と聞き返した。「西の方だよ」と云うと「箱根のさきですか手前ですか」と問う。随分持てあました。",
+   "easy": [
+    "Finally everything was decided. Three days before I left, I went to see Kiyo.",
+    "She was in bed with a cold in a small room that faced north.",
+    "When she saw me, she quickly sat up and said, \"Botchan, when will you have your own house?\"",
+    "She thought that after you graduate, money comes into your pocket by itself.",
+    "And she still called a great man like me \"Botchan.\" That was even sillier.",
+    "I said, \"I won't have a house for now. I'm going to the countryside.\"",
+    "She looked very disappointed and kept touching her messy gray hair.",
+    "I felt very sorry for her, so I said, \"I am going, but I'll come back soon. I will surely come back next summer vacation.\"",
+    "But she still had a strange face, so I asked, \"What present should I bring you? What do you want?\"",
+    "She said, \"I want to eat sasa-ame from Echigo.\"",
+    "I had never heard of sasa-ame from Echigo.",
+    "Also, Echigo was in a different direction.",
+    "I said, \"I don't think they have sasa-ame where I'm going.\"",
+    "She asked, \"Then which way are you going?\"",
+    "I said, \"West.\" She asked, \"Is it past Hakone, or before Hakone?\"",
+    "I really did not know what to do with her."
+   ],
+   "mid": [
+    "When everything was finally decided, I visited Kiyo three days before I was to leave, and found her lying in bed with a cold in a small three-mat room facing north.",
+    "As soon as she saw me, she sat up and asked, \"Botchan, when are you going to have your own house?\"",
+    "She thought that as long as you graduated, money would just appear in your pocket by itself.",
+    "It was even more ridiculous that she still called such an important person \"Botchan.\"",
+    "I simply said I wouldn't have a house for a while because I was going to the countryside. She looked very disappointed and kept smoothing her messy gray hair at the sides.",
+    "I felt so sorry for her that I comforted her: \"I'm going, but I'll come back soon. I'll definitely come back next summer vacation.\"",
+    "She still had a strange look on her face, so I asked, \"What should I buy you as a souvenir? What do you want?\" She said, \"I want to eat sasa-ame from Echigo.\"",
+    "I had never heard of sasa-ame from Echigo.",
+    "To begin with, it was in a completely different direction.",
+    "When I told her, \"I don't think there's any sasa-ame in the countryside where I'm going,\" she asked back, \"Then which direction is it?\"",
+    "When I said, \"It's in the west,\" she asked, \"Is it past Hakone or before it?\"",
+    "I really didn't know what to do with her."
+   ],
+   "adv": [
+    "When everything was at last settled and I called on Kiyo three days before my departure, I found her laid up with a cold in a poky three-mat room facing north.",
+    "No sooner had she seen me than she sat up and asked, \"Botchan, when are you going to have a house of your own?\"",
+    "She was under the impression that once a man had graduated, money would well up in his pocket of its own accord.",
+    "To go on calling so great a personage \"Botchan\" was more absurd than ever.",
+    "I told her curtly that I would not be setting up house for the time being — I was off to the country — at which she looked sorely disappointed and kept smoothing the stray wisps of her salt-and-pepper hair at the temples.",
+    "I felt so sorry for her that I tried to console her: \"I'm going, but I'll be back before long. I'll be back next summer vacation, without fail.\"",
+    "She still wore an odd expression, so I asked, \"What shall I bring you back as a present? What would you like?\" — and she said, \"I'd like some sasa-ame from Echigo.\"",
+    "I had never so much as heard of sasa-ame from Echigo.",
+    "For one thing, it lay in the wrong direction entirely.",
+    "When I explained, \"I doubt they have sasa-ame out where I'm going,\" she asked in return, \"Then which way is it?\"",
+    "\"Out west,\" I said, and she asked, \"Is it this side of Hakone, or beyond?\"",
+    "She was quite a handful."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in bed with a cold",
+      "t": "be in bed with ~",
+      "n": "〜で寝込んでいる。"
+     },
+     {
+      "m": "faced north",
+      "t": "face",
+      "n": "（部屋が）〜を向いている。原文の「北向きの三畳」。"
+     },
+     {
+      "m": "sat up",
+      "t": "sit up",
+      "n": "（寝ていた人が）起き上がる。原文の「起き直る」。"
+     },
+     {
+      "m": "Botchan",
+      "t": "Botchan",
+      "n": "坊っちゃん。良家の男の子を親しんで呼ぶ言葉。この小説の題名。"
+     },
+     {
+      "m": "by itself",
+      "t": "by itself",
+      "n": "ひとりでに。原文の「自然と」。"
+     },
+     {
+      "m": "even sillier",
+      "t": "even + 比較級",
+      "n": "さらに〜。原文の「いよいよ馬鹿気ている」。"
+     },
+     {
+      "m": "for now",
+      "t": "for now",
+      "n": "今のところ。原文の「当分」。"
+     },
+     {
+      "m": "disappointed",
+      "t": "disappointed",
+      "n": "がっかりした。原文の「失望した容子」。"
+     },
+     {
+      "m": "messy gray hair",
+      "t": "messy",
+      "n": "乱れた。原文の「胡麻塩の鬢の乱れ」。"
+     },
+     {
+      "m": "sasa-ame",
+      "t": "sasa-ame",
+      "n": "笹飴。笹の葉で包んだ越後（新潟）の名物の飴。"
+     },
+     {
+      "m": "in a different direction",
+      "t": "direction",
+      "n": "方角。原文の「方角が違う」。"
+     },
+     {
+      "m": "did not know what to do with her",
+      "t": "what to do with ~",
+      "n": "〜をどう扱えばいいか。原文の「持てあました」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "lying in bed with a cold",
+      "t": "lie in bed",
+      "n": "寝ている。"
+     },
+     {
+      "m": "As soon as",
+      "t": "as soon as ~",
+      "n": "〜するとすぐに。原文の「起き直るが早いか」。"
+     },
+     {
+      "m": "appear in your pocket",
+      "t": "appear",
+      "n": "現れる。原文の「ポッケットの中に湧いて来る」。"
+     },
+     {
+      "m": "ridiculous",
+      "t": "ridiculous",
+      "n": "ばかげた。"
+     },
+     {
+      "m": "for a while",
+      "t": "for a while",
+      "n": "しばらくの間。原文の「当分」。"
+     },
+     {
+      "m": "smoothing",
+      "t": "smooth",
+      "n": "なでつける。原文の「しきりに撫でた」。"
+     },
+     {
+      "m": "comforted her",
+      "t": "comfort",
+      "n": "慰める。"
+     },
+     {
+      "m": "definitely",
+      "t": "definitely",
+      "n": "必ず、絶対に。"
+     },
+     {
+      "m": "souvenir",
+      "t": "souvenir",
+      "n": "おみやげ。原文の「見やげ」。"
+     },
+     {
+      "m": "To begin with",
+      "t": "to begin with",
+      "n": "そもそも。原文の「第一」。"
+     },
+     {
+      "m": "asked back",
+      "t": "ask back",
+      "n": "聞き返す。"
+     },
+     {
+      "m": "didn't know what to do with her",
+      "t": "what to do with ~",
+      "n": "〜を持て余す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "laid up with a cold",
+      "t": "be laid up with ~",
+      "n": "〜で寝込んでいる。"
+     },
+     {
+      "m": "poky",
+      "t": "poky",
+      "n": "（部屋が）狭苦しい。"
+     },
+     {
+      "m": "No sooner had she seen me than",
+      "t": "no sooner ~ than …",
+      "n": "〜するやいなや…（倒置）。原文の「起き直るが早いか」。"
+     },
+     {
+      "m": "under the impression that",
+      "t": "be under the impression that ~",
+      "n": "〜と思い込んでいる。"
+     },
+     {
+      "m": "of its own accord",
+      "t": "of one's own accord",
+      "n": "ひとりでに。"
+     },
+     {
+      "m": "personage",
+      "t": "personage",
+      "n": "名士、偉い人（皮肉）。"
+     },
+     {
+      "m": "curtly",
+      "t": "curtly",
+      "n": "そっけなく。原文の「単簡に」。"
+     },
+     {
+      "m": "sorely disappointed",
+      "t": "sorely",
+      "n": "ひどく。"
+     },
+     {
+      "m": "salt-and-pepper hair",
+      "t": "salt-and-pepper",
+      "n": "白髪まじりの。原文の「胡麻塩」。"
+     },
+     {
+      "m": "temples",
+      "t": "temple",
+      "n": "こめかみ。原文の「鬢（びん）」。"
+     },
+     {
+      "m": "console her",
+      "t": "console",
+      "n": "慰める。"
+     },
+     {
+      "m": "without fail",
+      "t": "without fail",
+      "n": "必ず。"
+     },
+     {
+      "m": "never so much as heard of",
+      "t": "not so much as ~",
+      "n": "〜さえしない。"
+     },
+     {
+      "m": "this side of Hakone, or beyond",
+      "t": "this side of ~",
+      "n": "〜の手前。beyond＝〜の向こう。"
+     },
+     {
+      "m": "quite a handful",
+      "t": "a handful",
+      "n": "手に負えない人。原文の「随分持てあました」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     5,
+     6,
+     6,
+     7,
+     8,
+     9,
+     9,
+     10,
+     11
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "ja": "出立の日には朝から来て、いろいろ世話をやいた。来る途中小間物屋で買って来た歯磨と楊子と手拭をズックの革鞄に入れてくれた。そんな物は入らないと云ってもなかなか承知しない。車を並べて停車場へ着いて、プラットフォームの上へ出た時、車へ乗り込んだおれの顔をじっと見て「もうお別れになるかも知れません。随分ご機嫌よう」と小さな声で云った。目に涙が一杯たまっている。おれは泣かなかった。しかしもう少しで泣くところであった。汽車がよっぽど動き出してから、もう大丈夫だろうと思って、窓から首を出して、振り向いたら、やっぱり立っていた。何だか大変小さく見えた。",
+   "easy": [
+    "On the day I left, she came in the morning and helped me with many things.",
+    "On her way, she had bought tooth powder, a toothbrush, and a hand towel at a small shop. She put them in my bag.",
+    "I said, \"I don't need those things,\" but she did not listen.",
+    "We went to the station in rickshaws, side by side.",
+    "On the platform, I got on the train. She looked at my face for a long time.",
+    "Then she said in a small voice, \"Maybe I will never see you again. Please take good care of yourself.\"",
+    "Her eyes were full of tears.",
+    "I did not cry.",
+    "But I almost cried.",
+    "The train moved for a while. I thought, \"It's OK now.\" I put my head out of the window and looked back.",
+    "She was still standing there.",
+    "For some reason, she looked very small."
+   ],
+   "mid": [
+    "On the day I left, she came in the morning and took care of all sorts of things for me.",
+    "She put tooth powder, a toothbrush, and a hand towel, which she had bought at a small shop on the way, into my canvas bag.",
+    "I told her I didn't need such things, but she wouldn't listen.",
+    "We rode to the station in rickshaws side by side, and when we got onto the platform, she looked closely at my face as I sat in the train and said in a small voice, \"This may be our last goodbye. Please take good care of yourself.\"",
+    "Her eyes were full of tears.",
+    "I didn't cry.",
+    "But I almost did.",
+    "After the train had moved quite a way, I thought it would be all right, so I stuck my head out of the window and looked back. She was still standing there.",
+    "Somehow she looked very small."
+   ],
+   "adv": [
+    "On the day of my departure she came round first thing in the morning and fussed over me in every way.",
+    "Into my canvas bag she packed the tooth powder, toothbrush and hand towel she had bought at a notions shop on her way.",
+    "I told her I had no need of such things, but she would not hear of it.",
+    "We rode to the station in rickshaws side by side, and when we came out onto the platform, she gazed steadily at my face as I sat in the carriage and said in a small voice, \"This may be goodbye. Take good care of yourself.\"",
+    "Her eyes were brimming with tears.",
+    "I did not cry.",
+    "But I came very close to it.",
+    "When the train was well under way and I judged it safe, I put my head out of the window and looked back — and there she was, still standing.",
+    "Somehow she looked very small."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "helped me with many things",
+      "t": "help ~ with …",
+      "n": "〜の…を手伝う。原文の「いろいろ世話をやいた」。"
+     },
+     {
+      "m": "On her way",
+      "t": "on one's way",
+      "n": "途中で。原文の「来る途中」。"
+     },
+     {
+      "m": "tooth powder",
+      "t": "tooth powder",
+      "n": "歯みがき粉。原文の「歯磨」。"
+     },
+     {
+      "m": "hand towel",
+      "t": "hand towel",
+      "n": "手ぬぐい。原文の「手拭」。"
+     },
+     {
+      "m": "did not listen",
+      "t": "listen",
+      "n": "（言うことを）聞く。原文の「なかなか承知しない」。"
+     },
+     {
+      "m": "side by side",
+      "t": "side by side",
+      "n": "並んで。原文の「車を並べて」。"
+     },
+     {
+      "m": "platform",
+      "t": "platform",
+      "n": "（駅の）ホーム。"
+     },
+     {
+      "m": "for a long time",
+      "t": "for a long time",
+      "n": "長い間。原文の「じっと見て」。"
+     },
+     {
+      "m": "take good care of yourself",
+      "t": "take care of oneself",
+      "n": "体に気をつける。原文の「随分ご機嫌よう」。"
+     },
+     {
+      "m": "full of tears",
+      "t": "be full of ~",
+      "n": "〜でいっぱいだ。原文の「涙が一杯たまっている」。"
+     },
+     {
+      "m": "almost cried",
+      "t": "almost",
+      "n": "もう少しで〜するところだった。"
+     },
+     {
+      "m": "looked back",
+      "t": "look back",
+      "n": "振り返る。"
+     },
+     {
+      "m": "For some reason",
+      "t": "for some reason",
+      "n": "なぜか。原文の「何だか」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "took care of all sorts of things",
+      "t": "take care of ~",
+      "n": "〜の世話をする。原文の「いろいろ世話をやいた」。"
+     },
+     {
+      "m": "on the way",
+      "t": "on the way",
+      "n": "途中で。"
+     },
+     {
+      "m": "canvas bag",
+      "t": "canvas",
+      "n": "帆布、ズック。原文の「ズックの革鞄」。"
+     },
+     {
+      "m": "wouldn't listen",
+      "t": "would not ~",
+      "n": "どうしても〜しようとしなかった（強い拒否）。"
+     },
+     {
+      "m": "looked closely",
+      "t": "closely",
+      "n": "じっと、よく。"
+     },
+     {
+      "m": "our last goodbye",
+      "t": "goodbye",
+      "n": "別れ。原文の「もうお別れになるかも知れません」。"
+     },
+     {
+      "m": "I almost did",
+      "t": "almost",
+      "n": "もう少しで（そう）するところだった。did＝cried の代わり。"
+     },
+     {
+      "m": "stuck my head out of",
+      "t": "stick ~ out of …",
+      "n": "〜を…から突き出す。"
+     },
+     {
+      "m": "Somehow",
+      "t": "somehow",
+      "n": "なぜか。原文の「何だか」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "first thing in the morning",
+      "t": "first thing",
+      "n": "朝一番に。原文の「朝から来て」。"
+     },
+     {
+      "m": "fussed over me",
+      "t": "fuss over ~",
+      "n": "〜の世話を焼く。"
+     },
+     {
+      "m": "notions shop",
+      "t": "notions",
+      "n": "（米）小間物。原文の「小間物屋」。"
+     },
+     {
+      "m": "would not hear of it",
+      "t": "not hear of ~",
+      "n": "〜を聞き入れない。"
+     },
+     {
+      "m": "gazed steadily",
+      "t": "gaze",
+      "n": "じっと見つめる。"
+     },
+     {
+      "m": "carriage",
+      "t": "carriage",
+      "n": "（英）客車。"
+     },
+     {
+      "m": "brimming with tears",
+      "t": "brim with ~",
+      "n": "〜であふれそうになる。"
+     },
+     {
+      "m": "came very close to it",
+      "t": "come close to ~",
+      "n": "もう少しで〜しそうになる。"
+     },
+     {
+      "m": "well under way",
+      "t": "under way",
+      "n": "進行中で。原文の「汽車がよっぽど動き出してから」。"
+     },
+     {
+      "m": "there she was",
+      "t": "there she was",
+      "n": "（驚きを込めて）ほら、そこに彼女がいた。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     3,
+     3,
+     4,
+     5,
+     6,
+     7,
+     7,
+     8
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  }
+ ]
+}

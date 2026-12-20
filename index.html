@@ -167,6 +167,8 @@
   .ls-note { margin: 0; font-size: 14px; line-height: 1.7; color: #6f6f6f; border-top: 1px solid #222; padding-top: 14px; }
   #listen :focus-visible { outline-color: #5fb39a; }
   /* Paragraph jumps: fixed at the bottom, within thumb reach */
+  .nextpart { display: flex; justify-content: center; margin: 8px 0 18px; }
+  .nextpart .btn { min-height: 52px; font-size: 16px; padding: 0 20px; }
   .jumpbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; display: flex; justify-content: center; gap: 8px;
     background: var(--card); border-top: 1px solid var(--line); box-shadow: 0 -2px 10px rgba(0,0,0,.06);
     padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); }
@@ -234,6 +236,7 @@
     <h1 class="rtitle" id="rTitle"></h1>
     <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。再生を止めると、そこへ<b>しおり🔖</b>を移すか確認します。しおりはレベルを変えても同じ場所に表示され、スクロールや語句の選択では動きません。下のボタンで前の段落・段落の先頭・次の段落・しおりへ移動できます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
+    <div class="nextpart" id="nextPart" hidden></div>
     <footer id="src"></footer>
   </main>
   <nav class="jumpbar" aria-label="段落の移動">
@@ -420,7 +423,7 @@ function showLibrary() {
   const all = bmAll(), lastId = store.get('bm-last'), last = all[lastId], lastWork = works.find(w => w.id === lastId);
   const res = $('#resume');
   if (last && lastWork) {
-    res.innerHTML = `<div class="what">🔖 続きから読む<br><b>${esc(lastWork.title)}</b>　${esc(bmLabel(last))}<small>${esc(when(last.at))} に読んだところ</small></div>
+    res.innerHTML = `<div class="what">🔖 続きから読む<br><b>${esc(lastWork.title)} ${esc(lastWork.part)}</b>　${esc(bmLabel(last))}<small>${esc(when(last.at))} に読んだところ</small></div>
       <a class="btn primary" href="#${esc(lastId)}">続きから</a>`;
     res.hidden = false;
   } else res.hidden = true;
@@ -513,6 +516,12 @@ function renderReader(position) {
   sentEls = [...document.querySelectorAll('#paras .s')];
   sentEls.forEach((e, i) => e.dataset.i = i);
   $('#src').textContent = `出典：${story.source}。音声は合成音声です。`;
+  // A work in several parts: offer the next part at the end.
+  const wi = works.findIndex(w => w.id === id), nw = works[wi + 1], np = $('#nextPart');
+  if (wi >= 0 && nw && nw.title === works[wi].title) {
+    np.innerHTML = `<a class="btn primary" href="#${esc(nw.id)}">続きを読む：${esc(nw.title)} ${esc(nw.part)} ›</a>`;
+    np.hidden = false;
+  } else np.hidden = true;
   let i = 0;
   if (position) {
     const exact = map.findIndex(([p, s]) => p === position.p && s === position.s);
