@@ -2,9 +2,9 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v9';
+const VERSION = 'v10';
 const SHELL = `eigo-shell-${VERSION}`;
-const AUDIO = 'eigo-audio-v3';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v3: revised easy text)
+const AUDIO = 'eigo-audio-v4';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v4: silence trimmed, timings match the voice)
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',

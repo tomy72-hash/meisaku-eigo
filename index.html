@@ -239,7 +239,7 @@
 const LV_NAME = { easy: '簡単', mid: '中級', adv: '上級' };
 const LV_FILE = { easy: '1-easy', mid: '2-intermediate', adv: '3-advanced' };
 const LEVELS = ['easy', 'mid', 'adv'];
-const AUDIO_CACHE = 'eigo-audio-v3';
+const AUDIO_CACHE = 'eigo-audio-v4';
 const PLAY = 'M7 4v16l13-8z', PAUSE = 'M6 4h4v16H6zM14 4h4v16h-4z';
 
 const $ = (q, el = document) => el.querySelector(q);
@@ -253,6 +253,7 @@ const audio = $('#player'), pop = $('#pop');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let works = [], story = null, timings = null, level = 'easy';
+const STOP_PAD = 0.2;   // one-sentence mode: pause this long after the voice ends (next voice starts 1.2 s later)
 let T = [], map = [], sentEls = [], cur = 0, stopAt = null, cont = store.get('cont') !== '0';
 let rate = +(store.get('rate') || 1);
 const cache = {};
@@ -454,7 +455,7 @@ function playFrom(i) {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   userScrollAt = 0;
   setCur(i, true);
-  stopAt = (cont || listening) ? null : T[cur][1] + 0.25;
+  armStop();
   seekTo(T[cur][0]);
   audio.play().catch(() => {});
 }
@@ -462,9 +463,13 @@ function togglePlay() {
   if (!audio.paused) { pauseAudio(); return; }
   const t = audio.currentTime;
   const inside = T[cur] && t >= T[cur][0] - 0.05 && t < T[cur][1];
-  if (inside) { stopAt = (cont || listening) ? null : T[cur][1] + 0.25; audio.play().catch(() => {}); }
+  if (inside) { armStop(); audio.play().catch(() => {}); }
   else playFrom(t >= (T[cur]?.[1] ?? 0) && cur < T.length - 1 && !(cont || listening) ? cur + 1 : cur);
 }
+// One-sentence mode: stop at the end of the current sentence.
+function armStop() { stopAt = (cont || listening || !T[cur]) ? null : T[cur][1] + STOP_PAD; }
+// After a jump (seek bar, lock screen): forget the old stop point, find the sentence, then re-arm.
+function jumpTo(t) { stopAt = null; seekTo(t); setTimeout(() => { tick(); armStop(); }, 60); }
 function pauseAudio() { if (!audio.paused) audio.pause(); }
 function step(d) {
   if (d < 0 && audio.currentTime - T[cur][0] > 1.5) return playFrom(cur);   // first press: restart sentence
@@ -498,7 +503,7 @@ audio.addEventListener('timeupdate', tick);
 audio.addEventListener('ended', () => { stopAt = null; paintPP(); if (listening) $('#lsText').textContent = '― 最後まで聞きました ―'; });
 let seeking = false;
 $('#seek').addEventListener('input', e => { seeking = true; $('#time').textContent = `${fmt(+e.target.value)} / ${fmt(+e.target.max)}`; });
-$('#seek').addEventListener('change', e => { seeking = false; stopAt = null; seekTo(+e.target.value); setTimeout(tick, 50); });
+$('#seek').addEventListener('change', e => { seeking = false; jumpTo(+e.target.value); });
 
 // Text size of the English (and Japanese original), kept between visits.
 const FS = [14, 15, 17, 19, 22, 25, 29];
@@ -539,7 +544,7 @@ function setListen(on) {
   document.body.style.overflow = on ? 'hidden' : '';
   hidePop();
   if (on) { stopAt = null; paintListen(); paintPP(); if (audio.paused) playFrom(cur); }
-  else if (sentEls[cur]) { stopAt = !audio.paused && !cont ? T[cur][1] + 0.25 : null; scrollToSent(sentEls[cur], 40, false); }
+  else if (sentEls[cur]) { if (audio.paused) stopAt = null; else armStop(); scrollToSent(sentEls[cur], 40, false); }
   updateWake();
 }
 async function updateWake() {
@@ -568,7 +573,7 @@ function updateMediaSession() {
   const h = {
     play: () => togglePlay(), pause: () => pauseAudio(),
     previoustrack: () => step(-1), nexttrack: () => step(1),
-    seekto: d => { seekTo(d.seekTime); setTimeout(tick, 50); },
+    seekto: d => jumpTo(d.seekTime),
   };
   for (const [k, f] of Object.entries(h)) { try { navigator.mediaSession.setActionHandler(k, f); } catch {} }
 }
@@ -627,7 +632,7 @@ document.addEventListener('click', e => {
   if (t.closest('#fold')) { setFold(!$('#pbar').classList.contains('folded')); return; }
   if (t.closest('#prev')) { step(-1); return; }
   if (t.closest('#next')) { step(1); return; }
-  if (t.closest('#cont')) { cont = !cont; store.set('cont', cont ? '1' : '0'); paintCont(); if (!audio.paused) stopAt = cont ? null : T[cur][1] + 0.25; return; }
+  if (t.closest('#cont')) { cont = !cont; store.set('cont', cont ? '1' : '0'); paintCont(); if (!audio.paused) armStop(); return; }
   const r = t.closest('[data-rate]');
   if (r) { rate = +r.dataset.rate; store.set('rate', rate); audio.playbackRate = rate; paintRate(); return; }
   if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false); seekTo(T[0][0]); scrollTo(0, 0); return; }
