@@ -156,6 +156,14 @@
   .ls-time { text-align: center; font-variant-numeric: tabular-nums; font-size: 15px; color: #7a7a7a; }
   .ls-note { margin: 0; font-size: 14px; line-height: 1.7; color: #6f6f6f; border-top: 1px solid #222; padding-top: 14px; }
   #listen :focus-visible { outline-color: #5fb39a; }
+  /* Paragraph jumps: fixed at the bottom, within thumb reach */
+  .jumpbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; display: flex; justify-content: center; gap: 8px;
+    background: var(--card); border-top: 1px solid var(--line); box-shadow: 0 -2px 10px rgba(0,0,0,.06);
+    padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); }
+  .jumpbar button { flex: 1; max-width: 190px; min-height: 48px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--bg); color: var(--ink); font-size: 15px; cursor: pointer; padding: 0 6px; }
+  .jumpbar button:disabled { opacity: .4; cursor: default; }
+  #reader main { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
   @media (max-width: 600px) { .long { display: none; } }
   @media (prefers-reduced-motion: reduce) { .s { transition: none; } }
 </style>
@@ -206,10 +214,15 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。読んだ場所は<b>しおり</b>として自動で記録されます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。再生した文・タップした文に<b>しおり🔖</b>が付き、レベルを変えても同じ場所に表示されます（スクロールでは動きません）。下のボタンで段落の先頭・前の段落・しおりへ移動できます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <footer id="src"></footer>
   </main>
+  <nav class="jumpbar" aria-label="段落の移動">
+    <button id="jPrev">↑ 前の段落</button>
+    <button id="jTop">⤒ 段落の先頭</button>
+    <button id="jBm">🔖 しおりへ</button>
+  </nav>
 </section>
 
 <div id="pop" role="dialog"></div>
@@ -265,15 +278,53 @@ const audioUrls = id => LEVELS.map(lv => `works/${id}/audio/full-${LV_FILE[lv]}.
 const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
 // ---------- bookmarks (しおり) ----------
-// bm = { [workId]: { level, p, s, at } }, saved automatically.
+// bm = { [workId]: { level, p, s, at } }. Set only by a sentence that is played or tapped
+// (never by scrolling or switching level), and shown at the same place in every level.
 const bmAll = () => store.json('bm') || {};
-function bmSave() {
+function bmMark() {
   if (!story || !map[cur]) return;
   const all = bmAll();
   all[story.id] = { level, p: map[cur][0], s: map[cur][1], at: Date.now() };
   store.set('bm', JSON.stringify(all));
   store.set('bm-last', story.id);
-  sentEls.forEach((e, i) => e.classList.toggle('bm', i === cur));
+  paintBm();
+}
+// The same spot in another level. data.json gives, for each easy/mid sentence, the advanced
+// sentence it renders (paragraph.align); without it, fall back to the share of the paragraph.
+function mapSent(p, s, from, to) {
+  const P = story.paragraphs[p], A = P?.[from], B = P?.[to];
+  if (!B) return 0;
+  if (from === to || !A) return Math.min(s, B.length - 1);
+  s = Math.min(s, A.length - 1);
+  const al = lv => lv === 'adv' ? P.adv.map((_, i) => i) : P.align?.[lv];
+  const fa = al(from), ta = al(to);
+  if (fa && ta) {
+    const anchor = fa[s];
+    const group = ta.flatMap((x, j) => x === anchor ? [j] : []);
+    if (group.length) {
+      // several sentences on both sides for one advanced sentence: keep the relative place
+      const mine = fa.flatMap((x, j) => x === anchor ? [j] : []), k = mine.indexOf(s);
+      return group[Math.min(group.length - 1, Math.floor(k * group.length / mine.length))];
+    }
+    let j = -1; ta.forEach((x, i) => { if (x < anchor) j = i; });   // covered inside an earlier sentence
+    return Math.max(0, j);
+  }
+  const len = a => a.reduce((n, x) => n + x.length, 0);
+  const f = (len(A.slice(0, s)) + A[s].length / 2) / len(A), tot = len(B);
+  let acc = 0;
+  for (let j = 0; j < B.length; j++) { acc += B[j].length; if (acc / tot >= f) return j; }
+  return B.length - 1;
+}
+function bmIndex() {
+  const b = story && bmAll()[story.id];
+  if (!b) return -1;
+  const s = mapSent(b.p, b.s, b.level, level);
+  return map.findIndex(([p, q]) => p === b.p && q === s);
+}
+function paintBm() {
+  const k = bmIndex();
+  sentEls.forEach((e, i) => e.classList.toggle('bm', i === k));
+  $('#jBm').disabled = k < 0;
 }
 const bmLabel = b => `${LV_NAME[b.level] || ''}・段落${b.p + 1}の${b.s + 1}文目`;
 const when = t => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`; };
@@ -375,10 +426,10 @@ async function showReader(id) {
   catch { location.hash = ''; return; }
   $('#library').hidden = true; $('#reader').hidden = false;
   const b = bmAll()[id];
-  level = b?.level || store.get(id + '-lv') || 'easy';
+  level = store.get(id + '-lv') || b?.level || 'easy';
   document.title = `${story.title} — 名作で英語`;
   $('#rTitle').innerHTML = `${esc(story.title)}<small>${esc(story.author)}</small>`;
-  renderReader(b ? { p: b.p, s: b.s } : null);
+  renderReader(b ? { p: b.p, s: mapSent(b.p, b.s, b.level, level) } : null);
   const n = $('#notice');
   if (b && cur > 0) {
     n.innerHTML = `<span class="grow">🔖 前回の続き（${esc(bmLabel(b))}）を表示しています。▶で再生します。</span><button class="btn" id="fromTop">最初から</button>`;
@@ -415,11 +466,11 @@ function renderReader(position) {
   $('#seek').max = T.length ? (T[T.length - 1][1] + 0.8).toFixed(1) : 1;
   setCur(i, false); seekTo(T[i][0]);
   store.set(id + '-lv', level);
-  updateMediaSession(); hidePop(); paintPP();
+  updateMediaSession(); hidePop(); paintPP(); paintBm();
 }
 
 // ---------- player ----------
-function setCur(i, scroll) {
+function setCur(i, scroll, mark) {
   i = Math.max(0, Math.min(T.length - 1, i));
   const prev = sentEls[cur];
   if (prev) prev.classList.remove('cur', 'playing');
@@ -432,7 +483,7 @@ function setCur(i, scroll) {
   const [p, s] = map[cur] || [0, 0];
   $('#pos').textContent = `段落${p + 1}・${s + 1}文目`;
   if (listening) paintListen();
-  bmSave();
+  if (mark || !audio.paused) bmMark();
 }
 let userScrollAt = 0, progScrollAt = 0;
 for (const ev of ['wheel', 'touchmove']) addEventListener(ev, () => userScrollAt = Date.now(), { passive: true });
@@ -454,7 +505,7 @@ function seekTo(t) {
 function playFrom(i) {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   userScrollAt = 0;
-  setCur(i, true);
+  setCur(i, true, true);
   armStop();
   seekTo(T[cur][0]);
   audio.play().catch(() => {});
@@ -497,8 +548,8 @@ function tick() {
 }
 let raf = 0;
 const loop = () => { tick(); raf = audio.paused ? 0 : requestAnimationFrame(loop); };
-audio.addEventListener('play', () => { $('#notice').hidden = true; paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
-audio.addEventListener('pause', () => { paintPP(); bmSave(); });
+audio.addEventListener('play', () => { $('#notice').hidden = true; bmMark(); paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
+audio.addEventListener('pause', paintPP);
 audio.addEventListener('timeupdate', tick);
 audio.addEventListener('ended', () => { stopAt = null; paintPP(); if (listening) $('#lsText').textContent = '― 最後まで聞きました ―'; });
 let seeking = false;
@@ -579,19 +630,32 @@ function updateMediaSession() {
 }
 
 
-// While not playing, the bookmark follows what is on screen.
-let scrollTimer = 0;
-addEventListener('scroll', () => {
-  if ($('#reader').hidden || !audio.paused || Date.now() - progScrollAt < 1500) return;
-  clearTimeout(scrollTimer);
-  scrollTimer = setTimeout(() => {
-    const top = $('#pbar').getBoundingClientRect().bottom + 8;
-    const i = sentEls.findIndex(e => e.getBoundingClientRect().top >= top - 4);
-    if (i >= 0 && i !== cur && audio.paused) { setCur(i, false); seekTo(T[i][0]); $('#notice').hidden = true; }
-  }, 700);
+// Scrolling never moves the bookmark; once the reader scrolls on their own, the resume notice goes away.
+for (const ev of ['wheel', 'touchmove']) addEventListener(ev, () => {
+  if (!$('#notice').hidden && Date.now() - progScrollAt > 1500) $('#notice').hidden = true;
 }, { passive: true });
-addEventListener('pagehide', bmSave);
-document.addEventListener('visibilitychange', () => { if (document.hidden) bmSave(); });
+
+// ---------- paragraph jumps ----------
+const barBottom = () => $('#pbar').getBoundingClientRect().bottom;
+// The paragraph being read: the first one still showing below the player bar.
+function curPara() {
+  const paras = [...document.querySelectorAll('#paras .para')], top = barBottom() + 8;
+  const i = paras.findIndex(e => e.getBoundingClientRect().bottom > top);
+  return { paras, i: i < 0 ? paras.length - 1 : i };
+}
+function scrollToPara(el) {
+  progScrollAt = Date.now(); userScrollAt = Date.now();
+  const top = el.getBoundingClientRect().top + scrollY - $('#pbar').offsetHeight - 8;
+  scrollTo({ top: Math.max(0, top), behavior: reduceMotion ? 'auto' : 'smooth' });
+}
+function jumpPara(d) {
+  const { paras, i } = curPara();
+  if (d === 0) return scrollToPara(paras[i]);
+  // "previous": from inside a paragraph, a reader means the one above it, not this one's top
+  const j = i + d;
+  if (j < 0) { progScrollAt = Date.now(); scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); return; }
+  scrollToPara(paras[j]);
+}
 
 function speak(text) {
   pauseAudio();
@@ -635,11 +699,21 @@ document.addEventListener('click', e => {
   if (t.closest('#cont')) { cont = !cont; store.set('cont', cont ? '1' : '0'); paintCont(); if (!audio.paused) armStop(); return; }
   const r = t.closest('[data-rate]');
   if (r) { rate = +r.dataset.rate; store.set('rate', rate); audio.playbackRate = rate; paintRate(); return; }
-  if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false); seekTo(T[0][0]); scrollTo(0, 0); return; }
+  if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio(); setCur(0, false, true); seekTo(T[0][0]); scrollTo(0, 0); return; }
+  if (t.closest('#jPrev')) { jumpPara(-1); return; }
+  if (t.closest('#jTop')) { jumpPara(0); return; }
+  if (t.closest('#jBm')) { const k = bmIndex(); if (k >= 0) { userScrollAt = Date.now(); scrollToSent(sentEls[k], 40, true); } return; }
   const tab = t.closest('.tabs button');
   if (tab && tab.dataset.lv !== level) {
-    const wasPlaying = !audio.paused, [p, s] = map[cur];
-    pauseAudio(); level = tab.dataset.lv; renderReader({ p, s: -1 });
+    // Keep the same place: the play position and what is on screen map to the same spot in the new level.
+    const wasPlaying = !audio.paused, [p, s] = map[cur], from = level, to = tab.dataset.lv;
+    const top = barBottom() + 8, a = Math.max(0, sentEls.findIndex(e => e.getBoundingClientRect().bottom > top));
+    const [ap, as] = map[a], off = sentEls[a].getBoundingClientRect().top;
+    pauseAudio(); level = to;
+    renderReader({ p, s: mapSent(p, s, from, to) });
+    const na = map.findIndex(([q, r]) => q === ap && r === mapSent(ap, as, from, to));
+    progScrollAt = Date.now();
+    if (na >= 0) scrollTo(0, sentEls[na].getBoundingClientRect().top + scrollY - off);
     if (wasPlaying) playFrom(cur);
     return;
   }
@@ -674,6 +748,8 @@ function onSelect() {
   const node = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
   const para = node && node.closest('.en'); if (!para) return;
   const pi = [...document.querySelectorAll('.para')].indexOf(para.closest('.para'));
+  const sEl = node.closest('.s');
+  if (sEl && audio.paused && +sEl.dataset.i !== cur) { setCur(+sEl.dataset.i, false, true); seekTo(T[cur][0]); }
   const lower = text.toLowerCase();
   const notes = story.paragraphs[pi].glossary[level].filter(g => lower.includes(g.m.toLowerCase()) || (lower.length >= 4 && g.m.toLowerCase().includes(lower)));
   pop._sentence = null;
