@@ -2,7 +2,7 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v4';
+const VERSION = 'v7';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v2';   // kept across app updates so saved audio is not lost (v2: one full file per level)
 const SHELL_FILES = [
@@ -41,7 +41,8 @@ async function shell(req, e) {
   const cache = await caches.open(SHELL);
   const hit = await cache.match(req, { ignoreSearch: true }) ||
     (req.mode === 'navigate' ? await cache.match('index.html') : undefined);
-  const update = fetch(req, { cache: 'no-cache' }).then(r => { if (r.ok) cache.put(req, r.clone()); return r; }).catch(() => undefined);
+  // Fetch by URL: a navigation Request cannot be re-sent with extra options.
+  const update = fetch(req.url, { cache: 'no-cache' }).then(r => { if (r.ok) cache.put(req, r.clone()); return r; }).catch(() => undefined);
   if (hit) { e.waitUntil(update); return hit; }
   return (await update) || new Response('オフラインです', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
