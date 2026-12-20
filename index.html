@@ -84,6 +84,7 @@
   .pbtn.big { width: 64px; height: 64px; background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
   .pbtn.big svg { width: 30px; height: 30px; }
   .tog { height: 52px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); padding: 0 14px; font-size: 15px; cursor: pointer; }
+  .tog svg { width: 20px; height: 20px; fill: currentColor; vertical-align: -4px; margin-right: 4px; }
   .tog[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
   .speeds { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
   .speeds span { align-self: center; padding: 0 10px; font-size: 13px; color: var(--muted); }
@@ -132,6 +133,30 @@
     .ctrls { flex: 1 1 auto; justify-content: space-between; }
     .speeds { flex: 1 1 100%; } .speeds button { flex: 1; min-width: 0; }
   }
+  .wakenote { display: block; margin-top: 4px; font-size: 13px; }
+
+  /* ---------- listening mode: black, dim, few pixels lit (saves power on OLED screens) ---------- */
+  #listen { position: fixed; inset: 0; z-index: 30; background: #000; color: #9a9a9a; overflow: auto;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  .ls-in { max-width: 560px; margin: 0 auto; padding: 16px 20px 32px; min-height: 100%; display: flex; flex-direction: column; gap: 18px; }
+  .ls-exit { align-self: flex-start; min-height: 48px; padding: 0 16px; border-radius: 12px; border: 1px solid #333; background: #0b0b0b; color: #bdbdbd; font-size: 16px; cursor: pointer; }
+  .ls-title { font-size: 20px; color: #c8c8c8; line-height: 1.3; }
+  .ls-title small { display: block; font-size: 14px; color: #7a7a7a; margin-top: 2px; }
+  .ls-pos { font-size: 15px; color: #8fb8aa; }
+  .ls-text { margin: 0; font-size: 20px; line-height: 1.7; color: #8a8a8a; min-height: 5.1em; }
+  .ls-ctrls { display: flex; justify-content: center; align-items: center; gap: 22px; margin-top: auto; }
+  .ls-ctrls button { border-radius: 50%; border: 1px solid #333; background: #0b0b0b; color: #c8c8c8; display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .ls-ctrls .side { width: 72px; height: 72px; } .ls-ctrls .side svg { width: 32px; height: 32px; fill: currentColor; }
+  .ls-ctrls .main { width: 104px; height: 104px; background: #173029; border-color: #2f6f5e; color: #d9efe7; }
+  .ls-ctrls .main svg { width: 46px; height: 46px; fill: currentColor; }
+  #listen .speeds { align-self: stretch; border-color: #333; }
+  #listen .speeds span { color: #7a7a7a; }
+  #listen .speeds button { flex: 1; min-width: 0; height: 54px; background: #0b0b0b; color: #a8a8a8; border-left-color: #333; font-size: 17px; }
+  #listen .speeds button[aria-pressed="true"] { background: #173029; color: #e2f2ec; }
+  .ls-time { text-align: center; font-variant-numeric: tabular-nums; font-size: 15px; color: #7a7a7a; }
+  .ls-note { margin: 0; font-size: 14px; line-height: 1.7; color: #6f6f6f; border-top: 1px solid #222; padding-top: 14px; }
+  #listen :focus-visible { outline-color: #5fb39a; }
+  @media (max-width: 600px) { .long { display: none; } }
   @media (prefers-reduced-motion: reduce) { .s { transition: none; } }
 </style>
 </head>
@@ -165,7 +190,8 @@
       <button class="pbtn" id="prev" aria-label="前の文"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
       <button class="pbtn big" id="pp" aria-label="再生"><svg viewBox="0 0 24 24"><path id="ppIcon" d="M7 4v16l13-8z"/></svg></button>
       <button class="pbtn" id="next" aria-label="次の文"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
-      <button class="tog" id="cont" aria-pressed="true" title="オン：最後まで続けて読む／オフ：1文ずつ止まる">連続再生</button>
+      <button class="tog" id="cont" aria-pressed="true" title="オン：最後まで続けて読む／オフ：1文ずつ止まる">連続<span class="long">再生</span></button>
+      <button class="tog" id="listenBtn" aria-label="聞くモード（画面を消して音声だけ聞く）"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg>聞く</button>
     </div>
     <div class="speeds" role="group" aria-label="再生速度">
       <span>速さ</span><button data-rate="0.75">0.75</button><button data-rate="0.9">0.9</button><button data-rate="1">1.0</button><button data-rate="1.15">1.15</button>
@@ -180,13 +206,32 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。読んだ場所は<b>しおり</b>として自動で記録されます。文字の大きさは上の <b>A− / A+</b> で変えられます。</p>
+    <p class="intro"><b>英文をタップ</b>するとそこから読み上げます。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。読んだ場所は<b>しおり</b>として自動で記録されます。文字の大きさは上の <b>A− / A+</b> で変えられます。<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <footer id="src"></footer>
   </main>
 </section>
 
 <div id="pop" role="dialog"></div>
+
+<div id="listen" hidden role="dialog" aria-label="聞くモード">
+  <div class="ls-in">
+    <button class="ls-exit" id="lsExit">‹ 読書に戻る</button>
+    <div class="ls-title" id="lsTitle"></div>
+    <div class="ls-pos" id="lsPos"></div>
+    <p class="ls-text" id="lsText"></p>
+    <div class="ls-ctrls">
+      <button class="side" id="lsPrev" aria-label="前の文"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button class="main" id="lsPP" aria-label="再生"><svg viewBox="0 0 24 24"><path id="lsIcon" d="M7 4v16l13-8z"/></svg></button>
+      <button class="side" id="lsNext" aria-label="次の文"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    </div>
+    <div class="speeds" role="group" aria-label="再生速度">
+      <span>速さ</span><button data-rate="0.75">0.75</button><button data-rate="0.9">0.9</button><button data-rate="1">1.0</button><button data-rate="1.15">1.15</button>
+    </div>
+    <div class="ls-time" id="lsTime"></div>
+    <p class="ls-note">🔋 このまま<b>電源ボタンで画面を消しても</b>、音声は最後まで続きます（しばらく触らなければ自動でも消えます）。ロック画面やイヤホンのボタンでも、再生・停止・前後の文の操作ができます。</p>
+  </div>
+</div>
 <audio id="player" preload="auto"></audio>
 
 <script>
@@ -259,6 +304,7 @@ async function saveOffline(id, btn, status) {
 
 // ---------- library ----------
 function showLibrary() {
+  if (listening) setListen(false);
   pauseAudio(); hidePop();
   $('#reader').hidden = true; $('#library').hidden = false;
   document.title = '名作で英語 — 3レベル英訳';
@@ -290,6 +336,7 @@ function showLibrary() {
     else if (r.n) st.textContent = `一部保存済み（${r.n} / ${r.total}）`;
   }).catch(() => {});
   showInstallTip();
+  updateWake();
 }
 
 let deferredPrompt = null;
@@ -337,6 +384,7 @@ async function showReader(id) {
     n.hidden = false;
     requestAnimationFrame(() => scrollToSent(sentEls[cur], 40, false));
   } else { n.hidden = true; scrollTo(0, 0); }
+  updateWake();
 }
 
 // Build the text for the current level; position = {p, s} to keep (paragraph, sentence).
@@ -382,6 +430,7 @@ function setCur(i, scroll) {
   }
   const [p, s] = map[cur] || [0, 0];
   $('#pos').textContent = `段落${p + 1}・${s + 1}文目`;
+  if (listening) paintListen();
   bmSave();
 }
 let userScrollAt = 0, progScrollAt = 0;
@@ -405,7 +454,7 @@ function playFrom(i) {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   userScrollAt = 0;
   setCur(i, true);
-  stopAt = cont ? null : T[cur][1] + 0.25;
+  stopAt = (cont || listening) ? null : T[cur][1] + 0.25;
   seekTo(T[cur][0]);
   audio.play().catch(() => {});
 }
@@ -413,8 +462,8 @@ function togglePlay() {
   if (!audio.paused) { pauseAudio(); return; }
   const t = audio.currentTime;
   const inside = T[cur] && t >= T[cur][0] - 0.05 && t < T[cur][1];
-  if (inside) { stopAt = cont ? null : T[cur][1] + 0.25; audio.play().catch(() => {}); }
-  else playFrom(t >= (T[cur]?.[1] ?? 0) && cur < T.length - 1 && !cont ? cur + 1 : cur);
+  if (inside) { stopAt = (cont || listening) ? null : T[cur][1] + 0.25; audio.play().catch(() => {}); }
+  else playFrom(t >= (T[cur]?.[1] ?? 0) && cur < T.length - 1 && !(cont || listening) ? cur + 1 : cur);
 }
 function pauseAudio() { if (!audio.paused) audio.pause(); }
 function step(d) {
@@ -427,6 +476,8 @@ function paintPP() {
   $('#pp').setAttribute('aria-label', playing ? '一時停止' : '再生');
   const el = sentEls[cur];
   if (el) { el.classList.toggle('playing', playing); el.classList.toggle('cur', !playing); }
+  $('#lsIcon').setAttribute('d', playing ? PAUSE : PLAY);
+  $('#lsPP').setAttribute('aria-label', playing ? '一時停止' : '再生');
 }
 function tick() {
   const t = audio.currentTime;
@@ -437,13 +488,14 @@ function tick() {
   if (stopAt !== null && t >= stopAt) { stopAt = null; audio.pause(); }
   if (!seeking) $('#seek').value = t.toFixed(1);
   $('#time').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
+  if (listening) $('#lsTime').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
 }
 let raf = 0;
 const loop = () => { tick(); raf = audio.paused ? 0 : requestAnimationFrame(loop); };
 audio.addEventListener('play', () => { $('#notice').hidden = true; paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
 audio.addEventListener('pause', () => { paintPP(); bmSave(); });
 audio.addEventListener('timeupdate', tick);
-audio.addEventListener('ended', () => { stopAt = null; paintPP(); });
+audio.addEventListener('ended', () => { stopAt = null; paintPP(); if (listening) $('#lsText').textContent = '― 最後まで聞きました ―'; });
 let seeking = false;
 $('#seek').addEventListener('input', e => { seeking = true; $('#time').textContent = `${fmt(+e.target.value)} / ${fmt(+e.target.max)}`; });
 $('#seek').addEventListener('change', e => { seeking = false; stopAt = null; seekTo(+e.target.value); setTimeout(tick, 50); });
@@ -469,6 +521,42 @@ setFold(store.get('fold') === '1');
 function paintRate() { document.querySelectorAll('[data-rate]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.rate === rate)); }
 function paintCont() { $('#cont').setAttribute('aria-pressed', cont); }
 paintRate(); paintCont();
+
+// ---------- listening mode & screen wake lock ----------
+// Reading: keep the screen on (Screen Wake Lock). Listening: release it and show a black,
+// dim screen, so the phone can turn the display off while the audio keeps playing.
+let listening = false, wakeLock = null;
+function paintListen() {
+  const [p, s] = map[cur] || [0, 0];
+  $('#lsTitle').innerHTML = `${esc(story.title)}<small>${esc(story.author)} ／ ${esc(LV_NAME[level])}</small>`;
+  $('#lsPos').textContent = `段落${p + 1}・${s + 1}文目`;
+  $('#lsText').textContent = story.paragraphs[p][level][s];
+  $('#lsTime').textContent = `${fmt(audio.currentTime)} / ${fmt(+$('#seek').max)}`;
+}
+function setListen(on) {
+  listening = on;
+  $('#listen').hidden = !on;
+  document.body.style.overflow = on ? 'hidden' : '';
+  hidePop();
+  if (on) { stopAt = null; paintListen(); paintPP(); if (audio.paused) playFrom(cur); }
+  else if (sentEls[cur]) { stopAt = !audio.paused && !cont ? T[cur][1] + 0.25 : null; scrollToSent(sentEls[cur], 40, false); }
+  updateWake();
+}
+async function updateWake() {
+  const want = !$('#reader').hidden && !listening && document.visibilityState === 'visible';
+  const note = $('#wakeNote');
+  if (!('wakeLock' in navigator)) { note.textContent = '※この端末では読書中に画面が消えるのを止められません。消えて困るときは、端末の設定で「自動ロック」の時間を長くしてください。'; return; }
+  if (want && !wakeLock) {
+    try {
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => { wakeLock = null; });
+      note.textContent = '💡 読書中は画面が自動で消えないようにしています。';
+    } catch { note.textContent = '※画面が消えないようにする設定を有効にできませんでした。'; }
+  } else if (!want && wakeLock) {
+    const w = wakeLock; wakeLock = null; w.release().catch(() => {});
+  }
+}
+document.addEventListener('visibilitychange', updateWake);   // the lock is dropped when the app is hidden: take it again
 
 // Lock screen / headphone controls.
 function updateMediaSession() {
@@ -523,12 +611,17 @@ function hidePop() { pop.style.display = 'none'; document.querySelectorAll('.g.o
 const termHtml = g => `<div class="t">${esc(g.t)}</div><div>${esc(g.n)}</div>`;
 
 document.addEventListener('click', e => {
+  if (!wakeLock && !listening && !$('#reader').hidden) updateWake();   // some browsers allow it only after a tap
   if (pop.contains(e.target)) return;
   const t = e.target;
   const save = t.closest('[data-save]');
   if (save) { saveOffline(save.dataset.save, save, $(`[data-status="${save.dataset.save}"]`)); return; }
   if (t.closest('#back')) { location.hash = ''; return; }
-  if (t.closest('#pp')) { togglePlay(); return; }
+  if (t.closest('#pp') || t.closest('#lsPP')) { togglePlay(); return; }
+  if (t.closest('#lsPrev')) { step(-1); return; }
+  if (t.closest('#lsNext')) { step(1); return; }
+  if (t.closest('#listenBtn')) { setListen(true); return; }
+  if (t.closest('#lsExit')) { setListen(false); return; }
   if (t.closest('#fsDown')) { if (fsIdx > 0) { fsIdx--; applyFs(true); } return; }
   if (t.closest('#fsUp')) { if (fsIdx < FS.length - 1) { fsIdx++; applyFs(true); } return; }
   if (t.closest('#fold')) { setFold(!$('#pbar').classList.contains('folded')); return; }
