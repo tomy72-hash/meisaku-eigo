@@ -131,6 +131,8 @@
   /* the sentence being read: larger and bold so the place is easy to see */
   #reader.speaking .s.playing, #reader.speaking .s.cur { font-size: 1.2em; font-weight: 700; transition: font-size .15s; }
   .s.bm::before { content: "🔖"; font-size: .8em; margin-right: 2px; }
+  /* the bookmarked sentence: larger, bold and highlighted, like the one being read */
+  #reader #paras .s.bm { font-size: 1.2em; font-weight: 700; background: var(--hl); }
   @media (hover: hover) { .s:hover { background: var(--accent-soft); } }
   .play { display: inline-block; width: 1.25em; text-align: center; color: var(--accent); font-size: .75em; vertical-align: .12em; user-select: none; -webkit-user-select: none; }
     border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.18); padding: 10px 12px; font-size: 15px; line-height: 1.65; display: none; }
@@ -351,7 +353,7 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルごとに記憶され、まだ読んでいないレベルでは最初の文にあります。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルごとに記憶され、レベルを切り替えるとそのレベルのしおりの文に移ります（まだ読んでいないレベルでは最初の文）。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <div class="nextpart" id="nextPart" hidden></div>
     <footer id="src"></footer>
@@ -492,32 +494,6 @@ function bmMove(d) {
   note.hidden = false; clearTimeout(bmNoteTimer); bmNoteTimer = setTimeout(() => note.hidden = true, 2500);
   const e = sentEls[bmIndex()];
   if (e) { const r = e.getBoundingClientRect(); if (r.top < barBottom() + 8 || r.bottom > innerHeight - 90) { userScrollAt = Date.now(); scrollToSent(e, 40, true); } }
-}
-// The same spot in another level. data.json gives, for each easy/mid sentence, the advanced
-// sentence it renders (paragraph.align); without it, fall back to the share of the paragraph.
-function mapSent(p, s, from, to) {
-  const P = story.paragraphs[p], A = P?.[from], B = P?.[to];
-  if (!B) return 0;
-  if (from === to || !A) return Math.min(s, B.length - 1);
-  s = Math.min(s, A.length - 1);
-  const al = lv => lv === 'adv' ? P.adv.map((_, i) => i) : P.align?.[lv];
-  const fa = al(from), ta = al(to);
-  if (fa && ta) {
-    const anchor = fa[s];
-    const group = ta.flatMap((x, j) => x === anchor ? [j] : []);
-    if (group.length) {
-      // several sentences on both sides for one advanced sentence: keep the relative place
-      const mine = fa.flatMap((x, j) => x === anchor ? [j] : []), k = mine.indexOf(s);
-      return group[Math.min(group.length - 1, Math.floor(k * group.length / mine.length))];
-    }
-    let j = -1; ta.forEach((x, i) => { if (x < anchor) j = i; });   // covered inside an earlier sentence
-    return Math.max(0, j);
-  }
-  const len = a => a.reduce((n, x) => n + x.length, 0);
-  const f = (len(A.slice(0, s)) + A[s].length / 2) / len(A), tot = len(B);
-  let acc = 0;
-  for (let j = 0; j < B.length; j++) { acc += B[j].length; if (acc / tot >= f) return j; }
-  return B.length - 1;
 }
 function bmIndex() {
   if (!story || !map.length) return -1;
@@ -1036,15 +1012,14 @@ document.addEventListener('click', e => {
   if (t.closest('#jBm')) { const k = bmIndex(); if (k >= 0) { userScrollAt = Date.now(); scrollToSent(sentEls[k], 40, true); } return; }
   const tab = t.closest('.tabs button[data-lv]');
   if (tab && tab.dataset.lv !== level) {
-    // Keep the same place: the play position and what is on screen map to the same spot in the new level.
-    const wasPlaying = !audio.paused, [p, s] = map[cur], from = level, to = tab.dataset.lv;
-    const top = barBottom() + 8, a = Math.max(0, sentEls.findIndex(e => e.getBoundingClientRect().bottom > top));
-    const [ap, as] = map[a], off = sentEls[a].getBoundingClientRect().top;
-    pauseAudio(wasPlaying ? 'quiet' : 'user'); level = to;
-    renderReader({ p, s: mapSent(p, s, from, to) });
-    const na = map.findIndex(([q, r]) => q === ap && r === mapSent(ap, as, from, to));
-    progScrollAt = Date.now();
-    if (na >= 0) scrollTo(0, sentEls[na].getBoundingClientRect().top + scrollY - off);
+    // Go to the new level's own bookmark (its first sentence when that level is not started yet).
+    const wasPlaying = !audio.paused;
+    pauseAudio(wasPlaying ? 'quiet' : 'user'); level = tab.dataset.lv;
+    $('#notice').hidden = true;
+    const b = bmOf(story.id, level);
+    renderReader(b ? { p: b.p, s: b.s } : null);
+    progScrollAt = Date.now(); userScrollAt = Date.now();
+    if (cur > 0) scrollToSent(sentEls[cur], 40, false); else scrollTo(0, 0);
     if (wasPlaying) playFrom(cur);
     return;
   }
