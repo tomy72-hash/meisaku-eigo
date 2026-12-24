@@ -1,0 +1,57 @@
+{
+ "mid/16": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Then he nodded to Noboru, said 'Please,' with a slightly showy bow, and began walking beside him.\" Who did what?",
+    "c": [
+     "The young man nodded, Noboru said \"Please,\" and then they both walked.",
+     "Noboru nodded, bowed, and walked beside the young man.",
+     "The young man nodded, spoke with a bow, and started to walk next to Noboru.",
+     "The gatekeeper nodded and bowed, and the young man walked with Noboru."
+    ],
+    "a": 2,
+    "why": [
+     "No. There is no new person before \"said\". The same \"he\" does every action.",
+     "No. \"He nodded to Noboru\", so \"he\" is a different person from Noboru.",
+     "Yes. One \"he\" (the young man) has three actions: \"nodded\", \"said\" and \"began walking\". \"Him\" at the end is Noboru.",
+     "No. Just before this, the young man was speaking to the gatekeeper. \"He\" is still the young man, not the gatekeeper."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"a slightly showy bow\" tell us about the bow?",
+    "c": [
+     "It was a little too stylish, as if he wanted to be noticed.",
+     "It was very small, so Noboru almost did not see it.",
+     "It was a deep bow to say sorry.",
+     "It was a quick bow because he was angry."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Showy\" means done to catch people's eyes. \"Slightly\" means a little. So the bow was polite, but not quite natural.",
+     "No. \"Slightly\" goes with \"showy\", not with the size of the bow. A showy bow is easy to see.",
+     "No. \"Showy\" is about style. Nothing here says that he was sorry.",
+     "No. \"Showy\" does not mean angry or quick. In the next sentence he even speaks in a friendly way."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the young man say \"Please\" here?",
+    "c": [
+     "He is asking Noboru for help with his work.",
+     "He is asking the gatekeeper to open the gate.",
+     "He is asking Noboru to go home.",
+     "He is politely inviting Noboru to come in with him."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Please\" can ask for help, but here he does not ask for any work. He is the one helping Noboru.",
+     "No. He has finished talking to the gatekeeper. Now he nods to Noboru and speaks to him.",
+     "No. He says he has been waiting for Noboru. He wants Noboru to come.",
+     "Yes. He has just said, \"I'll show him the way.\" So \"Please\" means \"Please come this way,\" and then he walks beside Noboru."
+    ]
+   }
+  ]
+ }
+}
