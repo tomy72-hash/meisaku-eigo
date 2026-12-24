@@ -2,7 +2,7 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v29';
+const VERSION = 'v30';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v4';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v4: silence trimmed, timings match the voice)
 const SHELL_FILES = [
@@ -16,6 +16,8 @@ const SHELL_FILES = [
   'works/bocchan-1-5/data.json', 'works/bocchan-1-5/timings.json',
   'works/akahige-1-1/data.json', 'works/akahige-1-1/timings.json',
   'works/akahige-1-2/data.json', 'works/akahige-1-2/timings.json',
+  'works/akahige-1-3/data.json', 'works/akahige-1-3/timings.json',
+  'works/akahige-1-4/data.json', 'works/akahige-1-4/timings.json',
   'works/kumo-no-ito/data.json', 'works/kumo-no-ito/timings.json',
 ];
 

@@ -1,0 +1,2559 @@
+{
+ "id": "akahige-1-4",
+ "title": "赤ひげ診療譚 — 第一話 狂女の話 (四)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "お杉が顔を赤らめたのは津川のためではない。津川はお杉と親しいような口ぶりをみせたが、お杉のほうではなんとも思ってはいなかったのだ。初めて南口の外で会ったとき、お杉が頬を染め、恥らいのまなざしで会釈したのは、登がみつめていることに気づいたからである。――お杉と親しくなったあとで、登はそれらのことをお杉の口から聞いた。",
+   "easy": [
+    "It was not because of Tsugawa that Osugi's face had turned red.",
+    "Tsugawa talked as if he and Osugi were close, but she had no special feelings for him at all.",
+    "When they first met outside the south door, Osugi's face turned red, and she bowed with shy eyes.",
+    "That was because she noticed that Noboru was looking at her.",
+    "Noboru heard all this from Osugi herself, after they became close."
+   ],
+   "mid": [
+    "It was not because of Tsugawa that Osugi had blushed.",
+    "Tsugawa talked as if he were on close terms with her, but Osugi herself thought nothing of him.",
+    "When they first met outside the south door, she had blushed and bowed with a shy look because she had noticed that Noboru was gazing at her.",
+    "Noboru heard these things from Osugi's own lips after they had become close."
+   ],
+   "adv": [
+    "It was not on Tsugawa's account that Osugi had blushed.",
+    "Tsugawa had spoken as though he were on familiar terms with her, but for her part Osugi cared nothing for him.",
+    "If, at that first meeting outside the south door, she had colored and bowed with bashful eyes, it was because she had become aware of Noboru's gaze upon her.",
+    "All this Noboru learned from Osugi's own lips, after the two of them had grown close."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "because of",
+      "t": "because of ~",
+      "n": "〜のせいで、〜のために。"
+     },
+     {
+      "m": "as if he and Osugi were close",
+      "t": "close",
+      "n": "親しい。原文の「親しいような口ぶり」。"
+     },
+     {
+      "m": "shy",
+      "t": "shy",
+      "n": "恥ずかしそうな。原文の「恥らいのまなざし」。"
+     },
+     {
+      "m": "noticed",
+      "t": "notice",
+      "n": "気づく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on close terms with",
+      "t": "be on close terms with ~",
+      "n": "〜と親しい間柄である。"
+     },
+     {
+      "m": "thought nothing of",
+      "t": "think nothing of ~",
+      "n": "〜を何とも思わない。"
+     },
+     {
+      "m": "gazing at",
+      "t": "gaze at ~",
+      "n": "〜をじっと見つめる。"
+     },
+     {
+      "m": "from Osugi's own lips",
+      "t": "from ~'s own lips",
+      "n": "〜本人の口から。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "on Tsugawa's account",
+      "t": "on ~'s account",
+      "n": "〜のために、〜が理由で。"
+     },
+     {
+      "m": "on familiar terms",
+      "t": "on familiar terms with ~",
+      "n": "〜と親しい間柄で。"
+     },
+     {
+      "m": "for her part",
+      "t": "for one's part",
+      "n": "〜のほうでは。"
+     },
+     {
+      "m": "colored",
+      "t": "color",
+      "n": "顔を赤らめる。"
+     },
+     {
+      "m": "bashful",
+      "t": "bashful",
+      "n": "はにかんだ、恥ずかしそうな。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "登はお杉と親しくなり、やがて、人に隠れて逢うようにさえなったが、あとで考えると純粋な気持ではなかった。自分にふりかかったいろいろな事情で、ひどくしらけた、やけなような気持になっていて、不平を訴える相手が欲しかったのと、ゆみという娘の病状に興味をもったため、というほうが当っているかもしれない。それにはお杉はもっともいい相手だった。登は養生所などへ入れられた不満を語り、ちぐさのことまでも話すようになった。彼女にはそんなうちあけ話をさせるような、しんみな温かさとやすらかさが感じられたのである。",
+   "easy": [
+    "Noboru and Osugi became close, and before long they even began to meet in secret.",
+    "But when he thought about it later, his feelings had not been pure.",
+    "Many things had happened to him, and he felt cold and empty and did not care about anything.",
+    "He wanted someone who would listen to his complaints.",
+    "He was also interested in the illness of the girl named Yumi.",
+    "Perhaps those were his real reasons.",
+    "Osugi was the best person for that.",
+    "Noboru told her how unhappy he was about being put in the clinic.",
+    "He even began to talk about Chigusa.",
+    "Osugi was warm and kind, like family, and he felt at peace with her.",
+    "That made him want to tell her his secrets."
+   ],
+   "mid": [
+    "Noboru became close to Osugi, and before long they were even meeting in secret, but when he thought about it later, his feelings had not been pure.",
+    "It may be closer to the truth to say that, because of the various things that had happened to him, he felt terribly cold and reckless and wanted someone to complain to, and that he was also interested in the condition of the girl named Yumi.",
+    "For that, Osugi was the best possible person.",
+    "Noboru told her how dissatisfied he was at being put in a place like the clinic, and he even came to talk about Chigusa.",
+    "He felt in her a sincere warmth and a peacefulness that made him want to confide such things."
+   ],
+   "adv": [
+    "Noboru and Osugi grew close, and in time they even took to meeting in secret; yet, looking back on it afterward, he could not call his feelings pure.",
+    "It might be nearer the mark to say that the various things that had befallen him had left him thoroughly jaded and reckless, that he wanted someone to whom he could pour out his grievances, and that he had taken an interest in the condition of the girl named Yumi.",
+    "For such purposes Osugi was the ideal companion.",
+    "Noboru spoke of his resentment at being put into a place like the Yojosho, and came to talk even of Chigusa.",
+    "There was about her a heartfelt warmth and restfulness that invited such confidences."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "before long",
+      "t": "before long",
+      "n": "やがて、まもなく。"
+     },
+     {
+      "m": "in secret",
+      "t": "in secret",
+      "n": "人に隠れて、こっそり。"
+     },
+     {
+      "m": "pure",
+      "t": "pure",
+      "n": "純粋な。"
+     },
+     {
+      "m": "complaints",
+      "t": "complaint",
+      "n": "不平、不満。"
+     },
+     {
+      "m": "felt at peace",
+      "t": "at peace",
+      "n": "安らかな気持ちで。原文の「やすらかさ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "closer to the truth",
+      "t": "close to the truth",
+      "n": "真実に近い。原文の「当っている」。"
+     },
+     {
+      "m": "reckless",
+      "t": "reckless",
+      "n": "やけになった、向こう見ずな。"
+     },
+     {
+      "m": "condition",
+      "t": "condition",
+      "n": "病状。"
+     },
+     {
+      "m": "sincere",
+      "t": "sincere",
+      "n": "心からの。原文の「しんみな」。"
+     },
+     {
+      "m": "confide",
+      "t": "confide",
+      "n": "（秘密などを）打ち明ける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "took to meeting",
+      "t": "take to ~ing",
+      "n": "〜するようになる。"
+     },
+     {
+      "m": "nearer the mark",
+      "t": "near the mark",
+      "n": "（推測などが）当たっている。"
+     },
+     {
+      "m": "befallen",
+      "t": "befall",
+      "n": "（災難などが）〜にふりかかる。"
+     },
+     {
+      "m": "jaded",
+      "t": "jaded",
+      "n": "しらけた、うんざりした。"
+     },
+     {
+      "m": "pour out his grievances",
+      "t": "pour out one's grievances",
+      "n": "不平をぶちまける。"
+     },
+     {
+      "m": "resentment",
+      "t": "resentment",
+      "n": "憤り、恨み。"
+     },
+     {
+      "m": "heartfelt",
+      "t": "heartfelt",
+      "n": "心からの。"
+     },
+     {
+      "m": "confidences",
+      "t": "confidence",
+      "n": "打ち明け話。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "「私は決してかれらの思うままにはならない」と彼はお杉に云った、「これは狡猾に仕組まれたことなんだ、私はかれらに手を焼かせてやる、がまんをきらせたかれらが、どうか出ていってくれと頼むようにさせてやるつもりだ」",
+   "easy": [
+    "\"I will never do what they want,\" he said to Osugi.",
+    "\"This was a clever, dirty plan.",
+    "I'm going to give them a lot of trouble.",
+    "Then they won't be able to stand it anymore, and they will beg me to leave.\""
+   ],
+   "mid": [
+    "\"I'll never let them have their own way with me,\" he told Osugi.",
+    "\"This was a cunning plan, and I'm going to give them so much trouble that they lose patience and beg me to leave.\""
+   ],
+   "adv": [
+    "\"I will never let them do as they please with me,\" he told Osugi.",
+    "\"The whole thing was a crafty piece of scheming, and I mean to be such a handful that they'll lose all patience and beg me to go.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dirty",
+      "t": "dirty",
+      "n": "汚い、ずるい。clever と合わせて原文の「狡猾（こうかつ）に」。"
+     },
+     {
+      "m": "give them a lot of trouble",
+      "t": "give ~ trouble",
+      "n": "〜に面倒をかける。原文の「手を焼かせてやる」。"
+     },
+     {
+      "m": "stand it",
+      "t": "can't stand ~",
+      "n": "〜をがまんできない。"
+     },
+     {
+      "m": "beg",
+      "t": "beg",
+      "n": "頼みこむ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "have their own way",
+      "t": "have one's own way",
+      "n": "思いどおりにする。"
+     },
+     {
+      "m": "cunning",
+      "t": "cunning",
+      "n": "ずるい、狡猾な。"
+     },
+     {
+      "m": "lose patience",
+      "t": "lose patience",
+      "n": "がまんの限界に達する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "do as they please",
+      "t": "do as one pleases",
+      "n": "好きなようにする。"
+     },
+     {
+      "m": "crafty",
+      "t": "crafty",
+      "n": "悪賢い、狡猾な。"
+     },
+     {
+      "m": "scheming",
+      "t": "scheming",
+      "n": "たくらみ。"
+     },
+     {
+      "m": "a handful",
+      "t": "a handful",
+      "n": "手に負えない人。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「そうでしょうか」とお杉は不得心らしく首をかしげた、「あたしそのお嬢さまのことと、ここへおはいりになったこととはかかわりがないように思いますけれど」",
+   "easy": [
+    "\"Is that really so?\" Osugi said.",
+    "She put her head to one side, as if she did not agree.",
+    "\"I don't think the matter of that young lady has anything to do with your coming here.\""
+   ],
+   "mid": [
+    "\"I wonder if that's so,\" said Osugi, tilting her head as if she were not convinced.",
+    "\"It seems to me that what happened with that young lady has no connection with your being brought here.\""
+   ],
+   "adv": [
+    "\"Do you think so?\" said Osugi, tilting her head doubtfully.",
+    "\"It doesn't seem to me that the affair of that young lady has any bearing on your coming here.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "put her head to one side",
+      "t": "put one's head to one side",
+      "n": "首をかしげる。"
+     },
+     {
+      "m": "has anything to do with",
+      "t": "have anything to do with ~",
+      "n": "〜と関係がある。原文の「かかわりがない」。"
+     },
+     {
+      "m": "young lady",
+      "t": "young lady",
+      "n": "お嬢さま。ここでは、ちぐさのこと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tilting her head",
+      "t": "tilt one's head",
+      "n": "首をかしげる。"
+     },
+     {
+      "m": "convinced",
+      "t": "convinced",
+      "n": "納得した。原文の「不得心」はその逆。"
+     },
+     {
+      "m": "connection",
+      "t": "connection",
+      "n": "関係。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "doubtfully",
+      "t": "doubtfully",
+      "n": "疑わしそうに。"
+     },
+     {
+      "m": "has any bearing on",
+      "t": "have a bearing on ~",
+      "n": "〜に関係がある。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "お杉が自分の意見を述べるなどということは初めてなので、登は訝しげに彼女を見た。",
+   "easy": [
+    "Osugi had never given her own opinion before, so Noboru looked at her in surprise."
+   ],
+   "mid": [
+    "It was the first time Osugi had ever expressed her own opinion, so Noboru looked at her in a puzzled way."
+   ],
+   "adv": [
+    "Never before had Osugi ventured an opinion of her own, and Noboru looked at her in wonder."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "opinion",
+      "t": "opinion",
+      "n": "意見。"
+     },
+     {
+      "m": "in surprise",
+      "t": "in surprise",
+      "n": "驚いて。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "expressed",
+      "t": "express",
+      "n": "（考えを）述べる、表す。"
+     },
+     {
+      "m": "puzzled",
+      "t": "puzzled",
+      "n": "不思議そうな、けげんな。原文の「訝しげに」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "ventured",
+      "t": "venture",
+      "n": "（意見などを）思いきって述べる。"
+     },
+     {
+      "m": "in wonder",
+      "t": "in wonder",
+      "n": "不思議そうに、驚いて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「――どうして」と彼は訊き返した。",
+   "easy": [
+    "\"Why?\" he asked."
+   ],
+   "mid": [
+    "\"Why not?\" he asked back."
+   ],
+   "adv": [
+    "\"How so?\" he asked in return."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Why",
+      "t": "why",
+      "n": "なぜ。原文の「どうして」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "asked back",
+      "t": "ask back",
+      "n": "訊き返す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "How so",
+      "t": "how so?",
+      "n": "どうしてそうなるのか。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「お嬢さまがそういうことになったのなら、天野さまはそのお償いをなさる筈ですわ、償いをなさらないにしても、御目見医にするという約束だけは、多少むりでも守らなければならなかったと思います」",
+   "easy": [
+    "\"If that happened with the young lady, then Dr. Amano should try to make up for it.",
+    "Even if he didn't do that, he promised to make you a doctor who could meet the shogun.",
+    "I think he had to keep at least that promise, even if it was a little difficult.\""
+   ],
+   "mid": [
+    "\"If that's what happened with the young lady, then Dr. Amano ought to make it up to you.",
+    "Even if he didn't, I think he would have had to keep at least his promise to make you a doctor allowed to see the shogun, even if it was a little difficult.\""
+   ],
+   "adv": [
+    "\"If that is how things turned out with the young lady, then surely Dr. Amano would make amends to you.",
+    "And even if he made none, I think he would have been obliged to keep his promise of the omemie post, at the very least, though it meant stretching a point.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "make up for it",
+      "t": "make up for ~",
+      "n": "〜の埋め合わせをする。原文の「お償い」。"
+     },
+     {
+      "m": "keep at least that promise",
+      "t": "keep a promise",
+      "n": "約束を守る。"
+     },
+     {
+      "m": "at least",
+      "t": "at least",
+      "n": "少なくとも。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ought to",
+      "t": "ought to ~",
+      "n": "〜するべきだ、〜するはずだ。"
+     },
+     {
+      "m": "make it up to you",
+      "t": "make it up to ~",
+      "n": "〜に埋め合わせをする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "make amends",
+      "t": "make amends",
+      "n": "償いをする。"
+     },
+     {
+      "m": "obliged to",
+      "t": "be obliged to ~",
+      "n": "〜せざるを得ない。"
+     },
+     {
+      "m": "omemie post",
+      "t": "omemie",
+      "n": "御目見。将軍に直接会えること。"
+     },
+     {
+      "m": "stretching a point",
+      "t": "stretch a point",
+      "n": "特別に融通をきかせる。原文の「多少むりでも」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "それは二月下旬の夜、登がお杉とはじめてゆっくり話したときのことなのだ。",
+   "easy": [
+    "This happened one night near the end of February.",
+    "It was the first time that Noboru and Osugi had a long talk."
+   ],
+   "mid": [
+    "This was on a night in late February, when Noboru and Osugi talked at leisure for the first time."
+   ],
+   "adv": [
+    "This was on a night toward the end of the second month, the first time that Noboru and Osugi talked together at any length."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "near the end of",
+      "t": "near the end of ~",
+      "n": "〜の終わりごろ。原文の「下旬」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "at leisure",
+      "t": "at leisure",
+      "n": "ゆっくりと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the second month",
+      "t": "the second month",
+      "n": "（旧暦の）二月。"
+     },
+     {
+      "m": "at any length",
+      "t": "at length",
+      "n": "長々と、じっくり。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "ゆみたちの住居から十間ほど離れた、竹藪の前に腰掛がある。腰掛は入所患者のために、陽当りのいい場所に七つあるが、その竹藪の前にある腰掛はゆみのために設けたもので、屋根を掛けた亭づくりになっており、夜などは人の近づくこともなかった。――その夜、登は新出去定とやりあったあと、園夫の吉太郎に酒を買って来させ、部屋で飲んでいたのだが、どうにもやりきれなくなって出て来た。そしてその腰掛で、瓠に詰めて来た酒を飲んでいると、お杉があらわれたのだ。彼女はゆみのおかゆを始末したあとで、ふと登がそこにいるような気がしたから、ちょっとようすをみに来たのだという。――ゆみは半刻ほどまえに発作を起こしたが、いつもの薬を飲んで熟睡したから、鍵を掛けて出て来た、ともお杉は云った。登はそれを、ゆっくりしていってもいい、という意味にうけとり、酔ってもいたので、そんな話までしはじめたのであった。",
+   "easy": [
+    "There was a bench in front of the bamboo grove, about eighteen meters from the house where Yumi and Osugi lived.",
+    "There were seven benches in sunny places for the patients who lived at the clinic.",
+    "But the bench by the bamboo was made for Yumi.",
+    "It had a roof, like a small garden house, and at night nobody came near it.",
+    "That night, Noboru had argued with Niide Kyojo.",
+    "After that, he had a garden worker, Kichitaro, buy sake for him, and he drank it in his room.",
+    "But he felt so bad that he could not stay there, and he went out.",
+    "He sat on that bench and drank the sake he had brought in a gourd bottle.",
+    "Then Osugi appeared.",
+    "She said that she had cleaned up after Yumi's rice porridge.",
+    "Then she had suddenly felt that Noboru might be there, so she had come to look.",
+    "Osugi also told him that Yumi had had an attack about an hour before.",
+    "But Yumi had taken her usual medicine and was in a deep sleep, so Osugi had locked the door and come out.",
+    "Noboru thought this meant that she could stay for a while.",
+    "He was also drunk, so he even began to talk about such things."
+   ],
+   "mid": [
+    "About ten ken from the house where Yumi and Osugi lived, there was a bench in front of the bamboo grove.",
+    "There were seven benches in sunny spots for the inpatients, but the one in front of the bamboo grove had been put there for Yumi; it had a roof over it, like a garden shelter, and nobody came near it at night.",
+    "That night, after quarreling with Niide Kyojo, Noboru had had the gardener Kichitaro buy him some sake and had been drinking in his room, but he couldn't bear it any longer and came outside.",
+    "While he was sitting on that bench, drinking the sake he had brought in a gourd, Osugi appeared.",
+    "She said that after clearing away Yumi's rice porridge, she had suddenly had a feeling that Noboru was there, so she had come to see how he was.",
+    "Osugi also said that Yumi had had an attack about an hour earlier, but had taken her usual medicine and fallen fast asleep, so she had locked the door and come out.",
+    "Noboru took this to mean that she could stay for a while, and since he was drunk as well, he had even begun to talk about such things."
+   ],
+   "adv": [
+    "Some ten ken from the house where Yumi and Osugi lived, a bench stood before the bamboo thicket.",
+    "There were seven benches set about in sunny spots for the use of the inpatients, but the one before the bamboo had been provided for Yumi; it was roofed over in the manner of an arbor, and at night no one ever came near it.",
+    "That night, after a clash with Niide Kyojo, Noboru had sent the gardener Kichitaro out for sake and sat drinking in his room, until he could endure it no longer and came outside.",
+    "He was on that bench, drinking the sake he had brought with him in a gourd, when Osugi appeared.",
+    "She had been clearing away after Yumi's rice gruel, she said, when something told her that Noboru was there, and so she had come to see how he was.",
+    "Yumi had suffered an attack about an hour before, Osugi added, but she had taken her usual medicine and was sound asleep, so she had locked the door and come out.",
+    "Noboru took this to mean that she was in no hurry to go back, and, being drunk besides, he had begun to talk even of matters such as these."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bench",
+      "t": "bench",
+      "n": "腰掛、ベンチ。"
+     },
+     {
+      "m": "eighteen meters",
+      "t": "meter",
+      "n": "メートル。原文の「十間（じっけん）」は約18メートル。"
+     },
+     {
+      "m": "argued with",
+      "t": "argue with ~",
+      "n": "〜と言い争う。原文の「やりあった」。"
+     },
+     {
+      "m": "gourd bottle",
+      "t": "gourd",
+      "n": "ひょうたん。原文の「瓠（ふくべ）」。"
+     },
+     {
+      "m": "rice porridge",
+      "t": "porridge",
+      "n": "かゆ。"
+     },
+     {
+      "m": "attack",
+      "t": "attack",
+      "n": "発作。"
+     },
+     {
+      "m": "about an hour before",
+      "t": "about an hour",
+      "n": "約1時間。原文の「半刻（はんとき）」。"
+     },
+     {
+      "m": "drunk",
+      "t": "drunk",
+      "n": "酔った。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ten ken",
+      "t": "ken",
+      "n": "間（けん）。長さの単位で、約1.8メートル。"
+     },
+     {
+      "m": "inpatients",
+      "t": "inpatient",
+      "n": "入院患者。原文の「入所患者」。"
+     },
+     {
+      "m": "quarreling with",
+      "t": "quarrel with ~",
+      "n": "〜と言い争う。"
+     },
+     {
+      "m": "couldn't bear it",
+      "t": "can't bear ~",
+      "n": "〜に耐えられない。原文の「やりきれなくなって」。"
+     },
+     {
+      "m": "gourd",
+      "t": "gourd",
+      "n": "ひょうたん。"
+     },
+     {
+      "m": "clearing away",
+      "t": "clear away",
+      "n": "片づける。"
+     },
+     {
+      "m": "fallen fast asleep",
+      "t": "fall fast asleep",
+      "n": "ぐっすり眠りこむ。"
+     },
+     {
+      "m": "took this to mean",
+      "t": "take ~ to mean …",
+      "n": "〜を…という意味に受けとる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "thicket",
+      "t": "thicket",
+      "n": "やぶ、茂み。"
+     },
+     {
+      "m": "in the manner of",
+      "t": "in the manner of ~",
+      "n": "〜のような造りで、〜風に。"
+     },
+     {
+      "m": "arbor",
+      "t": "arbor",
+      "n": "あずまや。原文の「亭（あずまや）」。"
+     },
+     {
+      "m": "clash",
+      "t": "clash",
+      "n": "衝突、言い争い。"
+     },
+     {
+      "m": "endure",
+      "t": "endure",
+      "n": "耐える。"
+     },
+     {
+      "m": "gruel",
+      "t": "gruel",
+      "n": "薄いかゆ。"
+     },
+     {
+      "m": "something told her",
+      "t": "something tells me ~",
+      "n": "なんとなく〜という気がする。"
+     },
+     {
+      "m": "sound asleep",
+      "t": "sound asleep",
+      "n": "熟睡して。"
+     },
+     {
+      "m": "in no hurry",
+      "t": "in no hurry",
+      "n": "急いでいない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     6,
+     6
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "ja": "「おまえさんは気がいいからそんなふうに思うんだ」と彼は云った、「かれらがそんなに律儀なもんか、おれが世間にいては面倒が起こる、ここへ入れてしまえば手数が省けると思ってやった仕事だ、おれにはちゃんとそのからくりがわかっているんだ」",
+   "easy": [
+    "\"You think like that because you are a kind person,\" he said.",
+    "\"They are not such honest people.",
+    "If I were free out in the world, there would be trouble for them.",
+    "They thought it would be easier to put me in here.",
+    "That's why they did it.",
+    "I understand their trick very well.\""
+   ],
+   "mid": [
+    "\"You think that way because you're good-natured,\" he said.",
+    "\"They're not such honorable people; they did this because they thought I'd cause trouble if I were out in the world, and that putting me in here would save them the bother.",
+    "I can see exactly how their trick works.\""
+   ],
+   "adv": [
+    "\"You think so because you're a good soul,\" he said.",
+    "\"As if they were so scrupulous — with me at large there'd be trouble, and shutting me up in here would spare them the bother; that was their idea, and I can see quite well how the trick was worked.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "honest",
+      "t": "honest",
+      "n": "誠実な、正直な。原文の「律儀な」。"
+     },
+     {
+      "m": "out in the world",
+      "t": "out in the world",
+      "n": "世間に出て。"
+     },
+     {
+      "m": "trick",
+      "t": "trick",
+      "n": "たくらみ、からくり。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "good-natured",
+      "t": "good-natured",
+      "n": "気のいい、人のよい。"
+     },
+     {
+      "m": "honorable",
+      "t": "honorable",
+      "n": "信義を守る、立派な。"
+     },
+     {
+      "m": "save them the bother",
+      "t": "save ~ the bother",
+      "n": "〜の手間を省く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a good soul",
+      "t": "a good soul",
+      "n": "気のいい人。"
+     },
+     {
+      "m": "scrupulous",
+      "t": "scrupulous",
+      "n": "律儀な、良心的な。"
+     },
+     {
+      "m": "at large",
+      "t": "at large",
+      "n": "自由の身で、野放しで。"
+     },
+     {
+      "m": "spare them the bother",
+      "t": "spare ~ the bother",
+      "n": "〜に面倒をかけずにすませる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「でもあなたをここへお呼びした事は、去定先生だと思うんですけれど」",
+   "easy": [
+    "\"But I think it was Dr. Kyojo who called you here.\""
+   ],
+   "mid": [
+    "\"But I think the one who called you here was Dr. Kyojo.\""
+   ],
+   "adv": [
+    "\"But I believe it was Dr. Kyojo who had you called here.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "it was Dr. Kyojo who",
+      "t": "it is ~ who …",
+      "n": "…したのは〜だ（強調）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "the one who",
+      "t": "the one who ~",
+      "n": "〜した人。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "had you called",
+      "t": "have ~ called",
+      "n": "〜を呼ばせる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は瓠の口からまた飲んだ。",
+   "easy": [
+    "Noboru drank from the gourd again."
+   ],
+   "mid": [
+    "Noboru took another drink from the mouth of the gourd."
+   ],
+   "adv": [
+    "Noboru drank once more from the mouth of the gourd."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "drank from",
+      "t": "drink from ~",
+      "n": "〜から（直接）飲む。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "took another drink",
+      "t": "take a drink",
+      "n": "一口飲む。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "once more",
+      "t": "once more",
+      "n": "もう一度。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「先生はずっとまえから、ここにはもっといい医者が欲しい、ほかのどんなところよりも、この養生所にこそ腕のある、本気で病人を治す医者が欲しい、って仰しゃっていましたわ」",
+   "easy": [
+    "\"For a long time, the doctor has said that he wants better doctors here.",
+    "He says this clinic, more than any other place, needs good doctors who really want to cure sick people.\""
+   ],
+   "mid": [
+    "\"The doctor has been saying for a long time that he wants better doctors here, and that this clinic, more than anywhere else, needs skilled doctors who are serious about curing the sick.\""
+   ],
+   "adv": [
+    "\"The doctor has been saying for ever so long that he wants better physicians here — that the Yojosho, more than any other place, is where he wants physicians of real ability, who are in earnest about healing the sick.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "more than any other place",
+      "t": "more than any other ~",
+      "n": "ほかのどの〜よりも。"
+     },
+     {
+      "m": "cure",
+      "t": "cure",
+      "n": "（病気を）治す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "skilled",
+      "t": "skilled",
+      "n": "腕のある。"
+     },
+     {
+      "m": "serious about",
+      "t": "be serious about ~",
+      "n": "〜に本気である。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "for ever so long",
+      "t": "ever so ~",
+      "n": "とても〜。ここでは「ずいぶん前から」。"
+     },
+     {
+      "m": "in earnest",
+      "t": "in earnest",
+      "n": "本気で、真剣に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「それなら私を呼ぶ筈はないさ、いい医者になるには学問だけではだめだ、学問したうえに時間と経験が必要だ、おれなんかまだひよっこも同然なんだぜ」",
+   "easy": [
+    "\"Then he would not call me.",
+    "You can't become a good doctor only by studying.",
+    "After you study, you need time and experience.",
+    "I'm still just like a baby chick.\""
+   ],
+   "mid": [
+    "\"In that case, there's no reason he would call me.",
+    "Studying alone isn't enough to become a good doctor; on top of study, you need time and experience, and I'm still no better than a chick.\""
+   ],
+   "adv": [
+    "\"Then he'd hardly have sent for me.",
+    "Learning alone doesn't make a good physician; on top of the learning it takes time and experience, and I'm still no more than a fledgling.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "experience",
+      "t": "experience",
+      "n": "経験。"
+     },
+     {
+      "m": "baby chick",
+      "t": "chick",
+      "n": "ひよこ。原文の「ひよっこ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "In that case",
+      "t": "in that case",
+      "n": "それなら。"
+     },
+     {
+      "m": "on top of",
+      "t": "on top of ~",
+      "n": "〜に加えて。"
+     },
+     {
+      "m": "no better than",
+      "t": "no better than ~",
+      "n": "〜も同然の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hardly",
+      "t": "hardly",
+      "n": "とても〜ない、〜するはずがない。"
+     },
+     {
+      "m": "sent for",
+      "t": "send for ~",
+      "n": "〜を呼び寄せる。"
+     },
+     {
+      "m": "fledgling",
+      "t": "fledgling",
+      "n": "ひな鳥、駆け出しの人。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そこで彼はふいにうんと頷いた、「うん、おれを呼んだ理由は一つある、それで私は赤髯どのとやりあった」",
+   "easy": [
+    "Then he suddenly nodded.",
+    "\"Yes, there is one reason why he called me.",
+    "And that's what I argued with Red Beard about.\""
+   ],
+   "mid": [
+    "Then he suddenly gave a big nod.",
+    "\"Yes, there is one reason he called me, and that's why I quarreled with the Honorable Red Beard.\""
+   ],
+   "adv": [
+    "Here, all at once, he gave an emphatic nod.",
+    "\"Yes, there is one reason he sent for me, and it's what I crossed swords with the Honorable Red Beard over.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     },
+     {
+      "m": "reason why",
+      "t": "reason why ~",
+      "n": "〜する理由。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gave a big nod",
+      "t": "give a nod",
+      "n": "うなずく。"
+     },
+     {
+      "m": "the Honorable",
+      "t": "the Honorable ~",
+      "n": "〜殿、〜閣下。「赤髯どの」の皮肉な敬称。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "all at once",
+      "t": "all at once",
+      "n": "突然。原文の「ふいに」。"
+     },
+     {
+      "m": "emphatic",
+      "t": "emphatic",
+      "n": "力のこもった、強い。"
+     },
+     {
+      "m": "crossed swords with",
+      "t": "cross swords with ~",
+      "n": "〜とやりあう、論争する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「まあ、あなたまでが赤髯だなんて」",
+   "easy": [
+    "\"Oh, no, even you call him Red Beard.\""
+   ],
+   "mid": [
+    "\"Goodness, now even you are calling him Red Beard.\""
+   ],
+   "adv": [
+    "\"Dear me, not you too, calling him Red Beard.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "even you",
+      "t": "even ~",
+      "n": "〜までも。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Goodness",
+      "t": "goodness",
+      "n": "まあ（驚き）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Dear me",
+      "t": "dear me",
+      "n": "おやまあ（驚き・あきれ）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「赤髯でたくさんだ」と彼は吐き捨てるように云った。",
+   "easy": [
+    "\"'Red Beard' is good enough for him,\" he said, as if he were spitting out the words."
+   ],
+   "mid": [
+    "\"Red Beard is good enough for him,\" he said, as if spitting out the words."
+   ],
+   "adv": [
+    "\"Red Beard is quite good enough for him,\" he spat out."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "good enough for",
+      "t": "good enough for ~",
+      "n": "〜には十分だ。原文の「たくさんだ」。"
+     },
+     {
+      "m": "spitting out",
+      "t": "spit out",
+      "n": "吐き出す、吐き捨てる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "as if spitting out",
+      "t": "spit out",
+      "n": "吐き捨てるように言う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "spat out",
+      "t": "spit out",
+      "n": "吐き捨てるように言う（過去形 spat）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "その日の夕飯のあとで、新出去定は登を呼び、長崎遊学ちゅうの筆記や図録を提出するように、と云った。登は拒んだ。彼は蘭方医学の各科をまなんだが、特に本道（内科）ではずいぶん苦心し、自分なりに診断や治療のくふうをした。それは彼自身のものであり、彼だけの会得した業績なのだ。そしてその筆記類や図録は、彼の将来を約束するものであって、他に公開することは、その価値を失う結果になるだけであった。",
+   "easy": [
+    "After dinner that day, Niide Kyojo had called Noboru.",
+    "He told Noboru to hand in the notes and drawings he had made while he was studying in Nagasaki.",
+    "Noboru said no.",
+    "He had studied every field of Dutch medicine.",
+    "He had worked especially hard on internal medicine, and he had found his own ways to examine and treat patients.",
+    "Those ways belonged to him.",
+    "They were things that only he had learned and done.",
+    "And those notes and drawings promised him a good future.",
+    "If he showed them to other people, they would only lose their value."
+   ],
+   "mid": [
+    "After supper that day, Niide Kyojo had called Noboru and told him to hand in the notes and illustrations he had made during his studies in Nagasaki.",
+    "Noboru refused.",
+    "He had studied every branch of Dutch medicine, but he had worked especially hard at internal medicine and had devised his own methods of diagnosis and treatment.",
+    "They were his own, achievements that he alone had mastered.",
+    "And those notes and illustrations guaranteed his future; making them public would only cause them to lose their value."
+   ],
+   "adv": [
+    "After the evening meal that day, Niide Kyojo had summoned Noboru and told him to submit the notes and illustrations from his time of study in Nagasaki.",
+    "Noboru refused.",
+    "He had studied all the branches of Dutch medicine, but it was over internal medicine in particular that he had taken great pains, working out in his own fashion new approaches to diagnosis and treatment.",
+    "These were his own property, the fruit of a mastery that was his alone.",
+    "Those notes and illustrations, moreover, were the guarantee of his future, and to lay them open to others could only end in robbing them of their worth."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hand in",
+      "t": "hand in ~",
+      "n": "〜を提出する。"
+     },
+     {
+      "m": "field",
+      "t": "field",
+      "n": "分野。原文の「各科」。"
+     },
+     {
+      "m": "Dutch medicine",
+      "t": "Dutch",
+      "n": "オランダの。原文の「蘭方（らんぽう）医学」。"
+     },
+     {
+      "m": "internal medicine",
+      "t": "internal medicine",
+      "n": "内科。原文の「本道」。"
+     },
+     {
+      "m": "lose their value",
+      "t": "lose one's value",
+      "n": "価値を失う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "illustrations",
+      "t": "illustration",
+      "n": "図、挿絵。原文の「図録」。"
+     },
+     {
+      "m": "refused",
+      "t": "refuse",
+      "n": "断る、拒む。"
+     },
+     {
+      "m": "devised",
+      "t": "devise",
+      "n": "考案する、くふうする。"
+     },
+     {
+      "m": "mastered",
+      "t": "master",
+      "n": "習得する。原文の「会得した」。"
+     },
+     {
+      "m": "guaranteed",
+      "t": "guarantee",
+      "n": "保証する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "summoned",
+      "t": "summon",
+      "n": "呼び出す。"
+     },
+     {
+      "m": "submit",
+      "t": "submit",
+      "n": "提出する。"
+     },
+     {
+      "m": "taken great pains",
+      "t": "take great pains",
+      "n": "大いに苦心する。"
+     },
+     {
+      "m": "in his own fashion",
+      "t": "in one's own fashion",
+      "n": "自分なりに。"
+     },
+     {
+      "m": "the fruit of",
+      "t": "the fruit of ~",
+      "n": "〜の成果。"
+     },
+     {
+      "m": "lay them open",
+      "t": "lay ~ open",
+      "n": "〜をさらけ出す、公開する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "――内障眼の治療だけで名をあげ、産をなした医者さえあるではないか。",
+   "easy": [
+    "Some doctors have become famous and rich only by treating one eye disease, haven't they?"
+   ],
+   "mid": [
+    "Aren't there even doctors who have made a name and a fortune just by treating eye disease?"
+   ],
+   "adv": [
+    "Were there not physicians who had made their name, and their fortune too, by the treatment of cataracts alone?"
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "eye disease",
+      "t": "disease",
+      "n": "病気。原文の「内障眼（そこひ）」＝白内障などの目の病気。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "made a name",
+      "t": "make a name",
+      "n": "名をあげる。"
+     },
+     {
+      "m": "a fortune",
+      "t": "make a fortune",
+      "n": "財産を築く。原文の「産をなした」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "cataracts",
+      "t": "cataract",
+      "n": "白内障。「そこひ」は白内障・緑内障などの古い呼び名。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "自分の医術はもっと新らしく、ひろく大きな価値がある。これは自分の費用と、自分の努力とでかち得たものだ。他人にみせるいわれもないし、義務もない筈である、と登は云った。けれども去定はうけつけなかった。",
+   "easy": [
+    "Noboru said, \"My medicine is newer, wider, and much more valuable.",
+    "I got it with my own money and my own hard work.",
+    "I have no reason to show it to others, and I have no duty to do so.\"",
+    "But Kyojo did not accept this."
+   ],
+   "mid": [
+    "His own medical skills were newer and broader and had greater value, Noboru said.",
+    "He had gained them at his own expense and through his own efforts.",
+    "There was no reason to show them to others, and he should have no obligation to do so, either.",
+    "But Kyojo would not accept this."
+   ],
+   "adv": [
+    "His own medical art was newer, broader, and of greater worth, Noboru argued.",
+    "He had won it at his own expense and by his own exertions.",
+    "There was no reason why he should show it to others, nor could he be under any obligation to do so.",
+    "But Kyojo would have none of it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "valuable",
+      "t": "valuable",
+      "n": "価値のある。"
+     },
+     {
+      "m": "duty",
+      "t": "duty",
+      "n": "義務。"
+     },
+     {
+      "m": "accept",
+      "t": "accept",
+      "n": "受け入れる。原文の「うけつけなかった」はその逆。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "at his own expense",
+      "t": "at one's own expense",
+      "n": "自費で。"
+     },
+     {
+      "m": "efforts",
+      "t": "effort",
+      "n": "努力。"
+     },
+     {
+      "m": "obligation",
+      "t": "obligation",
+      "n": "義務。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "exertions",
+      "t": "exertion",
+      "n": "努力、骨折り。"
+     },
+     {
+      "m": "under any obligation",
+      "t": "be under an obligation to ~",
+      "n": "〜する義務がある。"
+     },
+     {
+      "m": "would have none of it",
+      "t": "have none of it",
+      "n": "まったく受けつけない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――断わっておくが、ここではむだな口をきくな。",
+   "easy": [
+    "\"I will tell you now.",
+    "Don't say useless things here.\""
+   ],
+   "mid": [
+    "\"Let me warn you: don't waste words here.\""
+   ],
+   "adv": [
+    "\"Let me make one thing clear: there is to be no idle talk here.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "useless",
+      "t": "useless",
+      "n": "むだな、役に立たない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "warn",
+      "t": "warn",
+      "n": "警告する。原文の「断わっておくが」。"
+     },
+     {
+      "m": "waste words",
+      "t": "waste words",
+      "n": "むだ口をきく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "make one thing clear",
+      "t": "make ~ clear",
+      "n": "〜をはっきりさせておく。"
+     },
+     {
+      "m": "idle talk",
+      "t": "idle talk",
+      "n": "むだ話。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "去定はきめつけるようにそう云った。",
+   "easy": [
+    "Kyojo said this in a hard voice, as if nobody could argue with him."
+   ],
+   "mid": [
+    "Kyojo said this sharply, leaving no room for argument."
+   ],
+   "adv": [
+    "Kyojo said this in a tone that brooked no argument."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "argue with",
+      "t": "argue with ~",
+      "n": "〜に言い返す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "leaving no room for",
+      "t": "leave no room for ~",
+      "n": "〜の余地を残さない。原文の「きめつけるように」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "brooked no argument",
+      "t": "brook no ~",
+      "n": "〜を許さない（改まった語）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――筆記と図録はぜんぶ出せ、用事はそれだけだ。",
+   "easy": [
+    "\"Give me all your notes and drawings.",
+    "That is all I want.\""
+   ],
+   "mid": [
+    "\"Hand over all the notes and illustrations; that's all I called you for.\""
+   ],
+   "adv": [
+    "\"Turn in the notes and the illustrations, every one of them; that is all I have to say to you.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "That is all",
+      "t": "that is all",
+      "n": "それだけだ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Hand over",
+      "t": "hand over ~",
+      "n": "〜を引き渡す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Turn in",
+      "t": "turn in ~",
+      "n": "〜を提出する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登はそうするよりしかたがなかったことをお杉に話した。",
+   "easy": [
+    "Noboru told Osugi that he had to do it.",
+    "There was no other way."
+   ],
+   "mid": [
+    "Noboru told Osugi that he had had no choice but to do so."
+   ],
+   "adv": [
+    "Noboru told Osugi that there had been nothing for it but to comply."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "no other way",
+      "t": "no other way",
+      "n": "ほかに方法がない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "no choice but to",
+      "t": "have no choice but to ~",
+      "n": "〜するよりしかたがない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "nothing for it but to",
+      "t": "there is nothing for it but to ~",
+      "n": "〜するよりしかたがない。"
+     },
+     {
+      "m": "comply",
+      "t": "comply",
+      "n": "（命令に）従う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「もし本当に赤髯が私を呼んだのだとすれば、たしかにあれが理由の一つだ」と登は瓠を撫でながら云った、「だから彼はこれまで私に構わなかった、私があのお仕着を着ず、なにもしないで遊んでいても、まるっきり知らない顔をしていたんだ」",
+   "easy": [
+    "\"If Red Beard really called me here, that is surely one of the reasons,\" Noboru said, stroking the gourd with his hand.",
+    "\"That's why he has left me alone until now.",
+    "I didn't wear the clinic's clothes, and I did no work and just passed the time.",
+    "But he acted as if he didn't see it at all.\""
+   ],
+   "mid": [
+    "\"If it's really true that Red Beard called me here, that must be one of the reasons,\" said Noboru, stroking the gourd.",
+    "\"That's why he has left me alone until now; even when I didn't wear that uniform and idled around doing nothing, he pretended not to notice at all.\""
+   ],
+   "adv": [
+    "\"If it really was Red Beard who sent for me, then that is certainly one of the reasons,\" said Noboru, stroking the gourd.",
+    "\"That's why he has let me be all this while; I wouldn't put on that livery of theirs, I idled about and did nothing, and he behaved as though he hadn't noticed a thing.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "stroking",
+      "t": "stroke",
+      "n": "なでる。"
+     },
+     {
+      "m": "left me alone",
+      "t": "leave ~ alone",
+      "n": "〜をほうっておく。原文の「構わなかった」。"
+     },
+     {
+      "m": "passed the time",
+      "t": "pass the time",
+      "n": "時間をつぶす。原文の「遊んでいても」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "uniform",
+      "t": "uniform",
+      "n": "制服。原文の「お仕着（しきせ）」。"
+     },
+     {
+      "m": "idled around",
+      "t": "idle around",
+      "n": "ぶらぶらして過ごす。"
+     },
+     {
+      "m": "pretended not to notice",
+      "t": "pretend not to ~",
+      "n": "〜しないふりをする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "let me be",
+      "t": "let ~ be",
+      "n": "〜をかまわずにおく。"
+     },
+     {
+      "m": "all this while",
+      "t": "all this while",
+      "n": "これまでずっと。"
+     },
+     {
+      "m": "livery",
+      "t": "livery",
+      "n": "お仕着せ、そろいの制服。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あなたは酔っていらっしゃるわ」",
+   "easy": [
+    "\"You are drunk.\""
+   ],
+   "mid": [
+    "\"You're drunk, aren't you?\""
+   ],
+   "adv": [
+    "\"You've had too much to drink.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "drunk",
+      "t": "drunk",
+      "n": "酔った。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "drunk",
+      "t": "drunk",
+      "n": "酔った。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "had too much to drink",
+      "t": "have too much to drink",
+      "n": "飲みすぎる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「酔っているものか、ただ飲んでいるだけのことだ」登はまた飲んだ、「禁じられているから飲むんだ、ここで禁じられていることならなんでもやるつもりだ」",
+   "easy": [
+    "\"I'm not drunk.",
+    "I'm just drinking.\"",
+    "Noboru drank again.",
+    "\"I drink because it's not allowed.",
+    "I'm going to do everything that is not allowed here.\""
+   ],
+   "mid": [
+    "\"I'm not drunk; I'm only drinking.\"",
+    "Noboru drank again.",
+    "\"I drink because it's forbidden, and I intend to do anything and everything that's forbidden here.\""
+   ],
+   "adv": [
+    "\"Drunk, nothing — I'm drinking, that's all.\"",
+    "Noboru took another pull.",
+    "\"I drink because it's forbidden; whatever is forbidden in this place, I mean to do it.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "allowed",
+      "t": "be allowed",
+      "n": "許されている。原文の「禁じられている」はその逆。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "forbidden",
+      "t": "forbid",
+      "n": "禁じる（過去分詞 forbidden）。"
+     },
+     {
+      "m": "intend to",
+      "t": "intend to ~",
+      "n": "〜するつもりである。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Drunk, nothing",
+      "t": "~, nothing",
+      "n": "〜だなんてとんでもない（相手の言葉を打ち消す言い方）。"
+     },
+     {
+      "m": "took another pull",
+      "t": "take a pull",
+      "n": "（酒などを）ぐいと一口飲む。"
+     },
+     {
+      "m": "mean to",
+      "t": "mean to ~",
+      "n": "〜するつもりである。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「もうおよしなさいまし」お杉は瓠を取ろうとした、「酔ってそんなことを云う方は嫌いです」",
+   "easy": [
+    "\"Please stop now.\"",
+    "Osugi tried to take the gourd.",
+    "\"I don't like people who get drunk and say such things.\""
+   ],
+   "mid": [
+    "\"Please, that's enough.\"",
+    "Osugi tried to take the gourd from him.",
+    "\"I don't like people who get drunk and say things like that.\""
+   ],
+   "adv": [
+    "\"Do stop now, please.\"",
+    "Osugi reached out to take the gourd.",
+    "\"I dislike a man who gets drunk and says such things.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "get drunk",
+      "t": "get drunk",
+      "n": "酔っぱらう。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "that's enough",
+      "t": "that's enough",
+      "n": "もう十分だ、もうやめて。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Do stop",
+      "t": "do + 動詞",
+      "n": "どうか〜して（強調）。"
+     },
+     {
+      "m": "reached out",
+      "t": "reach out",
+      "n": "手を伸ばす。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "瓠を取ろうとしたお杉の手を、登のほうで乱暴につかんだ。ひんやりと温かく、なめらかな手だった。お杉は避けようとはせず、掴まれたままじっとしていた。星の明るい夜で、かなり暖かく、薬園のほうから沈丁花が匂って来た。",
+   "easy": [
+    "When Osugi reached for the gourd, Noboru roughly took hold of her hand.",
+    "Her hand was smooth, and it felt cool but also warm.",
+    "Osugi did not try to pull away.",
+    "She stayed still and let him hold her hand.",
+    "It was a night of bright stars, and it was quite warm.",
+    "The sweet smell of daphne flowers came from the medicine garden."
+   ],
+   "mid": [
+    "As Osugi reached for the gourd, Noboru roughly grabbed her hand.",
+    "It was a smooth hand, cool and yet warm.",
+    "Osugi didn't try to pull away; she kept still, with her hand in his.",
+    "It was a bright, starry night, quite warm, and the scent of daphne drifted over from the herb garden."
+   ],
+   "adv": [
+    "As Osugi reached for the gourd, it was Noboru who seized her hand, and roughly.",
+    "It was a smooth hand, cool to the touch and yet warm.",
+    "Osugi made no attempt to draw back, but stayed quite still with her hand in his grasp.",
+    "The night was bright with stars and rather warm, and from the physic garden came the fragrance of daphne."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "reached for",
+      "t": "reach for ~",
+      "n": "〜を取ろうと手を伸ばす。"
+     },
+     {
+      "m": "roughly",
+      "t": "roughly",
+      "n": "乱暴に。"
+     },
+     {
+      "m": "smooth",
+      "t": "smooth",
+      "n": "なめらかな。"
+     },
+     {
+      "m": "pull away",
+      "t": "pull away",
+      "n": "身を引く、離れる。"
+     },
+     {
+      "m": "daphne",
+      "t": "daphne",
+      "n": "沈丁花（じんちょうげ）。早春に強く香る花。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "grabbed",
+      "t": "grab",
+      "n": "つかむ。"
+     },
+     {
+      "m": "kept still",
+      "t": "keep still",
+      "n": "じっとしている。"
+     },
+     {
+      "m": "scent",
+      "t": "scent",
+      "n": "香り。"
+     },
+     {
+      "m": "drifted",
+      "t": "drift",
+      "n": "漂う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "seized",
+      "t": "seize",
+      "n": "ぐいとつかむ。"
+     },
+     {
+      "m": "draw back",
+      "t": "draw back",
+      "n": "身を引く。"
+     },
+     {
+      "m": "in his grasp",
+      "t": "in one's grasp",
+      "n": "〜につかまれて。"
+     },
+     {
+      "m": "fragrance",
+      "t": "fragrance",
+      "n": "よい香り。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「おれを嫌いか」と登がささやいた。",
+   "easy": [
+    "\"Do you hate me?\" Noboru said in a very low voice."
+   ],
+   "mid": [
+    "\"Do you dislike me?\" Noboru whispered."
+   ],
+   "adv": [
+    "\"Do you dislike me?\" Noboru whispered."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in a very low voice",
+      "t": "in a low voice",
+      "n": "低い声で。原文の「ささやいた」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "whispered",
+      "t": "whisper",
+      "n": "ささやく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dislike",
+      "t": "dislike",
+      "n": "嫌う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "お杉はおちついた声で云った、「酔ってそんなことを仰しゃるあなたは嫌いです」",
+   "easy": [
+    "Osugi answered in a calm voice, \"I don't like you when you are drunk and say such things.\""
+   ],
+   "mid": [
+    "Osugi said in a calm voice, \"I dislike you when you get drunk and say things like that.\""
+   ],
+   "adv": [
+    "Osugi said in a composed voice, \"I dislike you when you are drunk and say such things.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "calm",
+      "t": "calm",
+      "n": "おちついた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "calm",
+      "t": "calm",
+      "n": "おちついた。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "composed",
+      "t": "composed",
+      "n": "おちついた、冷静な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は少し黙っていて、それからお杉の手を放した。",
+   "easy": [
+    "Noboru was silent for a little while, and then he let go of Osugi's hand."
+   ],
+   "mid": [
+    "Noboru said nothing for a moment, and then he let go of Osugi's hand."
+   ],
+   "adv": [
+    "Noboru was silent a little, and then released her hand."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "silent",
+      "t": "silent",
+      "n": "黙っている。"
+     },
+     {
+      "m": "let go of",
+      "t": "let go of ~",
+      "n": "〜を放す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "let go of",
+      "t": "let go of ~",
+      "n": "〜を放す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "released",
+      "t": "release",
+      "n": "放す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「じゃあ帰れ」",
+   "easy": [
+    "\"Then go home.\""
+   ],
+   "mid": [
+    "\"Then go back.\""
+   ],
+   "adv": [
+    "\"Go home, then.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "go home",
+      "t": "go home",
+      "n": "帰る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "go back",
+      "t": "go back",
+      "n": "戻る、帰る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "then",
+      "t": "then",
+      "n": "それなら。原文の「じゃあ」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「その瓠をあたしに下さい」とお杉が云った、「明日までお預かりしますわ」",
+   "easy": [
+    "\"Please give me that gourd,\" Osugi said.",
+    "\"I'll keep it for you until tomorrow.\""
+   ],
+   "mid": [
+    "\"Please give me the gourd,\" said Osugi.",
+    "\"I'll look after it until tomorrow.\""
+   ],
+   "adv": [
+    "\"Let me have that gourd, please,\" said Osugi.",
+    "\"I'll take charge of it until tomorrow.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "keep it for you",
+      "t": "keep ~ for …",
+      "n": "…のために〜を預かる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "look after",
+      "t": "look after ~",
+      "n": "〜を預かる、世話する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "take charge of",
+      "t": "take charge of ~",
+      "n": "〜を預かる、引き受ける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「放っとけ」と登は一と口飲んでから云った、「あの気違い娘の世話だけで充分だろう、おれのことなんかに構うな」",
+   "easy": [
+    "\"Leave me alone,\" Noboru said after he drank a little more.",
+    "\"You have enough to do just taking care of that mad girl, don't you?",
+    "Don't worry about someone like me.\""
+   ],
+   "mid": [
+    "\"Leave me alone,\" said Noboru after taking another mouthful.",
+    "\"Taking care of that mad girl is enough for you, isn't it, so don't bother about me.\""
+   ],
+   "adv": [
+    "\"Let me alone,\" said Noboru, after another mouthful.",
+    "\"You've quite enough on your hands with that mad girl, so don't go troubling yourself about me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Leave me alone",
+      "t": "leave ~ alone",
+      "n": "〜をほうっておく。"
+     },
+     {
+      "m": "worry about",
+      "t": "worry about ~",
+      "n": "〜を気にかける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "mouthful",
+      "t": "mouthful",
+      "n": "一口分。"
+     },
+     {
+      "m": "bother about",
+      "t": "bother about ~",
+      "n": "〜を気にかける、〜に構う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "on your hands",
+      "t": "have ~ on one's hands",
+      "n": "〜を抱えている、〜の責任がある。"
+     },
+     {
+      "m": "troubling yourself",
+      "t": "trouble oneself about ~",
+      "n": "〜のことで気をもむ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "お杉は彼の手から瓠を取りあげた。力のこもったすばやい動作で、登はよけることができなかった。お杉は腰掛から立ち、これは明日お返しするからと云って、住居のほうへ去っていった。登は黙ったまま、去っていくお杉の草履の音を聞いていた。",
+   "easy": [
+    "Osugi took the gourd out of his hand.",
+    "She moved fast and with force, and Noboru could not stop her.",
+    "Osugi stood up from the bench.",
+    "She said that she would give it back tomorrow, and she went away toward the house.",
+    "Noboru said nothing and listened to the sound of Osugi's sandals as she walked away."
+   ],
+   "mid": [
+    "Osugi took the gourd from his hand.",
+    "It was a quick, forceful movement, and Noboru could not avoid it.",
+    "Osugi stood up from the bench, said that she would return it tomorrow, and went off toward the house.",
+    "Noboru remained silent, listening to the sound of Osugi's sandals as she walked away."
+   ],
+   "adv": [
+    "Osugi took the gourd out of his hands.",
+    "The movement was swift and full of force, and Noboru had no chance to evade it.",
+    "Rising from the bench, Osugi said that she would return it to him tomorrow, and went off in the direction of the house.",
+    "Without a word, Noboru sat listening to the sound of her straw sandals receding into the distance."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "with force",
+      "t": "with force",
+      "n": "力をこめて。原文の「力のこもった」。"
+     },
+     {
+      "m": "give it back",
+      "t": "give ~ back",
+      "n": "〜を返す。"
+     },
+     {
+      "m": "sandals",
+      "t": "sandal",
+      "n": "草履。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "forceful",
+      "t": "forceful",
+      "n": "力のこもった。"
+     },
+     {
+      "m": "avoid",
+      "t": "avoid",
+      "n": "よける、避ける。"
+     },
+     {
+      "m": "remained silent",
+      "t": "remain silent",
+      "n": "黙ったままでいる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "swift",
+      "t": "swift",
+      "n": "すばやい。"
+     },
+     {
+      "m": "evade",
+      "t": "evade",
+      "n": "よける、かわす。"
+     },
+     {
+      "m": "in the direction of",
+      "t": "in the direction of ~",
+      "n": "〜の方向へ。"
+     },
+     {
+      "m": "receding",
+      "t": "recede",
+      "n": "遠ざかる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ ]
+}

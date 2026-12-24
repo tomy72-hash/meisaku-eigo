@@ -1,0 +1,3146 @@
+{
+ "id": "akahige-1-3",
+ "title": "赤ひげ診療譚 — 第一話 狂女の話 (三)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "津川はその女たちの一人を指さして云った。",
+   "easy": [
+    "Tsugawa pointed at one of the women and spoke."
+   ],
+   "mid": [
+    "Tsugawa pointed to one of the women and spoke."
+   ],
+   "adv": [
+    "Tsugawa pointed out one of the women."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "pointed at",
+      "t": "point at ~",
+      "n": "〜を指さす。原文の「指さして」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "pointed to",
+      "t": "point to ~",
+      "n": "〜を指し示す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "pointed out",
+      "t": "point out ~",
+      "n": "〜を指し示す、（多くの中から）示して教える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「右から二番目に黄色い襷をかけた娘がいるでしょう、いま菜を積んでいる娘です、お雪というんですがね、森先生の恋人なんですよ」",
+   "easy": [
+    "\"Do you see the girl with the yellow cord around her sleeves, second from the right?",
+    "She is piling up the vegetables now.",
+    "Her name is Oyuki.",
+    "She is Dr. Mori's girlfriend.\""
+   ],
+   "mid": [
+    "\"Do you see the girl with the yellow sleeve cord, second from the right?",
+    "The one who is piling up the greens now.",
+    "Her name is Oyuki, and she's Dr. Mori's sweetheart.\""
+   ],
+   "adv": [
+    "\"You see the girl with her sleeves tied back with a yellow cord, second from the right?",
+    "The one stacking the greens just now.",
+    "Oyuki, she's called — she's Dr. Mori's sweetheart.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "cord",
+      "t": "cord",
+      "n": "ひも。原文の「襷（たすき）」＝着物の袖をまとめるひも。"
+     },
+     {
+      "m": "second from the right",
+      "t": "second from ~",
+      "n": "〜から二番目。"
+     },
+     {
+      "m": "piling up",
+      "t": "pile up",
+      "n": "積み上げる。原文の「積んでいる」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sleeve cord",
+      "t": "sleeve",
+      "n": "袖。sleeve cord で「襷」。"
+     },
+     {
+      "m": "greens",
+      "t": "greens",
+      "n": "青菜、葉物野菜。"
+     },
+     {
+      "m": "sweetheart",
+      "t": "sweetheart",
+      "n": "恋人（少し古風な語）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tied back",
+      "t": "tie back",
+      "n": "後ろへ束ねて結ぶ。原文の「襷をかけた」。"
+     },
+     {
+      "m": "stacking",
+      "t": "stack",
+      "n": "積み重ねる。"
+     },
+     {
+      "m": "just now",
+      "t": "just now",
+      "n": "ちょうど今。原文の「いま」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "登は無関心な眼でその娘を見た。",
+   "easy": [
+    "Noboru looked at the girl, but he was not interested."
+   ],
+   "mid": [
+    "Noboru looked at the girl with uninterested eyes."
+   ],
+   "adv": [
+    "Noboru regarded the girl with indifferent eyes."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "interested",
+      "t": "be interested",
+      "n": "興味がある。原文の「無関心な」はその逆。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "uninterested",
+      "t": "uninterested",
+      "n": "興味のない、無関心な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "regarded",
+      "t": "regard",
+      "n": "（ある気持ちで）見る。"
+     },
+     {
+      "m": "indifferent",
+      "t": "indifferent",
+      "n": "無関心な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そのとき、病棟のほうから、十八九になる女が来て、津川に呼びかけた。品のいい顔だちで、身なりや言葉づかいが、大きな商家の女中という感じであった。いそいで来たのだろう、息をはずませ、顔も赤らんで緊張していた。",
+   "easy": [
+    "Just then, a woman of eighteen or nineteen came from the patients' building and called to Tsugawa.",
+    "She had a graceful face.",
+    "From her clothes and her way of speaking, she seemed to be a maid from a big merchant's house.",
+    "She had probably hurried there.",
+    "She was breathing hard, and her face was red and tense."
+   ],
+   "mid": [
+    "Just then, a woman of about eighteen or nineteen came from the direction of the wards and called out to Tsugawa.",
+    "She had refined features, and her clothes and way of speaking gave the impression of a maid from a large merchant house.",
+    "She must have hurried, for she was out of breath, and her face was flushed and tense."
+   ],
+   "adv": [
+    "Just then a woman of eighteen or nineteen came from the direction of the wards and called out to Tsugawa.",
+    "She had a refined face, and her dress and manner of speech suggested a maid in some great merchant house.",
+    "She had evidently come in haste, for she was panting, and her face was flushed and strained."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "graceful",
+      "t": "graceful",
+      "n": "上品な。原文の「品のいい」。"
+     },
+     {
+      "m": "way of speaking",
+      "t": "way of ~ing",
+      "n": "〜のしかた。原文の「言葉づかい」。"
+     },
+     {
+      "m": "merchant's house",
+      "t": "merchant",
+      "n": "商人。原文の「商家」。"
+     },
+     {
+      "m": "breathing hard",
+      "t": "breathe hard",
+      "n": "激しく息をする。原文の「息をはずませ」。"
+     },
+     {
+      "m": "tense",
+      "t": "tense",
+      "n": "緊張した。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "wards",
+      "t": "ward",
+      "n": "病棟。"
+     },
+     {
+      "m": "refined features",
+      "t": "refined",
+      "n": "上品な。features＝顔だち。"
+     },
+     {
+      "m": "gave the impression of",
+      "t": "give the impression of ~",
+      "n": "〜という印象を与える。"
+     },
+     {
+      "m": "out of breath",
+      "t": "out of breath",
+      "n": "息を切らして。"
+     },
+     {
+      "m": "flushed",
+      "t": "flushed",
+      "n": "（顔が）赤らんだ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "manner of speech",
+      "t": "manner of speech",
+      "n": "話し方、言葉づかい。"
+     },
+     {
+      "m": "suggested",
+      "t": "suggest",
+      "n": "〜を思わせる。"
+     },
+     {
+      "m": "in haste",
+      "t": "in haste",
+      "n": "急いで。"
+     },
+     {
+      "m": "panting",
+      "t": "pant",
+      "n": "息を切らす、あえぐ。"
+     },
+     {
+      "m": "strained",
+      "t": "strained",
+      "n": "張りつめた、緊張した。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「またさしこみが起こったのですけれど」とその女はせきこんで云った、「薬が切れてしまってないんですの、すみませんがすぐに作っていただけないでしょうか」",
+   "easy": [
+    "\"She is having the sharp pains again,\" the woman said quickly.",
+    "\"We have no more medicine.",
+    "I'm sorry, but could you please make some right away?\""
+   ],
+   "mid": [
+    "\"The sharp pains have started again,\" the woman said in a rush.",
+    "\"We've run out of the medicine, so I'm sorry to trouble you, but could you make some right away?\""
+   ],
+   "adv": [
+    "\"The spasms have come on again,\" the woman said, the words tumbling out.",
+    "\"We've run out of the medicine and there's none left — I'm sorry to ask, but could you possibly make some up at once?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sharp pains",
+      "t": "sharp pain",
+      "n": "鋭い痛み。原文の「さしこみ」＝胸や腹の急な激しい痛み。"
+     },
+     {
+      "m": "no more medicine",
+      "t": "no more ~",
+      "n": "もう〜がない。原文の「薬が切れてしまって」。"
+     },
+     {
+      "m": "right away",
+      "t": "right away",
+      "n": "すぐに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in a rush",
+      "t": "in a rush",
+      "n": "あわてて、大急ぎで。原文の「せきこんで」。"
+     },
+     {
+      "m": "run out of",
+      "t": "run out of ~",
+      "n": "〜を切らす、使い果たす。"
+     },
+     {
+      "m": "sorry to trouble you",
+      "t": "trouble",
+      "n": "迷惑をかける。原文の「すみませんが」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "spasms",
+      "t": "spasm",
+      "n": "発作的な激しい痛み、けいれん。原文の「さしこみ」。"
+     },
+     {
+      "m": "come on",
+      "t": "come on",
+      "n": "（病気などが）始まる。"
+     },
+     {
+      "m": "tumbling out",
+      "t": "tumble out",
+      "n": "（言葉が）次々とこぼれ出る。"
+     },
+     {
+      "m": "make some up",
+      "t": "make up ~",
+      "n": "（薬を）調合する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「新出先生に頼んでごらん」と津川は答えた、「あの薬は先生のほかに手をつけることはできないんだ、先生はお部屋にいるよ」",
+   "easy": [
+    "\"Ask Dr. Niide,\" Tsugawa answered.",
+    "\"Only he can touch that medicine.",
+    "He is in his room.\""
+   ],
+   "mid": [
+    "\"Try asking Dr. Niide,\" Tsugawa answered.",
+    "\"No one but him is allowed to handle that medicine.",
+    "He's in his room.\""
+   ],
+   "adv": [
+    "\"Try asking Dr. Niide,\" Tsugawa replied.",
+    "\"Nobody but the doctor himself may lay a hand on that medicine; you'll find him in his room.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Only he can touch",
+      "t": "only",
+      "n": "〜だけが。原文の「先生のほかに手をつけることはできない」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "No one but him",
+      "t": "no one but ~",
+      "n": "〜以外は誰も…ない。"
+     },
+     {
+      "m": "handle",
+      "t": "handle",
+      "n": "取り扱う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "may",
+      "t": "may",
+      "n": "〜してはならない（許可の may）。"
+     },
+     {
+      "m": "lay a hand on",
+      "t": "lay a hand on ~",
+      "n": "〜に手を触れる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "その女はちらっと登を見た。登の視線を感じたからだろう、登を斜交いにすばやく見て、さっと頬を染めながら会釈をし、南の口のほうへ小走りに去った。",
+   "easy": [
+    "The woman looked at Noboru for a moment.",
+    "Perhaps she felt that he was looking at her.",
+    "She gave him a quick look from the side, and her face suddenly turned red.",
+    "She bowed a little and hurried away toward the south door."
+   ],
+   "mid": [
+    "The woman glanced at Noboru.",
+    "Perhaps because she felt his eyes on her, she gave him a quick sideways look, bowed slightly as her cheeks suddenly turned red, and ran off with short steps toward the south door."
+   ],
+   "adv": [
+    "The woman darted a glance at Noboru.",
+    "Conscious, perhaps, of his gaze, she shot him a swift sidelong look, bowed as the color rushed to her cheeks, and hurried off at a half run toward the south door."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "for a moment",
+      "t": "for a moment",
+      "n": "ちょっとの間。原文の「ちらっと」。"
+     },
+     {
+      "m": "from the side",
+      "t": "from the side",
+      "n": "横から。原文の「斜交い（はすかい）に」。"
+     },
+     {
+      "m": "turned red",
+      "t": "turn red",
+      "n": "赤くなる。原文の「頬を染め」。"
+     },
+     {
+      "m": "hurried away",
+      "t": "hurry away",
+      "n": "急いで立ち去る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "glanced at",
+      "t": "glance at ~",
+      "n": "〜をちらっと見る。"
+     },
+     {
+      "m": "sideways look",
+      "t": "sideways",
+      "n": "横向きの、斜めの。"
+     },
+     {
+      "m": "with short steps",
+      "t": "step",
+      "n": "歩み。原文の「小走りに」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "darted a glance",
+      "t": "dart a glance",
+      "n": "ちらっと視線を投げる。"
+     },
+     {
+      "m": "Conscious",
+      "t": "conscious of ~",
+      "n": "〜を意識して。"
+     },
+     {
+      "m": "sidelong",
+      "t": "sidelong",
+      "n": "横目の、斜めの。"
+     },
+     {
+      "m": "the color rushed to her cheeks",
+      "t": "color",
+      "n": "（顔の）赤み。原文の「さっと頬を染めながら」。"
+     },
+     {
+      "m": "at a half run",
+      "t": "at a half run",
+      "n": "小走りで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "津川は登をうながして歩きだした。南の病棟にそっていくと、横に長く二百坪ほどの空地があり、その向うは柵をまわした薬園になっていた。ここは元来が「小石川御薬園」といって、幕府直轄の薬草栽培地であり、一万坪ほどの栽園が二つ、道をはさんで南北にひろがっていた。養生所は南の栽園の一部にあるのだが、このあたりは高台の西端に当るため、薬園の高いところに立つと、西にひらけた広い展望をたのしむことができた。",
+   "easy": [
+    "Tsugawa told Noboru to come, and they began to walk again.",
+    "They walked along the south patients' building and came to a long, empty piece of land.",
+    "It was about 660 square meters.",
+    "Beyond it was a medicine garden with a fence around it.",
+    "This place was first called the \"Koishikawa Medicine Garden.\"",
+    "The shogun's government directly owned it and grew medicine plants there.",
+    "There were two gardens, one to the north and one to the south, with a road between them.",
+    "Each one was about 33,000 square meters.",
+    "The clinic stood in one part of the south garden.",
+    "This area was at the west end of some high ground.",
+    "So from the high part of the garden, people could enjoy a wide view to the west."
+   ],
+   "mid": [
+    "Tsugawa urged Noboru on, and they started walking.",
+    "Along the south ward there was a long, open space of about two hundred tsubo, and beyond it was a medicinal herb garden surrounded by a fence.",
+    "This place was originally called the \"Koishikawa Medicinal Herb Garden\"; it was land where the shogunate directly grew medicinal plants, and two gardens of about ten thousand tsubo each spread out to the north and south of a road.",
+    "The clinic was in one part of the south garden, and because this area was at the western edge of the high ground, you could enjoy a wide, open view to the west if you stood on a high spot in the garden."
+   ],
+   "adv": [
+    "Tsugawa urged Noboru along, and they set off again.",
+    "Following the south ward, they came to a vacant lot, long from side to side and some two hundred tsubo in extent, beyond which lay a physic garden enclosed by a fence.",
+    "This had originally been the \"Koishikawa Medicinal Herb Garden,\" where medicinal plants were cultivated under the direct control of the shogunate, and its two plantations of some ten thousand tsubo apiece stretched away to north and south on either side of a road.",
+    "The Yojosho occupied a part of the southern plantation, and since the area formed the western edge of the high ground, anyone standing on the upper part of the garden could enjoy a broad prospect opening out to the west."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "empty piece of land",
+      "t": "a piece of land",
+      "n": "一区画の土地。原文の「空地」。"
+     },
+     {
+      "m": "square meters",
+      "t": "square meter",
+      "n": "平方メートル。「二百坪」は約660㎡。"
+     },
+     {
+      "m": "medicine garden",
+      "t": "medicine",
+      "n": "薬。原文の「薬園」＝薬草を育てる畑。"
+     },
+     {
+      "m": "directly owned",
+      "t": "directly",
+      "n": "直接に。原文の「幕府直轄の」。"
+     },
+     {
+      "m": "high ground",
+      "t": "high ground",
+      "n": "高台。"
+     },
+     {
+      "m": "view",
+      "t": "view",
+      "n": "眺め。原文の「展望」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "urged Noboru on",
+      "t": "urge ~ on",
+      "n": "〜を促す、せき立てる。原文の「うながして」。"
+     },
+     {
+      "m": "tsubo",
+      "t": "tsubo",
+      "n": "坪。面積の単位で、約3.3平方メートル。"
+     },
+     {
+      "m": "medicinal herb garden",
+      "t": "medicinal herb",
+      "n": "薬草。"
+     },
+     {
+      "m": "surrounded by",
+      "t": "be surrounded by ~",
+      "n": "〜に囲まれている。"
+     },
+     {
+      "m": "originally",
+      "t": "originally",
+      "n": "もともと。原文の「元来」。"
+     },
+     {
+      "m": "edge",
+      "t": "edge",
+      "n": "端。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "vacant lot",
+      "t": "vacant lot",
+      "n": "空き地。"
+     },
+     {
+      "m": "in extent",
+      "t": "in extent",
+      "n": "広さが〜で。"
+     },
+     {
+      "m": "physic garden",
+      "t": "physic garden",
+      "n": "薬草園（physic は古い語で「薬」）。"
+     },
+     {
+      "m": "cultivated",
+      "t": "cultivate",
+      "n": "栽培する。"
+     },
+     {
+      "m": "plantations",
+      "t": "plantation",
+      "n": "栽培地。原文の「栽園」。"
+     },
+     {
+      "m": "apiece",
+      "t": "apiece",
+      "n": "それぞれ、一つにつき。"
+     },
+     {
+      "m": "prospect",
+      "t": "prospect",
+      "n": "眺望、見晴らし。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "栽園は単調だった。冬なので、薬用の木や草本は殆んど枯れており、藁で霜囲いをした脇のところに、それぞれの品名を書いた小さな札が立ててあった。霜どけでぬかる畦道をいくと、係りの園夫たちが幾人かで、土をひろげたりかぶせてある藁を替えたりしてい、津川を見るとみな挨拶をした。津川はかれらに登をひきあわせ、かれらは登に向かって、自分たちの名を鄭重になのった。大きな躯の、肥えた老人が五平。枯木のようにひょろ長い、無表情な若者が吉太郎、そのほか次作、久助、富五郎などという名を、登は覚えた。",
+   "easy": [
+    "The gardens were plain and all looked the same.",
+    "It was winter, so almost all the medicine trees and plants were dead and brown.",
+    "They were covered with straw to keep the frost away.",
+    "Next to them stood small signs with the names of the plants.",
+    "The two men walked along a path between the fields.",
+    "It was muddy because the frost was melting.",
+    "Several garden workers were spreading soil and changing the straw covers.",
+    "When they saw Tsugawa, they all greeted him.",
+    "Tsugawa introduced Noboru to them, and they politely told Noboru their names.",
+    "The fat old man with a big body was Gohei.",
+    "The young man who was tall and thin like a dead tree, with no expression on his face, was Kichitaro.",
+    "Noboru also learned the names of Jisaku, Kyusuke, Tomigoro, and others."
+   ],
+   "mid": [
+    "The gardens were monotonous.",
+    "Since it was winter, the medicinal trees and plants were almost all withered, and beside each straw frost cover stood a small sign with the name of the plant.",
+    "As they walked along a path between the fields, muddy from the melting frost, several gardeners were spreading soil or replacing the straw covers, and they all greeted Tsugawa when they saw him.",
+    "Tsugawa introduced Noboru to them, and they respectfully told him their names.",
+    "The fat old man with the large body was Gohei.",
+    "The expressionless young man, tall and thin like a dead tree, was Kichitaro, and Noboru also learned other names, such as Jisaku, Kyusuke, and Tomigoro."
+   ],
+   "adv": [
+    "The plantations were monotonous.",
+    "It being winter, the medicinal trees and herbs were nearly all withered, and beside their straw wrappings against the frost stood little tags inscribed with the name of each variety.",
+    "Along the footpath between the plots, miry with thawing frost, a number of gardeners were at work spreading soil or renewing the straw, and at the sight of Tsugawa they all offered their greetings.",
+    "Tsugawa presented Noboru to them, and they in turn gave him their names with great courtesy.",
+    "The corpulent old man with the massive frame was Gohei.",
+    "The expressionless youth, lanky as a withered tree, was Kichitaro; and there were others whose names Noboru committed to memory — Jisaku, Kyusuke, Tomigoro."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "plain",
+      "t": "plain",
+      "n": "飾り気のない、変化のない。原文の「単調」。"
+     },
+     {
+      "m": "straw",
+      "t": "straw",
+      "n": "わら。"
+     },
+     {
+      "m": "frost",
+      "t": "frost",
+      "n": "霜。"
+     },
+     {
+      "m": "muddy",
+      "t": "muddy",
+      "n": "ぬかるんだ。原文の「霜どけでぬかる」。"
+     },
+     {
+      "m": "politely",
+      "t": "politely",
+      "n": "ていねいに。原文の「鄭重に」。"
+     },
+     {
+      "m": "expression",
+      "t": "expression",
+      "n": "表情。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "monotonous",
+      "t": "monotonous",
+      "n": "単調な。"
+     },
+     {
+      "m": "withered",
+      "t": "withered",
+      "n": "枯れた。"
+     },
+     {
+      "m": "replacing",
+      "t": "replace",
+      "n": "取り替える。"
+     },
+     {
+      "m": "respectfully",
+      "t": "respectfully",
+      "n": "うやうやしく、ていねいに。"
+     },
+     {
+      "m": "expressionless",
+      "t": "expressionless",
+      "n": "無表情な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "inscribed with",
+      "t": "be inscribed with ~",
+      "n": "〜が書かれている。"
+     },
+     {
+      "m": "variety",
+      "t": "variety",
+      "n": "品種。原文の「品名」。"
+     },
+     {
+      "m": "miry",
+      "t": "miry",
+      "n": "ぬかるんだ。"
+     },
+     {
+      "m": "in turn",
+      "t": "in turn",
+      "n": "（それに応じて）今度は。"
+     },
+     {
+      "m": "corpulent",
+      "t": "corpulent",
+      "n": "肥満した（改まった語）。"
+     },
+     {
+      "m": "lanky",
+      "t": "lanky",
+      "n": "ひょろ長い。"
+     },
+     {
+      "m": "committed to memory",
+      "t": "commit ~ to memory",
+      "n": "〜を記憶する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "「五平のぐあいはどうだ」と津川は五平に訊いた、「まだやれないか」",
+   "easy": [
+    "\"How is the 'Gohei' doing?\" Tsugawa asked Gohei.",
+    "\"Can't we have it yet?\""
+   ],
+   "mid": [
+    "\"How is the 'Gohei' coming along?\" Tsugawa asked Gohei.",
+    "\"Isn't it ready yet?\""
+   ],
+   "adv": [
+    "\"How's the 'Gohei' coming along?\" Tsugawa asked the old man.",
+    "\"Not fit to drink yet?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "How is the 'Gohei' doing",
+      "t": "how is ~ doing",
+      "n": "〜の具合はどうか。「五平」は、五平がつくっている酒を指すと解釈した。"
+     },
+     {
+      "m": "yet",
+      "t": "not ~ yet",
+      "n": "まだ〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "coming along",
+      "t": "come along",
+      "n": "（物事が）進む、はかどる。原文の「ぐあいはどうだ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "coming along",
+      "t": "come along",
+      "n": "進む、はかどる。"
+     },
+     {
+      "m": "fit to drink",
+      "t": "fit to ~",
+      "n": "〜するのに適した。原文の「まだやれないか」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「そろそろというところでしょうな」と老人は肥えた二重顎を指で掻きながら、うっとりしたように眼を細めて、うなずいた、「さよう、まあそろそろというところでしょう」",
+   "easy": [
+    "\"It's almost time, I think,\" the old man said.",
+    "He scratched his fat double chin with his finger.",
+    "He made his eyes narrow, as if he were in a happy dream, and nodded.",
+    "\"Yes, well, it's almost time.\""
+   ],
+   "mid": [
+    "\"I'd say it's nearly ready,\" said the old man.",
+    "He scratched his fat double chin with a finger, narrowed his eyes dreamily, and nodded.",
+    "\"Yes, well, I'd say it's nearly ready.\""
+   ],
+   "adv": [
+    "\"Getting on for ready, I should say,\" said the old man.",
+    "Scratching his fleshy double chin with one finger, he narrowed his eyes as if in rapture and nodded.",
+    "\"Yes, indeed — getting on for ready, I should say.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "almost time",
+      "t": "almost time",
+      "n": "もうそろそろ。原文の「そろそろというところ」。"
+     },
+     {
+      "m": "scratched",
+      "t": "scratch",
+      "n": "かく。"
+     },
+     {
+      "m": "double chin",
+      "t": "double chin",
+      "n": "二重あご。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nearly",
+      "t": "nearly",
+      "n": "ほとんど、もう少しで。"
+     },
+     {
+      "m": "narrowed his eyes",
+      "t": "narrow one's eyes",
+      "n": "目を細める。"
+     },
+     {
+      "m": "dreamily",
+      "t": "dreamily",
+      "n": "うっとりと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Getting on for",
+      "t": "get on for ~",
+      "n": "そろそろ〜になる（英国風の言い方）。"
+     },
+     {
+      "m": "fleshy",
+      "t": "fleshy",
+      "n": "肉づきのよい。"
+     },
+     {
+      "m": "in rapture",
+      "t": "in rapture",
+      "n": "うっとりして。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「おれはこの月いっぱいでやめるんだが、それまでに味がみたいもんだな」",
+   "easy": [
+    "\"I'm leaving this job at the end of this month.",
+    "I want to taste it before then.\""
+   ],
+   "mid": [
+    "\"I'm quitting at the end of this month, but I'd like to have a taste before then.\""
+   ],
+   "adv": [
+    "\"I'm giving up this post at the end of the month, but I'd like a taste of it before I go.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at the end of",
+      "t": "at the end of ~",
+      "n": "〜の終わりに。原文の「この月いっぱいで」。"
+     },
+     {
+      "m": "taste",
+      "t": "taste",
+      "n": "味わう。原文の「味がみたい」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "quitting",
+      "t": "quit",
+      "n": "辞める。"
+     },
+     {
+      "m": "before then",
+      "t": "before then",
+      "n": "その時までに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "giving up this post",
+      "t": "give up one's post",
+      "n": "職を辞める。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「さてね」と老人は慎重に云った、「たぶんよかろうとは思うが、さて、どんなものかね」",
+   "easy": [
+    "\"Well, now,\" the old man said carefully.",
+    "\"I think it's probably all right.",
+    "But I wonder.\""
+   ],
+   "mid": [
+    "\"Well, let me see,\" the old man said cautiously.",
+    "\"I think it's probably fine, but, well, I can't be sure.\""
+   ],
+   "adv": [
+    "\"Well, now,\" said the old man guardedly.",
+    "\"I fancy it'll do, most likely, but there — who can say?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "carefully",
+      "t": "carefully",
+      "n": "慎重に。"
+     },
+     {
+      "m": "I wonder",
+      "t": "I wonder",
+      "n": "どうだろうか。原文の「どんなものかね」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "let me see",
+      "t": "let me see",
+      "n": "ええと、そうですね。"
+     },
+     {
+      "m": "cautiously",
+      "t": "cautiously",
+      "n": "用心深く、慎重に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "guardedly",
+      "t": "guardedly",
+      "n": "慎重に、言葉を選んで。"
+     },
+     {
+      "m": "I fancy",
+      "t": "I fancy ~",
+      "n": "〜だと思う（英国風の言い方）。"
+     },
+     {
+      "m": "it'll do",
+      "t": "it will do",
+      "n": "それで十分だ、間に合う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「そのうちに小屋へいってみるよ」",
+   "easy": [
+    "\"I'll come to your hut one of these days.\""
+   ],
+   "mid": [
+    "\"I'll drop by your hut sometime soon.\""
+   ],
+   "adv": [
+    "\"I'll look in at your hut one of these days.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hut",
+      "t": "hut",
+      "n": "小屋。"
+     },
+     {
+      "m": "one of these days",
+      "t": "one of these days",
+      "n": "近いうちに。原文の「そのうちに」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "drop by",
+      "t": "drop by ~",
+      "n": "〜にちょっと立ち寄る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "look in at",
+      "t": "look in at ~",
+      "n": "〜にちょっと寄る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "津川はそう云ってそこをはなれた。",
+   "easy": [
+    "Tsugawa said this and walked away."
+   ],
+   "mid": [
+    "With these words, Tsugawa left the place."
+   ],
+   "adv": [
+    "With that, Tsugawa moved on."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "walked away",
+      "t": "walk away",
+      "n": "歩き去る。原文の「はなれた」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "With these words",
+      "t": "with these words",
+      "n": "こう言って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "With that",
+      "t": "with that",
+      "n": "そう言うと。"
+     },
+     {
+      "m": "moved on",
+      "t": "move on",
+      "n": "先へ進む。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「えびづる草の実で酒をつくっているんです」と歩きながら津川が云った、「色は黒いし舌ざわりもちょっと濃厚すぎるが、うまい酒です、赤髯が薬用につくらせるんですがね、そのうちにいちどためしてみましょう」",
+   "easy": [
+    "\"He is making wine from the berries of a wild grape plant,\" Tsugawa said as they walked.",
+    "\"It's dark, and it feels a little too thick on the tongue, but it's good wine.",
+    "Red Beard has him make it for medicine.",
+    "Let's try some one day soon.\""
+   ],
+   "mid": [
+    "\"He's making wine from wild grapes,\" Tsugawa said as they walked.",
+    "\"It's dark in color, and it feels a little too thick on the tongue, but it's good wine.",
+    "Red Beard has him make it for medicinal use; let's try it sometime soon.\""
+   ],
+   "adv": [
+    "\"He's making wine from the fruit of the wild vine,\" Tsugawa said as they walked.",
+    "\"It's black, and a shade too heavy on the tongue, but it's good stuff.",
+    "Red Beard has it made for medicinal purposes — we must sample it one of these days.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "berries",
+      "t": "berry",
+      "n": "小さな実。原文の「実」。"
+     },
+     {
+      "m": "wild grape plant",
+      "t": "wild grape",
+      "n": "野ブドウの仲間。原文の「えびづる」。"
+     },
+     {
+      "m": "thick",
+      "t": "thick",
+      "n": "濃い。原文の「濃厚」。"
+     },
+     {
+      "m": "has him make",
+      "t": "have ~ do",
+      "n": "〜に…させる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on the tongue",
+      "t": "on the tongue",
+      "n": "舌に触れて。原文の「舌ざわり」。"
+     },
+     {
+      "m": "for medicinal use",
+      "t": "medicinal use",
+      "n": "薬用。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wild vine",
+      "t": "vine",
+      "n": "つる植物、ブドウの木。ここでは「えびづる」。"
+     },
+     {
+      "m": "a shade too",
+      "t": "a shade too ~",
+      "n": "ほんの少し〜すぎる。"
+     },
+     {
+      "m": "sample",
+      "t": "sample",
+      "n": "試食・試飲する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "薬園を出ると、津川は北の病棟のほうへ向かった。",
+   "easy": [
+    "They left the medicine garden, and Tsugawa walked toward the north patients' building."
+   ],
+   "mid": [
+    "When they left the herb garden, Tsugawa headed for the north ward."
+   ],
+   "adv": [
+    "On leaving the physic garden, Tsugawa made for the north ward."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "toward",
+      "t": "toward ~",
+      "n": "〜のほうへ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "headed for",
+      "t": "head for ~",
+      "n": "〜へ向かう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "On leaving",
+      "t": "on ~ing",
+      "n": "〜するとすぐに。"
+     },
+     {
+      "m": "made for",
+      "t": "make for ~",
+      "n": "〜へ向かう。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そちらには風よけのためだろうか、大きな椎や、みずならや、椿や、松や杉などの林があり、ふかい竹やぶなどもあったが、その竹やぶに囲まれるように、新らしく建てられたらしい、一と棟の家があった。津川はその家のほうへ近よろうとしたが、気が変ったとみえ、頭を振りながらとおりすぎた。",
+   "easy": [
+    "There was a group of big trees there, perhaps to stop the wind.",
+    "There were large oaks, camellias, pines, cedars, and other trees.",
+    "There was also a thick bamboo grove.",
+    "Inside the bamboo stood a house.",
+    "It looked newly built.",
+    "Tsugawa started to go near the house.",
+    "But he seemed to change his mind.",
+    "He shook his head and walked past it."
+   ],
+   "mid": [
+    "On that side, perhaps as protection from the wind, there was a wood of large chinquapins, oaks, camellias, pines, cedars, and other trees, as well as a deep bamboo grove, and surrounded by that bamboo stood a single house that seemed to be newly built.",
+    "Tsugawa started to go up to the house, but he seemed to change his mind and walked past, shaking his head."
+   ],
+   "adv": [
+    "On that side, as a windbreak perhaps, there was a wood of great chinquapins, mizunara oaks, camellias, pines and cedars, together with a dense bamboo grove, and there, as though walled in by the bamboo, stood a solitary house, to all appearances newly built.",
+    "Tsugawa made as if to approach it, but evidently thought better of it and passed by with a shake of his head."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "to stop the wind",
+      "t": "stop",
+      "n": "止める。原文の「風よけのため」。"
+     },
+     {
+      "m": "camellias",
+      "t": "camellia",
+      "n": "椿。"
+     },
+     {
+      "m": "cedars",
+      "t": "cedar",
+      "n": "杉（英語では Japanese cedar）。"
+     },
+     {
+      "m": "bamboo grove",
+      "t": "grove",
+      "n": "小さな林。bamboo grove＝竹やぶ。"
+     },
+     {
+      "m": "change his mind",
+      "t": "change one's mind",
+      "n": "気が変わる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "protection from",
+      "t": "protection from ~",
+      "n": "〜から守るもの。"
+     },
+     {
+      "m": "chinquapins",
+      "t": "chinquapin",
+      "n": "椎（しい）の木。"
+     },
+     {
+      "m": "go up to",
+      "t": "go up to ~",
+      "n": "〜に近づく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "windbreak",
+      "t": "windbreak",
+      "n": "風よけ、防風林。"
+     },
+     {
+      "m": "mizunara oaks",
+      "t": "mizunara oak",
+      "n": "ミズナラ。"
+     },
+     {
+      "m": "dense",
+      "t": "dense",
+      "n": "密生した。"
+     },
+     {
+      "m": "solitary",
+      "t": "solitary",
+      "n": "ただ一つの。原文の「一と棟の」。"
+     },
+     {
+      "m": "to all appearances",
+      "t": "to all appearances",
+      "n": "どう見ても、見たところ。"
+     },
+     {
+      "m": "thought better of it",
+      "t": "think better of it",
+      "n": "考え直してやめる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「さっきのお杉、――南の口のところで会った女ですが」と津川は歩きながら云った、「あれはいまの家にいるんですよ、病気の女主人に付添っているんですがね」",
+   "easy": [
+    "\"Do you remember Osugi, the woman we met by the south door?\" Tsugawa said as he walked.",
+    "\"She lives in that house.",
+    "She takes care of her sick mistress.\""
+   ],
+   "mid": [
+    "\"That was Osugi earlier — the woman we met at the south door,\" Tsugawa said as he walked.",
+    "\"She lives in that house we just passed, looking after her sick mistress.\""
+   ],
+   "adv": [
+    "\"Osugi, just now — the woman we met by the south door,\" Tsugawa said as he walked.",
+    "\"She lives in that house back there, in attendance on her mistress, who is ill.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "takes care of",
+      "t": "take care of ~",
+      "n": "〜の世話をする。原文の「付添っている」。"
+     },
+     {
+      "m": "mistress",
+      "t": "mistress",
+      "n": "女主人。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "looking after",
+      "t": "look after ~",
+      "n": "〜の世話をする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in attendance on",
+      "t": "in attendance on ~",
+      "n": "〜に付き添って。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あの家も病室ですか」",
+   "easy": [
+    "\"Is that house for patients, too?\""
+   ],
+   "mid": [
+    "\"Is that house a sickroom, too?\""
+   ],
+   "adv": [
+    "\"Is that house a sickroom as well?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "patients",
+      "t": "patient",
+      "n": "患者。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sickroom",
+      "t": "sickroom",
+      "n": "病室。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "as well",
+      "t": "as well",
+      "n": "〜もまた。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「娘の親が自費で建てたんです、娘というのが特別な病人でしてね」",
+   "easy": [
+    "\"The girl's father and mother built it with their own money.",
+    "The girl is a special kind of patient, you see.\""
+   ],
+   "mid": [
+    "\"The girl's parents built it at their own expense.",
+    "The girl is a rather special patient, you see.\""
+   ],
+   "adv": [
+    "\"The daughter's parents had it built at their own expense.",
+    "She's a rather special case, you see.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "with their own money",
+      "t": "one's own",
+      "n": "自分自身の。原文の「自費で」。"
+     },
+     {
+      "m": "special",
+      "t": "special",
+      "n": "特別な。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "at their own expense",
+      "t": "at one's own expense",
+      "n": "自費で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "had it built",
+      "t": "have ~ built",
+      "n": "〜を建てさせる。"
+     },
+     {
+      "m": "case",
+      "t": "case",
+      "n": "患者、症例。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "津川は乾いたような声で話した。",
+   "easy": [
+    "Tsugawa's voice sounded dry as he told the story."
+   ],
+   "mid": [
+    "Tsugawa spoke in a voice that sounded dry."
+   ],
+   "adv": [
+    "Tsugawa told the story in a voice that seemed parched."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dry",
+      "t": "dry",
+      "n": "乾いた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sounded",
+      "t": "sound ~",
+      "n": "〜に聞こえる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "parched",
+      "t": "parched",
+      "n": "からからに乾いた。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "身許は厳秘になっているのでわからないが、相当な富豪の娘らしい。年は二十二か三くらいになるだろう。名はゆみといい、縹緻もめだつほうである。発病したのは十六の年で、初めは狂気とはわからなかった。婚約のきまっていた男があり、それが急に破約してほかの娘と結婚し、そのために一年ほど気鬱症のようになった。それが治ったと思われるころ、店の者を殺したのである。そこでは十七八人も人を使っているのだが、二年ばかりのあいだに三人、一人はあぶないところを助かったが、若い二人はゆみのために殺されてしまった。",
+   "easy": [
+    "Her family name was kept a strict secret, so nobody knew who she was.",
+    "But she seemed to be the daughter of a very rich man.",
+    "She was probably about twenty-two or twenty-three.",
+    "Her name was Yumi, and she was strikingly pretty.",
+    "She became ill when she was sixteen.",
+    "At first, people did not know that it was madness.",
+    "There was a man she was going to marry.",
+    "He suddenly broke his promise and married another girl.",
+    "Because of that, Yumi was very sad and low for about a year.",
+    "Then, when she seemed to be well again, she killed a man who worked in the family's shop.",
+    "Seventeen or eighteen people worked there.",
+    "In about two years, she attacked three of them.",
+    "One was nearly killed but was saved.",
+    "The other two, both young men, were killed by Yumi."
+   ],
+   "mid": [
+    "Her identity was a strict secret, so he didn't know the details, but she seemed to be the daughter of a very wealthy man.",
+    "She was probably twenty-two or twenty-three years old.",
+    "Her name was Yumi, and her looks were striking, too.",
+    "She became ill at sixteen, and at first nobody realized that it was madness.",
+    "There was a man she was engaged to, but he suddenly broke off the engagement and married another girl, and because of this she fell into something like depression for about a year.",
+    "Just when she seemed to have recovered, she killed someone who worked at the family's shop.",
+    "The family employed seventeen or eighteen people there, and in about two years she attacked three of them; one had a narrow escape, but the two young ones were killed by Yumi."
+   ],
+   "adv": [
+    "Her identity was held in strict confidence, so nothing was known for certain, but she appeared to be the daughter of a man of considerable wealth.",
+    "She would be twenty-two or twenty-three.",
+    "Her name was Yumi, and she was a girl of striking looks.",
+    "The illness had come on in her sixteenth year, and at first it was not recognized as madness.",
+    "There had been a man to whom she was betrothed; he abruptly broke off the engagement and married another girl, and as a result she had sunk for a year or so into a kind of melancholia.",
+    "Then, about the time she was thought to have recovered, she killed one of the shop's employees.",
+    "The house kept seventeen or eighteen people in its service, and in the space of some two years there were three victims: one came through by a hair's breadth, but the other two, both young men, died at Yumi's hands."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "strict secret",
+      "t": "strict",
+      "n": "厳しい。原文の「厳秘」。"
+     },
+     {
+      "m": "strikingly",
+      "t": "strikingly",
+      "n": "目立って、際立って。"
+     },
+     {
+      "m": "madness",
+      "t": "madness",
+      "n": "狂気。"
+     },
+     {
+      "m": "broke his promise",
+      "t": "break one's promise",
+      "n": "約束を破る。原文の「破約して」。"
+     },
+     {
+      "m": "low",
+      "t": "low",
+      "n": "元気がない、気が沈んだ。原文の「気鬱症」。"
+     },
+     {
+      "m": "attacked",
+      "t": "attack",
+      "n": "襲う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "identity",
+      "t": "identity",
+      "n": "身元。"
+     },
+     {
+      "m": "wealthy",
+      "t": "wealthy",
+      "n": "裕福な。"
+     },
+     {
+      "m": "striking",
+      "t": "striking",
+      "n": "人目を引く。"
+     },
+     {
+      "m": "engaged to",
+      "t": "be engaged to ~",
+      "n": "〜と婚約している。"
+     },
+     {
+      "m": "depression",
+      "t": "depression",
+      "n": "うつ病。"
+     },
+     {
+      "m": "recovered",
+      "t": "recover",
+      "n": "回復する。"
+     },
+     {
+      "m": "narrow escape",
+      "t": "have a narrow escape",
+      "n": "かろうじて助かる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in strict confidence",
+      "t": "in strict confidence",
+      "n": "極秘で。"
+     },
+     {
+      "m": "in her sixteenth year",
+      "t": "in one's sixteenth year",
+      "n": "（数え）十六の年に。"
+     },
+     {
+      "m": "betrothed",
+      "t": "betrothed",
+      "n": "婚約している（古風な語）。"
+     },
+     {
+      "m": "melancholia",
+      "t": "melancholia",
+      "n": "憂鬱症（昔の医学用語）。"
+     },
+     {
+      "m": "in its service",
+      "t": "in one's service",
+      "n": "〜に雇われて。"
+     },
+     {
+      "m": "by a hair's breadth",
+      "t": "by a hair's breadth",
+      "n": "間一髪で。"
+     },
+     {
+      "m": "at Yumi's hands",
+      "t": "at ~'s hands",
+      "n": "〜の手にかかって。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     5,
+     6,
+     6,
+     6,
+     6
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "ja": "「それがただ殺すだけでないんです、いろじかけで、男の自由を奪っておいてからやるんですよ」と津川は唇を舐めた、「あぶなく助かった男の話なんですがね、初めに娘のほうから恋をしかけて、男に寝間へ忍んで来させる、それから相当ないろもようがあるらしいんだが、すっかり男がのぼせあがって、無抵抗な状態になったとき、釵でぐっとやるんだそうです」",
+   "easy": [
+    "\"And she doesn't just kill them.",
+    "First, she uses love to make them helpless, and then she does it,\" Tsugawa said, and he licked his lips.",
+    "\"This is what the man who was saved told people.",
+    "First, the girl acts as if she is in love with him.",
+    "She gets him to come secretly to her bedroom.",
+    "Then, it seems, there is a lot of lovemaking.",
+    "The man loses his head completely and can't fight back.",
+    "At that moment, they say, she stabs him hard with her hairpin.\""
+   ],
+   "mid": [
+    "\"And it's not just that she kills them; she seduces them and takes away their freedom to act before she does it,\" said Tsugawa, licking his lips.",
+    "\"This is the story of the man who barely survived: first the girl makes advances and gets the man to steal into her bedroom, then it seems there's quite a love scene, and when the man has completely lost his head and can't resist, she stabs him hard with her hairpin.\""
+   ],
+   "adv": [
+    "\"And it isn't simple killing, either; she does it only after she has used her charms to rob the man of all power to act,\" said Tsugawa, licking his lips.",
+    "\"This comes from the man who had the narrow escape: the girl first makes the advances and has him steal into her bedchamber, after which there's a good deal of amorous play, it seems, and then, when he's quite beside himself and past all resistance, in goes the hairpin.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "helpless",
+      "t": "helpless",
+      "n": "無力な、抵抗できない。原文の「自由を奪って」。"
+     },
+     {
+      "m": "licked his lips",
+      "t": "lick one's lips",
+      "n": "唇をなめる。"
+     },
+     {
+      "m": "secretly",
+      "t": "secretly",
+      "n": "こっそり。原文の「忍んで」。"
+     },
+     {
+      "m": "loses his head",
+      "t": "lose one's head",
+      "n": "のぼせる、我を忘れる。"
+     },
+     {
+      "m": "stabs",
+      "t": "stab",
+      "n": "突き刺す。原文の「ぐっとやる」。"
+     },
+     {
+      "m": "hairpin",
+      "t": "hairpin",
+      "n": "かんざし。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "seduces",
+      "t": "seduce",
+      "n": "誘惑する。原文の「いろじかけ」。"
+     },
+     {
+      "m": "barely survived",
+      "t": "barely",
+      "n": "かろうじて。"
+     },
+     {
+      "m": "makes advances",
+      "t": "make advances",
+      "n": "言い寄る。原文の「恋をしかけて」。"
+     },
+     {
+      "m": "steal into",
+      "t": "steal into ~",
+      "n": "〜に忍び込む。"
+     },
+     {
+      "m": "resist",
+      "t": "resist",
+      "n": "抵抗する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "charms",
+      "t": "charm",
+      "n": "（女性の）魅力、色香。"
+     },
+     {
+      "m": "rob the man of",
+      "t": "rob ~ of …",
+      "n": "〜から…を奪う。"
+     },
+     {
+      "m": "bedchamber",
+      "t": "bedchamber",
+      "n": "寝室（古風な語）。"
+     },
+     {
+      "m": "amorous",
+      "t": "amorous",
+      "n": "恋愛の、色っぽい。"
+     },
+     {
+      "m": "beside himself",
+      "t": "beside oneself",
+      "n": "我を忘れて。"
+     },
+     {
+      "m": "past all resistance",
+      "t": "past ~",
+      "n": "〜の及ばない、もう〜できない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は眉をひそめ、低い声でそっとつぶやいた、「男に裏切られたことが原因なんだな」",
+   "easy": [
+    "Noboru frowned and said quietly to himself, \"So it started because a man betrayed her.\""
+   ],
+   "mid": [
+    "Noboru frowned and murmured in a low voice, \"So the cause was being betrayed by a man.\""
+   ],
+   "adv": [
+    "Noboru knit his brows and murmured softly, \"So the cause was a man's betrayal.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "frowned",
+      "t": "frown",
+      "n": "眉をひそめる。"
+     },
+     {
+      "m": "betrayed",
+      "t": "betray",
+      "n": "裏切る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "murmured",
+      "t": "murmur",
+      "n": "つぶやく。"
+     },
+     {
+      "m": "cause",
+      "t": "cause",
+      "n": "原因。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "knit his brows",
+      "t": "knit one's brows",
+      "n": "眉をひそめる。"
+     },
+     {
+      "m": "betrayal",
+      "t": "betrayal",
+      "n": "裏切り。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「赤髯のみたては違います」と津川がまた唇を舐めて云った、「一種の先天的な色情狂だというんです、狂気というよりも、むしろ狂的躰質だと赤髯は云っていますよ」",
+   "easy": [
+    "\"Red Beard thinks something different,\" Tsugawa said, and he licked his lips again.",
+    "\"He says she was born with a kind of sex madness.",
+    "He says it is not really madness.",
+    "It is more that her body and nature were made that way.\""
+   ],
+   "mid": [
+    "\"Red Beard's diagnosis is different,\" said Tsugawa, licking his lips again.",
+    "\"He says it's a kind of sexual mania she was born with, and that it's not so much madness as an abnormal constitution.\""
+   ],
+   "adv": [
+    "\"That's not Red Beard's diagnosis,\" said Tsugawa, licking his lips once more.",
+    "\"He calls it a form of congenital erotomania — less insanity, he says, than an insane constitution.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "born with",
+      "t": "be born with ~",
+      "n": "〜を持って生まれる。原文の「先天的な」。"
+     },
+     {
+      "m": "nature",
+      "t": "nature",
+      "n": "生まれつきの性質。原文の「躰質」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "diagnosis",
+      "t": "diagnosis",
+      "n": "診断。原文の「みたて」。"
+     },
+     {
+      "m": "mania",
+      "t": "mania",
+      "n": "異常な熱狂、〜狂。"
+     },
+     {
+      "m": "not so much madness as",
+      "t": "not so much A as B",
+      "n": "AというよりむしろB。"
+     },
+     {
+      "m": "constitution",
+      "t": "constitution",
+      "n": "体質。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "congenital",
+      "t": "congenital",
+      "n": "先天的な。"
+     },
+     {
+      "m": "erotomania",
+      "t": "erotomania",
+      "n": "色情狂（昔の医学用語）。"
+     },
+     {
+      "m": "insanity",
+      "t": "insanity",
+      "n": "狂気。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登の頭に殺人淫楽、という意味の言葉がうかんだ。長崎で勉強したときに、和蘭の医書でそういう症例をまなんだ。日本にも昔からあったといって、同じような例を幾つか指摘されたし、その筆記もとっておいた。",
+   "easy": [
+    "Some words came into Noboru's mind.",
+    "They meant \"getting pleasure from killing.\"",
+    "When he studied in Nagasaki, he read about such patients in a Dutch medical book.",
+    "His teachers said that there had been such people in Japan, too, since long ago.",
+    "They showed him several examples, and he still had his notes."
+   ],
+   "mid": [
+    "A phrase meaning \"pleasure in murder\" came into Noboru's mind.",
+    "When he was studying in Nagasaki, he had learned about such cases in a Dutch medical book.",
+    "He had been told that they had existed in Japan, too, since the old days, several similar examples had been pointed out to him, and he had kept notes on them."
+   ],
+   "adv": [
+    "A term signifying \"lust murder\" rose in Noboru's mind.",
+    "While studying in Nagasaki he had read of such cases in a Dutch medical text.",
+    "He had been told that they had been known in Japan, too, from of old; a number of parallel instances had been pointed out to him, and he had taken notes on these and kept them."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "came into Noboru's mind",
+      "t": "come into ~'s mind",
+      "n": "〜の頭に浮かぶ。"
+     },
+     {
+      "m": "pleasure",
+      "t": "pleasure",
+      "n": "快楽、喜び。原文の「淫楽」。"
+     },
+     {
+      "m": "Dutch",
+      "t": "Dutch",
+      "n": "オランダの。"
+     },
+     {
+      "m": "notes",
+      "t": "note",
+      "n": "筆記、メモ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "phrase",
+      "t": "phrase",
+      "n": "言葉、言い回し。"
+     },
+     {
+      "m": "cases",
+      "t": "case",
+      "n": "症例。"
+     },
+     {
+      "m": "pointed out",
+      "t": "point out",
+      "n": "指摘する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "signifying",
+      "t": "signify",
+      "n": "意味する。"
+     },
+     {
+      "m": "lust murder",
+      "t": "lust murder",
+      "n": "殺人淫楽。快楽のための殺人。"
+     },
+     {
+      "m": "from of old",
+      "t": "from of old",
+      "n": "昔から。"
+     },
+     {
+      "m": "parallel instances",
+      "t": "parallel",
+      "n": "類似の。instance＝例。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "親のちからもあったろうが、娘は罪にならなかった。殺された相手は店の使用人であり、主人の娘の寝間へ忍びこんだうえ手ごめにしようとした。表面はそのとおりだし、死人に口なしでそのままにすんだ。しかし三人めの手代が命びろいをして、初めて事情がわかり、新出去定が呼ばれた。去定は座敷牢を造って檻禁しろと云った。さもなければ、必ず同じようなことがくり返し行われるだろう。ほかの狂気とちがって色情から起こるものであり、その他の点では常人と少しも変らないから、檻禁する以外にふせぎようはないと主張した。しかし、家族や使用人の多い家なので、座敷牢を造ったり、そこへ檻禁したりすることは世間がうるさい。養生所の中へ家を建てるから、そちらで治療してもらえまいか、と親が云った。娘の狂気が治るにしろ、不治のまま死ぬにしろ、その建物は養生所へそのまま寄付するし、入費はいくらでも出す。そういうことで、一昨年の秋に家を建て、お杉という女中を伴れて、娘が移って来たのであった。",
+   "easy": [
+    "Her parents' power probably helped, but the girl was not punished.",
+    "The dead men had worked in the shop.",
+    "People believed that they had gone secretly into their master's daughter's bedroom and tried to take her by force.",
+    "That was how it looked, and dead men cannot speak, so nothing more was done.",
+    "But the third man, a shop clerk, lived.",
+    "Then people learned the truth for the first time, and Niide Kyojo was called.",
+    "Kyojo told them to make a locked room in the house and keep her in it.",
+    "He said that if they did not, the same thing would surely happen again and again.",
+    "Her illness was different from other kinds of madness, he said, because it came from sexual desire.",
+    "In every other way, she was just like a normal person.",
+    "So the only way to stop it was to lock her up.",
+    "But it was a house with many family members and workers.",
+    "If they made a locked room and kept her there, people would talk.",
+    "So her parents asked, \"We will build a house inside the clinic, so could you treat her there?\"",
+    "They said that they would give the building to the clinic, whether the girl got well or died without getting well.",
+    "They would also pay any amount of money for the costs.",
+    "So the house was built in the fall of the year before last.",
+    "The girl moved there with a maid named Osugi."
+   ],
+   "mid": [
+    "Her parents' influence probably played a part, but the girl was not charged with any crime.",
+    "The men who were killed were employees of the shop, and they had supposedly stolen into the bedroom of their master's daughter and tried to force themselves on her.",
+    "On the surface, that was what had happened, and since dead men tell no tales, the matter ended there.",
+    "However, when the third man, a shop clerk, escaped with his life, the truth became known for the first time, and Niide Kyojo was called in.",
+    "Kyojo told them to build a locked room in the house and confine her there.",
+    "Otherwise, he said, the same thing would certainly be repeated again and again.",
+    "He insisted that, unlike other kinds of madness, hers came from sexual desire, and that since she was no different from a normal person in any other way, there was no way to prevent it except to confine her.",
+    "But it was a house with a large family and many employees, and building such a room and confining her in it would cause gossip.",
+    "Her parents asked if he could treat her at the clinic instead, if they built a house on its grounds.",
+    "Whether the girl's madness was cured or she died uncured, they would donate the building to the clinic just as it was, and they would pay any amount for the expenses.",
+    "That was how the house came to be built in the fall of the year before last, and the girl moved in, bringing a maid named Osugi with her."
+   ],
+   "adv": [
+    "Her parents' influence no doubt had something to do with it, but the girl was never held guilty.",
+    "The dead men were employees of the shop, who had stolen into the bedroom of their master's daughter and attempted to violate her.",
+    "Such were the facts on the face of it, and, dead men telling no tales, there the matter was allowed to rest.",
+    "But when the third victim, a shop clerk, escaped with his life, the true circumstances came to light at last, and Niide Kyojo was sent for.",
+    "Kyojo told them to construct a barred room in the house and confine her in it.",
+    "Failing that, the same thing was bound to occur over and over again.",
+    "Unlike other forms of madness, he maintained, this one sprang from carnal desire, and as she differed not in the least from an ordinary person in all other respects, there was no means of prevention short of confinement.",
+    "Theirs, however, was a house with a large family and many employees, and to build a barred room and shut her up in it would set tongues wagging.",
+    "Might she not be treated at the Yojosho, the parents asked, if they were to put up a house within its grounds?",
+    "Whether the girl was cured of her madness or died of it uncured, they would make over the building to the Yojosho as it stood, and they would meet the expenses, whatever these might be.",
+    "On those terms the house had been built in the autumn of the year before last, and the girl had moved into it, bringing with her a maid by the name of Osugi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "punished",
+      "t": "punish",
+      "n": "罰する。原文の「罪にならなかった」。"
+     },
+     {
+      "m": "by force",
+      "t": "by force",
+      "n": "力ずくで。原文の「手ごめに」。"
+     },
+     {
+      "m": "dead men cannot speak",
+      "t": "dead men",
+      "n": "死人。原文の「死人に口なし」。"
+     },
+     {
+      "m": "clerk",
+      "t": "clerk",
+      "n": "店員。原文の「手代（てだい）」。"
+     },
+     {
+      "m": "locked room",
+      "t": "locked",
+      "n": "鍵のかかった。原文の「座敷牢」。"
+     },
+     {
+      "m": "lock her up",
+      "t": "lock ~ up",
+      "n": "〜を閉じ込める。原文の「檻禁」。"
+     },
+     {
+      "m": "people would talk",
+      "t": "talk",
+      "n": "うわさをする。原文の「世間がうるさい」。"
+     },
+     {
+      "m": "treat",
+      "t": "treat",
+      "n": "治療する。"
+     },
+     {
+      "m": "the year before last",
+      "t": "the year before last",
+      "n": "おととし。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "influence",
+      "t": "influence",
+      "n": "影響力。原文の「ちから」。"
+     },
+     {
+      "m": "charged with",
+      "t": "be charged with ~",
+      "n": "〜の罪に問われる。"
+     },
+     {
+      "m": "supposedly",
+      "t": "supposedly",
+      "n": "〜ということになっている。"
+     },
+     {
+      "m": "dead men tell no tales",
+      "t": "dead men tell no tales",
+      "n": "死人に口なし（ことわざ）。"
+     },
+     {
+      "m": "escaped with his life",
+      "t": "escape with one's life",
+      "n": "命拾いをする。"
+     },
+     {
+      "m": "confine",
+      "t": "confine",
+      "n": "監禁する、閉じ込める。"
+     },
+     {
+      "m": "insisted",
+      "t": "insist",
+      "n": "強く主張する。"
+     },
+     {
+      "m": "gossip",
+      "t": "gossip",
+      "n": "うわさ話。"
+     },
+     {
+      "m": "donate",
+      "t": "donate",
+      "n": "寄付する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "held guilty",
+      "t": "hold ~ guilty",
+      "n": "〜を有罪とみなす。"
+     },
+     {
+      "m": "violate",
+      "t": "violate",
+      "n": "（女性に）乱暴する。"
+     },
+     {
+      "m": "on the face of it",
+      "t": "on the face of it",
+      "n": "表面上は。"
+     },
+     {
+      "m": "came to light",
+      "t": "come to light",
+      "n": "明るみに出る。"
+     },
+     {
+      "m": "barred room",
+      "t": "barred",
+      "n": "格子のはまった。原文の「座敷牢」。"
+     },
+     {
+      "m": "Failing that",
+      "t": "failing that",
+      "n": "そうしなければ。"
+     },
+     {
+      "m": "maintained",
+      "t": "maintain",
+      "n": "主張する。"
+     },
+     {
+      "m": "carnal",
+      "t": "carnal",
+      "n": "肉欲の。原文の「色情」。"
+     },
+     {
+      "m": "short of",
+      "t": "short of ~",
+      "n": "〜以外に。"
+     },
+     {
+      "m": "set tongues wagging",
+      "t": "set tongues wagging",
+      "n": "うわさの種になる。"
+     },
+     {
+      "m": "make over",
+      "t": "make over ~ to …",
+      "n": "〜を…に譲渡する。"
+     },
+     {
+      "m": "On those terms",
+      "t": "on ~ terms",
+      "n": "〜の条件で。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     5,
+     6,
+     6,
+     6,
+     7,
+     7,
+     8,
+     9,
+     9,
+     10,
+     10
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "ja": "「あの建物は全体が牢造りなんです」と津川は云った、「中は二た部屋に勝手があって、炊事も洗濯もぜんぶお杉がやるんです、必要な日用の品は、三日にいちどずつ実家から持って来るんですが、お杉が鍵を持っていて、家の中へは誰もいれないし、娘も一人では決して外へ出しません、あの家へはいるのは赤髯だけですよ」",
+   "easy": [
+    "\"That whole building is made like a jail,\" Tsugawa said.",
+    "\"Inside, there are two rooms and a kitchen.",
+    "Osugi does all the cooking and washing.",
+    "Someone brings the things they need every day from the girl's home once every three days.",
+    "But Osugi has the key, and she lets nobody into the house.",
+    "And she never lets the girl go out alone.",
+    "Red Beard is the only one who goes into that house.\""
+   ],
+   "mid": [
+    "\"That whole building is constructed like a jail,\" said Tsugawa.",
+    "\"Inside, there are two rooms and a kitchen, and Osugi does all the cooking and laundry; daily necessities are brought from the girl's home once every three days, but Osugi keeps the key and lets nobody into the house, and she never lets the girl go out alone, either.",
+    "The only person who goes into that house is Red Beard.\""
+   ],
+   "adv": [
+    "\"The whole of that building is constructed as a jail,\" said Tsugawa.",
+    "\"There are two rooms and a kitchen, and Osugi does every bit of the cooking and washing; what they need from day to day is brought from the family home once every three days, but Osugi holds the key and admits no one, nor does she ever let the girl out by herself — the only person who sets foot in that house is Red Beard.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "whole building",
+      "t": "whole",
+      "n": "全体の。"
+     },
+     {
+      "m": "jail",
+      "t": "jail",
+      "n": "牢屋。"
+     },
+     {
+      "m": "once every three days",
+      "t": "once every ~",
+      "n": "〜に一度。"
+     },
+     {
+      "m": "lets nobody into",
+      "t": "let ~ into …",
+      "n": "〜を…に入れる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "constructed",
+      "t": "construct",
+      "n": "建てる。"
+     },
+     {
+      "m": "laundry",
+      "t": "laundry",
+      "n": "洗濯。"
+     },
+     {
+      "m": "daily necessities",
+      "t": "necessity",
+      "n": "必需品。原文の「日用の品」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "every bit of",
+      "t": "every bit of ~",
+      "n": "〜の全部。"
+     },
+     {
+      "m": "admits",
+      "t": "admit",
+      "n": "中に入れる。"
+     },
+     {
+      "m": "sets foot in",
+      "t": "set foot in ~",
+      "n": "〜に足を踏み入れる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「治療法があるんですか」",
+   "easy": [
+    "\"Is there a way to treat her?\""
+   ],
+   "mid": [
+    "\"Is there any treatment for it?\""
+   ],
+   "adv": [
+    "\"Is there a treatment?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a way to treat",
+      "t": "a way to ~",
+      "n": "〜する方法。原文の「治療法」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "treatment",
+      "t": "treatment",
+      "n": "治療、治療法。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "treatment",
+      "t": "treatment",
+      "n": "治療、治療法。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「どうですかね」と津川は首を振った、「治療というよりもときどき起こる発作のほうが問題らしいですよ、そのために赤髯が特に調合をした薬をやるんですが、そうそう、さっきお杉が取りに来たのがその薬なんだが、赤髯は絶対にほかの者には調合させないし、ひじょうに効果のいい薬らしいですよ」",
+   "easy": [
+    "\"I don't know,\" Tsugawa said, and he shook his head.",
+    "\"It seems that the bigger problem is not treating her, but the attacks she has now and then.",
+    "Red Beard gives her a special medicine for them.",
+    "He mixes it himself.",
+    "Oh, yes, that is the medicine Osugi came for a little while ago.",
+    "Red Beard never lets anyone else mix it.",
+    "They say it works very well.\""
+   ],
+   "mid": [
+    "\"I wonder,\" said Tsugawa, shaking his head.",
+    "\"The problem seems to be the attacks she has from time to time rather than the treatment, and Red Beard gives her a medicine he mixes specially for them.",
+    "Oh, yes, that's the medicine Osugi came to get a little while ago.",
+    "Red Beard absolutely never lets anyone else prepare it, and it seems to be extremely effective.\""
+   ],
+   "adv": [
+    "\"Who knows?\" said Tsugawa with a shake of his head.",
+    "\"It seems to be less a question of treatment than of the fits that come on from time to time; for those Red Beard gives her a medicine of his own special compounding.",
+    "That's right, that was the medicine Osugi came for just now.",
+    "On no account will Red Beard let anyone else make it up, and I gather it's remarkably efficacious.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "attacks",
+      "t": "attack",
+      "n": "（病気の）発作。"
+     },
+     {
+      "m": "now and then",
+      "t": "now and then",
+      "n": "ときどき。"
+     },
+     {
+      "m": "mixes",
+      "t": "mix",
+      "n": "混ぜる。原文の「調合をした」。"
+     },
+     {
+      "m": "works very well",
+      "t": "work",
+      "n": "（薬が）効く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "from time to time",
+      "t": "from time to time",
+      "n": "ときどき。"
+     },
+     {
+      "m": "rather than",
+      "t": "A rather than B",
+      "n": "BというよりA。"
+     },
+     {
+      "m": "effective",
+      "t": "effective",
+      "n": "効果のある。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "fits",
+      "t": "fit",
+      "n": "発作。"
+     },
+     {
+      "m": "compounding",
+      "t": "compound",
+      "n": "（薬を）調合する。"
+     },
+     {
+      "m": "On no account",
+      "t": "on no account",
+      "n": "決して〜ない（後ろが倒置になる）。"
+     },
+     {
+      "m": "I gather",
+      "t": "I gather ~",
+      "n": "〜だと聞いている、〜らしい。"
+     },
+     {
+      "m": "efficacious",
+      "t": "efficacious",
+      "n": "（薬が）効き目のある。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "殺人淫楽、と登は心の中で思った。それが躰質であり先天性のものだとすると、娘の犯したことは娘の罪ではない。不手際に彫られた木像の醜悪さが、木像そのものの罪ではないように。",
+   "easy": [
+    "Getting pleasure from killing, Noboru thought.",
+    "If it was in her body and she was born with it, then the things she did were not her fault.",
+    "When a wooden statue is carved badly, it is ugly.",
+    "But that is not the statue's fault.",
+    "It was the same with her."
+   ],
+   "mid": [
+    "Pleasure in murder, Noboru thought to himself.",
+    "If it was a matter of constitution, something she was born with, then what the girl had done was not the girl's own crime.",
+    "In the same way, the ugliness of a badly carved wooden statue is not the fault of the statue itself."
+   ],
+   "adv": [
+    "Lust murder, Noboru thought to himself.",
+    "If it was constitutional, a thing inborn, then the crimes the girl had committed were no guilt of hers.",
+    "No more so than the ugliness of a clumsily carved wooden figure is the guilt of the figure itself."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fault",
+      "t": "fault",
+      "n": "責任、罪。原文の「罪」。"
+     },
+     {
+      "m": "carved",
+      "t": "carve",
+      "n": "彫る。"
+     },
+     {
+      "m": "statue",
+      "t": "statue",
+      "n": "像。原文の「木像」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "a matter of",
+      "t": "a matter of ~",
+      "n": "〜の問題。"
+     },
+     {
+      "m": "ugliness",
+      "t": "ugliness",
+      "n": "醜さ。原文の「醜悪さ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "constitutional",
+      "t": "constitutional",
+      "n": "体質的な。"
+     },
+     {
+      "m": "inborn",
+      "t": "inborn",
+      "n": "生まれつきの。"
+     },
+     {
+      "m": "No more so than",
+      "t": "no more ~ than …",
+      "n": "…でないのと同様に〜でない。"
+     },
+     {
+      "m": "clumsily",
+      "t": "clumsily",
+      "n": "不器用に。原文の「不手際に」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "――だがちぐさの場合はちがう。",
+   "easy": [
+    "But Chigusa is different."
+   ],
+   "mid": [
+    "But Chigusa's case is different."
+   ],
+   "adv": [
+    "But with Chigusa it is another matter."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "different",
+      "t": "different",
+      "n": "違う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "case",
+      "t": "case",
+      "n": "場合。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "another matter",
+      "t": "another matter",
+      "n": "別の問題、話が別。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "ちぐさはまったく正常な娘だった。登はそう思いながら唇を噛んだ。",
+   "easy": [
+    "Chigusa was a completely normal girl.",
+    "Noboru bit his lip as he thought this."
+   ],
+   "mid": [
+    "Chigusa was a perfectly normal girl.",
+    "Noboru bit his lip as he thought this."
+   ],
+   "adv": [
+    "Chigusa was a perfectly normal girl.",
+    "Thinking this, Noboru bit his lip."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "completely",
+      "t": "completely",
+      "n": "まったく、完全に。"
+     },
+     {
+      "m": "bit his lip",
+      "t": "bite one's lip",
+      "n": "唇をかむ（悔しさなどをこらえる）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "perfectly",
+      "t": "perfectly",
+      "n": "まったく、完全に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Thinking this",
+      "t": "~ing（分詞構文）",
+      "n": "〜しながら。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「可哀そうなのはお杉です」と津川は続けていった、「それが奉公だからやむを得ないにしても、こんな養生所の中で牢造りの家に住み、気の狂った娘の世話をしてくらすなんて、しかもいつ終るか見当もつかないことですからね」",
+   "easy": [
+    "\"The one I feel sorry for is Osugi,\" Tsugawa went on.",
+    "\"It's her job, so she has no choice.",
+    "But she has to live in a house like a jail, inside a clinic like this, and take care of a mad girl.",
+    "And nobody can guess when it will end.\""
+   ],
+   "mid": [
+    "\"It's Osugi I feel sorry for,\" Tsugawa continued.",
+    "\"It's her duty as a servant, so it can't be helped, but imagine living in a jail-like house inside a clinic like this, spending your days looking after a mad girl, with no idea when it will ever end.\""
+   ],
+   "adv": [
+    "\"It's Osugi one feels sorry for,\" Tsugawa went on.",
+    "\"She's in service, so there's no help for it, but to live in a house built like a jail, inside a place like this, and pass her days tending a mad girl — and with no telling when it will ever end.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "feel sorry for",
+      "t": "feel sorry for ~",
+      "n": "〜をかわいそうに思う。"
+     },
+     {
+      "m": "has no choice",
+      "t": "have no choice",
+      "n": "しかたがない。原文の「やむを得ない」。"
+     },
+     {
+      "m": "guess",
+      "t": "guess",
+      "n": "推測する。原文の「見当もつかない」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "duty",
+      "t": "duty",
+      "n": "務め。原文の「奉公」。"
+     },
+     {
+      "m": "it can't be helped",
+      "t": "it can't be helped",
+      "n": "しかたがない。"
+     },
+     {
+      "m": "with no idea",
+      "t": "have no idea",
+      "n": "まったくわからない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in service",
+      "t": "be in service",
+      "n": "奉公している。"
+     },
+     {
+      "m": "there's no help for it",
+      "t": "there's no help for it",
+      "n": "どうしようもない。"
+     },
+     {
+      "m": "tending",
+      "t": "tend",
+      "n": "世話をする。"
+     },
+     {
+      "m": "no telling",
+      "t": "there is no telling ~",
+      "n": "〜はわからない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「奉公人ならやめることもできるでしょう」",
+   "easy": [
+    "\"If she is a servant, she can leave her job, can't she?\""
+   ],
+   "mid": [
+    "\"If she's a servant, she could quit, couldn't she?\""
+   ],
+   "adv": [
+    "\"If she's a servant, surely she's free to leave?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "servant",
+      "t": "servant",
+      "n": "使用人。原文の「奉公人」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "quit",
+      "t": "quit",
+      "n": "辞める。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "free to",
+      "t": "be free to ~",
+      "n": "自由に〜できる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「いや、やめないでしょう、あの娘は心の底から主人に同情しています、同情というより愛情というべきかもしれないが」津川は首を振り、太息をついた、「ここを出ていくのに少しもみれんはないが、お杉に会えなくなるのがちょっと残り惜しいですよ」",
+   "easy": [
+    "\"No, she probably won't leave.",
+    "She feels sorry for her mistress from the bottom of her heart.",
+    "Perhaps I should call it love, not just pity.\"",
+    "Tsugawa shook his head and let out a deep breath.",
+    "\"I'm not sad at all about leaving this place.",
+    "But I'm a little sorry that I won't be able to see Osugi anymore.\""
+   ],
+   "mid": [
+    "\"No, I don't think she will; she sympathizes with her mistress from the bottom of her heart, though perhaps I should call it affection rather than sympathy.\"",
+    "Tsugawa shook his head and sighed.",
+    "\"I have no regrets at all about leaving here, but I'm a little sorry that I won't be able to see Osugi anymore.\""
+   ],
+   "adv": [
+    "\"No, I don't suppose she will; she feels for her mistress with all her heart, though perhaps one ought to call it love rather than sympathy.\"",
+    "Tsugawa shook his head and heaved a sigh.",
+    "\"I shan't have the slightest regret at leaving this place, but not seeing Osugi anymore — that I shall be a little sorry for.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "from the bottom of her heart",
+      "t": "from the bottom of one's heart",
+      "n": "心の底から。"
+     },
+     {
+      "m": "pity",
+      "t": "pity",
+      "n": "同情、哀れみ。"
+     },
+     {
+      "m": "let out a deep breath",
+      "t": "let out a breath",
+      "n": "息を吐く。原文の「太息をついた」。"
+     },
+     {
+      "m": "anymore",
+      "t": "not ~ anymore",
+      "n": "もう〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sympathizes with",
+      "t": "sympathize with ~",
+      "n": "〜に同情する。"
+     },
+     {
+      "m": "affection",
+      "t": "affection",
+      "n": "愛情。"
+     },
+     {
+      "m": "regrets",
+      "t": "regret",
+      "n": "未練、後悔。原文の「みれん」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "feels for",
+      "t": "feel for ~",
+      "n": "〜に同情する。"
+     },
+     {
+      "m": "heaved a sigh",
+      "t": "heave a sigh",
+      "n": "ため息をつく。"
+     },
+     {
+      "m": "shan't",
+      "t": "shan't",
+      "n": "shall not の短縮形（英国風）。"
+     },
+     {
+      "m": "slightest",
+      "t": "not the slightest ~",
+      "n": "少しの〜もない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "登はつい先刻、お杉が顔を赤らめたことを思いだした。",
+   "easy": [
+    "Noboru remembered that Osugi's face had turned red just a little while ago."
+   ],
+   "mid": [
+    "Noboru remembered how Osugi had blushed just a little while before."
+   ],
+   "adv": [
+    "Noboru recalled how, only a short while before, the color had come into Osugi's face."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a little while ago",
+      "t": "a little while ago",
+      "n": "少し前に。原文の「つい先刻」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "blushed",
+      "t": "blush",
+      "n": "顔を赤らめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "recalled",
+      "t": "recall",
+      "n": "思い出す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}
