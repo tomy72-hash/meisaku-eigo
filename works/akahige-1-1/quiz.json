@@ -53,5 +53,225 @@
     ]
    }
   ]
+ },
+ "mid/38": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"About fifty steps from the gate, along a gravel path wet with melting frost, they came to the building.\" What is the main part of this sentence (who did what)?",
+    "c": [
+     "The gate was fifty steps long.",
+     "The path was melting.",
+     "They came to the building.",
+     "The building came near the gate."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"About fifty steps from the gate\" tells us how far they walked. It is not the size of the gate.",
+     "No. The frost was melting, not the path. This part only describes the path.",
+     "Yes. The subject is \"they\" and the verb is \"came\". The two parts before it only tell us how far and along what way.",
+     "No. The building did not move. \"They\" (Noboru and Tsugawa) moved."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "\"A gravel path wet with melting frost\" — what does \"with\" mean here?",
+    "c": [
+     "Together with a person",
+     "Because of",
+     "Without",
+     "In the same way as"
+    ],
+    "a": 1,
+    "why": [
+     "No. \"With\" can mean \"together with\", but there is no person here. The words after it are \"melting frost\".",
+     "Yes. The path was wet because the frost was turning into water. \"Wet with rain\" works in the same way.",
+     "No. This is the opposite. The frost was there, and it made the path wet.",
+     "No. The sentence does not compare the path to frost. The frost really was on the path."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What can we guess about the weather from \"melting frost\"?",
+    "c": [
+     "It was a hot summer day.",
+     "Heavy snow was falling.",
+     "It was raining hard.",
+     "It had been very cold, and now it was a little warmer."
+    ],
+    "a": 3,
+    "why": [
+     "No. Frost is thin ice on the ground. It does not form on hot summer days.",
+     "No. Frost is not falling snow. The sentence says nothing about snow.",
+     "No. The path was wet, but the water came from the frost, not from rain.",
+     "Yes. Frost forms when it is very cold, and it melts when the air gets warmer. So this is a cold time of year."
+    ]
+   }
+  ]
+ },
+ "mid/39": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"The roof tiles had slipped out of place.\" Why does the writer use \"had slipped\", not \"slipped\"?",
+    "c": [
+     "The tiles moved before Noboru came and saw them.",
+     "The tiles fell while Noboru was looking at them.",
+     "The tiles will fall soon.",
+     "Someone was moving the tiles at that time."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Had\" + \"slipped\" shows something that happened earlier. When Noboru arrived, the tiles were already in the wrong place.",
+     "No. For that, the writer would say \"slipped\" or \"were slipping\". \"Had slipped\" is about an earlier time.",
+     "No. \"Had slipped\" is about the past, not the future.",
+     "No. The sentence has no person who moves the tiles. They slipped because the building was old."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"the roofs of the two wings were wavy\" mean?",
+    "c": [
+     "The roofs were moving in the wind.",
+     "The roofs were painted with pictures of the sea.",
+     "The building had wings like a bird.",
+     "The roofs of the two side parts were not straight; they went up and down."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Wavy\" is about the shape here, not about moving.",
+     "No. \"Wavy\" means shaped like waves. It does not say there was a picture.",
+     "No. The \"wings\" of a building are the parts on its left and right sides.",
+     "Yes. \"Wings\" are the side parts of a building, and \"wavy and uneven\" means the line of the roof went up and down."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does the writer want us to feel about the clinic here?",
+    "c": [
+     "It is new and rich.",
+     "It is poor, and nobody has repaired it well.",
+     "It is beautiful because it is old.",
+     "It is a strong and safe place."
+    ],
+    "a": 1,
+    "why": [
+     "No. The sentence begins with \"It was very old\", and many parts are broken.",
+     "Yes. The bent roof, the slipped tiles and the uneven wings all show this. It also fits what Tsugawa said: \"This place is terrible.\"",
+     "No. Some old buildings are beautiful, but here the writer only lists things that are wrong.",
+     "No. Bent and slipped parts make the building look weak, not strong."
+    ]
+   }
+  ]
+ },
+ "mid/43": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Tsugawa said, waving his hand in front of his nose.\" How are \"said\" and \"waving\" connected?",
+    "c": [
+     "He waved first, and spoke much later.",
+     "Noboru waved while Tsugawa spoke.",
+     "He spoke and waved at the same time.",
+     "He told the patients to wave."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"Said, waving ...\" shows two actions together, not one long after the other.",
+     "No. There is no new person before \"waving\", so it is still Tsugawa.",
+     "Yes. The \"-ing\" form after the comma shows what Tsugawa was doing while he spoke.",
+     "No. Tsugawa is not giving an order. \"Waving\" describes his own action."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What are \"outpatients\"?",
+    "c": [
+     "People who come to see a doctor and then go home",
+     "People who sleep at the clinic for many days",
+     "People who work outside the clinic",
+     "People who were told to leave the clinic"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Outpatients visit for treatment but do not stay the night.",
+     "No. Those people are called \"inpatients\". \"In\" means they stay in the clinic.",
+     "No. The word has \"patients\" in it. They are sick people, not workers.",
+     "No. \"Out\" does not mean they were sent away. It means they live outside and visit."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does Tsugawa wave his hand in front of his nose?",
+    "c": [
+     "He is saying hello to the patients.",
+     "He is showing Noboru which way to go.",
+     "He is hot and wants some cool air.",
+     "The room smells bad, and he does not like being near these people."
+    ],
+    "a": 3,
+    "why": [
+     "No. We wave to people with a hand up, not in front of the nose. He is not being friendly.",
+     "No. He does that a little later, when he waves his hand to one side and says, \"This way.\"",
+     "No. Nothing here says it is hot. There was frost outside, so it is a cold day.",
+     "Yes. The sentence before talks about a sharp smell. Next he says the patients \"would be better off dead\", so we can see that he looks down on them."
+    ]
+   }
+  ]
+ },
+ "mid/59": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "\"There was no brazier in the room.\" What is a brazier?",
+    "c": [
+     "A small desk for writing",
+     "A container that holds burning charcoal to give heat",
+     "A lamp that gives light",
+     "A box for keeping medicine"
+    ],
+    "a": 1,
+    "why": [
+     "No. The old man does have a small desk in this room. A brazier is a different thing.",
+     "Yes. In old Japan, people put hot charcoal in a brazier to warm their hands and the room.",
+     "No. A brazier is for heat, not for light. The next sentence is about the cold.",
+     "No. The room has many drawers for medicine. The brazier is the thing that is missing."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Which sentence has the same meaning as \"There was no brazier in the room\"?",
+    "c": [
+     "The brazier was not in this room but in the next one.",
+     "There was a brazier, but it was not hot.",
+     "The room did not have a brazier.",
+     "Nobody was in the room with the brazier."
+    ],
+    "a": 2,
+    "why": [
+     "No. The sentence does not talk about any other room.",
+     "No. \"No brazier\" means there was not even one. It does not mean a cold one.",
+     "Yes. \"There was no ...\" means the thing did not exist there. \"The room did not have a ...\" says the same thing.",
+     "No. \"No\" goes with \"brazier\", not with people. Three men were in the room."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer tell us this just before the next sentence?",
+    "c": [
+     "To explain why the room was so cold",
+     "To show that the old man was away",
+     "To show that the room was very small",
+     "To explain why the room smelled of medicine"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The next sentence says the air was very cold and the cold climbed through his body. With no brazier and no sun, nothing warmed the room.",
+     "No. The old man was there, writing at his desk.",
+     "No. The room was long, like two six-mat rooms put together. A brazier tells us nothing about its size.",
+     "No. The smell came from the medicines in the drawers. A brazier has nothing to do with it."
+    ]
+   }
+  ]
  }
 }
