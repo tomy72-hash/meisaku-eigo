@@ -1,0 +1,57 @@
+{
+ "easy/6": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"A friend of his father was Amano Genpaku.\" Which sentence has the same meaning?",
+    "c": [
+     "Noboru's father was named Amano Genpaku.",
+     "Amano Genpaku was a friend of Noboru's father.",
+     "Amano Genpaku's father was a friend of Noboru.",
+     "Noboru and his father were friends of Genpaku's father."
+    ],
+    "a": 1,
+    "why": [
+     "No. The father's name is Yasumoto Ryoan. The main word before \"was\" is \"friend\", not \"father\".",
+     "Yes. \"A friend of his father\" is one group of words. It means one person: the father's friend. \"Was\" then tells us that person's name.",
+     "No. This turns the words around. The sentence talks about the father of \"his\" (Noboru), not the father of Genpaku.",
+     "No. The sentence has only one friend, and that friend is Genpaku. It says nothing about Genpaku's father."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "The writer says \"a friend of his father\", not \"the friend of his father\". What does \"a\" tell us?",
+    "c": [
+     "The father had no other friends.",
+     "The reader already knows who this friend is.",
+     "Genpaku was not a very close friend.",
+     "He is one friend of the father, and he is new to the reader."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"A friend\" means one friend. The father may have other friends too.",
+     "No. For a person the reader already knows, we usually say \"the friend\". Here the friend is new in the story.",
+     "No. \"A\" does not tell us how close they were. It only shows one person who is new to the reader.",
+     "Yes. We use \"a\" when we first bring a person into a story. Then the sentence gives his name, Amano Genpaku."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Look at the sentences after this one. Why does the writer tell us about this friend here?",
+    "c": [
+     "To explain who helped Noboru study and promised to help him get a good job.",
+     "To show that Noboru's father was a doctor for the shogun.",
+     "To explain who stopped Noboru from going to Nagasaki.",
+     "To show that Noboru did not want to be a doctor."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Genpaku saw that Noboru was talented, helped him go to Nagasaki, and promised to recommend him. So we understand why Noboru expected a good job.",
+     "No. Noboru's father was a town doctor. Genpaku was the doctor for the shogun's government.",
+     "No. It is the opposite. Genpaku helped Noboru go to Nagasaki.",
+     "No. Noboru wanted to be a doctor for the shogun's government. He was unhappy because he did not get what he expected."
+    ]
+   }
+  ]
+ }
+}
