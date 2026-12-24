@@ -351,7 +351,7 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルを変えても同じ場所に表示されます。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルごとに記憶され、まだ読んでいないレベルでは最初の文にあります。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <div class="nextpart" id="nextPart" hidden></div>
     <footer id="src"></footer>
@@ -435,13 +435,23 @@ let heardIdx = -1;
 function heard(i) { if (heardIdx === i) return; heardIdx = i; addStat('l', level, wc(sentText(i))); }
 
 // ---------- bookmarks (しおり) ----------
-// bm = { [workId]: { level, p, s, at, done? } }. Moved only by the 戻す / 送る buttons, one sentence
-// at a time; playback, scrolling, switching level and looking words up never move it.
-// It is shown at the same place in every level. Sending it past a sentence counts that sentence as read.
-const bmAll = () => store.json('bm') || {};
+// One bookmark per level: bm = { [workId]: { lv: { easy|mid|adv: { p, s, at, done? } }, last: level } }.
+// Moved only by the 戻す / 送る buttons, one sentence at a time; playback, scrolling and switching level
+// never move it. A level not read yet has its bookmark on the first sentence.
+// Sending it past a sentence counts that sentence as read.
+function bmRaw() {
+  const all = store.json('bm') || {};
+  for (const [id, b] of Object.entries(all))   // older format: one bookmark for the whole work
+    if (b && b.level && !b.lv) { const { level: lv, ...rest } = b; all[id] = { lv: { [lv]: rest }, last: lv }; }
+  return all;
+}
+const bmOf = (id, lv) => { const b = bmRaw()[id]?.lv?.[lv]; return b ? { level: lv, ...b } : null; };
+// The bookmark of the level read last, for each work (library and 続きから).
+const bmAll = () => Object.fromEntries(Object.entries(bmRaw()).map(([id, b]) => [id, bmOf(id, b.last)]).filter(([, b]) => b));
 function setBm(i, done) {
-  const all = bmAll();
-  all[story.id] = { level, p: map[i][0], s: map[i][1], at: Date.now(), ...(done ? { done: true } : {}) };
+  const all = bmRaw(), w = all[story.id] ??= { lv: {} };
+  w.lv[level] = { p: map[i][0], s: map[i][1], at: Date.now(), ...(done ? { done: true } : {}) };
+  w.last = level;
   store.set('bm', JSON.stringify(all));
   store.set('bm-last', story.id);
   paintBm();
@@ -463,7 +473,7 @@ function removeFinished() {   // 戻す right after finishing takes the record b
 let bmNoteTimer = 0;
 function bmMove(d) {
   if (!story || !map.length) return;
-  const b = bmAll()[story.id], last = map.length - 1;
+  const b = bmOf(story.id, level), last = map.length - 1;
   let k = b ? bmIndex() : 0; if (k < 0) k = 0;
   const done = !!b?.done;
   let n = 0;
@@ -477,7 +487,7 @@ function bmMove(d) {
     else return;
     addStat('r', level, n);
   }
-  const nb = bmAll()[story.id], [p, s] = map[bmIndex()] || [0, 0], note = $('#notice');
+  const nb = bmOf(story.id, level), [p, s] = map[bmIndex()] || [0, 0], note = $('#notice');
   note.innerHTML = `<span class="grow">🔖 ${nb.done ? '最後まで読みました。「読んだ本」に記録しました' : `しおり：段落${p + 1}・${s + 1}文目`}（読んだ語数 ${n > 0 ? '+' : ''}${n}語）</span>`;
   note.hidden = false; clearTimeout(bmNoteTimer); bmNoteTimer = setTimeout(() => note.hidden = true, 2500);
   const e = sentEls[bmIndex()];
@@ -510,10 +520,11 @@ function mapSent(p, s, from, to) {
   return B.length - 1;
 }
 function bmIndex() {
-  const b = story && bmAll()[story.id];
-  if (!b) return -1;
-  const s = mapSent(b.p, b.s, b.level, level);
-  return map.findIndex(([p, q]) => p === b.p && q === s);
+  if (!story || !map.length) return -1;
+  const b = bmOf(story.id, level);
+  if (!b) return 0;   // this level not started: the first sentence
+  const k = map.findIndex(([p, q]) => p === b.p && q === b.s);
+  return k >= 0 ? k : 0;
 }
 function showInterrupted() {
   if (!story || $('#reader').hidden) return;
@@ -538,7 +549,7 @@ function recoverAudio() {
 }
 function hideAsk() { document.querySelectorAll('[data-ask]').forEach(el => el.hidden = true); }
 function paintBm() {
-  const k = bmIndex(), b = story && bmAll()[story.id];
+  const k = bmIndex(), b = story && bmOf(story.id, level);
   sentEls.forEach((e, i) => e.classList.toggle('bm', i === k));
   $('#jBm').disabled = k < 0;
   $('#bmBack').disabled = !b || (k <= 0 && !b.done);
@@ -738,11 +749,11 @@ async function showReader(id) {
   try { [story, timings] = await Promise.all([getStory(id), getTimings(id)]); }
   catch { location.hash = ''; return; }
   $('#library').hidden = true; $('#stats').hidden = true; $('#reader').hidden = false; setSpeaking(false);
-  const b = bmAll()[id];
-  level = store.get(id + '-lv') || b?.level || 'easy';
+  level = store.get(id + '-lv') || bmAll()[id]?.level || 'easy';
+  const b = bmOf(id, level);
   document.title = `${story.title} — 名作で英語`;
   $('#rTitle').innerHTML = `${esc(story.title)}<small>${esc(story.author)}</small>`;
-  renderReader(b ? { p: b.p, s: mapSent(b.p, b.s, b.level, level) } : null);
+  renderReader(b ? { p: b.p, s: b.s } : null);
   const n = $('#notice');
   if (b && cur > 0) {
     n.innerHTML = `<span class="grow">🔖 前回の続き（${esc(bmLabel(b))}）を表示しています。英文をタップすると、その文から読み上げます。</span><button class="btn" id="fromTop">最初から</button>`;
