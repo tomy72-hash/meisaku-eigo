@@ -128,6 +128,8 @@
    }
   .s.cur { background: var(--accent-soft); }
   .s.playing { background: var(--hl); }
+  /* the sentence being read: larger and bold so the place is easy to see */
+  #reader.speaking .s.playing, #reader.speaking .s.cur { font-size: 1.2em; font-weight: 700; transition: font-size .15s; }
   .s.bm::before { content: "🔖"; font-size: .8em; margin-right: 2px; }
   @media (hover: hover) { .s:hover { background: var(--accent-soft); } }
   .play { display: inline-block; width: 1.25em; text-align: center; color: var(--accent); font-size: .75em; vertical-align: .12em; user-select: none; -webkit-user-select: none; }
@@ -286,7 +288,7 @@
   .qz-foot { display: flex; justify-content: space-between; align-items: center; margin: 12px 0 40px; gap: 8px; }
   .qz-prog { font-size: 13px; color: var(--muted); }
   .qz-res { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; font-size: 16px; line-height: 1.7; }
-  @media (prefers-reduced-motion: reduce) { .s { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .s, #reader.speaking .s.playing, #reader.speaking .s.cur { transition: none; } }
 </style>
 </head>
 <body>
@@ -810,7 +812,7 @@ function scrollToSent(el, gap, smooth) {
   scrollTo({ top: Math.max(0, top), behavior: smooth && !reduceMotion ? 'smooth' : 'auto' });
 }
 function autoScroll(el) {
-  if (Date.now() - userScrollAt < 4000) return;
+  if (Date.now() - userScrollAt < 2500) return;   // the reader just scrolled: give them a moment
   const r = el.getBoundingClientRect(), top = $('#pbar').getBoundingClientRect().bottom;
   if (r.top < top + 8 || r.bottom > innerHeight - 24) scrollToSent(el, 80, true);
 }
@@ -863,11 +865,13 @@ function tick() {
   while (i > 0 && t < T[i][0] - 0.05) i--;
   if (i !== cur) { if (!audio.paused && i === cur + 1 && t - T[cur][1] > -0.4) heard(cur); setCur(i, true); }
   if (stopAt !== null && t >= stopAt) { stopAt = null; pauseAudio('sentence'); }
+  // Keep the sentence being read on screen, also after the reader scrolled away.
+  if (!audio.paused && !listening && Date.now() - followAt > 500) { followAt = Date.now(); if (sentEls[cur]) autoScroll(sentEls[cur]); }
   if (!seeking) $('#seek').value = t.toFixed(1);
   $('#time').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
   if (listening) $('#lsTime').textContent = `${fmt(t)} / ${fmt(+$('#seek').max)}`;
 }
-let raf = 0;
+let raf = 0, followAt = 0;
 const loop = () => { tick(); raf = audio.paused ? 0 : requestAnimationFrame(loop); };
 audio.addEventListener('play', () => { $('#notice').hidden = true; hideAsk(); setSpeaking(true); paintPP(); if (!raf) raf = requestAnimationFrame(loop); });
 audio.addEventListener('pause', () => {
