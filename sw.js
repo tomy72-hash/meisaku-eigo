@@ -2,7 +2,7 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v25';
+const VERSION = 'v26';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v4';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v4: silence trimmed, timings match the voice)
 const SHELL_FILES = [
@@ -37,6 +37,7 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   if (req.url.endsWith('.mp3')) e.respondWith(audio(req));
+  else if (new URL(req.url).pathname.endsWith('/quiz.json')) e.respondWith(fresh(req));   // review questions are added often: network first
   else e.respondWith(shell(req, e));
 });
 
@@ -48,6 +49,12 @@ async function shell(req, e) {
   const update = fetch(req.url, { cache: 'no-cache' }).then(r => { if (r.ok) cache.put(req, r.clone()); return r; }).catch(() => undefined);
   if (hit) { e.waitUntil(update); return hit; }
   return (await update) || new Response('オフラインです', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+}
+
+async function fresh(req) {
+  const cache = await caches.open(SHELL);
+  try { const r = await fetch(req.url, { cache: 'no-cache' }); if (r.ok) cache.put(req.url, r.clone()); return r; }
+  catch { return (await cache.match(req.url)) || new Response('{}', { status: 404, headers: { 'Content-Type': 'application/json' } }); }
 }
 
 async function audio(req) {

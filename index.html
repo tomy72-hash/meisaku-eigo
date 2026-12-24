@@ -129,11 +129,8 @@
   .s.cur { background: var(--accent-soft); }
   .s.playing { background: var(--hl); }
   .s.bm::before { content: "🔖"; font-size: .8em; margin-right: 2px; }
-  @media (hover: hover) { .s:hover { background: var(--accent-soft); } .g:hover { background: var(--termbg); } }
+  @media (hover: hover) { .s:hover { background: var(--accent-soft); } }
   .play { display: inline-block; width: 1.25em; text-align: center; color: var(--accent); font-size: .75em; vertical-align: .12em; user-select: none; -webkit-user-select: none; }
-  .g { border-bottom: 2px dotted var(--term); cursor: help; }
-  .g.on { background: var(--termbg); }
-  #pop { position: absolute; z-index: 20; max-width: min(360px, 92vw); background: var(--card); color: var(--ink); border: 1px solid var(--line);
     border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.18); padding: 10px 12px; font-size: 15px; line-height: 1.65; display: none; }
   #pop .x { position: absolute; top: 4px; right: 4px; width: 40px; height: 40px; border: 0; border-radius: 10px;
     background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
@@ -253,6 +250,42 @@
   .bk-lv { color: var(--accent); font-weight: 700; }
   @media (max-width: 600px) { .st-sum { grid-template-columns: minmax(0, 1fr); } .st-card { display: grid; grid-template-columns: 4em 1fr 1fr; gap: 0 10px; align-items: baseline; } .st-card h2 { margin: 0; } .st th, .st td { padding: 8px 8px; } }
   @media (max-width: 600px) { .long { display: none; } }
+  /* ---------- 理解できない / 復習 ---------- */
+  .s.hard { text-decoration: underline wavy #d9822b; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+  .hardbtn { display: inline-flex; align-items: center; gap: 2px; margin: 0 4px; padding: 0 10px; min-height: 34px; vertical-align: .1em;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--muted); font-size: 13px; cursor: pointer; white-space: nowrap; }
+  .hardbtn[aria-pressed="true"] { background: #fbe6cf; border-color: #d9822b; color: #7a3d00; font-weight: 700; }
+  .revbtn { margin-left: 8px; }
+  .revbtn .badge { display: inline-block; min-width: 1.6em; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: #d9822b; color: #fff; font-size: 13px; text-align: center; }
+  .rv-list { display: grid; gap: 8px; }
+  .rv-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; display: grid; gap: 6px; }
+  .rv-meta { font-size: 13px; color: var(--muted); }
+  .rv-meta b { color: var(--ink); }
+  .rv-en { font-size: 16px; line-height: 1.6; }
+  .rv-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .rv-acts .btn { min-height: 44px; }
+  .linkbtn { border: 0; background: none; color: var(--muted); text-decoration: underline; font-size: 13px; cursor: pointer; min-height: 40px; padding: 0 4px; }
+  .rv-copy { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px; font-size: 14px; display: grid; gap: 8px; }
+  .weak { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .weak div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; font-size: 13px; color: var(--muted); }
+  .weak b { display: block; font-size: 20px; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .qz-sent { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+  .qz-ctx { color: var(--muted); font-size: 14px; line-height: 1.6; margin-bottom: 6px; }
+  .qz-target { font-size: calc(var(--fs, 17px) * 1.05); line-height: 1.7; font-weight: 600; }
+  .qz-sent .btn { margin-top: 8px; min-height: 40px; }
+  .qz-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .qz-kind { font-size: 13px; color: var(--accent); font-weight: 700; }
+  .qz-q { font-size: 17px; line-height: 1.6; margin: 4px 0 10px; font-weight: 600; }
+  .qz-c { display: grid; gap: 8px; }
+  .qz-c button { text-align: left; font-size: 16px; line-height: 1.5; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; min-height: 48px; }
+  .qz-c button:disabled { cursor: default; opacity: 1; }
+  .qz-c button.ok { border-color: #2e9b57; background: #e3f5ea; color: #0f4a26; }
+  .qz-c button.ng { border-color: #d24b4b; background: #fbe4e4; color: #6b1414; }
+  .qz-c .why { display: block; font-size: 14px; margin-top: 4px; font-weight: 400; }
+  .qz-c .mark { font-weight: 800; margin-right: 6px; }
+  .qz-foot { display: flex; justify-content: space-between; align-items: center; margin: 12px 0 40px; gap: 8px; }
+  .qz-prog { font-size: 13px; color: var(--muted); }
+  .qz-res { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; font-size: 16px; line-height: 1.7; }
   @media (prefers-reduced-motion: reduce) { .s { transition: none; } }
 </style>
 </head>
@@ -262,7 +295,7 @@
   <div class="hero" id="hero"><div class="wrap">
     <h1>名作で英語</h1>
     <p>青空文庫の名作を、簡単・中級・上級の3レベルの英訳と音声で読む</p>
-    <a class="btn statbtn" href="#stats">📊 学習記録（読んだ語数・聞いた語数）</a>
+    <a class="btn statbtn" href="#stats">📊 学習記録</a><a class="btn statbtn revbtn" href="#review" id="revBtn">🧩 復習</a>
   </div></div>
   <div class="wrap">
     <div class="resume" id="resume" hidden></div>
@@ -275,6 +308,11 @@
 <section id="stats" hidden><div class="wrap">
   <div class="st-head"><button class="btn back" data-home aria-label="作品一覧へ戻る">‹</button><h1>学習記録</h1></div>
   <div id="stBody"></div>
+</div></section>
+
+<section id="review" hidden><div class="wrap">
+  <div class="st-head"><button class="btn back" data-home aria-label="作品一覧へ戻る">‹</button><h1>🧩 復習</h1></div>
+  <div id="rvBody"></div>
 </div></section>
 
 <section id="reader" hidden>
@@ -311,7 +349,7 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>点線の語句</b>をタップすると説明が出ます。英文の一部を長押しで選ぶと、その部分の読み上げと説明が出ます。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルを変えても同じ場所に表示されます。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルを変えても同じ場所に表示されます。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <div class="nextpart" id="nextPart" hidden></div>
     <footer id="src"></footer>
@@ -326,8 +364,6 @@
     <button id="bmFwd" class="bmb" aria-label="しおりを1文送る"><span class="ic">▶</span><span class="lbl-l">しおりを送る</span><span class="lbl-s">送る</span></button>
   </nav>
 </section>
-
-<div id="pop" role="dialog"></div>
 
 <div id="listen" hidden role="dialog" aria-label="聞くモード">
   <div class="ls-in">
@@ -365,7 +401,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
   json(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch { return null; } },
 };
-const audio = $('#player'), pop = $('#pop');
+const audio = $('#player');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let works = [], story = null, timings = null, level = 'easy';
@@ -505,9 +541,45 @@ function paintBm() {
   $('#jBm').disabled = k < 0;
   $('#bmBack').disabled = !b || (k <= 0 && !b.done);
   $('#bmFwd').disabled = !!b?.done;
+  paintHard(k);
 }
 const bmLabel = b => b.done ? `${LV_NAME[b.level] || ''}・最後まで読了` : `${LV_NAME[b.level] || ''}・段落${b.p + 1}の${b.s + 1}文目`;
 const when = t => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`; };
+
+// ---------- 理解できない (sentences to review) ----------
+// hard = { 'workId/level/i': { id, lv, i, text, at, due: 'YYYY-MM-DD', tries, cleared? } }
+// i = the sentence's index in that level. A quiz is given from `due` on (works/<id>/quiz.json, key 'level/i');
+// answering every question right clears it, a miss gives it again HARD_DAYS later.
+const HARD_DAYS = 3;
+const hardAll = () => store.json('hard') || {};
+const hkey = (id, lv, i) => `${id}/${lv}/${i}`;
+const addDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return dkey(d); };
+const mdLabel = k => { const [, m, d] = k.split('-').map(Number); return `${m}/${d}`; };
+function paintHard(k) {
+  document.querySelectorAll('#paras .hardbtn').forEach(e => e.remove());
+  if (!story) return;
+  const all = hardAll();
+  sentEls.forEach((e, i) => { const h = all[hkey(story.id, level, i)]; e.classList.toggle('hard', !!h && !h.cleared); });
+  const e = sentEls[k]; if (!e) return;
+  const h = all[hkey(story.id, level, k)], on = !!h && !h.cleared;
+  e.insertAdjacentHTML('afterend', `<button class="hardbtn" data-hard aria-pressed="${on}">🤔 理解できない${on ? ' ✓' : ''}</button>`);
+}
+function toggleHard() {
+  const k = bmIndex(); if (!story || k < 0) return;
+  const all = hardAll(), key = hkey(story.id, level, k), h = all[key];
+  let msg;
+  if (h && !h.cleared) { delete all[key]; msg = '「理解できない」を外しました。'; }
+  else {
+    const due = addDays(HARD_DAYS);
+    all[key] = { id: story.id, lv: level, i: k, text: sentText(k), at: Date.now(), due, tries: 0 };
+    msg = `「理解できない」にしました。${mdLabel(due)}から🧩 復習に問題が出ます（問題は「復習」画面のコピーボタンで依頼）。`;
+  }
+  store.set('hard', JSON.stringify(all));
+  paintHard(k);
+  const note = $('#notice');
+  note.innerHTML = `<span class="grow">🤔 ${msg}</span>`;
+  note.hidden = false; clearTimeout(bmNoteTimer); bmNoteTimer = setTimeout(() => note.hidden = true, 4000);
+}
 
 // ---------- offline saving ----------
 async function savedCount(id) {
@@ -589,9 +661,10 @@ const groupOf = id => groups().find(g => g.parts.some(w => w.id === id));
 function showLibrary(groupId) {
   if (listening) setListen(false);
   if (pendingReload && audio.paused) { location.reload(); return; }
-  pauseAudio('quiet'); hidePop();
+  pauseAudio('quiet');
   $('#reader').hidden = true; $('#stats').hidden = true; $('#library').hidden = false;
   document.title = '名作で英語 — 3レベル英訳';
+  paintRevBtn();
   const all = bmAll(), lastId = store.get('bm-last'), last = all[lastId], lastWork = works.find(w => w.id === lastId);
   const res = $('#resume');
   if (last && lastWork) {
@@ -658,22 +731,8 @@ function showInstallTip() {
 }
 
 // ---------- reader ----------
-function markTerms(text, gl, pIdx) {
-  const hits = [];
-  gl.map((g, i) => ({ g, i })).sort((a, b) => b.g.m.length - a.g.m.length).forEach(({ g, i }) => {
-    const at = text.indexOf(g.m); if (at < 0) return;
-    const end = at + g.m.length;
-    if (hits.some(h => at < h.end && end > h.at)) return;
-    hits.push({ at, end, i });
-  });
-  hits.sort((a, b) => a.at - b.at);
-  let out = '', pos = 0;
-  for (const h of hits) { out += esc(text.slice(pos, h.at)) + `<span class="g" data-p="${pIdx}" data-g="${h.i}">${esc(text.slice(h.at, h.end))}</span>`; pos = h.end; }
-  return out + esc(text.slice(pos));
-}
-
 async function showReader(id) {
-  pauseAudio('quiet'); hidePop();
+  pauseAudio('quiet');
   try { [story, timings] = await Promise.all([getStory(id), getTimings(id)]); }
   catch { location.hash = ''; return; }
   $('#library').hidden = true; $('#stats').hidden = true; $('#reader').hidden = false; setSpeaking(false);
@@ -698,8 +757,7 @@ function renderReader(position) {
   T = timings[level]; map = [];
   story.paragraphs.forEach((p, pi) => p[level].forEach((_, si) => map.push([pi, si])));
   $('#paras').innerHTML = story.paragraphs.map((p, pi) => {
-    const gl = p.glossary[level];
-    const sents = p[level].map((t, si) => `<span class="s"><span class="play">▶</span>${markTerms(t, gl, pi)}</span>`).join(' ');
+    const sents = p[level].map((t, si) => `<span class="s"><span class="play">▶</span>${esc(t)}</span>`).join(' ');
     return `<section class="para">
       <div class="para-head"><h2>段落 ${pi + 1}</h2></div>
       <details class="ja"><summary>原文を表示</summary><p>${esc(p.ja)}</p></details>
@@ -724,7 +782,7 @@ function renderReader(position) {
   $('#seek').max = T.length ? (T[T.length - 1][1] + 0.8).toFixed(1) : 1;
   setCur(i, false); seekTo(T[i][0]);
   store.set(id + '-lv', level);
-  updateMediaSession(); hidePop(); paintPP(); paintBm();
+  updateMediaSession(); paintPP(); paintBm();
   hideAsk();
 }
 
@@ -865,7 +923,6 @@ function setListen(on) {
   listening = on;
   $('#listen').hidden = !on;
   document.body.style.overflow = on ? 'hidden' : '';
-  hidePop();
   if (on) { stopAt = null; paintListen(); paintPP(); if (audio.paused) playFrom(cur); }
   else if (sentEls[cur]) { if (audio.paused) stopAt = null; else armStop(); scrollToSent(sentEls[cur], 40, false); }
   updateWake();
@@ -930,32 +987,8 @@ function jumpPara(d) {
   scrollToPara(paras[j]);
 }
 
-function speak(text) {
-  pauseAudio('quiet');
-  if (!('speechSynthesis' in window)) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'en-US'; u.rate = rate;
-  const vs = speechSynthesis.getVoices();
-  const v = vs.find(v => /en[-_]US/i.test(v.lang) && v.localService) || vs.find(v => /^en/i.test(v.lang));
-  if (v) u.voice = v;
-  speechSynthesis.speak(u);
-}
-
-// ---------- popover ----------
-function showPop(html, rect) {
-  pop.innerHTML = '<button class="x" data-close aria-label="閉じる">×</button>' + html; pop.style.display = 'block';
-  const w = pop.offsetWidth, vw = document.documentElement.clientWidth;
-  pop.style.left = Math.min(Math.max(8, rect.left + scrollX), scrollX + vw - w - 8) + 'px';
-  pop.style.top = (rect.bottom + scrollY + 8) + 'px';
-}
-addEventListener('keydown', e => { if (e.key === 'Escape' && pop.style.display === 'block') hidePop(); });
-function hidePop() { pop.style.display = 'none'; document.querySelectorAll('.g.on').forEach(e => e.classList.remove('on')); }
-const termHtml = g => `<div class="t">${esc(g.t)}</div><div>${esc(g.n)}</div>`;
-
 document.addEventListener('click', e => {
   if (!wakeLock && !listening && !$('#reader').hidden) updateWake();   // some browsers allow it only after a tap
-  if (pop.contains(e.target)) return;
   const t = e.target;
   const save = t.closest('[data-save]');
   if (save) { saveOffline(save.dataset.save, save, $(`[data-status="${save.dataset.save}"]`)); return; }
@@ -978,6 +1011,7 @@ document.addEventListener('click', e => {
   if (r) { rate = +r.dataset.rate; store.set('rate', rate); audio.playbackRate = rate; paintRate(); return; }
   if (t.closest('#fromTop')) { $('#notice').hidden = true; pauseAudio('quiet'); setCur(0, false); seekTo(T[0][0]); scrollTo(0, 0); return; }
   if (t.closest('[data-resume]')) { hideAsk(); togglePlay(); return; }
+  if (t.closest('[data-hard]')) { toggleHard(); return; }
   if (t.closest('#bmFwd')) { bmMove(1); return; }
   if (t.closest('#bmBack')) { bmMove(-1); return; }
   if (t.closest('#unsel')) { pauseAudio('quiet'); setSpeaking(false); return; }
@@ -1000,49 +1034,14 @@ document.addEventListener('click', e => {
     return;
   }
   if (String(getSelection()).trim()) return;
-  const term = t.closest('.g');
-  if (term) {
-    hidePop(); term.classList.add('on');
-    const g = story.paragraphs[term.dataset.p].glossary[level][term.dataset.g];
-    pop._sentence = term.closest('.s');
-    showPop(termHtml(g) + `<div class="acts"><button data-say="${esc(term.textContent)}">🔊 この語句を聞く</button><button data-sentence>▶ この文から</button></div>`, term.getBoundingClientRect());
-    return;
-  }
-  hidePop();
   const s = t.closest('.s');
   if (s) playFrom(+s.dataset.i);
 });
-pop.addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  if ('close' in b.dataset) { hidePop(); getSelection().removeAllRanges(); return; }
-  if ('say' in b.dataset) speak(b.dataset.say);
-  if ('sentence' in b.dataset && pop._sentence) { hidePop(); playFrom(+pop._sentence.dataset.i); }
-});
-
-// Text selection in the English text: read the selection aloud + matching notes.
-let selTimer = 0;
-document.addEventListener('selectionchange', () => { clearTimeout(selTimer); selTimer = setTimeout(onSelect, 450); });
-function onSelect() {
-  if ($('#reader').hidden) return;
-  const sel = getSelection(), text = String(sel).replace(/\s+/g, ' ').replace(/▶|🔖/g, '').trim();
-  if (!text || !sel.rangeCount) return;
-  const node = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
-  const para = node && node.closest('.en'); if (!para) return;
-  const pi = [...document.querySelectorAll('.para')].indexOf(para.closest('.para'));
-  const lower = text.toLowerCase();
-  const notes = story.paragraphs[pi].glossary[level].filter(g => lower.includes(g.m.toLowerCase()) || (lower.length >= 4 && g.m.toLowerCase().includes(lower)));
-  pop._sentence = null;
-  showPop(`<div class="t">選択：“${esc(text.length > 60 ? text.slice(0, 60) + '…' : text)}”</div>` +
-    (notes.length ? notes.map(g => `<div style="margin-top:6px">${termHtml(g)}</div>`).join('') : '<div style="color:var(--muted)">この部分の語句解説はありません。</div>') +
-    `<div class="acts"><button data-say="${esc(text)}">🔊 選択部分を聞く</button></div>`,
-    sel.getRangeAt(0).getBoundingClientRect());
-}
-
 // ---------- 学習記録 view ----------
 let statMode = store.get('statMode') || 'day';
 function showStats() {
   if (listening) setListen(false);
-  pauseAudio('quiet'); hidePop();
+  pauseAudio('quiet');
   $('#library').hidden = true; $('#reader').hidden = true; $('#stats').hidden = false;
   document.title = '学習記録 — 名作で英語';
   renderStats(); scrollTo(0, 0); updateWake();
@@ -1142,10 +1141,137 @@ document.addEventListener('click', e => {
   if (day) { calSel = day.dataset.day; renderStats(); }
 });
 
+// ---------- 🧩 復習 view ----------
+const KIND = { structure: '構文（骨組み）', nuance: 'ニュアンス（語彙）', intent: '意図（含意）' };
+const KIND_EN = { structure: 'Structure', nuance: 'Nuance', intent: 'Intent' };
+const getQuiz = id => cache['q' + id] ??= fetch(`works/${id}/quiz.json`, { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => { delete cache['q' + id]; return {}; });
+async function hardItems() {
+  const all = hardAll(), list = Object.entries(all).filter(([, h]) => !h.cleared).map(([key, h]) => ({ key, ...h }));
+  const ids = [...new Set(list.map(h => h.id))], qs = {};
+  await Promise.all(ids.map(async id => qs[id] = await getQuiz(id)));
+  const today = dkey();
+  for (const h of list) { h.quiz = qs[h.id]?.[`${h.lv}/${h.i}`] || null; h.ready = !!h.quiz && h.due <= today; }
+  return { list: list.sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : a.at - b.at), cleared: Object.values(all).filter(h => h.cleared).length };
+}
+async function paintRevBtn() {
+  const b = $('#revBtn'); if (!b) return;
+  const { list } = await hardItems(), n = list.filter(h => h.ready).length;
+  b.innerHTML = `🧩 復習${n ? `<span class="badge" aria-label="今日の問題 ${n}文">${n}</span>` : ''}`;
+}
+function showReview() {
+  if (listening) setListen(false);
+  pauseAudio('quiet');
+  $('#library').hidden = true; $('#reader').hidden = true; $('#stats').hidden = true; $('#review').hidden = false;
+  document.title = '復習 — 名作で英語';
+  qz = null; renderReview(); scrollTo(0, 0); updateWake();
+}
+const workName = id => { const w = works.find(x => x.id === id); return w ? `${w.title} ${w.part || ''}` : id; };
+let qz = null;   // the quiz being answered
+async function renderReview() {
+  const { list, cleared } = await hardItems();
+  if (qz) return;
+  const ready = list.filter(h => h.ready), later = list.filter(h => h.quiz && !h.ready), wait = list.filter(h => !h.quiz);
+  const item = (h, acts) => `<div class="rv-item"><div class="rv-meta"><b>${esc(workName(h.id))}</b>　${esc(LV_NAME[h.lv] || '')}${h.tries ? `　${h.tries}回目の復習` : ''}</div>
+    <div class="rv-en">${esc(h.text)}</div><div class="rv-acts">${acts}<button class="linkbtn" data-unhard="${esc(h.key)}">印を外す</button></div></div>`;
+  const ws = store.json('quizStats') || {};
+  const weak = Object.keys(KIND).map(k => { const v = ws[k] || { ok: 0, ng: 0 }, n = v.ok + v.ng;
+    return `<div>${{ structure: '構文', nuance: 'ニュアンス', intent: '意図' }[k]}<b>${n ? Math.round(v.ok * 100 / n) + '%' : '—'}</b>${n ? `${v.ok}/${n}問正解` : 'まだありません'}</div>`; }).join('');
+  $('#rvBody').innerHTML = `
+    <h2 class="st-h2">今日の問題 <span class="st-sub">${ready.length}文</span></h2>
+    ${ready.length ? `<div class="rv-list">${ready.map(h => item(h, `<button class="btn primary" data-quiz="${esc(h.key)}">問題を解く（${h.quiz.qs.length}問）</button>`)).join('')}</div>`
+      : '<p class="st-note" style="margin:6px 2px 0">今日出題する文はありません。</p>'}
+    <h2 class="st-h2">問題待ち <span class="st-sub">${wait.length}文</span></h2>
+    ${wait.length ? `<div class="rv-copy"><div>この文の問題はまだありません。下のボタンでコピーして、Claude Code のチャットに貼り付け、「問題を作って」と送ってください。問題ができると、アプリを開き直したときにここへ届きます。</div>
+      <div><button class="btn primary" id="copyReq">📋 問題作成用にコピー（${wait.length}文）</button> <span id="copyMsg" class="rv-meta"></span></div></div>
+      <div class="rv-list" style="margin-top:8px">${wait.map(h => item(h, `<span class="rv-meta">${h.due <= dkey() ? '出題日になっています（問題待ち）' : `${mdLabel(h.due)}から出題予定`}</span>`)).join('')}</div>`
+      : '<p class="st-note" style="margin:6px 2px 0">ありません。</p>'}
+    <h2 class="st-h2">これから出題 <span class="st-sub">${later.length}文</span></h2>
+    ${later.length ? `<div class="rv-list">${later.map(h => item(h, `<span class="rv-meta">${mdLabel(h.due)}から出題</span>`)).join('')}</div>` : '<p class="st-note" style="margin:6px 2px 0">ありません。</p>'}
+    <h2 class="st-h2">切り口ごとの正答率</h2>
+    <div class="weak">${weak}</div>
+    <p class="st-note">読書中、しおりの文の後ろの「🤔 理解できない」を押すと、${HARD_DAYS}日後からここに問題が出ます。1つの英文を、構文（誰が何をしたか）・ニュアンス（言い換え）・意図（気持ちや次に起こること）の切り口で、やさしい英語の選択肢から選びます。全問正解で「理解できない」が外れ、間違えると${HARD_DAYS}日後にもう一度出題します。これまでに解除した文：${cleared}文。記録はこの端末に保存されます。</p>`;
+}
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+async function startQuiz(key) {
+  const { list } = await hardItems(), h = list.find(x => x.key === key);
+  if (!h?.quiz) return;
+  let ctx = '';
+  try { const st = await getStory(h.id), m = []; st.paragraphs.forEach((p, pi) => p[h.lv].forEach((_, si) => m.push([pi, si])));
+    const pv = m[h.i - 1]; if (pv) ctx = st.paragraphs[pv[0]][h.lv][pv[1]]; } catch {}
+  qz = { h, ctx, n: 0, res: [], picked: null,
+    qs: h.quiz.qs.map(q => ({ ...q, order: shuffle(q.c.map((_, i) => i)) })) };
+  paintQuiz(); scrollTo(0, 0);
+}
+function paintQuiz() {
+  const { h, qs, n, picked } = qz, q = qs[n], last = n === qs.length - 1;
+  $('#rvBody').innerHTML = `<div class="rv-meta"><b>${esc(workName(h.id))}</b>　${esc(LV_NAME[h.lv] || '')}</div>
+    <div class="qz-sent">${qz.ctx ? `<div class="qz-ctx">${esc(qz.ctx)}</div>` : ''}<div class="qz-target">${esc(h.text)}</div>
+      <button class="btn" data-qsay>🔊 この文を聞く</button></div>
+    <div class="qz-card"><div class="qz-kind">${n + 1}. ${KIND_EN[q.k] || ''} — ${KIND[q.k] || ''}</div>
+      <div class="qz-q">${esc(q.q)}</div>
+      <div class="qz-c">${q.order.map(i => {
+        const cls = picked == null ? '' : i === q.a ? 'ok' : i === picked ? 'ng' : '';
+        const mark = picked == null ? '' : i === q.a ? '<span class="mark">✓</span>' : i === picked ? '<span class="mark">✗</span>' : '';
+        return `<button data-pick="${i}" class="${cls}" ${picked == null ? '' : 'disabled'}>${mark}${esc(q.c[i])}${picked == null ? '' : `<span class="why">${esc(q.why?.[i] || '')}</span>`}</button>`; }).join('')}</div></div>
+    <div class="qz-foot"><span class="qz-prog">${n + 1} / ${qs.length}</span>
+      ${picked == null ? '<button class="linkbtn" data-qquit>やめる</button>' : `<button class="btn primary" data-qnext>${last ? '結果を見る' : '次の問題 ›'}</button>`}</div>`;
+}
+function finishQuiz() {
+  const { h, qs, res } = qz, all = hardAll(), e = all[h.key], ws = store.json('quizStats') || {};
+  qs.forEach((q, i) => { const v = ws[q.k] ??= { ok: 0, ng: 0 }; res[i] ? v.ok++ : v.ng++; });
+  store.set('quizStats', JSON.stringify(ws));
+  const okAll = res.every(Boolean), miss = [...new Set(qs.filter((_, i) => !res[i]).map(q => KIND[q.k] || q.k))];
+  if (e) { if (okAll) e.cleared = Date.now(); else { e.due = addDays(HARD_DAYS); e.tries = (e.tries || 0) + 1; } store.set('hard', JSON.stringify(all)); }
+  $('#rvBody').innerHTML = `<div class="qz-res">${okAll ? `🎉 <b>全問正解！</b>「理解できない」を解除しました。`
+      : `${res.filter(Boolean).length} / ${qs.length}問正解。<b>${esc(miss.join('・'))}</b>の問題で間違えました。${mdLabel(addDays(HARD_DAYS))}にもう一度出題します。`}
+    <div class="qz-target" style="margin-top:10px">${esc(h.text)}</div></div>
+    <div class="qz-foot"><a class="btn" href="#${esc(h.id)}">本文を開く</a><button class="btn primary" data-qback>復習の一覧へ</button></div>`;
+  qz = null; paintRevBtn();
+}
+let qAudio = null, qStop = 0;
+async function sayTarget() {
+  const h = qz?.h; if (!h) return;
+  pauseAudio('quiet');
+  try {
+    const tm = await getTimings(h.id), t = tm[h.lv]?.[h.i]; if (!t) return;
+    if (!qAudio) { qAudio = new Audio(); qAudio.preload = 'auto'; qAudio.addEventListener('timeupdate', () => { if (qAudio.currentTime >= qStop) qAudio.pause(); }); }
+    const src = new URL(`works/${h.id}/audio/full-${LV_FILE[h.lv]}.mp3`, location.href).href;
+    if (qAudio.src !== src) qAudio.src = src;
+    qStop = t[1] + 0.15; qAudio.playbackRate = rate;
+    const go = () => { qAudio.currentTime = t[0]; qAudio.play().catch(() => {}); };
+    if (qAudio.readyState >= 1) go(); else qAudio.addEventListener('loadedmetadata', go, { once: true });
+  } catch {}
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} ta.remove(); return ok;
+}
+document.addEventListener('click', async e => {
+  const t = e.target;
+  const qk = t.closest('[data-quiz]'); if (qk) { startQuiz(qk.dataset.quiz); return; }
+  const pk = t.closest('[data-pick]');
+  if (pk && qz && qz.picked == null) { const q = qz.qs[qz.n]; qz.picked = +pk.dataset.pick; qz.res[qz.n] = qz.picked === q.a; paintQuiz(); return; }
+  if (t.closest('[data-qnext]') && qz) { if (qz.n < qz.qs.length - 1) { qz.n++; qz.picked = null; paintQuiz(); scrollTo(0, 0); } else finishQuiz(); return; }
+  if (t.closest('[data-qsay]')) { sayTarget(); return; }
+  if (t.closest('[data-qquit]') || t.closest('[data-qback]')) { qz = null; renderReview(); scrollTo(0, 0); return; }
+  const un = t.closest('[data-unhard]');
+  if (un) { const all = hardAll(); delete all[un.dataset.unhard]; store.set('hard', JSON.stringify(all)); renderReview(); return; }
+  if (t.closest('#copyReq')) {
+    const { list } = await hardItems(), keys = list.filter(h => !h.quiz).map(h => h.key);
+    const text = `名作で英語 問題作成: ${keys.join(', ')}`, ok = await copyText(text), m = $('#copyMsg');
+    if (m) m.innerHTML = ok ? 'コピーしました。Claude Code に貼り付けてください。'
+      : `コピーできませんでした。下の文字を長押しで選んでコピーしてください。<br><code style="user-select:all;-webkit-user-select:all;word-break:break-all">${esc(text)}</code>`;
+  }
+});
+
 // ---------- routing ----------
 function route() {
   const id = decodeURIComponent(location.hash.slice(1));
+  $('#review').hidden = id !== 'review';
+  if (id !== 'review') { qz = null; qAudio?.pause(); }
   if (id === 'stats') return showStats();
+  if (id === 'review') return showReview();
   if (id && works.some(w => w.id === id)) showReader(id);
   else showLibrary(id.startsWith('w/') ? id.slice(2) : null);
 }
