@@ -52,7 +52,10 @@
   .work .meta { color: var(--muted); font-size: 13px; }
   .work p { margin: 8px 0 12px; font-size: 15px; }
   .work .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .btn.del { color: #a33a2b; }
+  .dl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+  .dl .dl-h, .dl .status { flex: 1 0 100%; font-size: 13px; color: var(--muted); }
+  .dl .status:empty { display: none; }
+  .dl .btn.on { background: var(--accent-soft); border-color: var(--accent); }
   a.gcard { display: block; color: inherit; text-decoration: none; }
   a.gcard:active { background: var(--hl); }
   .ghead { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
@@ -395,7 +398,7 @@
 const LV_NAME = { easy: '簡単', mid: '中級', adv: '上級' };
 const LV_FILE = { easy: '1-easy', mid: '2-intermediate', adv: '3-advanced' };
 const LEVELS = ['easy', 'mid', 'adv'];
-const AUDIO_CACHE = 'eigo-audio-v4';
+const AUDIO_CACHE = 'eigo-audio-v5';
 const PLAY = 'M7 4v16l13-8z', PAUSE = 'M6 4h4v16H6zM14 4h4v16h-4z';
 
 const $ = (q, el = document) => el.querySelector(q);
@@ -409,7 +412,7 @@ const audio = $('#player');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let works = [], story = null, timings = null, level = 'easy';
-const STOP_PAD = 0.2;   // one-sentence mode: pause this long after the voice ends (next voice starts 1.2 s later)
+const STOP_PAD = 0.5;   // one-sentence mode: pause this long after the voice ends, so slow (Bluetooth) output is not cut off; the next voice starts 1.2 s later
 let T = [], map = [], sentEls = [], cur = 0, stopAt = null, cont = store.get('cont') !== '0';
 let rate = +(store.get('rate') || 1);
 const cache = {};
@@ -417,7 +420,7 @@ const cache = {};
 async function loadJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
 const getStory = id => cache['d' + id] ??= loadJSON(`works/${id}/data.json`);
 const getTimings = id => cache['t' + id] ??= loadJSON(`works/${id}/timings.json`);
-const audioUrls = id => LEVELS.map(lv => `works/${id}/audio/full-${LV_FILE[lv]}.mp3`);
+const audioUrl = (id, lv) => new URL(`works/${id}/audio/full-${LV_FILE[lv]}.mp3`, location.href).href;
 const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
 // ---------- 学習記録: words read / listened, per level and day ----------
@@ -571,34 +574,35 @@ function toggleHard() {
 }
 
 // ---------- offline saving ----------
-async function savedCount(id) {
+// Audio is saved per level: each chapter has one button per level, which saves it or (when saved) deletes it.
+async function savedSizes(id) {   // { easy: bytes, ... } for the levels that are on the phone
   if (!('caches' in window)) return null;
-  const urls = audioUrls(id), c = await caches.open(AUDIO_CACHE);
-  let n = 0, bytes = 0;
-  for (const u of urls) {
-    const r = await c.match(new URL(u, location.href).href);
-    if (!r) continue;
-    n++;
-    bytes += +r.headers.get('Content-Length') || (await r.blob()).size;
+  const c = await caches.open(AUDIO_CACHE), out = {};
+  for (const lv of LEVELS) {
+    const r = await c.match(audioUrl(id, lv));
+    if (r) out[lv] = +r.headers.get('Content-Length') || (await r.blob()).size;
   }
-  return { n, total: urls.length, bytes };
+  return out;
 }
+const sum = o => Object.values(o || {}).reduce((a, b) => a + b, 0);
 const mb = b => `${(b / 1048576).toFixed(1)}MB`;
-// Show how much of a work's audio is on the phone, with a delete button when there is any.
+const saving = new Set();   // 'id/lv' being downloaded now
 async function paintSaved(id) {
-  const r = await savedCount(id).catch(() => null);
-  const st = $(`[data-status="${id}"]`), b = $(`[data-save="${id}"]`), del = $(`[data-del="${id}"]`);
-  if (!r || !st) return r;
-  if (r.n === r.total) { st.textContent = `オフライン保存済み（${mb(r.bytes)}）`; b.textContent = '保存し直す'; }
-  else if (r.n) { st.textContent = `一部保存済み（${r.n} / ${r.total}・${mb(r.bytes)}）`; b.textContent = 'オフライン用に保存'; }
-  else { st.textContent = ''; b.textContent = 'オフライン用に保存'; }
-  del.hidden = !r.n;
+  const r = await savedSizes(id).catch(() => null);
+  if (!r) return r;
+  for (const lv of LEVELS) {
+    const b = $(`[data-save="${id}"][data-slv="${lv}"]`); if (!b) continue;
+    const busy = saving.has(`${id}/${lv}`), on = !busy && r[lv] != null;
+    b.disabled = busy; b.classList.toggle('on', on); b.dataset.saved = on ? '1' : '';
+    b.textContent = busy ? `${LV_NAME[lv]} 保存中…` : on ? `✓ ${LV_NAME[lv]} ${mb(r[lv])}` : `⬇ ${LV_NAME[lv]}`;
+    b.setAttribute('aria-label', busy ? `${LV_NAME[lv]}の音声を保存中` : on ? `${LV_NAME[lv]}の音声は保存済み。押すと削除` : `${LV_NAME[lv]}の音声を保存`);
+  }
   return r;
 }
 async function paintStorage() {
   const rs = await Promise.all(works.map(w => paintSaved(w.id)));
-  const size = {}; works.forEach((w, i) => size[w.id] = rs[i]?.bytes || 0);
-  const total = works.reduce((n, w) => n + size[w.id], 0), el = $('#storage');
+  const size = {}; works.forEach((w, i) => size[w.id] = sum(rs[i]));
+  const total = sum(size), el = $('#storage');
   for (const g of groups()) {
     const e = $(`[data-gsize="${g.id}"]`); if (!e) continue;
     const n = g.parts.filter(w => size[w.id]).length, b = g.parts.reduce((t, w) => t + size[w.id], 0);
@@ -607,31 +611,27 @@ async function paintStorage() {
   el.textContent = total ? `この端末に保存している音声：合計 ${mb(total)}` : '';
   el.hidden = !total;
 }
-async function deleteOffline(id) {
-  const w = works.find(x => x.id === id), r = await savedCount(id);
-  if (!r?.n) return;
-  if (!confirm(`「${w.title} ${w.part}」の保存した音声（${mb(r.bytes)}）をこの端末から削除しますか？\n\n削除しても、ネットにつながっていれば再生できます。`)) return;
-  const c = await caches.open(AUDIO_CACHE);
-  for (const u of audioUrls(id)) await c.delete(new URL(u, location.href).href);
+const saveMsg = (id, text) => { const el = $(`[data-status="${id}"]`); if (el) el.textContent = text; };
+async function deleteOffline(id, lv) {
+  const w = works.find(x => x.id === id), r = await savedSizes(id);
+  if (r?.[lv] == null) return paintStorage();
+  if (!confirm(`「${w.title} ${w.part}」の${LV_NAME[lv]}の音声（${mb(r[lv])}）をこの端末から削除しますか？\n\n削除しても、ネットにつながっていれば再生できます。`)) return;
+  await (await caches.open(AUDIO_CACHE)).delete(audioUrl(id, lv));
   await paintStorage();
-  $(`[data-status="${id}"]`).textContent = '削除しました';
+  saveMsg(id, `${LV_NAME[lv]}の音声を削除しました`);
 }
-async function saveOffline(id, btn, status) {
-  const urls = audioUrls(id), c = await caches.open(AUDIO_CACHE);
-  btn.disabled = true;
-  let done = 0, failed = 0;
-  for (const u of urls) {
-    const abs = new URL(u, location.href).href;
-    if (!(await c.match(abs))) {
-      try { const r = await fetch(abs, { cache: 'no-store' }); if (r.ok && r.status === 200) await c.put(abs, r); else failed++; }
-      catch { failed++; }
-    }
-    done++; status.textContent = `保存中… ${done} / ${urls.length}`;
-  }
-  try { await Promise.all([getStory(id), getTimings(id)]); } catch { failed++; }
-  btn.disabled = false;
+async function saveOffline(id, lv) {
+  const key = `${id}/${lv}`; if (saving.has(key)) return;
+  if (!('caches' in window)) { saveMsg(id, 'このブラウザでは保存できません。'); return; }
+  saving.add(key); saveMsg(id, ''); paintSaved(id);
+  let ok = false;
+  try {
+    const u = audioUrl(id, lv), r = await fetch(u, { cache: 'no-store' });
+    if (r.status === 200) { await (await caches.open(AUDIO_CACHE)).put(u, r); await Promise.all([getStory(id), getTimings(id)]); ok = true; }
+  } catch {}
+  saving.delete(key);
   await paintStorage();
-  if (failed) { status.textContent = `${failed}件を保存できませんでした。電波のよい所でもう一度押してください。`; btn.textContent = 'もう一度保存'; }
+  if (!ok) saveMsg(id, `${LV_NAME[lv]}の音声を保存できませんでした。電波のよい所でもう一度押してください。`);
 }
 
 // ---------- library ----------
@@ -679,9 +679,11 @@ function showLibrary(groupId) {
         ${b ? `<div class="bmline">🔖 しおり：${esc(bmLabel(b))}</div>` : ''}
         <div class="row">
           <a class="btn primary" href="#${esc(w.id)}">${b ? '続きから読む' : '読む'}</a>
-          <button class="btn" data-save="${esc(w.id)}">オフライン用に保存</button>
-          <button class="btn del" data-del="${esc(w.id)}" hidden>🗑 削除</button>
-          <span class="status" data-status="${esc(w.id)}"></span>
+        </div>
+        <div class="dl" role="group" aria-label="音声をオフライン用に保存">
+          <span class="dl-h">音声をオフライン用に保存（✓ を押すと削除）</span>
+          ${LEVELS.map(lv => `<button class="btn" data-save="${esc(w.id)}" data-slv="${lv}">⬇ ${LV_NAME[lv]}</button>`).join('')}
+          <span class="status" data-status="${esc(w.id)}" role="status"></span>
         </div>
       </article>`;
     }).join('');
@@ -982,9 +984,7 @@ document.addEventListener('click', e => {
   if (!wakeLock && !listening && !$('#reader').hidden) updateWake();   // some browsers allow it only after a tap
   const t = e.target;
   const save = t.closest('[data-save]');
-  if (save) { saveOffline(save.dataset.save, save, $(`[data-status="${save.dataset.save}"]`)); return; }
-  const del = t.closest('[data-del]');
-  if (del) { deleteOffline(del.dataset.del); return; }
+  if (save) { (save.dataset.saved ? deleteOffline : saveOffline)(save.dataset.save, save.dataset.slv); return; }
   if (t.closest('#back')) { const g = story && groupOf(story.id); location.hash = g ? `w/${g.id}` : ''; return; }
   if (t.closest('[data-home]')) { location.hash = ''; return; }
   if (t.closest('#pp') || t.closest('#lsPP')) { togglePlay(); return; }
@@ -1227,7 +1227,7 @@ async function sayTarget() {
     if (!qAudio) { qAudio = new Audio(); qAudio.preload = 'auto'; qAudio.addEventListener('timeupdate', () => { if (qAudio.currentTime >= qStop) qAudio.pause(); }); }
     const src = new URL(`works/${h.id}/audio/full-${LV_FILE[h.lv]}.mp3`, location.href).href;
     if (qAudio.src !== src) qAudio.src = src;
-    qStop = t[1] + 0.15; qAudio.playbackRate = rate;
+    qStop = t[1] + 0.3; qAudio.playbackRate = rate;
     const go = () => { qAudio.currentTime = t[0]; qAudio.play().catch(() => {}); };
     if (qAudio.readyState >= 1) go(); else qAudio.addEventListener('loadedmetadata', go, { once: true });
   } catch {}

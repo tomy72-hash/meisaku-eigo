@@ -1,10 +1,10 @@
 // Offline support for "名作で英語".
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
-// - Audio: saved by the page's "オフライン用に保存" button (or as it is played),
+// - Audio: saved only by the page's per-level save buttons (never just by playing), and then
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v30';
+const VERSION = 'v31';
 const SHELL = `eigo-shell-${VERSION}`;
-const AUDIO = 'eigo-audio-v4';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v4: silence trimmed, timings match the voice)
+const AUDIO = 'eigo-audio-v5';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v5: constant bitrate, exact jumps to a sentence)
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
@@ -18,6 +18,10 @@ const SHELL_FILES = [
   'works/akahige-1-2/data.json', 'works/akahige-1-2/timings.json',
   'works/akahige-1-3/data.json', 'works/akahige-1-3/timings.json',
   'works/akahige-1-4/data.json', 'works/akahige-1-4/timings.json',
+  'works/akahige-1-5/data.json', 'works/akahige-1-5/timings.json',
+  'works/akahige-1-6/data.json', 'works/akahige-1-6/timings.json',
+  'works/akahige-1-7/data.json', 'works/akahige-1-7/timings.json',
+  'works/akahige-1-8/data.json', 'works/akahige-1-8/timings.json',
   'works/kumo-no-ito/data.json', 'works/kumo-no-ito/timings.json',
 ];
 
@@ -61,16 +65,8 @@ async function fresh(req) {
 
 async function audio(req) {
   const cache = await caches.open(AUDIO);
-  let res = await cache.match(req.url);
-  if (!res) {
-    try {
-      const full = await fetch(req.url);              // whole file, so it can be cached
-      if (full.ok && full.status === 200) { await cache.put(req.url, full.clone()); res = full; }
-      else return full;
-    } catch {
-      return new Response('', { status: 504 });
-    }
-  }
+  const res = await cache.match(req.url);
+  if (!res) return fetch(req).catch(() => new Response('', { status: 504 }));   // not saved: stream it
   const range = req.headers.get('range');
   if (!range) return res;
   const buf = await res.arrayBuffer(), size = buf.byteLength;

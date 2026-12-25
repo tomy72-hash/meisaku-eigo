@@ -1,0 +1,2069 @@
+{
+ "id": "akahige-1-5",
+ "title": "赤ひげ診療譚 — 第一話 狂女の話 (五)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "そのことがあってから、登はさらにお杉と親しくするようになった。",
+   "easy": [
+    "After that night, Noboru and Osugi became even closer."
+   ],
+   "mid": [
+    "After that incident, Noboru became even closer to Osugi."
+   ],
+   "adv": [
+    "From that time on, Noboru grew more intimate still with Osugi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "even closer",
+      "t": "even + 比較級",
+      "n": "さらに〜、いっそう〜。原文の「さらに」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "incident",
+      "t": "incident",
+      "n": "出来事。原文の「そのこと」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "From that time on",
+      "t": "from ~ on",
+      "n": "〜からずっと。"
+     },
+     {
+      "m": "intimate",
+      "t": "intimate",
+      "n": "親密な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼は決して見習医にはならないつもりだった。見ているだけでも、ここの生活はうす汚なく、活気がなく、そして退屈だった。俗に施薬院といわれるこの養生所の支配は「肝煎」といい、小川氏の世襲であって、幕府から与力が付けられていた。小川氏はべつに屋敷があるが、表の建物にその詰所があり、そこで与力と共に会計その他の事務をとっていた。そのころ、番医の定員は五人で、これらの詰所は病棟のほうに属し、表の建物とは渡り廊下でつながっていた。",
+   "easy": [
+    "He never planned to become a student doctor.",
+    "Even just to look at, life here was dirty, dull, and boring.",
+    "People commonly called this clinic the \"charity hospital.\"",
+    "The person in charge of it was called the \"kimoiri.\"",
+    "The Ogawa family held this job, and it passed from father to son.",
+    "The shogun's government also sent officers called \"yoriki\" to help.",
+    "The Ogawas had their own house somewhere else, but they had an office in the front building.",
+    "There they did the money work and other office work together with the yoriki.",
+    "At that time, there were five regular doctors.",
+    "Their rooms were on the side of the patients' buildings, and a covered hallway joined them to the front building."
+   ],
+   "mid": [
+    "He had absolutely no intention of becoming a trainee doctor.",
+    "Even just looking on, he found life here dingy, lifeless, and boring.",
+    "The administration of this clinic, commonly called the \"charity hospital,\" was in the hands of an official called the \"kimoiri\"; the post was hereditary in the Ogawa family, and police officials called \"yoriki\" were assigned to it by the shogunate.",
+    "The Ogawas had a separate residence, but there was an office for them in the front building, where they handled the accounts and other business together with the yoriki.",
+    "At that time the fixed number of staff doctors was five, and their duty rooms belonged to the ward side, connected to the front building by a covered hallway."
+   ],
+   "adv": [
+    "He was resolved never to become an apprentice physician.",
+    "Even to a mere onlooker, life here was squalid, spiritless, and tedious.",
+    "The Yojosho, popularly known as the \"charity infirmary,\" was governed by a superintendent called the \"kimoiri,\" an office hereditary in the Ogawa family, to which the shogunate attached constables of the rank of yoriki.",
+    "The Ogawas had a residence of their own elsewhere, but they kept an office in the front building, and there, with the yoriki, they saw to the accounts and other business.",
+    "The complement of duty physicians in those days was five, and their quarters belonged to the ward side, linked to the front building by a covered passage."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dull",
+      "t": "dull",
+      "n": "活気のない、退屈な。"
+     },
+     {
+      "m": "in charge of",
+      "t": "in charge of ~",
+      "n": "〜を管理して。原文の「支配」。"
+     },
+     {
+      "m": "kimoiri",
+      "t": "kimoiri",
+      "n": "肝煎（きもいり）。養生所を管理する役。"
+     },
+     {
+      "m": "yoriki",
+      "t": "yoriki",
+      "n": "与力。町奉行などの下で働いた役人。"
+     },
+     {
+      "m": "covered hallway",
+      "t": "covered",
+      "n": "屋根のある。原文の「渡り廊下」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "intention",
+      "t": "have no intention of ~ing",
+      "n": "〜するつもりがない。"
+     },
+     {
+      "m": "dingy",
+      "t": "dingy",
+      "n": "薄汚い。"
+     },
+     {
+      "m": "hereditary",
+      "t": "hereditary",
+      "n": "世襲の。"
+     },
+     {
+      "m": "assigned to",
+      "t": "assign ~ to …",
+      "n": "〜を…に配属する。"
+     },
+     {
+      "m": "accounts",
+      "t": "accounts",
+      "n": "会計。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "resolved",
+      "t": "be resolved to ~",
+      "n": "〜すると心に決めている。"
+     },
+     {
+      "m": "onlooker",
+      "t": "onlooker",
+      "n": "見ているだけの人、傍観者。"
+     },
+     {
+      "m": "squalid",
+      "t": "squalid",
+      "n": "むさ苦しい、汚い。"
+     },
+     {
+      "m": "tedious",
+      "t": "tedious",
+      "n": "退屈な。"
+     },
+     {
+      "m": "superintendent",
+      "t": "superintendent",
+      "n": "管理者。"
+     },
+     {
+      "m": "complement",
+      "t": "complement",
+      "n": "定員。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "番医のうち、新出去定が医長、その下に吉岡意哲、井田五庵、井田玄丹、橋本玄録らがおり、本道、外科、婦人科を分担していた。井田は父と子で、下谷御徒町で町医をやっているし、ほかに嘱託で通勤する町医が三人から五人くらいあった。――見習医は二人、これと新出医長だけが定詰で、入所している患者の治療は、殆んどこの三人に任されたようなかたちだったし、かよって来る患者に対しても、他の医員たちは熱意がなく、治療のやりかたも形式的な、投げやりなものが多いようであった。",
+   "easy": [
+    "Among the regular doctors, Niide Kyojo was the head doctor.",
+    "Under him were Yoshioka Itetsu, Ida Goan, Ida Gentan, Hashimoto Genroku, and others.",
+    "They shared the work of internal medicine, surgery, and women's medicine.",
+    "The two Idas were father and son, and they worked as town doctors in Okachimachi in Shitaya.",
+    "There were also three to five other town doctors who came in to work part of the time.",
+    "There were two student doctors.",
+    "Only these two and Dr. Niide lived at the clinic, so almost all the care of the patients living there was left to these three.",
+    "The other doctors were not eager to help even the patients who came from outside.",
+    "They often seemed to treat them carelessly, just because they had to."
+   ],
+   "mid": [
+    "Among the staff doctors, Niide Kyojo was the chief, and under him were Yoshioka Itetsu, Ida Goan, Ida Gentan, Hashimoto Genroku, and others, who divided internal medicine, surgery, and gynecology among them.",
+    "The Idas were father and son who worked as town doctors in Okachimachi in Shitaya, and there were also three to five town doctors who came in on a part-time basis.",
+    "There were two trainees, and since only they and Dr. Niide were in residence, the treatment of the inpatients was left almost entirely to these three; even toward the outpatients the other doctors showed no enthusiasm, and much of their treatment seemed to be a careless formality."
+   ],
+   "adv": [
+    "Of the duty physicians, Niide Kyojo was the chief, and under him were Yoshioka Itetsu, Ida Goan, Ida Gentan, Hashimoto Genroku and others, who shared internal medicine, surgery, and the diseases of women among them.",
+    "The Idas, father and son, were in practice as town doctors at Okachimachi in Shitaya, and there were besides some three to five town doctors who attended on commission.",
+    "The apprentices were two; they and Dr. Niide alone were resident, so that the treatment of the inpatients was to all intents left to these three, while even toward the outpatients the other physicians were wanting in zeal, and their treatment was for the most part, it seemed, perfunctory and slipshod."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "shared",
+      "t": "share",
+      "n": "分担する。"
+     },
+     {
+      "m": "surgery",
+      "t": "surgery",
+      "n": "外科。"
+     },
+     {
+      "m": "was left to",
+      "t": "be left to ~",
+      "n": "〜に任される。"
+     },
+     {
+      "m": "eager",
+      "t": "eager",
+      "n": "熱心な。"
+     },
+     {
+      "m": "carelessly",
+      "t": "carelessly",
+      "n": "いいかげんに。原文の「投げやりな」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gynecology",
+      "t": "gynecology",
+      "n": "婦人科。"
+     },
+     {
+      "m": "on a part-time basis",
+      "t": "on a ~ basis",
+      "n": "〜の形で。原文の「嘱託で」。"
+     },
+     {
+      "m": "in residence",
+      "t": "in residence",
+      "n": "住み込みで。原文の「定詰（じょうづめ）」。"
+     },
+     {
+      "m": "enthusiasm",
+      "t": "enthusiasm",
+      "n": "熱意。"
+     },
+     {
+      "m": "formality",
+      "t": "formality",
+      "n": "形だけのこと。原文の「形式的な」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in practice",
+      "t": "be in practice",
+      "n": "（医者として）開業している。"
+     },
+     {
+      "m": "on commission",
+      "t": "on commission",
+      "n": "委託を受けて。原文の「嘱託で」。"
+     },
+     {
+      "m": "to all intents",
+      "t": "to all intents",
+      "n": "事実上。"
+     },
+     {
+      "m": "wanting in zeal",
+      "t": "be wanting in ~",
+      "n": "〜に欠けている。zeal＝熱意。"
+     },
+     {
+      "m": "perfunctory",
+      "t": "perfunctory",
+      "n": "おざなりの、形だけの。"
+     },
+     {
+      "m": "slipshod",
+      "t": "slipshod",
+      "n": "いいかげんな。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "病棟は北と南の二た棟あり、病室は各棟に十帖が三、八帖が二、重症用の六帖が二た部屋ずつ付いていた。そのとき入所していた患者は三十余人、老人や女が多く、外傷で担ぎこまれたり、行倒れで収容された者などもいた。――津川玄三が云ったとおり、病室もすべて板張りに薄縁で、その上に夜具を敷くのであるが、薄縁は五日め、夜具は七日めごとに取替えて、日光と風に当てるきまりだった。また、患者たちは老若男女のべつなく、白い筒袖の木綿の着物を与えられるが、それは付紐で結ぶようになっていて、女でも帯をしめるとか、色のある物を身につけることは許されなかった。",
+   "easy": [
+    "There were two patients' buildings, one north and one south.",
+    "Each had three rooms of ten mats, two rooms of eight mats, and two rooms of six mats for very sick people.",
+    "More than thirty patients were staying there then.",
+    "Many were old people and women.",
+    "Some had been carried in with injuries, and some had been found lying on the road.",
+    "As Tsugawa had said, all the rooms had wooden floors with thin mats on them, and the beds were put on top of the mats.",
+    "There was a rule: the thin mats were changed every five days and the beds every seven days, and they were put out in the sun and wind.",
+    "All the patients, old and young, men and women, were given white cotton clothes with narrow sleeves.",
+    "These closed with ties.",
+    "Even women could not wear a belt or anything with color."
+   ],
+   "mid": [
+    "There were two wards, north and south, and each had three ten-mat rooms, two eight-mat rooms, and two six-mat rooms for serious cases.",
+    "At that time there were over thirty inpatients, many of them old people and women, and there were also some who had been carried in with injuries or taken in after collapsing on the road.",
+    "Just as Tsugawa Genzo had said, the sickrooms all had bare board floors covered with thin matting, on which the bedding was laid, but it was the rule that the matting was changed every five days and the bedding every seven, and that they were exposed to sun and wind.",
+    "Also, all patients, regardless of age or sex, were given white cotton garments with narrow sleeves that fastened with ties, and even women were not allowed to wear a sash or anything colored."
+   ],
+   "adv": [
+    "The wards were two, north and south, each with three rooms of ten mats, two of eight, and two of six for the gravely ill.",
+    "There were at that time some thirty-odd inpatients, the old and women for the most part, along with some who had been carried in injured or taken in after collapsing by the roadside.",
+    "As Tsugawa Genzo had said, the sickrooms too were all of bare boards spread with rush matting, on which the bedding was laid; but it was the rule that the matting be changed every fifth day and the bedding every seventh, and that both be given sun and air.",
+    "The patients, moreover, young and old, men and women without distinction, were issued white cotton gowns with narrow sleeves, which did up with ties, and not even the women were permitted to wear a sash or to have anything colored about them."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "mats",
+      "t": "mat",
+      "n": "畳（〜畳の部屋）。原文の「帖」。"
+     },
+     {
+      "m": "injuries",
+      "t": "injury",
+      "n": "けが。"
+     },
+     {
+      "m": "cotton",
+      "t": "cotton",
+      "n": "木綿。"
+     },
+     {
+      "m": "ties",
+      "t": "tie",
+      "n": "ひも。原文の「付紐」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "serious cases",
+      "t": "serious case",
+      "n": "重症の患者。"
+     },
+     {
+      "m": "collapsing",
+      "t": "collapse",
+      "n": "倒れる。原文の「行倒れ」。"
+     },
+     {
+      "m": "exposed to",
+      "t": "expose ~ to …",
+      "n": "〜を…に当てる、さらす。"
+     },
+     {
+      "m": "regardless of",
+      "t": "regardless of ~",
+      "n": "〜に関係なく。"
+     },
+     {
+      "m": "sash",
+      "t": "sash",
+      "n": "帯。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "gravely ill",
+      "t": "gravely",
+      "n": "重く、深刻に。"
+     },
+     {
+      "m": "thirty-odd",
+      "t": "~-odd",
+      "n": "〜余りの。"
+     },
+     {
+      "m": "without distinction",
+      "t": "without distinction",
+      "n": "区別なく。"
+     },
+     {
+      "m": "issued",
+      "t": "issue",
+      "n": "支給する。"
+     },
+     {
+      "m": "did up",
+      "t": "do up",
+      "n": "（服が）留まる、結べる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――いくら施薬院だからって、畳の上に寝かせるぐらいのことはしてくれてもよかりそうなもんだ。",
+   "easy": [
+    "\"I know this is a charity hospital.",
+    "But they could at least let us sleep on tatami.\""
+   ],
+   "mid": [
+    "\"It may be a charity hospital, but you'd think they could at least let us sleep on tatami.\""
+   ],
+   "adv": [
+    "\"Charity infirmary or no, they might at least let a body sleep on tatami.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at least",
+      "t": "at least",
+      "n": "せめて、少なくとも。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "you'd think",
+      "t": "you'd think ~",
+      "n": "〜してくれてもよさそうなものだ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "or no",
+      "t": "~ or no",
+      "n": "〜であろうとなかろうと。"
+     },
+     {
+      "m": "a body",
+      "t": "a body",
+      "n": "人、自分（くだけた古い言い方）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "患者たちはそう云いあっていた。",
+   "easy": [
+    "The patients said such things to each other."
+   ],
+   "mid": [
+    "That was what the patients said to one another."
+   ],
+   "adv": [
+    "So the patients grumbled among themselves."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "to each other",
+      "t": "each other",
+      "n": "お互い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "one another",
+      "t": "one another",
+      "n": "お互い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "grumbled",
+      "t": "grumble",
+      "n": "ぶつぶつ不平を言う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――自分が持っているんだから、女にだけでも色のある物を着させてくれればいい、これではまるでお仕置人みたようじゃないの。",
+   "easy": [
+    "\"We have our own clothes.",
+    "They should at least let the women wear something with color.",
+    "Like this, we look just like prisoners!\""
+   ],
+   "mid": [
+    "\"We have clothes of our own, so they should at least let the women wear something colored; this way we look just like convicts!\""
+   ],
+   "adv": [
+    "\"We've things of our own, so they might let the women, at any rate, wear a bit of color; why, like this we might be so many convicts!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "prisoners",
+      "t": "prisoner",
+      "n": "囚人。原文の「お仕置人」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "of our own",
+      "t": "of one's own",
+      "n": "自分自身の。"
+     },
+     {
+      "m": "convicts",
+      "t": "convict",
+      "n": "罪人、囚人。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "at any rate",
+      "t": "at any rate",
+      "n": "とにかく、少なくとも。"
+     },
+     {
+      "m": "so many convicts",
+      "t": "so many ~",
+      "n": "まるで〜の集まりのような。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そんな不平も絶えなかった。",
+   "easy": [
+    "These complaints never stopped, either."
+   ],
+   "mid": [
+    "There was no end to complaints like these, either."
+   ],
+   "adv": [
+    "Of such complaints, too, there was never an end."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "complaints",
+      "t": "complaint",
+      "n": "不平。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "no end to",
+      "t": "there is no end to ~",
+      "n": "〜は絶えない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "never an end",
+      "t": "end",
+      "n": "終わり。原文の「絶えなかった」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "こういう不平や不満は、すべて新出去定に向けられていた。これらは去定の独断できめられたものであるし、また治療に当っても、去定のやりかたは手荒く、言葉も乱暴なため、患者たちはびりびりしていたし、反感をもつ者も少なくないようにみえた。そのうえ去定はよく外出をする。大名諸侯や富豪の家から招かれるほかに、自分の患家を持っていて、その治療にもまわるらしい。そういうときには二人の見習医員が留守を任されるのだが、番医や嘱託医のいるうちはいいけれども、かれらは通勤だから、夜などに急を要する病人があったりすると、見習医では手に負えないようなことも稀ではなかった。",
+   "easy": [
+    "All these complaints were about Niide Kyojo.",
+    "He had made these rules by himself.",
+    "Also, when he treated patients, his hands were rough and his words were rough.",
+    "So the patients were nervous, and it seemed that quite a few of them disliked him.",
+    "On top of that, Kyojo often went out.",
+    "Great lords and rich families called him to their houses.",
+    "He also had his own patients outside, and it seemed that he visited them, too.",
+    "At those times, the two student doctors were left in charge.",
+    "That was all right while the regular doctors and the part-time doctors were there.",
+    "But those doctors went home at the end of the day.",
+    "When someone suddenly became very sick at night, there were sometimes things that student doctors could not handle."
+   ],
+   "mid": [
+    "All of these complaints and grievances were directed at Niide Kyojo.",
+    "These rules had been made on his sole decision, and besides, his way of treating patients was rough and so was his language, so the patients were on edge, and quite a few of them seemed to resent him.",
+    "On top of that, Kyojo was often out.",
+    "Besides being invited to the houses of feudal lords and rich men, he had patients of his own, and it seemed that he made the rounds to treat them as well.",
+    "At such times the two trainees were left in charge, which was fine as long as the staff doctors and part-time doctors were there; but they commuted, so if there was an emergency at night, for example, it was not rare for the trainees to be unable to cope."
+   ],
+   "adv": [
+    "All such grumbling and discontent was aimed at Niide Kyojo.",
+    "The rules had been laid down by him on his own authority; and since his methods of treatment, too, were rough and his language violent, the patients went in dread of him, and not a few seemed to bear him ill will.",
+    "What was more, Kyojo was frequently away.",
+    "Besides being called to the houses of daimyo and men of wealth, he had a private practice of his own, it appeared, and went the rounds of that as well.",
+    "At such times the two apprentices were left in charge, and all was well so long as the duty physicians and the visiting doctors were about; but these came in by the day, and when some patient took an urgent turn at night, it was not uncommon for the case to be more than an apprentice could manage."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rough",
+      "t": "rough",
+      "n": "荒い、乱暴な。原文の「手荒く」。"
+     },
+     {
+      "m": "nervous",
+      "t": "nervous",
+      "n": "びくびくした。原文の「びりびりして」。"
+     },
+     {
+      "m": "quite a few",
+      "t": "quite a few",
+      "n": "かなり多くの。"
+     },
+     {
+      "m": "On top of that",
+      "t": "on top of that",
+      "n": "そのうえ。"
+     },
+     {
+      "m": "handle",
+      "t": "handle",
+      "n": "うまく処理する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "directed at",
+      "t": "be directed at ~",
+      "n": "〜に向けられている。"
+     },
+     {
+      "m": "sole decision",
+      "t": "sole",
+      "n": "ただ一人の。原文の「独断」。"
+     },
+     {
+      "m": "on edge",
+      "t": "on edge",
+      "n": "ぴりぴりして。"
+     },
+     {
+      "m": "resent",
+      "t": "resent",
+      "n": "反感をもつ。"
+     },
+     {
+      "m": "made the rounds",
+      "t": "make the rounds",
+      "n": "回って歩く、往診する。"
+     },
+     {
+      "m": "emergency",
+      "t": "emergency",
+      "n": "緊急事態。原文の「急を要する病人」。"
+     },
+     {
+      "m": "cope",
+      "t": "cope",
+      "n": "うまく対処する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "laid down",
+      "t": "lay down ~",
+      "n": "（規則を）定める。"
+     },
+     {
+      "m": "on his own authority",
+      "t": "on one's own authority",
+      "n": "独断で。"
+     },
+     {
+      "m": "went in dread of",
+      "t": "go in dread of ~",
+      "n": "〜をいつも恐れている。"
+     },
+     {
+      "m": "bear him ill will",
+      "t": "bear ~ ill will",
+      "n": "〜に反感を抱く。"
+     },
+     {
+      "m": "private practice",
+      "t": "private practice",
+      "n": "個人の患者、開業。原文の「自分の患家」。"
+     },
+     {
+      "m": "took an urgent turn",
+      "t": "take a ~ turn",
+      "n": "（病状などが）〜な方向に変わる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "津川玄三が去ってからまもないころ、登は森半太夫に呼ばれて、入所患者の手当をしたことが三度ばかりあった。呼ばれたので病室までは森といっしょにいったが、登は見ているだけでなにもしなかった。半太夫もしいて手伝えとは云わなかったが、三度めのときだったろう、手当をすませて病室を出ると、登を廊下でひきとめて、どういうつもりかと、呼吸を荒くして問いかけた。",
+   "easy": [
+    "Not long after Tsugawa Genzo left, Mori Hantayu called Noboru about three times to help care for the patients.",
+    "Because he was called, Noboru went with Mori to the sickroom.",
+    "But he only watched and did nothing.",
+    "Hantayu did not try to make him help.",
+    "But, probably on the third time, Hantayu finished his work, left the room, and stopped Noboru in the hallway.",
+    "Breathing hard, he asked him what he was thinking."
+   ],
+   "mid": [
+    "Not long after Tsugawa Genzo had left, Noboru was called by Mori Hantayu about three times to treat inpatients.",
+    "Since he had been called, he went with Mori as far as the sickroom, but he only watched and did nothing.",
+    "Hantayu didn't press him to help, either, but it must have been the third time when, after finishing the treatment and leaving the sickroom, he stopped Noboru in the hallway and, breathing hard, asked him what he meant by it."
+   ],
+   "adv": [
+    "Not long after Tsugawa Genzo had gone, Noboru was summoned some three times by Mori Hantayu when inpatients were to be attended to.",
+    "Having been summoned, he went along with Mori as far as the sickroom, but there he merely looked on and did nothing.",
+    "Nor did Hantayu insist on his helping; but on what must have been the third occasion, when he had finished and they had left the sickroom, he detained Noboru in the corridor and, his breath coming hard, demanded to know what he meant by it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "care for",
+      "t": "care for ~",
+      "n": "〜の世話をする。原文の「手当をした」。"
+     },
+     {
+      "m": "Breathing hard",
+      "t": "breathe hard",
+      "n": "荒く息をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "press him to",
+      "t": "press ~ to …",
+      "n": "〜に…するよう強く迫る。原文の「しいて」。"
+     },
+     {
+      "m": "what he meant by it",
+      "t": "What do you mean by ~?",
+      "n": "〜とはどういうつもりか。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "attended to",
+      "t": "attend to ~",
+      "n": "〜の手当をする。"
+     },
+     {
+      "m": "looked on",
+      "t": "look on",
+      "n": "傍観する。"
+     },
+     {
+      "m": "insist on",
+      "t": "insist on ~",
+      "n": "〜を強く求める。"
+     },
+     {
+      "m": "detained",
+      "t": "detain",
+      "n": "引きとめる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「どういうつもりなんです」と半太夫は登を睨みつけた、「いつまでそんなことを続けているつもりなんですか」",
+   "easy": [
+    "\"What are you thinking?\" Hantayu said, looking at Noboru angrily.",
+    "\"How long are you going to go on like that?\""
+   ],
+   "mid": [
+    "\"What do you think you're doing?\" said Hantayu, glaring at Noboru.",
+    "\"How long do you intend to keep that up?\""
+   ],
+   "adv": [
+    "\"Just what do you mean by it?\" said Hantayu, glaring at Noboru.",
+    "\"How long do you propose to go on like that?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "go on",
+      "t": "go on",
+      "n": "続ける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "glaring at",
+      "t": "glare at ~",
+      "n": "〜を睨みつける。"
+     },
+     {
+      "m": "keep that up",
+      "t": "keep ~ up",
+      "n": "〜を続ける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "propose to",
+      "t": "propose to ~",
+      "n": "〜するつもりである。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「そんなこととはなんです」",
+   "easy": [
+    "\"What do you mean, 'like that'?\""
+   ],
+   "mid": [
+    "\"What do you mean by 'that'?\""
+   ],
+   "adv": [
+    "\"Like what, may I ask?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "What do you mean",
+      "t": "What do you mean?",
+      "n": "どういう意味か。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "by",
+      "t": "mean ~ by …",
+      "n": "…によって〜を意味する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "may I ask",
+      "t": "may I ask",
+      "n": "（皮肉をこめて）うかがいますが。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「そのつまらない反抗ですよ」と半太夫が云った、「人の気をひくような、そんな愚かしい反抗をいつまで続けるんです、そのために誰かが同情したり、新出先生があやまったりするとでも思うんですか」",
+   "easy": [
+    "\"You are fighting against us, and it is silly,\" Hantayu said.",
+    "\"You only want people to notice you.",
+    "How long will you go on with such a foolish thing?",
+    "Do you think that someone will feel sorry for you, or that Dr. Niide will say he is sorry?\""
+   ],
+   "mid": [
+    "\"That pointless rebellion of yours,\" said Hantayu.",
+    "\"How long are you going to keep up such a foolish rebellion, just to get people's attention; do you think it will make someone sympathize with you, or make Dr. Niide apologize?\""
+   ],
+   "adv": [
+    "\"This petty defiance of yours,\" said Hantayu.",
+    "\"How long will you keep up such foolish defiance, angling for people's notice — do you imagine that it will win you somebody's sympathy, or bring Dr. Niide to beg your pardon?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "silly",
+      "t": "silly",
+      "n": "ばかげた、つまらない。"
+     },
+     {
+      "m": "notice",
+      "t": "notice",
+      "n": "注目する。原文の「人の気をひく」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "pointless",
+      "t": "pointless",
+      "n": "無意味な。"
+     },
+     {
+      "m": "rebellion",
+      "t": "rebellion",
+      "n": "反抗。"
+     },
+     {
+      "m": "apologize",
+      "t": "apologize",
+      "n": "あやまる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "petty",
+      "t": "petty",
+      "n": "つまらない、ちっぽけな。"
+     },
+     {
+      "m": "defiance",
+      "t": "defiance",
+      "n": "反抗。"
+     },
+     {
+      "m": "angling for",
+      "t": "angle for ~",
+      "n": "〜を引き出そうとする。"
+     },
+     {
+      "m": "beg your pardon",
+      "t": "beg ~'s pardon",
+      "n": "〜にあやまる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は怒りのために声が出なかった。",
+   "easy": [
+    "Noboru was so angry that he could not speak."
+   ],
+   "mid": [
+    "Noboru was so angry that his voice wouldn't come out."
+   ],
+   "adv": [
+    "For sheer anger, Noboru could not utter a word."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "so angry that",
+      "t": "so ~ that …",
+      "n": "とても〜なので…。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "wouldn't come out",
+      "t": "wouldn't ~",
+      "n": "どうしても〜しなかった。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sheer",
+      "t": "sheer",
+      "n": "まったくの。"
+     },
+     {
+      "m": "utter",
+      "t": "utter",
+      "n": "口に出す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「よく考えてごらんなさい」と半太夫はひそめた声で云った、「損をするのは誰でもない、保本さん自身ですよ」",
+   "easy": [
+    "\"Think about it well,\" Hantayu said in a low voice.",
+    "\"You are the one who will lose, Mr. Yasumoto, not anybody else.\""
+   ],
+   "mid": [
+    "\"Think it over carefully,\" said Hantayu in a lowered voice.",
+    "\"The one who will lose by it is nobody but you yourself, Mr. Yasumoto.\""
+   ],
+   "adv": [
+    "\"Think it over well,\" said Hantayu, dropping his voice.",
+    "\"The loser by it will be no one else, Mr. Yasumoto, but you yourself.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lose",
+      "t": "lose",
+      "n": "損をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Think it over",
+      "t": "think ~ over",
+      "n": "〜をよく考える。"
+     },
+     {
+      "m": "nobody but",
+      "t": "nobody but ~",
+      "n": "〜以外の誰でもない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dropping his voice",
+      "t": "drop one's voice",
+      "n": "声をひそめる。"
+     },
+     {
+      "m": "The loser by it",
+      "t": "loser",
+      "n": "損をする人。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は半太夫を殴りたかった。",
+   "easy": [
+    "Noboru wanted to hit Hantayu."
+   ],
+   "mid": [
+    "Noboru felt like punching Hantayu."
+   ],
+   "adv": [
+    "Noboru itched to strike him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hit",
+      "t": "hit",
+      "n": "殴る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "felt like",
+      "t": "feel like ~ing",
+      "n": "〜したい気がする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "itched to",
+      "t": "itch to ~",
+      "n": "〜したくてうずうずする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "森半太夫が去定に心酔していることは、登にも早くから見当がついていた。彼は相模在の豪農の二男だと、津川から聞いたことがある。おそらく、田舎者にとっては幕府経営の施療所や、その医長である新出去定などが、輝かしく、崇敬すべきものにみえるのであろう。ばかなはなしだ、と登は思って、半太夫とは殆んど口もきかずにいた。それが思いがけないときに、いきなり辛辣な皮肉をあびせられたので、殴りつけるのをがまんするのが登には精いっぱいであった。",
+   "easy": [
+    "Noboru had known from early on that Mori Hantayu deeply admired Kyojo.",
+    "Tsugawa had told him that Hantayu was the second son of a rich farmer in the Sagami area.",
+    "To a man from the country, Noboru thought, a clinic run by the shogun's government and its head doctor, Niide Kyojo, probably looked shining and great.",
+    "\"How silly,\" he thought, and he hardly spoke to Hantayu.",
+    "Then, when he did not expect it, Hantayu suddenly said such sharp, bitter things to him.",
+    "It was all Noboru could do not to hit him."
+   ],
+   "mid": [
+    "Noboru had guessed from early on that Mori Hantayu was devoted to Kyojo.",
+    "He had heard from Tsugawa that Hantayu was the second son of a wealthy farmer from the countryside in Sagami.",
+    "To a country fellow, no doubt, a clinic run by the shogunate, and Niide Kyojo as its chief, looked like something brilliant and worthy of reverence.",
+    "Noboru thought it was ridiculous, and he hardly spoke to Hantayu.",
+    "Then, when he least expected it, he was suddenly showered with biting sarcasm, and it was all he could do to keep himself from punching him."
+   ],
+   "adv": [
+    "That Mori Hantayu worshiped Kyojo, Noboru had guessed from the first.",
+    "Tsugawa had once told him that the man was the second son of some rich farmer in the Sagami countryside.",
+    "To a rustic, no doubt, an infirmary maintained by the shogunate, and the Niide Kyojo who presided over it, must appear as things resplendent, to be held in veneration.",
+    "What nonsense, thought Noboru, and he scarcely exchanged a word with Hantayu.",
+    "And now, when he least looked for it, to have such caustic irony flung at him without warning — it had taken all Noboru's strength to keep from striking the man."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "admired",
+      "t": "admire",
+      "n": "尊敬する。原文の「心酔している」。"
+     },
+     {
+      "m": "from the country",
+      "t": "the country",
+      "n": "田舎。"
+     },
+     {
+      "m": "hardly",
+      "t": "hardly",
+      "n": "ほとんど〜ない。"
+     },
+     {
+      "m": "It was all Noboru could do",
+      "t": "it is all ~ can do (not) to …",
+      "n": "…する（しない）のが〜には精いっぱいだ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "devoted to",
+      "t": "be devoted to ~",
+      "n": "〜に心酔している。"
+     },
+     {
+      "m": "reverence",
+      "t": "reverence",
+      "n": "崇敬。"
+     },
+     {
+      "m": "ridiculous",
+      "t": "ridiculous",
+      "n": "ばかげた。"
+     },
+     {
+      "m": "when he least expected it",
+      "t": "when ~ least expects it",
+      "n": "思いがけないときに。"
+     },
+     {
+      "m": "biting sarcasm",
+      "t": "sarcasm",
+      "n": "皮肉。biting＝痛烈な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "worshiped",
+      "t": "worship",
+      "n": "崇拝する。"
+     },
+     {
+      "m": "rustic",
+      "t": "rustic",
+      "n": "田舎者。"
+     },
+     {
+      "m": "presided over",
+      "t": "preside over ~",
+      "n": "〜を統括する。"
+     },
+     {
+      "m": "resplendent",
+      "t": "resplendent",
+      "n": "光り輝く。"
+     },
+     {
+      "m": "veneration",
+      "t": "veneration",
+      "n": "崇敬。"
+     },
+     {
+      "m": "caustic",
+      "t": "caustic",
+      "n": "辛辣な。"
+     },
+     {
+      "m": "flung at",
+      "t": "fling ~ at …",
+      "n": "〜を…に投げつける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "彼はそのときのことはお杉にも話さなかった。半太夫には田舎者らしい律儀さがあって、所内の者や患者たちにも好かれているようだし、お杉もときどき褒めるようなことを云った。――賄所と呼ばれる炊事場に、お雪という娘がいて、あれが半太夫の恋人だと、津川に教えられたことがあったが、お杉の話によると、お雪のほうが片想いで、半太夫はお雪を避けているということであった。",
+   "easy": [
+    "He did not tell even Osugi about that time.",
+    "Hantayu was honest and serious, as country people often are.",
+    "The people at the clinic and the patients seemed to like him, and Osugi sometimes said good things about him, too.",
+    "In the kitchen, there was a girl named Oyuki.",
+    "Tsugawa had once told Noboru that she was Hantayu's girlfriend.",
+    "But Osugi said that only Oyuki was in love, and that Hantayu was keeping away from her."
+   ],
+   "mid": [
+    "He didn't tell even Osugi about what had happened then.",
+    "Hantayu had the conscientiousness of a country man and seemed to be liked by the staff and the patients, and Osugi, too, sometimes said things in praise of him.",
+    "There was a girl named Oyuki in the kitchen, which was called the \"makanaijo,\" and Tsugawa had once told him that she was Hantayu's sweetheart, but according to Osugi, it was a one-sided love on Oyuki's part, and Hantayu was avoiding her."
+   ],
+   "adv": [
+    "Of that occasion he said nothing even to Osugi.",
+    "Hantayu had a countryman's scrupulousness and seemed to be well liked by staff and patients alike, and Osugi herself would now and then say something in his praise.",
+    "In the kitchen, or \"makanaijo\" as it was called, there was a girl named Oyuki, who had once been pointed out to Noboru by Tsugawa as Hantayu's sweetheart; but by Osugi's account the love was all on Oyuki's side, and Hantayu was avoiding her."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "keeping away from",
+      "t": "keep away from ~",
+      "n": "〜を避ける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "conscientiousness",
+      "t": "conscientiousness",
+      "n": "律儀さ、まじめさ。"
+     },
+     {
+      "m": "in praise of",
+      "t": "in praise of ~",
+      "n": "〜をほめて。"
+     },
+     {
+      "m": "makanaijo",
+      "t": "makanaijo",
+      "n": "賄所（まかないじょ）。食事をつくる所。"
+     },
+     {
+      "m": "one-sided love",
+      "t": "one-sided",
+      "n": "一方的な。原文の「片想い」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "scrupulousness",
+      "t": "scrupulousness",
+      "n": "律儀さ。"
+     },
+     {
+      "m": "staff and patients alike",
+      "t": "A and B alike",
+      "n": "AもBも同じように。"
+     },
+     {
+      "m": "by Osugi's account",
+      "t": "by ~'s account",
+      "n": "〜の話によると。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「あんなに夢中になれるものかしら」と或る夜、いつもの腰掛でお杉が云った、「見ていても可哀そうなくらいですわ、森さんのお堅いのは立派だけれど、お雪さんのことを考えると憎らしくなってしまいます」",
+   "easy": [
+    "\"Can people really fall in love so deeply?\" Osugi said one night on their usual bench.",
+    "\"I feel sorry for her just looking at her.",
+    "Dr. Mori is serious and proper, and that's fine.",
+    "But when I think of Oyuki, I begin to hate him.\""
+   ],
+   "mid": [
+    "\"Can a person really be so crazy about someone, I wonder?\" said Osugi one night on the usual bench.",
+    "\"It's almost painful to watch; Dr. Mori's strictness is admirable, but when I think of Oyuki, I end up finding him hateful.\""
+   ],
+   "adv": [
+    "\"I wonder, can one really lose one's heart so completely?\" said Osugi one night on the usual bench.",
+    "\"It's quite pitiful to see her; it's all very fine for Dr. Mori to be so upright, but when I think of Oyuki, I could positively hate him.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fall in love",
+      "t": "fall in love",
+      "n": "恋に落ちる。"
+     },
+     {
+      "m": "proper",
+      "t": "proper",
+      "n": "きちんとした。原文の「お堅い」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "crazy about",
+      "t": "be crazy about ~",
+      "n": "〜に夢中である。"
+     },
+     {
+      "m": "admirable",
+      "t": "admirable",
+      "n": "立派な。"
+     },
+     {
+      "m": "end up",
+      "t": "end up ~ing",
+      "n": "結局〜することになる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "lose one's heart",
+      "t": "lose one's heart",
+      "n": "恋に夢中になる。"
+     },
+     {
+      "m": "upright",
+      "t": "upright",
+      "n": "堅い、まっすぐな。"
+     },
+     {
+      "m": "positively",
+      "t": "positively",
+      "n": "本当に、まったく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「半太夫の話なんかよせ」と登は遮った、「それよりもおゆみさんのことを聞こう、おまえずっと付いていたんじゃないのか」",
+   "easy": [
+    "\"Stop talking about Hantayu,\" Noboru said before she could finish.",
+    "\"Tell me about Oyumi instead.",
+    "You have been with her all this time, haven't you?\""
+   ],
+   "mid": [
+    "\"Never mind Hantayu,\" Noboru interrupted.",
+    "\"Tell me about Oyumi instead; haven't you been with her all along?\""
+   ],
+   "adv": [
+    "\"Enough about Hantayu,\" Noboru broke in.",
+    "\"Let me hear about Oyumi instead; you've been at her side all along, haven't you?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Oyumi",
+      "t": "Oyumi",
+      "n": "おゆみ。（三）の「ゆみ」と同じ娘。「お」は女性の名につける親しみ・ていねいの語。"
+     },
+     {
+      "m": "instead",
+      "t": "instead",
+      "n": "その代わりに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Never mind",
+      "t": "never mind ~",
+      "n": "〜のことはもういい。"
+     },
+     {
+      "m": "interrupted",
+      "t": "interrupt",
+      "n": "話を遮る。"
+     },
+     {
+      "m": "all along",
+      "t": "all along",
+      "n": "ずっと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "broke in",
+      "t": "break in",
+      "n": "口をはさむ、遮る。"
+     },
+     {
+      "m": "at her side",
+      "t": "at ~'s side",
+      "n": "〜のそばに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "お杉の声に警戒の調子があらわれた、「どうしてそんなことをお訊きになるんですか」",
+   "easy": [
+    "Osugi's voice became careful.",
+    "\"Why do you ask about that?\""
+   ],
+   "mid": [
+    "A note of caution appeared in Osugi's voice: \"Why do you ask about such a thing?\""
+   ],
+   "adv": [
+    "A wary note came into Osugi's voice: \"What makes you ask about that?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "careful",
+      "t": "careful",
+      "n": "用心深い。原文の「警戒の」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "A note of caution",
+      "t": "note",
+      "n": "調子、響き。caution＝警戒。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wary",
+      "t": "wary",
+      "n": "警戒した。"
+     },
+     {
+      "m": "What makes you ask",
+      "t": "what makes ~ …?",
+      "n": "なぜ〜は…するのか。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「医者だからさ」と彼は云った、「私は森なんぞと違って蘭方を本式にやって来たんだ、赤髯だって知らない診断や治療法を知っているんだぜ」",
+   "easy": [
+    "\"Because I'm a doctor,\" he said.",
+    "\"I'm not like Mori.",
+    "I studied Dutch medicine properly.",
+    "I know ways to examine and treat people that even Red Beard doesn't know.\""
+   ],
+   "mid": [
+    "\"Because I'm a doctor,\" he said.",
+    "\"Unlike Mori, I've studied Dutch medicine properly, and I know methods of diagnosis and treatment that even Red Beard doesn't know.\""
+   ],
+   "adv": [
+    "\"Because I'm a physician,\" he said.",
+    "\"I'm not like Mori; I have been through Dutch medicine in earnest, and I know diagnoses and treatments of which even Red Beard is ignorant.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "properly",
+      "t": "properly",
+      "n": "きちんと。原文の「本式に」。"
+     },
+     {
+      "m": "examine",
+      "t": "examine",
+      "n": "診察する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Unlike",
+      "t": "unlike ~",
+      "n": "〜と違って。"
+     },
+     {
+      "m": "diagnosis",
+      "t": "diagnosis",
+      "n": "診断。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "been through",
+      "t": "go through ~",
+      "n": "〜を一通り学ぶ、経験する。"
+     },
+     {
+      "m": "ignorant",
+      "t": "be ignorant of ~",
+      "n": "〜を知らない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「ではどうしてそれを、実際にお使いにならないんですか」",
+   "easy": [
+    "\"Then why don't you really use them?\""
+   ],
+   "mid": [
+    "\"Then why don't you actually put them to use?\""
+   ],
+   "adv": [
+    "\"Then why do you not put them into practice?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "really",
+      "t": "really",
+      "n": "実際に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "put them to use",
+      "t": "put ~ to use",
+      "n": "〜を使う、役立てる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "put them into practice",
+      "t": "put ~ into practice",
+      "n": "〜を実行に移す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「こんな掃き溜のようなところでか」と彼は片手を振った、「私はこんな施薬院の見習医などにはならない、こんなところの医員になるつもりで修業したわけじゃないんだ」",
+   "easy": [
+    "\"In a trash heap like this?\" he said and waved one hand.",
+    "\"I won't be a student doctor in a charity hospital.",
+    "I didn't study to work in a place like this.\""
+   ],
+   "mid": [
+    "\"In a garbage dump like this?\" he said with a wave of his hand.",
+    "\"I'm not going to be a trainee doctor in this charity hospital; I didn't train in order to join the staff of a place like this.\""
+   ],
+   "adv": [
+    "\"On a rubbish heap like this?\" he said, with a wave of one hand.",
+    "\"I'll be no apprentice in a charity infirmary; it wasn't to go on the staff of a place like this that I did my training.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "trash heap",
+      "t": "trash heap",
+      "n": "ごみの山。原文の「掃き溜」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "garbage dump",
+      "t": "garbage dump",
+      "n": "ごみ捨て場。"
+     },
+     {
+      "m": "in order to",
+      "t": "in order to ~",
+      "n": "〜するために。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "rubbish heap",
+      "t": "rubbish heap",
+      "n": "ごみの山（英国風）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あなたはまた酔っていらっしゃるのね」",
+   "easy": [
+    "\"You are drunk again, aren't you?\""
+   ],
+   "mid": [
+    "\"You've been drinking again, haven't you?\""
+   ],
+   "adv": [
+    "\"You're the worse for drink again.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "again",
+      "t": "again",
+      "n": "また。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "been drinking",
+      "t": "have been drinking",
+      "n": "酒を飲んでいる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the worse for drink",
+      "t": "the worse for drink",
+      "n": "酔っぱらって。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「話をそらすな」と彼は云った、「見習医なんかまっぴらだし、誰でもまにあう病気なんかに興味はない、けれども珍らしい病人がいれば、医者としてやっぱり手がけてみたくなる、ここではおゆみさんがその一例だ」",
+   "easy": [
+    "\"Don't change the subject,\" he said.",
+    "\"I don't want to be a student doctor at all, and I'm not interested in illnesses that any doctor can treat.",
+    "But when there is a patient with a rare illness, I want to treat that person, because I'm a doctor.",
+    "Here, Oyumi is one of those patients.\""
+   ],
+   "mid": [
+    "\"Don't change the subject,\" he said.",
+    "\"I've no wish at all to be a trainee, and I'm not interested in illnesses that anyone can deal with, but when there's an unusual patient, as a doctor I naturally want to try treating them, and here Oyumi is one such case.\""
+   ],
+   "adv": [
+    "\"Don't turn the subject,\" he said.",
+    "\"I'll have none of being an apprentice, and complaints that anyone can deal with hold no interest for me; but show me an unusual patient and, being a physician, I can't help wanting to try my hand — and here, Oyumi is a case in point.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "change the subject",
+      "t": "change the subject",
+      "n": "話題を変える、話をそらす。"
+     },
+     {
+      "m": "rare",
+      "t": "rare",
+      "n": "珍しい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "deal with",
+      "t": "deal with ~",
+      "n": "〜を扱う、処理する。"
+     },
+     {
+      "m": "one such case",
+      "t": "such",
+      "n": "そのような。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "complaints",
+      "t": "complaint",
+      "n": "病気。"
+     },
+     {
+      "m": "can't help wanting",
+      "t": "can't help ~ing",
+      "n": "〜せずにいられない。"
+     },
+     {
+      "m": "try my hand",
+      "t": "try one's hand",
+      "n": "腕を試す、手がけてみる。"
+     },
+     {
+      "m": "a case in point",
+      "t": "a case in point",
+      "n": "まさにその一例。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あたし信じませんわ」",
+   "easy": [
+    "\"I don't believe it.\""
+   ],
+   "mid": [
+    "\"I don't believe that.\""
+   ],
+   "adv": [
+    "\"I don't believe it.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "believe",
+      "t": "believe",
+      "n": "信じる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "believe",
+      "t": "believe",
+      "n": "信じる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "believe",
+      "t": "believe",
+      "n": "信じる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「信じないって、――なにを信じないんだ」",
+   "easy": [
+    "\"You don't believe it?",
+    "What don't you believe?\""
+   ],
+   "mid": [
+    "\"Don't believe... what is it you don't believe?\""
+   ],
+   "adv": [
+    "\"Don't believe — what don't you believe?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "What",
+      "t": "what",
+      "n": "何を。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "what is it",
+      "t": "what is it (that) ~?",
+      "n": "〜なのはいったい何か（強調）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "what don't you believe",
+      "t": "believe",
+      "n": "信じる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「みなさんの気持です」とお杉が云った、「お嬢さんの話になると、きまっていやらしいみだらな眼つきをなさるのよ、津川さんなんかいちばんひどかったけれど、去定先生のほかには一人だってまじめな方はいやあしませんわ」",
+   "easy": [
+    "\"What all of you are really thinking,\" Osugi said.",
+    "\"When people talk about my young lady, their eyes always become dirty.",
+    "Mr. Tsugawa was the worst.",
+    "But except for Dr. Kyojo, not one of them is serious.\""
+   ],
+   "mid": [
+    "\"Everyone's intentions,\" said Osugi.",
+    "\"Whenever the talk turns to my young lady, they always get a nasty, indecent look in their eyes; Mr. Tsugawa was the worst of all, but apart from Dr. Kyojo there isn't a single serious person among them.\""
+   ],
+   "adv": [
+    "\"What is in all your hearts,\" said Osugi.",
+    "\"The moment the talk comes round to my young lady, there's always that horrid, lewd look in their eyes; Mr. Tsugawa was far the worst, but, Dr. Kyojo aside, there isn't one of them who is in earnest.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the worst",
+      "t": "the worst",
+      "n": "最もひどい（人）。"
+     },
+     {
+      "m": "except for",
+      "t": "except for ~",
+      "n": "〜以外は。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "intentions",
+      "t": "intention",
+      "n": "気持ち、意図。"
+     },
+     {
+      "m": "nasty",
+      "t": "nasty",
+      "n": "いやらしい。"
+     },
+     {
+      "m": "indecent",
+      "t": "indecent",
+      "n": "みだらな。"
+     },
+     {
+      "m": "apart from",
+      "t": "apart from ~",
+      "n": "〜以外は。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "comes round to",
+      "t": "come round to ~",
+      "n": "（話が）〜に及ぶ。"
+     },
+     {
+      "m": "lewd",
+      "t": "lewd",
+      "n": "みだらな。"
+     },
+     {
+      "m": "Dr. Kyojo aside",
+      "t": "~ aside",
+      "n": "〜は別として。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}

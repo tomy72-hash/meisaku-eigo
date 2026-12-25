@@ -1,0 +1,920 @@
+{
+ "id": "akahige-1-8",
+ "title": "赤ひげ診療譚 — 第一話 狂女の話 (八)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "登は眼の前に坐っている赤髯を見た。その脇に森半太夫がおり、赤髯が半太夫に話しているのが聞えた。",
+   "easy": [
+    "Noboru saw Red Beard sitting in front of him.",
+    "Mori Hantayu was beside him, and Noboru could hear Red Beard talking to Hantayu."
+   ],
+   "mid": [
+    "Noboru saw Red Beard sitting right in front of him.",
+    "Mori Hantayu was beside him, and he could hear Red Beard talking to Hantayu."
+   ],
+   "adv": [
+    "Noboru was looking at Red Beard, who sat before his eyes.",
+    "At his side was Mori Hantayu, and Red Beard could be heard speaking to him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in front of",
+      "t": "in front of ~",
+      "n": "〜の前に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "right in front of",
+      "t": "right in front of ~",
+      "n": "〜のすぐ前に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "before his eyes",
+      "t": "before one's eyes",
+      "n": "目の前に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――まだ夢を見ているのか。彼はそう思った。すぐ眼の前にいる二人の姿が、ひどく遠いように思えるし、その話し声も、壁を隔てて聞えるような響きのない、非現実的な感じなのである。たしかに夢だ、そう思って眼をつむり、もういちど、用心ぶかく眼をあいてみると、森半太夫の姿はなく、新出去定が一人で坐っていた。",
+   "easy": [
+    "\"Am I still dreaming?\" he thought.",
+    "The two men were right in front of him, but they seemed very far away.",
+    "Their voices sounded flat, as if they came through a wall, and nothing felt real.",
+    "\"Yes, it's a dream,\" he thought and closed his eyes.",
+    "When he opened them again, carefully, Mori Hantayu was gone, and Niide Kyojo was sitting there alone."
+   ],
+   "mid": [
+    "Am I still dreaming, he thought.",
+    "The two figures right in front of him seemed terribly far away, and their voices, too, had an unreal quality, without resonance, as if heard through a wall.",
+    "It was certainly a dream, he thought, and he closed his eyes; when he cautiously opened them once more, Mori Hantayu was gone and Niide Kyojo was sitting there alone."
+   ],
+   "adv": [
+    "Was he dreaming still, he wondered.",
+    "The two figures directly before him seemed immeasurably remote, and their voices had a dead, unreal sound, as though they reached him through a wall.",
+    "A dream, beyond a doubt, he thought, and shut his eyes; and when, warily, he opened them again, Mori Hantayu had vanished and Niide Kyojo was sitting there alone."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "far away",
+      "t": "far away",
+      "n": "遠くに。"
+     },
+     {
+      "m": "felt real",
+      "t": "real",
+      "n": "現実の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "unreal",
+      "t": "unreal",
+      "n": "非現実的な。"
+     },
+     {
+      "m": "resonance",
+      "t": "resonance",
+      "n": "響き。"
+     },
+     {
+      "m": "cautiously",
+      "t": "cautiously",
+      "n": "用心深く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "immeasurably",
+      "t": "immeasurably",
+      "n": "計り知れないほど。"
+     },
+     {
+      "m": "remote",
+      "t": "remote",
+      "n": "遠い。"
+     },
+     {
+      "m": "beyond a doubt",
+      "t": "beyond a doubt",
+      "n": "疑いなく。"
+     },
+     {
+      "m": "warily",
+      "t": "warily",
+      "n": "用心深く。"
+     },
+     {
+      "m": "vanished",
+      "t": "vanish",
+      "n": "消える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「眠れ眠れ」と去定が云った、「もう一日も寝ていればよくなる、なにも考えずに眠っていろ」",
+   "easy": [
+    "\"Sleep, sleep,\" Kyojo said.",
+    "\"If you sleep one more day, you will get better.",
+    "Don't think about anything, just sleep.\""
+   ],
+   "mid": [
+    "\"Sleep, sleep,\" said Kyojo.",
+    "\"If you stay in bed for one more day, you'll be better, so just sleep and don't think about anything.\""
+   ],
+   "adv": [
+    "\"Sleep, sleep,\" said Kyojo.",
+    "\"Another day in bed and you'll be right again; put everything out of your head and sleep.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "get better",
+      "t": "get better",
+      "n": "（病気が）よくなる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stay in bed",
+      "t": "stay in bed",
+      "n": "寝ている。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "put everything out of your head",
+      "t": "put ~ out of one's head",
+      "n": "〜を考えないようにする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は口をきこうとした。",
+   "easy": [
+    "Noboru tried to speak."
+   ],
+   "mid": [
+    "Noboru tried to say something."
+   ],
+   "adv": [
+    "Noboru made an effort to speak."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "tried to",
+      "t": "try to ~",
+      "n": "〜しようとする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tried to",
+      "t": "try to ~",
+      "n": "〜しようとする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "made an effort to",
+      "t": "make an effort to ~",
+      "n": "〜しようと努力する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「なんでもない」と去定は首を振った、「おまえは薬酒をのまされたのだ、あの酒にはおれのくふうした薬が調合してある、あの娘の発作をしずめるための、ごく特殊な薬だ、あの娘はお杉からおまえの話を聞いていて、いつかこうしてやろうと機会を覘っていたのだ、おまえは酒に酔っていた、ばかなやつだ、酔っていなければ人が違っていることぐらい、すぐにわかった筈だぞ」",
+   "easy": [
+    "\"It's nothing serious,\" Kyojo said and shook his head.",
+    "\"She gave you medicine wine.",
+    "In that wine there was a medicine that I made.",
+    "It is a very special medicine to make that girl calm during her attacks.",
+    "The girl had heard about you from Osugi, and she was waiting for a chance to do this to you.",
+    "You were drunk.",
+    "You fool.",
+    "If you had not been drunk, you would have known at once that she was not Osugi.\""
+   ],
+   "mid": [
+    "\"It's nothing serious,\" said Kyojo, shaking his head.",
+    "\"You were made to drink medicinal wine; that wine has a drug of my own devising mixed into it, a very special drug for calming that girl's attacks.",
+    "The girl had heard about you from Osugi, and she had been watching for a chance to do this to you someday.",
+    "You were drunk, you fool; if you hadn't been drunk, you would have realized at once that it was a different person.\""
+   ],
+   "adv": [
+    "\"It's nothing to worry about,\" said Kyojo, shaking his head.",
+    "\"You were given medicated wine to drink; there is a drug of my own devising compounded in it, a most particular drug, for quieting that girl's fits.",
+    "She had been hearing about you from Osugi, and had been biding her time to do this to you some day.",
+    "You were drunk, fool that you are; had you not been drunk, you would have seen in a moment that it was a different woman.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nothing serious",
+      "t": "serious",
+      "n": "深刻な。原文の「なんでもない」。"
+     },
+     {
+      "m": "calm",
+      "t": "calm",
+      "n": "おちついた。"
+     },
+     {
+      "m": "chance",
+      "t": "chance",
+      "n": "機会。"
+     },
+     {
+      "m": "fool",
+      "t": "fool",
+      "n": "ばか者。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "devising",
+      "t": "devise",
+      "n": "考案する、くふうする。"
+     },
+     {
+      "m": "watching for",
+      "t": "watch for ~",
+      "n": "〜をうかがう。"
+     },
+     {
+      "m": "realized",
+      "t": "realize",
+      "n": "気づく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "medicated",
+      "t": "medicated",
+      "n": "薬を入れた。"
+     },
+     {
+      "m": "compounded",
+      "t": "compound",
+      "n": "調合する。"
+     },
+     {
+      "m": "biding her time",
+      "t": "bide one's time",
+      "n": "好機を待つ。"
+     },
+     {
+      "m": "had you not been drunk",
+      "t": "had + 主語 + 過去分詞",
+      "n": "もし〜だったなら（if の省略による倒置）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "登は首を振った。酔ってはいたが、それだけではない、暗がりでもあったし、あのしゃがれ声に騙されたのだ。そう云おうとしたが、首を振るだけがようやくのことで、声も出ず、舌も動かなかった。",
+   "easy": [
+    "Noboru shook his head.",
+    "\"I was drunk, but that was not the only reason.",
+    "It was dark, too, and her hoarse voice tricked me.\"",
+    "He wanted to say this, but he could only shake his head, and even that was hard.",
+    "No voice came out, and his tongue did not move."
+   ],
+   "mid": [
+    "Noboru shook his head.",
+    "He had been drunk, but it wasn't only that; it had been dark, too, and he had been deceived by that hoarse voice.",
+    "He tried to say so, but it was all he could do to shake his head; his voice wouldn't come out, and his tongue wouldn't move."
+   ],
+   "adv": [
+    "Noboru shook his head.",
+    "He had been drunk, yes, but it was not that alone; it had been dark besides, and that hoarse voice had taken him in.",
+    "So he would have said, but to shake his head was the most that he could manage; no voice came, and his tongue would not stir."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "tricked",
+      "t": "trick",
+      "n": "騙す。"
+     },
+     {
+      "m": "not the only reason",
+      "t": "reason",
+      "n": "理由。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "deceived",
+      "t": "deceive",
+      "n": "騙す。"
+     },
+     {
+      "m": "all he could do",
+      "t": "it is all ~ can do to …",
+      "n": "…するのが精いっぱいだ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "taken him in",
+      "t": "take ~ in",
+      "n": "〜を騙す。"
+     },
+     {
+      "m": "the most that he could manage",
+      "t": "the most (that) ~",
+      "n": "〜する最大限のこと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「おれの帰りがもう少しおそかったら、おまえは死んでいたところだぞ」と赤髯は云った、「お杉も家の中で眠りこんでいた、同じ薬酒をのまされたのだ、おれはそれを見てすぐに腰掛へいった、あの娘はいま頭を晒木綿で巻いているが、そうするよりほかになかった、まるでけもののように狂いたっていたからだ、この手を見ろ」",
+   "easy": [
+    "\"If I had come back a little later, you would be dead now,\" Red Beard said.",
+    "\"Osugi was asleep in the house.",
+    "The girl gave her the same wine.",
+    "When I saw that, I went to the bench at once.",
+    "The girl has white cotton around her head now, but there was no other way to stop her.",
+    "She was as wild as an animal.",
+    "Look at this hand.\""
+   ],
+   "mid": [
+    "\"If I had come back a little later, you'd have been dead,\" said Red Beard.",
+    "\"Osugi was fast asleep inside the house, too; she'd been made to drink the same wine, and as soon as I saw that, I went to the bench.",
+    "The girl has her head wrapped in cotton bandages now, but there was nothing else I could do, because she was raging just like a wild beast; look at this hand.\""
+   ],
+   "adv": [
+    "\"Had I been a little later in getting back, you'd have been a dead man,\" said Red Beard.",
+    "\"Osugi, too, was sunk in sleep inside the house — she had been given the same wine — and the moment I saw it I made for the bench.",
+    "The girl has her head swathed in cotton bandages now, but there was no help for it; she was raging for all the world like a wild beast — look at this hand.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "asleep",
+      "t": "asleep",
+      "n": "眠って。"
+     },
+     {
+      "m": "wild",
+      "t": "wild",
+      "n": "荒れ狂った。原文の「狂いたって」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "fast asleep",
+      "t": "fast asleep",
+      "n": "ぐっすり眠って。"
+     },
+     {
+      "m": "bandages",
+      "t": "bandage",
+      "n": "包帯。原文の「晒木綿（さらしもめん）」。"
+     },
+     {
+      "m": "raging",
+      "t": "rage",
+      "n": "荒れ狂う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sunk in sleep",
+      "t": "be sunk in ~",
+      "n": "〜に沈んでいる。"
+     },
+     {
+      "m": "made for",
+      "t": "make for ~",
+      "n": "〜へ急ぐ。"
+     },
+     {
+      "m": "swathed",
+      "t": "swathe",
+      "n": "（布で）ぐるぐる巻く。"
+     },
+     {
+      "m": "for all the world like",
+      "t": "for all the world like ~",
+      "n": "まるで〜のように。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "赤髯は左手を捲って見せた。手首から腕へ、晒木綿が巻いてあった。",
+   "easy": [
+    "Red Beard pulled up his left sleeve and showed him.",
+    "White cotton was wrapped around his arm, from the wrist up."
+   ],
+   "mid": [
+    "Red Beard rolled up his left sleeve and showed him.",
+    "Cotton bandages were wrapped around it from the wrist up the arm."
+   ],
+   "adv": [
+    "Red Beard turned back his left sleeve for him to see.",
+    "From the wrist up along the arm, it was bound in cotton bandages."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "wrist",
+      "t": "wrist",
+      "n": "手首。"
+     },
+     {
+      "m": "wrapped around",
+      "t": "wrap ~ around …",
+      "n": "〜を…に巻く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "rolled up",
+      "t": "roll up ~",
+      "n": "（袖を）まくる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "turned back",
+      "t": "turn back ~",
+      "n": "（袖などを）折り返す、まくる。"
+     },
+     {
+      "m": "bound",
+      "t": "bind",
+      "n": "巻く、縛る（過去分詞 bound）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あの娘はここへ五カ所も噛みついたのだ」と去定は云って袖をおろした、「――このことは誰も知らない、半太夫も知ってはいない、だから他人に恥じるには及ばないが、懲りることは懲りろ、わかったか」",
+   "easy": [
+    "\"The girl bit me here in five places,\" Kyojo said and put his sleeve down.",
+    "\"Nobody knows about this.",
+    "Even Hantayu doesn't know.",
+    "So you don't have to feel ashamed in front of other people.",
+    "But learn from this.",
+    "Do you understand?\""
+   ],
+   "mid": [
+    "\"That girl bit me here in as many as five places,\" said Kyojo, and he pulled down his sleeve.",
+    "\"Nobody knows about this, not even Hantayu, so you needn't feel ashamed in front of others, but do learn your lesson; understood?\""
+   ],
+   "adv": [
+    "\"Five times over that girl sank her teeth in here,\" said Kyojo, and let the sleeve fall.",
+    "\"No one knows of this, not even Hantayu; so there's no call to be ashamed before others, but a lesson is a lesson, and see that you learn it — is that clear?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bit",
+      "t": "bite",
+      "n": "噛みつく（過去形 bit）。"
+     },
+     {
+      "m": "ashamed",
+      "t": "ashamed",
+      "n": "恥ずかしく思って。"
+     },
+     {
+      "m": "learn from this",
+      "t": "learn from ~",
+      "n": "〜から学ぶ。原文の「懲りろ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "as many as",
+      "t": "as many as ~",
+      "n": "〜も（多さの強調）。"
+     },
+     {
+      "m": "learn your lesson",
+      "t": "learn one's lesson",
+      "n": "懲りる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sank her teeth in",
+      "t": "sink one's teeth into ~",
+      "n": "〜に噛みつく。"
+     },
+     {
+      "m": "no call to",
+      "t": "there is no call to ~",
+      "n": "〜する必要はない。"
+     },
+     {
+      "m": "see that",
+      "t": "see that ~",
+      "n": "必ず〜するようにする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は自分の眼から涙がこぼれ落ちるのを感じた。",
+   "easy": [
+    "Noboru felt tears fall from his eyes."
+   ],
+   "mid": [
+    "Noboru felt tears spill from his eyes."
+   ],
+   "adv": [
+    "Noboru felt the tears spill over from his eyes."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "tears",
+      "t": "tear",
+      "n": "涙。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "spill",
+      "t": "spill",
+      "n": "こぼれる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "spill over",
+      "t": "spill over",
+      "n": "あふれ出る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "去定はふところ紙を出した。涙を拭いてくれるのかと思ったが、そうではなく、口のまわりを拭いてくれた。涎を出していたのかと思い、登は恥ずかしさのため固く眼をつむった。",
+   "easy": [
+    "Kyojo took out some soft paper.",
+    "Noboru thought that he was going to wipe the tears away, but he did not.",
+    "He wiped around Noboru's mouth.",
+    "\"Was my mouth wet like a baby's?\" Noboru thought.",
+    "He was so ashamed that he shut his eyes tight."
+   ],
+   "mid": [
+    "Kyojo took out some tissue paper from the breast of his kimono.",
+    "Noboru thought he was going to wipe away his tears, but instead he wiped around his mouth.",
+    "Realizing that he must have been drooling, Noboru shut his eyes tight in shame."
+   ],
+   "adv": [
+    "Kyojo drew some paper from the bosom of his kimono.",
+    "Noboru supposed that he meant to wipe away the tears, but no: it was around his mouth that he wiped.",
+    "So he had been dribbling, thought Noboru, and for very shame he screwed his eyes shut."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "wipe",
+      "t": "wipe",
+      "n": "拭く。"
+     },
+     {
+      "m": "shut his eyes tight",
+      "t": "shut one's eyes tight",
+      "n": "目を固くつむる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "breast",
+      "t": "breast",
+      "n": "胸、ふところ。原文の「ふところ紙」＝ふところに入れて持ち歩く紙。"
+     },
+     {
+      "m": "drooling",
+      "t": "drool",
+      "n": "よだれを垂らす。"
+     },
+     {
+      "m": "in shame",
+      "t": "in shame",
+      "n": "恥ずかしくて。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bosom",
+      "t": "bosom",
+      "n": "ふところ。"
+     },
+     {
+      "m": "dribbling",
+      "t": "dribble",
+      "n": "よだれを垂らす。"
+     },
+     {
+      "m": "for very shame",
+      "t": "for very ~",
+      "n": "まさに〜のために。"
+     },
+     {
+      "m": "screwed his eyes shut",
+      "t": "screw one's eyes shut",
+      "n": "目をぎゅっとつむる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「ばかなやつだ」と去定は云った、「いいから眠れ、よくなったら話すことがある」",
+   "easy": [
+    "\"You fool,\" Kyojo said.",
+    "\"It's all right, so sleep.",
+    "When you are better, I have something to talk to you about.\""
+   ],
+   "mid": [
+    "\"You fool,\" said Kyojo.",
+    "\"Never mind, just sleep; when you're better, I have something to say to you.\""
+   ],
+   "adv": [
+    "\"You young fool,\" said Kyojo.",
+    "\"Never mind now; sleep, and when you're well there is something I have to say to you.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "all right",
+      "t": "all right",
+      "n": "大丈夫な。原文の「いいから」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Never mind",
+      "t": "never mind",
+      "n": "気にするな。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "there is something I have to say",
+      "t": "something",
+      "n": "（言うべき）こと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "去定は立って出ていった。その足音を耳で追いながら、登は心の中でつぶやいた。",
+   "easy": [
+    "Kyojo stood up and went out.",
+    "Noboru listened to his footsteps going away and spoke to himself in his heart."
+   ],
+   "mid": [
+    "Kyojo stood up and went out.",
+    "Following the sound of his footsteps with his ears, Noboru murmured in his heart."
+   ],
+   "adv": [
+    "Kyojo rose and went out.",
+    "His ears following the footsteps as they receded, Noboru murmured in his heart."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "footsteps",
+      "t": "footstep",
+      "n": "足音。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "murmured",
+      "t": "murmur",
+      "n": "つぶやく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "receded",
+      "t": "recede",
+      "n": "遠ざかる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――赤髯か、わるくはないな。",
+   "easy": [
+    "\"Red Beard... he's not so bad.\""
+   ],
+   "mid": [
+    "Red Beard... he's not a bad sort."
+   ],
+   "adv": [
+    "Red Beard, eh — not a bad sort at all."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "not so bad",
+      "t": "not so bad",
+      "n": "そう悪くない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "not a bad sort",
+      "t": "a bad sort",
+      "n": "悪いやつ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "not a bad sort at all",
+      "t": "sort",
+      "n": "（〜な）人。not ~ at all＝まったく〜ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}

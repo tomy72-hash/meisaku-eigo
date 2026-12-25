@@ -1,0 +1,3248 @@
+{
+ "id": "akahige-1-7",
+ "title": "赤ひげ診療譚 — 第一話 狂女の話 (七)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "登は瓠の口からその酒を飲んだ。それはこっくりと濃くて、ほのかに甘く、そして薬の匂いがした。まだ津川がいたときに、五平のところへいって味わったことがある。湯呑に一杯だけであったが、あまりに濃厚な味で、それ以上は飲めなかった。いまは酔っているのと、酒とは変った舌ざわりのためだろう、このまえよりも美味く感じられて、お杉の話を聞きながら、知らぬまにかなり飲んだ。",
+   "easy": [
+    "Noboru drank the wine from the mouth of the gourd.",
+    "It was thick and rich, a little sweet, and it smelled of medicine.",
+    "He had tasted it once at Gohei's place, when Tsugawa was still at the clinic.",
+    "That time he had only one teacup of it, but the taste was so strong that he could not drink any more.",
+    "Now he was drunk, and it felt different from sake on his tongue.",
+    "Perhaps that was why it tasted better than before.",
+    "As he listened to Osugi's story, he drank quite a lot without noticing."
+   ],
+   "mid": [
+    "Noboru drank the wine from the mouth of the gourd.",
+    "It was thick and rich, faintly sweet, and it smelled of medicine.",
+    "He had tasted it once at Gohei's place, while Tsugawa was still there.",
+    "It had been only one teacupful, but the taste was so heavy that he couldn't drink any more than that.",
+    "Now, perhaps because he was drunk and because it felt different on the tongue from sake, it seemed more delicious than the last time, and while listening to Osugi's story, he drank quite a lot before he knew it."
+   ],
+   "adv": [
+    "Noboru drank the wine from the mouth of the gourd.",
+    "It was full and thick, with a faint sweetness and a smell of medicine.",
+    "He had gone to Gohei's once and tasted it, while Tsugawa was still at the clinic.",
+    "It had been a single teacupful, but so heavy was the flavor that he could manage no more.",
+    "Now, whether because he was drunk or because it sat so differently on the tongue from sake, it seemed to him better than before, and as he listened to Osugi's story he drank a good deal without being aware of it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rich",
+      "t": "rich",
+      "n": "（味が）濃い、こくのある。原文の「こっくりと」。"
+     },
+     {
+      "m": "smelled of",
+      "t": "smell of ~",
+      "n": "〜のにおいがする。"
+     },
+     {
+      "m": "without noticing",
+      "t": "without ~ing",
+      "n": "〜しないで。原文の「知らぬまに」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "teacupful",
+      "t": "teacupful",
+      "n": "湯呑み一杯分。"
+     },
+     {
+      "m": "before he knew it",
+      "t": "before one knows it",
+      "n": "知らないうちに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "full",
+      "t": "full",
+      "n": "（味に）こくのある。"
+     },
+     {
+      "m": "manage",
+      "t": "manage",
+      "n": "なんとかこなす。"
+     },
+     {
+      "m": "sat so differently",
+      "t": "sit",
+      "n": "（飲食物が）〜に感じられる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "彼女はおゆみの話をしたのだ。",
+   "easy": [
+    "She was telling him about Oyumi."
+   ],
+   "mid": [
+    "What she told him was the story of Oyumi."
+   ],
+   "adv": [
+    "It was of Oyumi that she spoke."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "telling him about",
+      "t": "tell ~ about …",
+      "n": "〜に…の話をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "What she told him",
+      "t": "what ~",
+      "n": "〜すること。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "It was of Oyumi that",
+      "t": "it is ~ that …",
+      "n": "…なのは〜だ（強調）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「本当のことをいうと、去定先生のみたても違うと思うんです、お嬢さんは気違いなんかではありません、それはあたしがよく知っています」とお杉は云った、「あなたはまじめに聞いて下さるんでしょうね」",
+   "easy": [
+    "\"To tell the truth, I think Dr. Kyojo is wrong, too.",
+    "My young lady is not mad at all.",
+    "I know that very well,\" Osugi said.",
+    "\"You will listen to me seriously, won't you?\""
+   ],
+   "mid": [
+    "\"To tell the truth, I think Dr. Kyojo's diagnosis is wrong, too; my young lady isn't mad at all, and I know that very well,\" said Osugi.",
+    "\"You will listen to me seriously, won't you?\""
+   ],
+   "adv": [
+    "\"If the truth be told, I believe that Dr. Kyojo, too, is mistaken in his diagnosis; my young lady is by no means mad, and no one knows that better than I,\" said Osugi.",
+    "\"You will hear me out seriously, won't you?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "To tell the truth",
+      "t": "to tell the truth",
+      "n": "本当のことをいうと。"
+     },
+     {
+      "m": "not mad at all",
+      "t": "not ~ at all",
+      "n": "まったく〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "diagnosis",
+      "t": "diagnosis",
+      "n": "診断。原文の「みたて」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "If the truth be told",
+      "t": "if the truth be told",
+      "n": "実を言えば。"
+     },
+     {
+      "m": "by no means",
+      "t": "by no means",
+      "n": "決して〜ない。"
+     },
+     {
+      "m": "hear me out",
+      "t": "hear ~ out",
+      "n": "〜の話を最後まで聞く。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「正直に、すっかり話すならね」と彼は云った、「だが今夜でなくってもいいぜ」",
+   "easy": [
+    "\"Yes, if you tell me everything honestly,\" he said.",
+    "\"But it doesn't have to be tonight.\""
+   ],
+   "mid": [
+    "\"If you tell me everything honestly, yes,\" he said.",
+    "\"But it doesn't have to be tonight, you know.\""
+   ],
+   "adv": [
+    "\"If you tell me the whole of it honestly,\" he said.",
+    "\"Though it needn't be tonight.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "honestly",
+      "t": "honestly",
+      "n": "正直に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "honestly",
+      "t": "honestly",
+      "n": "正直に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the whole of it",
+      "t": "the whole of ~",
+      "n": "〜のすべて。原文の「すっかり」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「酔っていらっしゃるからね」",
+   "easy": [
+    "\"Because you are drunk?\""
+   ],
+   "mid": [
+    "\"Because you're drunk, you mean.\""
+   ],
+   "adv": [
+    "\"Because you've been drinking?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "drunk",
+      "t": "drunk",
+      "n": "酔った。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "you mean",
+      "t": "you mean ~",
+      "n": "〜ということですね。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "been drinking",
+      "t": "have been drinking",
+      "n": "酒を飲んでいる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「その声では辛かろうというんだ」",
+   "easy": [
+    "\"No, because it must be hard for you to talk with that voice.\""
+   ],
+   "mid": [
+    "\"I mean that it must be hard on you, with that voice.\""
+   ],
+   "adv": [
+    "\"Because it must be painful for you, with that voice.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "must be",
+      "t": "must be ~",
+      "n": "〜にちがいない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hard on you",
+      "t": "be hard on ~",
+      "n": "〜にとってつらい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "painful",
+      "t": "painful",
+      "n": "つらい。原文の「辛かろう」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「あたしは平気です、却ってこのほうが他人の声のようで話しいいくらいよ」と云ってお杉はまた念を押した、「本当にまじめに聞いて下さいましね」",
+   "easy": [
+    "\"I'm fine.",
+    "It's easier to talk this way, because it sounds like another person's voice,\" Osugi said.",
+    "Then she asked him again, \"Please, really listen to me seriously.\""
+   ],
+   "mid": [
+    "\"I don't mind; in fact, it's easier to talk like this, because it sounds like someone else's voice,\" said Osugi, and then she made sure once more: \"Please do listen to me seriously.\""
+   ],
+   "adv": [
+    "\"I don't mind in the least; if anything, it's easier to speak this way, as though the voice were somebody else's,\" said Osugi, and she pressed him once again: \"You really will listen seriously, won't you?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "another person's",
+      "t": "another person",
+      "n": "他人。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in fact",
+      "t": "in fact",
+      "n": "実際は、むしろ。原文の「却って」。"
+     },
+     {
+      "m": "made sure",
+      "t": "make sure",
+      "n": "確かめる。原文の「念を押した」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "if anything",
+      "t": "if anything",
+      "n": "どちらかといえば、むしろ。"
+     },
+     {
+      "m": "pressed",
+      "t": "press",
+      "n": "念を押す、迫る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は片手を伸ばしてお杉の手を握った。お杉は手を預けたままで話した。",
+   "easy": [
+    "Noboru reached out one hand and held Osugi's hand.",
+    "Osugi let him hold it while she talked."
+   ],
+   "mid": [
+    "Noboru reached out with one hand and took hold of Osugi's.",
+    "Osugi left her hand in his as she talked."
+   ],
+   "adv": [
+    "Noboru put out a hand and clasped Osugi's.",
+    "Leaving it in his keeping, Osugi told her tale."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "reached out",
+      "t": "reach out",
+      "n": "（手を）伸ばす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "left her hand in his",
+      "t": "leave ~ in …",
+      "n": "〜を…に預けたままにする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "clasped",
+      "t": "clasp",
+      "n": "握りしめる。"
+     },
+     {
+      "m": "in his keeping",
+      "t": "in ~'s keeping",
+      "n": "〜に預けて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "お杉が奉公にあがったとき、おゆみは二つ年上の十五歳であった。三人の姉妹の長女で、二女が十二、三女が七つ。おゆみだけ母が違っていた。おゆみの母は死んだのではなく、なにかの事情で離別されたか、自分で家出をしたかしたらしい。詳しいことは誰に訊いてもわからなかったが、母が違うということは、おゆみは幼ないときから勘づいていて、けれどもかくべつ気にもとめなかった。",
+   "easy": [
+    "When Osugi started to work for the family, Oyumi was fifteen, two years older than Osugi.",
+    "Oyumi was the oldest of three sisters.",
+    "The second was twelve, and the third was seven.",
+    "Only Oyumi had a different mother.",
+    "Oyumi's mother had not died.",
+    "It seemed that her husband had sent her away for some reason, or that she had left the house herself.",
+    "Nobody would tell Osugi the details.",
+    "But Oyumi had felt since she was little that her mother was a different person, and she did not worry about it very much."
+   ],
+   "mid": [
+    "When Osugi went into service there, Oyumi was fifteen, two years older than she was.",
+    "She was the eldest of three sisters; the second was twelve and the third was seven.",
+    "Only Oyumi had a different mother.",
+    "Oyumi's mother had not died, but it seemed that she had been divorced for some reason or had left home of her own will.",
+    "No matter whom Osugi asked, she couldn't find out the details, but Oyumi had sensed from early childhood that she had a different mother, though she hadn't been particularly troubled by it."
+   ],
+   "adv": [
+    "When Osugi entered service, Oyumi was fifteen, her senior by two years.",
+    "She was the eldest of three daughters, the second being twelve and the third seven.",
+    "Oyumi alone was by a different mother.",
+    "That mother had not died; for some reason, it seemed, she had either been divorced or had left the house of her own accord.",
+    "Ask whom she might, Osugi could learn no particulars; but that her mother was not the same Oyumi had divined from an early age, and it had not weighed on her especially."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "different mother",
+      "t": "different",
+      "n": "違う、別の。"
+     },
+     {
+      "m": "sent her away",
+      "t": "send ~ away",
+      "n": "〜を追い出す。原文の「離別された」。"
+     },
+     {
+      "m": "details",
+      "t": "detail",
+      "n": "詳しいこと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "went into service",
+      "t": "go into service",
+      "n": "奉公にあがる。"
+     },
+     {
+      "m": "eldest",
+      "t": "eldest",
+      "n": "いちばん年上の。"
+     },
+     {
+      "m": "divorced",
+      "t": "divorce",
+      "n": "離婚する。"
+     },
+     {
+      "m": "sensed",
+      "t": "sense",
+      "n": "感づく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "her senior by two years",
+      "t": "one's senior",
+      "n": "〜より年上の人。"
+     },
+     {
+      "m": "Ask whom she might",
+      "t": "動詞 + 疑問詞 + ~ may",
+      "n": "たとえ誰に〜しようとも。"
+     },
+     {
+      "m": "particulars",
+      "t": "particulars",
+      "n": "詳細。"
+     },
+     {
+      "m": "weighed on",
+      "t": "weigh on ~",
+      "n": "〜の心に重くのしかかる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "おゆみは妹たちより際立って美しく、勝ち気でお侠なところはあったが、思いやりのふかい性分で、みんなに好かれた。継母にも、二人の妹にも、親類や近所の人たちから、雇人のあいだでも好かれたし、頼りにされた。かれらが頼りにしたのは、おゆみが跡取りの娘だからであろう。彼女は十四の年、つまりお杉が奉公にあがるまえの年に、婿の縁談もきまっていた。",
+   "easy": [
+    "Oyumi was much more beautiful than her sisters.",
+    "She was strong-minded and a little like a boy, but she was very kind to others, and everybody liked her.",
+    "Her stepmother and her two sisters liked her, and so did her relatives, the neighbors, and the workers.",
+    "They also depended on her.",
+    "That was probably because she was the daughter who would carry on the family.",
+    "When she was fourteen, the year before Osugi came, the family had already decided on a man for her to marry."
+   ],
+   "mid": [
+    "Oyumi was strikingly more beautiful than her sisters, and though she was strong-minded and something of a tomboy, she was very considerate by nature, and everyone liked her.",
+    "She was liked and relied on by her stepmother and her two sisters, by relatives and people in the neighborhood, and among the employees, too.",
+    "They probably relied on her because she was the daughter who would inherit the house.",
+    "When she was fourteen, that is, the year before Osugi went into service, a match had already been arranged with a man who would marry into the family."
+   ],
+   "adv": [
+    "Oyumi far outshone her sisters in beauty, and for all that she was spirited and something of a madcap, she had a deeply considerate nature and was loved by all.",
+    "Her stepmother and both her sisters, relatives and neighbors, the hired people too — all of them were fond of her, and all of them looked to her.",
+    "They looked to her, no doubt, because she was the daughter who was to succeed to the house.",
+    "In her fourteenth year, the year before Osugi entered service, a match had already been settled with a man who was to be adopted as her husband."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "strong-minded",
+      "t": "strong-minded",
+      "n": "勝ち気な、意志の強い。"
+     },
+     {
+      "m": "stepmother",
+      "t": "stepmother",
+      "n": "継母。"
+     },
+     {
+      "m": "depended on",
+      "t": "depend on ~",
+      "n": "〜を頼りにする。"
+     },
+     {
+      "m": "carry on the family",
+      "t": "carry on ~",
+      "n": "〜を継ぐ。原文の「跡取りの娘」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tomboy",
+      "t": "tomboy",
+      "n": "おてんば。原文の「お侠（きゃん）」。"
+     },
+     {
+      "m": "considerate",
+      "t": "considerate",
+      "n": "思いやりのある。"
+     },
+     {
+      "m": "inherit",
+      "t": "inherit",
+      "n": "相続する、継ぐ。"
+     },
+     {
+      "m": "marry into",
+      "t": "marry into ~",
+      "n": "結婚して〜に入る。原文の「婿」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "outshone",
+      "t": "outshine",
+      "n": "〜よりはるかに優れる（過去形 outshone）。"
+     },
+     {
+      "m": "for all that",
+      "t": "for all that ~",
+      "n": "〜にもかかわらず。"
+     },
+     {
+      "m": "madcap",
+      "t": "madcap",
+      "n": "むこうみずなおてんば。"
+     },
+     {
+      "m": "looked to",
+      "t": "look to ~",
+      "n": "〜を頼りにする。"
+     },
+     {
+      "m": "succeed to",
+      "t": "succeed to ~",
+      "n": "〜を継ぐ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "こうして表面は無事に、平凡ながら仕合せに育ったが、おゆみ自身は早くから、人に云えない災難を経験していた。それはすべて情事に関するものであり、いちばん初めは九つのときのことだったという。",
+   "easy": [
+    "So Oyumi seemed to grow up safely, in a simple and happy way.",
+    "But from early on, terrible things had happened to her that she could not tell anyone.",
+    "They were all about what men did to her, and the first one happened when she was nine."
+   ],
+   "mid": [
+    "In this way she grew up, on the surface, without trouble, ordinary but happy, but Oyumi herself had suffered from early on misfortunes that she could not tell anyone about.",
+    "All of them had to do with men's desires, and the very first, Osugi said, happened when she was nine."
+   ],
+   "adv": [
+    "Thus, to outward view, she grew up without mishap, uneventfully but happily; yet Oyumi herself had from early on been subjected to calamities of which she could speak to no one.",
+    "All of them had to do with the desires of men, and the very first, it was said, had befallen her at the age of nine."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "grow up",
+      "t": "grow up",
+      "n": "成長する。"
+     },
+     {
+      "m": "terrible",
+      "t": "terrible",
+      "n": "ひどい、恐ろしい。原文の「災難」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on the surface",
+      "t": "on the surface",
+      "n": "表面は。"
+     },
+     {
+      "m": "suffered",
+      "t": "suffer",
+      "n": "（苦しみを）受ける。"
+     },
+     {
+      "m": "misfortunes",
+      "t": "misfortune",
+      "n": "災難、不幸。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "to outward view",
+      "t": "outward",
+      "n": "外から見た。"
+     },
+     {
+      "m": "mishap",
+      "t": "mishap",
+      "n": "災難、事故。"
+     },
+     {
+      "m": "subjected to",
+      "t": "be subjected to ~",
+      "n": "（ひどいこと）を受ける。"
+     },
+     {
+      "m": "calamities",
+      "t": "calamity",
+      "n": "災難。"
+     },
+     {
+      "m": "befallen",
+      "t": "befall",
+      "n": "（災難が）〜にふりかかる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あなたがお医者さまだから云えるんです」とお杉はしゃがれた声でささやいた、「そうでなければとてもこんなこと話せやあしません、そこをわかって下さいましね」",
+   "easy": [
+    "\"I can tell you this because you are a doctor,\" Osugi whispered in her hoarse voice.",
+    "\"If you were not, I could never talk about such things.",
+    "Please understand that.\""
+   ],
+   "mid": [
+    "\"I can say this because you're a doctor,\" Osugi whispered in a hoarse voice.",
+    "\"Otherwise I could never talk about such things, so please understand that.\""
+   ],
+   "adv": [
+    "\"It is only because you are a physician that I can say this,\" Osugi whispered hoarsely.",
+    "\"Otherwise I could never bring myself to speak of such things; do please understand that.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "whispered",
+      "t": "whisper",
+      "n": "ささやく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Otherwise",
+      "t": "otherwise",
+      "n": "そうでなければ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hoarsely",
+      "t": "hoarsely",
+      "n": "しゃがれた声で。"
+     },
+     {
+      "m": "bring myself to",
+      "t": "bring oneself to ~",
+      "n": "〜する気になる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「わかってる」彼は頭がちょっとふらふらするのを感じた、「それに、子供どうしの悪戯なんて珍らしいことじゃないよ」",
+   "easy": [
+    "\"I understand.\"",
+    "He felt a little dizzy.",
+    "\"But children often do silly things with each other.\""
+   ],
+   "mid": [
+    "\"I understand.\" He felt his head swim a little.",
+    "\"Besides, mischief between children isn't so unusual.\""
+   ],
+   "adv": [
+    "\"I understand.\" He was conscious of a slight giddiness.",
+    "\"Besides, there's nothing so rare about mischief between children.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dizzy",
+      "t": "dizzy",
+      "n": "目まいがする。原文の「ふらふらする」。"
+     },
+     {
+      "m": "silly things",
+      "t": "silly",
+      "n": "ばかげた。原文の「悪戯（わるさ）」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "his head swim",
+      "t": "one's head swims",
+      "n": "頭がくらくらする。"
+     },
+     {
+      "m": "mischief",
+      "t": "mischief",
+      "n": "いたずら、悪さ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "giddiness",
+      "t": "giddiness",
+      "n": "目まい。"
+     },
+     {
+      "m": "Besides",
+      "t": "besides",
+      "n": "それに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "お嬢さんの場合は違うのだとお杉は云った。",
+   "easy": [
+    "\"It was not like that with my young lady,\" Osugi said."
+   ],
+   "mid": [
+    "That was not how it was with her young lady, Osugi said."
+   ],
+   "adv": [
+    "With her young lady, Osugi said, it was not that at all."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "not like that",
+      "t": "like that",
+      "n": "そのような。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "how it was",
+      "t": "how it is",
+      "n": "（事の）様子。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "not that at all",
+      "t": "not ~ at all",
+      "n": "まったく〜ではない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おゆみは九つのとき、三十幾つかになる手代に悪戯をされ、もしこのことを人に云ったら殺してしまう、と威された。自分のからだの感じた異様な感覚も、幼ないながら罪なことのように思われたし、人に云うと「殺してしまう」という言葉が、おゆみをかなしばりにした。その手代は半年ばかりして店を出されたが、出されるまで幾たびも同じようなことをし、そのたびに同じ威しの言葉をささやいた。それがおゆみの頭に深い傷のように残ったらしい、――手代が出されてから二年ほどたって、隣りの家の二十四五の若者に、手代とは変った仕方で悪戯をされた。隣りも大きな商家（何商ともお杉は云わなかった）で、土蔵が三戸前もあった。若者はそこの妻女の叔父だといい、事情があってその家の厄介になっていた。その家にはおゆみと同じ年の娘があり、よく遊びに往ったり来たりしていたのだが、或るとき、その家で隠れんぼをしていて、おゆみが土蔵の中へ隠れた。そこはふだん使わない物をしまっておくところで、古びた箪笥や長持や、葛籠などが、並べたり積まれたりしてあり、まん中に畳が四帖敷いてあった。――おゆみがそこの、葛籠と長持の隙間に隠れるとまもなく、金網を張った雪洞を持って、その若者がはいって来た。おゆみは鬼かと思ったが、そうではなかったので安心し、そっと声をかけた。若者はとびあがるほど吃驚した。",
+   "easy": [
+    "When Oyumi was nine, a shop clerk who was over thirty did a terrible thing to her.",
+    "He said, \"If you tell anyone, I will kill you.\"",
+    "The strange feeling it left in her seemed wrong to her, even though she was only a child.",
+    "And the words \"I will kill you\" held her as if she were tied up.",
+    "About half a year later, the clerk had to leave the shop.",
+    "But before that he did the same kind of thing many times, and each time he whispered the same words.",
+    "It seemed to stay in Oyumi's mind like a deep wound.",
+    "About two years after he left, a man of twenty-four or twenty-five in the house next door hurt her, too, in a different way.",
+    "The house next door was also a big merchant's house, though Osugi did not say what it sold, and it had three storehouses.",
+    "The young man was the uncle of the wife there, and for some reason he was living with them.",
+    "There was a girl of Oyumi's age in that house, and the two girls often visited each other to play.",
+    "One day they were playing hide-and-seek there, and Oyumi hid in a storehouse.",
+    "The family kept things there that they did not usually use.",
+    "Old chests, long boxes, and baskets stood in rows or in piles, and in the middle there were four tatami mats.",
+    "Soon after Oyumi hid between a basket and a long box, the young man came in, carrying a small lamp covered with wire net.",
+    "Oyumi thought he was the girl who was looking for her.",
+    "He was not, so she felt safe and called to him softly.",
+    "The young man was so surprised that he almost jumped."
+   ],
+   "mid": [
+    "When she was nine, Oyumi was molested by a shop clerk of thirty-something and threatened that if she told anyone about it, he would kill her.",
+    "Child though she was, the strange feeling it left in her seemed to her something sinful, and the words \"I'll kill you\" if she told bound her hand and foot.",
+    "The clerk was dismissed after about half a year, but until then he did the same sort of thing many times, whispering the same threat each time.",
+    "It seems to have remained in Oyumi's mind like a deep wound, and about two years after the clerk was dismissed, she was molested in a different way by a young man of twenty-four or twenty-five in the house next door.",
+    "Next door was also a large merchant house (Osugi didn't say what kind of business it was), with as many as three storehouses.",
+    "The young man was said to be an uncle of the wife there, and for some reason he was being looked after by that family.",
+    "In that house there was a girl the same age as Oyumi, and they often went back and forth to play; one day, when they were playing hide-and-seek at that house, Oyumi hid in a storehouse.",
+    "It was a place for storing things not in everyday use, where old chests of drawers, long trunks, and wicker baskets were lined up or piled up, with four tatami mats laid in the middle.",
+    "Soon after Oyumi had hidden there in the gap between a basket and a trunk, the young man came in, carrying a small lamp covered with wire mesh.",
+    "Oyumi had thought it was the seeker, but it wasn't, so she was relieved and called out to him softly.",
+    "The young man was so startled that he nearly jumped."
+   ],
+   "adv": [
+    "At nine, Oyumi had been molested by a clerk of thirty-odd, who threatened that if ever she told a soul, he would kill her.",
+    "Child as she was, the strange feeling that it left in her seemed a thing of sin; and those words, that he would kill her if she told, held her as though in fetters.",
+    "The clerk was turned out of the shop after half a year or so, but until then he did the like many times over, and each time whispered the same threat.",
+    "It would seem to have stayed in Oyumi's mind like a deep scar; and some two years after the clerk was turned out, she was molested, in another fashion, by a young man of twenty-four or twenty-five in the house next door.",
+    "This, too, was a great merchant house (in what trade, Osugi did not say), with no fewer than three storehouses.",
+    "The young man was said to be an uncle of the wife, living, for reasons of his own, on the family's hospitality.",
+    "There was a girl there of Oyumi's own age, and the two were forever going to and fro to play; one day, in a game of hide-and-seek at that house, Oyumi hid herself inside a storehouse.",
+    "It was a place for things not in daily use, where time-worn chests, long trunks, and wicker hampers stood in rows or in stacks, with four tatami mats laid in the middle of the floor.",
+    "Oyumi had not long been hidden there, in the gap between a hamper and a trunk, when in came the young man, carrying a hand lamp screened with wire mesh.",
+    "Oyumi had taken him for the seeker; finding that he was not, she was reassured, and spoke to him softly.",
+    "The young man started as if he would leap into the air."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "did a terrible thing to her",
+      "t": "do ~ to …",
+      "n": "…に〜をする。原文の「悪戯をされ」は、ここでは子どもへの性的な虐待を遠回しに言ったもの。"
+     },
+     {
+      "m": "tied up",
+      "t": "tie up",
+      "n": "縛りあげる。原文の「かなしばり」。"
+     },
+     {
+      "m": "wound",
+      "t": "wound",
+      "n": "傷。"
+     },
+     {
+      "m": "storehouses",
+      "t": "storehouse",
+      "n": "土蔵、倉庫。"
+     },
+     {
+      "m": "hide-and-seek",
+      "t": "hide-and-seek",
+      "n": "隠れんぼ。"
+     },
+     {
+      "m": "in piles",
+      "t": "pile",
+      "n": "積み重ね。"
+     },
+     {
+      "m": "lamp",
+      "t": "lamp",
+      "n": "明かり。原文の「雪洞（ぼんぼり）」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "molested",
+      "t": "molest",
+      "n": "（子どもなどに）性的ないたずらをする、虐待する。原文の「悪戯をされ」。"
+     },
+     {
+      "m": "threatened",
+      "t": "threaten",
+      "n": "脅す。原文の「威（おど）された」。"
+     },
+     {
+      "m": "sinful",
+      "t": "sinful",
+      "n": "罪深い。"
+     },
+     {
+      "m": "bound her hand and foot",
+      "t": "bind ~ hand and foot",
+      "n": "〜の手足を縛る、身動きできなくする。"
+     },
+     {
+      "m": "dismissed",
+      "t": "dismiss",
+      "n": "解雇する。"
+     },
+     {
+      "m": "back and forth",
+      "t": "back and forth",
+      "n": "行ったり来たり。"
+     },
+     {
+      "m": "wicker baskets",
+      "t": "wicker",
+      "n": "つるや竹で編んだ。原文の「葛籠（つづら）」。"
+     },
+     {
+      "m": "relieved",
+      "t": "relieved",
+      "n": "ほっとした。"
+     },
+     {
+      "m": "startled",
+      "t": "startled",
+      "n": "びっくりした。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "told a soul",
+      "t": "not tell a soul",
+      "n": "誰にも言わない。ここでは「誰か一人にでも言う」。"
+     },
+     {
+      "m": "in fetters",
+      "t": "fetters",
+      "n": "足かせ、束縛。"
+     },
+     {
+      "m": "turned out",
+      "t": "turn ~ out of …",
+      "n": "〜を…から追い出す。"
+     },
+     {
+      "m": "no fewer than",
+      "t": "no fewer than ~",
+      "n": "〜も（多さの強調）。"
+     },
+     {
+      "m": "to and fro",
+      "t": "to and fro",
+      "n": "行ったり来たり。"
+     },
+     {
+      "m": "hampers",
+      "t": "hamper",
+      "n": "ふた付きのかご。"
+     },
+     {
+      "m": "taken him for",
+      "t": "take ~ for …",
+      "n": "〜を…だと思う。"
+     },
+     {
+      "m": "reassured",
+      "t": "reassured",
+      "n": "安心した。"
+     },
+     {
+      "m": "started",
+      "t": "start",
+      "n": "びくっとする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     5,
+     6,
+     6,
+     7,
+     7,
+     8,
+     9,
+     9,
+     10
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "ja": "――あたしよ、とおゆみはささやいた。いま隠れんぼをしているの、鬼が来ても黙っててね。",
+   "easy": [
+    "\"It's me,\" Oyumi whispered.",
+    "\"We are playing hide-and-seek, so please don't say anything when the seeker comes.\""
+   ],
+   "mid": [
+    "\"It's me,\" whispered Oyumi.",
+    "\"We're playing hide-and-seek now, so keep quiet even if the seeker comes, all right?\""
+   ],
+   "adv": [
+    "\"It's only me,\" whispered Oyumi.",
+    "\"We're playing hide-and-seek, so don't say anything if the seeker comes, will you?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "seeker",
+      "t": "seeker",
+      "n": "探す人。原文の「鬼」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "keep quiet",
+      "t": "keep quiet",
+      "n": "黙っている。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "will you",
+      "t": "~, will you?",
+      "n": "〜してね（念押し）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "若者は承知した。彼は古い箪笥からなにかを出し、畳の上へ寝ころび、雪洞をひきよせて、なにかの本を読みはじめた。鬼はいちど覗きに来たが、すぐに去ってしまい、やがて若者がおゆみを呼んだ。",
+   "easy": [
+    "The young man said yes.",
+    "He took something out of an old chest and lay down on the tatami.",
+    "He pulled the lamp close and began to read some book.",
+    "The seeker came and looked in once but soon went away, and after a while the young man called Oyumi."
+   ],
+   "mid": [
+    "The young man agreed.",
+    "He took something out of an old chest, lay down on the tatami, drew the lamp close, and began to read some sort of book.",
+    "The seeker came to look in once but soon went away, and before long the young man called Oyumi."
+   ],
+   "adv": [
+    "The young man consented.",
+    "He took something from an old chest, stretched himself out on the tatami, drew the lamp to him, and began to read a book of some kind.",
+    "The seeker came once to peep in, but soon went off again, and by and by the young man called to Oyumi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lay down",
+      "t": "lie down",
+      "n": "寝ころぶ（過去形 lay）。"
+     },
+     {
+      "m": "looked in",
+      "t": "look in",
+      "n": "中をのぞく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "agreed",
+      "t": "agree",
+      "n": "承知する。"
+     },
+     {
+      "m": "drew the lamp close",
+      "t": "draw ~ close",
+      "n": "〜を引き寄せる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "consented",
+      "t": "consent",
+      "n": "承知する。"
+     },
+     {
+      "m": "peep in",
+      "t": "peep in",
+      "n": "のぞきこむ。"
+     },
+     {
+      "m": "by and by",
+      "t": "by and by",
+      "n": "やがて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "――もう鬼は来ない、面白いものを見せてやるからおいで。",
+   "easy": [
+    "\"The seeker won't come anymore.",
+    "Come here, and I'll show you something fun.\""
+   ],
+   "mid": [
+    "\"The seeker won't come anymore; come here, and I'll show you something interesting.\""
+   ],
+   "adv": [
+    "\"The seeker won't be back; come here and I'll show you something amusing.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "anymore",
+      "t": "not ~ anymore",
+      "n": "もう〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "interesting",
+      "t": "interesting",
+      "n": "面白い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "amusing",
+      "t": "amusing",
+      "n": "面白い。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おゆみはそっちへいった。若者はおゆみをそばに坐らせ、ひらいていた本をおゆみに見せた。それは絵のところであったが、どういう意味の絵であるのか、おゆみにはわけがわからなかった。こんなものがわからないのか、と若者が云った。よく見てごらん、もっとこっちへよるんだ。若者がさりげなくおゆみをひきよせた。おゆみはその絵に注意を奪われていて、若者のすることには気がつかなかった。そうしてやがて、いつか手代にされたのと似たようなことをされているのだ、と感じたおゆみは、おどろきよりも恐怖のために息が止まりそうになった。",
+   "easy": [
+    "Oyumi went to him.",
+    "The young man told her to sit beside him, and he showed her the open book.",
+    "There was a picture on the page, but Oyumi did not understand what it meant.",
+    "\"Don't you understand this?\" the young man said.",
+    "\"Look at it well.",
+    "Come closer.\"",
+    "He pulled her closer, as if it were nothing.",
+    "Oyumi was looking only at the picture, and she did not notice what he was doing.",
+    "Then she understood that the same kind of thing was happening to her again, as with the clerk.",
+    "She was not just surprised.",
+    "She was so afraid that she almost stopped breathing."
+   ],
+   "mid": [
+    "Oyumi went over to him.",
+    "The young man had her sit beside him and showed her the open book.",
+    "It was open at a picture, but Oyumi had no idea what the picture was supposed to mean.",
+    "\"Don't you even understand this?\" said the young man.",
+    "\"Take a good look, and come closer.\"",
+    "He casually drew Oyumi nearer.",
+    "Oyumi's attention was fixed on the picture, and she didn't notice what the young man was doing.",
+    "And when, before long, she felt that something like what the clerk had once done was being done to her, she almost stopped breathing, from terror more than from surprise."
+   ],
+   "adv": [
+    "Oyumi went over.",
+    "The young man seated her at his side and showed her the book that lay open.",
+    "It was open at a picture, but what the picture might signify, Oyumi could not make out.",
+    "\"Can't you understand a thing like this?\" said the young man.",
+    "\"Look at it well; come, closer.\"",
+    "With a careless air he drew her toward him.",
+    "Oyumi's attention had been captured by the picture, and she was unaware of what the young man was about.",
+    "And when presently it came to her that what was being done to her was akin to what the clerk had once done, her breath all but stopped, less from surprise than from terror."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "beside",
+      "t": "beside ~",
+      "n": "〜の横に。"
+     },
+     {
+      "m": "afraid",
+      "t": "afraid",
+      "n": "恐れて。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "had her sit",
+      "t": "have ~ do",
+      "n": "〜に…させる。"
+     },
+     {
+      "m": "casually",
+      "t": "casually",
+      "n": "さりげなく。"
+     },
+     {
+      "m": "fixed on",
+      "t": "be fixed on ~",
+      "n": "〜にくぎづけになる。"
+     },
+     {
+      "m": "terror",
+      "t": "terror",
+      "n": "恐怖。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "make out",
+      "t": "make out ~",
+      "n": "〜を理解する。"
+     },
+     {
+      "m": "careless air",
+      "t": "careless",
+      "n": "何気ない。air＝様子。"
+     },
+     {
+      "m": "was about",
+      "t": "be about ~",
+      "n": "〜をしている（what ~ is about）。"
+     },
+     {
+      "m": "akin to",
+      "t": "akin to ~",
+      "n": "〜に似た。"
+     },
+     {
+      "m": "all but",
+      "t": "all but ~",
+      "n": "ほとんど〜。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     5,
+     6,
+     7,
+     7,
+     7
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "ja": "――人に云うと殺してしまうぞ。",
+   "easy": [
+    "\"If you tell anyone, I will kill you.\""
+   ],
+   "mid": [
+    "\"If you tell anyone, I'll kill you.\""
+   ],
+   "adv": [
+    "\"Tell anyone, and I'll kill you.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "tell anyone",
+      "t": "tell",
+      "n": "話す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tell anyone",
+      "t": "tell",
+      "n": "話す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Tell anyone, and",
+      "t": "命令文 + and",
+      "n": "〜すると…。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そういう声がはっきり聞えたのである。手代の声のようでもあり、若者の声のようでもあった。土蔵の網の引戸は閉まっており、おゆみはその引戸に張ってある金網を見ていた。引戸のその金網は、おゆみをそこに閉じこめ、おゆみの逃げ道をふさぐようにおもえた。そうして、その金網の目がぼうとかすんで、手足がちぢむように感じたとき、おゆみは殆んど夢中で云った。",
+   "easy": [
+    "She clearly heard a voice say that.",
+    "It was like the clerk's voice, and it was also like the young man's voice.",
+    "The storehouse's sliding door was shut, and Oyumi was looking at the wire net on it.",
+    "The net seemed to shut her in and to close her way out.",
+    "Then the net became unclear in front of her eyes, and her arms and legs seemed to get smaller.",
+    "At that moment, Oyumi spoke, hardly knowing what she was saying."
+   ],
+   "mid": [
+    "She distinctly heard a voice saying this.",
+    "It seemed like the clerk's voice, and it seemed like the young man's voice, too.",
+    "The storehouse's sliding screen door was shut, and Oyumi was looking at the wire mesh stretched over it.",
+    "It felt to her as if the mesh on that door were shutting her in there and blocking her escape.",
+    "And when the mesh grew hazy and she felt her arms and legs shrink, Oyumi spoke, almost beside herself."
+   ],
+   "adv": [
+    "Distinctly she had heard a voice say it.",
+    "It might have been the clerk's voice; it might have been the young man's.",
+    "The sliding screen of the storehouse was shut, and Oyumi was staring at the wire mesh stretched across it.",
+    "It seemed to her that this mesh was imprisoning her there, that it was barring her way of escape.",
+    "Then, as the meshes swam and blurred and she felt her limbs contract, Oyumi spoke, scarcely knowing that she did so."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "clearly",
+      "t": "clearly",
+      "n": "はっきりと。"
+     },
+     {
+      "m": "sliding door",
+      "t": "sliding door",
+      "n": "引戸。"
+     },
+     {
+      "m": "shut her in",
+      "t": "shut ~ in",
+      "n": "〜を閉じこめる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "distinctly",
+      "t": "distinctly",
+      "n": "はっきりと。"
+     },
+     {
+      "m": "wire mesh",
+      "t": "mesh",
+      "n": "網。"
+     },
+     {
+      "m": "blocking",
+      "t": "block",
+      "n": "ふさぐ。"
+     },
+     {
+      "m": "hazy",
+      "t": "hazy",
+      "n": "ぼんやりかすんだ。"
+     },
+     {
+      "m": "shrink",
+      "t": "shrink",
+      "n": "縮む。"
+     },
+     {
+      "m": "beside herself",
+      "t": "beside oneself",
+      "n": "我を忘れて。原文の「夢中で」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "imprisoning",
+      "t": "imprison",
+      "n": "閉じこめる。"
+     },
+     {
+      "m": "barring",
+      "t": "bar",
+      "n": "ふさぐ。"
+     },
+     {
+      "m": "blurred",
+      "t": "blur",
+      "n": "ぼやける。"
+     },
+     {
+      "m": "limbs",
+      "t": "limb",
+      "n": "手足。"
+     },
+     {
+      "m": "contract",
+      "t": "contract",
+      "n": "縮む。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "――あたしを殺すの。",
+   "easy": [
+    "\"Are you going to kill me?\""
+   ],
+   "mid": [
+    "\"Are you going to kill me?\""
+   ],
+   "adv": [
+    "\"Will you kill me?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "kill",
+      "t": "kill",
+      "n": "殺す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "kill",
+      "t": "kill",
+      "n": "殺す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Will you",
+      "t": "will ~",
+      "n": "〜するつもりか。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "若者は笑った。それは殺すと云われるよりも、はるかに怖ろしく、忘れることのできない酷薄な笑いであった。明日もおいで、と若者は云った。おゆみは云われたとおりにした。さもなければ殺される、と思ったからだ。",
+   "easy": [
+    "The young man laughed.",
+    "It was a cold, cruel laugh that she could never forget.",
+    "It was much more frightening than the words \"I will kill you.\"",
+    "\"Come again tomorrow,\" he said.",
+    "Oyumi did as she was told.",
+    "She thought that if she did not, he would kill her."
+   ],
+   "mid": [
+    "The young man laughed.",
+    "It was a cruel, heartless laugh that she could never forget, far more frightening than being told that she would be killed.",
+    "\"Come again tomorrow,\" said the young man.",
+    "Oyumi did as she was told.",
+    "It was because she thought she would be killed if she didn't."
+   ],
+   "adv": [
+    "The young man laughed.",
+    "It was a laugh of cold cruelty, never to be forgotten, and far more dreadful than to be told that she would be killed.",
+    "\"Come again tomorrow,\" said the young man.",
+    "Oyumi did as she was bidden.",
+    "Otherwise, she believed, she would be killed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "cruel",
+      "t": "cruel",
+      "n": "残酷な。原文の「酷薄な」。"
+     },
+     {
+      "m": "frightening",
+      "t": "frightening",
+      "n": "恐ろしい。"
+     },
+     {
+      "m": "as she was told",
+      "t": "as one is told",
+      "n": "言われたとおりに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "heartless",
+      "t": "heartless",
+      "n": "冷酷な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dreadful",
+      "t": "dreadful",
+      "n": "恐ろしい。"
+     },
+     {
+      "m": "as she was bidden",
+      "t": "bid",
+      "n": "命じる（過去分詞 bidden）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "若者がいなくなったあと、婿の縁談があるまでに、三人の男からそういう悪戯をされた。そのたびにおゆみは、金網の目がぼうとかすむのを感じ、殺してしまうという声を聞くように思った。縹緻よしでお侠で、思いやりがふかく、誰にも可愛がられ大事にされていながら、その裏側ではそういうおそろしい経験をしていたのである。",
+   "easy": [
+    "After the young man was gone, three more men did such things to her before the family found her a man to marry.",
+    "Each time, Oyumi saw the wire net become unclear, and she seemed to hear a voice say, \"I will kill you.\"",
+    "She was pretty, lively, and kind, and everyone loved her and took good care of her.",
+    "But behind that, such terrible things were happening to her."
+   ],
+   "mid": [
+    "After the young man was gone, three more men molested her in this way before the match was arranged.",
+    "Each time, Oyumi felt the wire mesh grow hazy and seemed to hear a voice saying that it would kill her.",
+    "She was good-looking, lively, and considerate, loved and cherished by everyone, and yet on the other side of all that she was going through such terrible experiences."
+   ],
+   "adv": [
+    "After the young man was gone, and before there was talk of a husband, three other men abused her in the same way.",
+    "Every time, Oyumi felt the meshes of the wire swim and blur, and seemed to hear the voice that said it would kill her.",
+    "Lovely to look at, high-spirited, full of consideration for others, petted and treasured by everyone — and on the reverse side of it all, she had been living through such horrors as these."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lively",
+      "t": "lively",
+      "n": "元気のよい。"
+     },
+     {
+      "m": "behind that",
+      "t": "behind ~",
+      "n": "〜の裏で。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "cherished",
+      "t": "cherish",
+      "n": "大切にする。"
+     },
+     {
+      "m": "going through",
+      "t": "go through ~",
+      "n": "〜を経験する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "abused",
+      "t": "abuse",
+      "n": "虐待する。"
+     },
+     {
+      "m": "petted",
+      "t": "pet",
+      "n": "かわいがる。"
+     },
+     {
+      "m": "treasured",
+      "t": "treasure",
+      "n": "大切にする。"
+     },
+     {
+      "m": "on the reverse side",
+      "t": "reverse",
+      "n": "裏の。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「それから婿のことが起こったんです」とお杉は続けた。",
+   "easy": [
+    "\"Then came the trouble about the man she was going to marry,\" Osugi went on."
+   ],
+   "mid": [
+    "\"And then the matter of her fiancé came up,\" Osugi continued."
+   ],
+   "adv": [
+    "\"And then there was the affair of the bridegroom,\" Osugi went on."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "went on",
+      "t": "go on",
+      "n": "（話を）続ける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "fiancé",
+      "t": "fiancé",
+      "n": "婚約者（男性）。"
+     },
+     {
+      "m": "came up",
+      "t": "come up",
+      "n": "（事が）起こる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bridegroom",
+      "t": "bridegroom",
+      "n": "花婿。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「内祝言の盃を交わし、来年は婿入りをするときまっていたのに、相手はその約束を反古にして、よそへ婿にいってしまった、初めはわけがわからなかったけれど、まもなく噂が耳にはいりました」",
+   "easy": [
+    "\"The two families had drunk sake together to promise the marriage, and he was going to join the family the next year.",
+    "But he broke the promise and married into another family.",
+    "At first we didn't know why, but soon we heard what people were saying.\""
+   ],
+   "mid": [
+    "\"They had exchanged cups to seal the engagement privately, and it was settled that he would marry into the family the following year, but he broke that promise and went off to marry into another family; at first we had no idea why, but before long the rumors reached our ears.\""
+   ],
+   "adv": [
+    "\"They had exchanged the cups at a private betrothal, and it was settled that he should come into the family the next year, and then he tore up the promise and went as bridegroom to another house; at first we could make nothing of it, but before long the gossip came to our ears.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "promise the marriage",
+      "t": "promise",
+      "n": "約束する。原文の「内祝言（ないしゅうげん）」＝内々の結婚の約束。盃（さかずき）を交わす。"
+     },
+     {
+      "m": "broke the promise",
+      "t": "break a promise",
+      "n": "約束を破る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "seal",
+      "t": "seal",
+      "n": "（約束などを）固める。"
+     },
+     {
+      "m": "rumors",
+      "t": "rumor",
+      "n": "うわさ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "betrothal",
+      "t": "betrothal",
+      "n": "婚約。"
+     },
+     {
+      "m": "tore up",
+      "t": "tear up ~",
+      "n": "〜を破り捨てる、ほごにする。"
+     },
+     {
+      "m": "make nothing of",
+      "t": "make nothing of ~",
+      "n": "〜をまったく理解できない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "破談の理由はおゆみの生母にあった。",
+   "easy": [
+    "He had broken the promise because of Oyumi's real mother."
+   ],
+   "mid": [
+    "The reason for the broken engagement was Oyumi's birth mother."
+   ],
+   "adv": [
+    "The cause of the rupture lay with the mother who had borne Oyumi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "real mother",
+      "t": "real mother",
+      "n": "生みの母。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "birth mother",
+      "t": "birth mother",
+      "n": "生みの母。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "rupture",
+      "t": "rupture",
+      "n": "決裂。原文の「破談」。"
+     },
+     {
+      "m": "borne",
+      "t": "bear",
+      "n": "産む（過去分詞 borne）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "母親は際立った美貌と、芸事の達者なのとで評判だったというが、おゆみを産んだ翌年、男が出来て出奔し、箱根で男に殺された。心中するつもりで、男だけ死におくれたともいうし、その男と夫婦になる筈だったのを、おゆみの父と結婚したから、その怨みで殺されたのだという話もあった。――どちらが事実であるかは問題ではない、おゆみの心をとらえたのは、男と女のひめごとが罪であるということ、それには必ず死が伴うということであった。",
+   "easy": [
+    "People said that her mother was very beautiful and very good at music and dance.",
+    "But the year after Oyumi was born, she found another man and ran away with him, and he killed her in Hakone.",
+    "Some people said that the two had planned to die together, but that the man failed to die.",
+    "Others said that she was supposed to marry that man but married Oyumi's father, and that he killed her because of that.",
+    "It did not matter which story was true.",
+    "What took hold of Oyumi's mind was this: secret love between a man and a woman was a sin, and death always came with it."
+   ],
+   "mid": [
+    "Her mother had been famous for her striking beauty and her skill in music and dance, but the year after giving birth to Oyumi, she had found a lover and run away with him, and he had killed her in Hakone.",
+    "Some said they had meant to commit double suicide and only the man had failed to die, and there was also a story that she was supposed to have married that man but had married Oyumi's father instead, and was killed out of resentment over that.",
+    "Which of these was the truth doesn't matter; what seized Oyumi's mind was the idea that the secret things between men and women were a sin, and that death always went with them."
+   ],
+   "adv": [
+    "The mother, they said, had been celebrated for her surpassing beauty and her accomplishment in the arts; but in the year after she bore Oyumi she had taken a lover and eloped, and at Hakone the man had killed her.",
+    "Some had it that they had intended to die together and the man alone had failed to follow; others, that she had been promised to that man and had married Oyumi's father instead, and was killed for the grudge he bore her.",
+    "Which of these was the fact is of no consequence: what laid hold of Oyumi's mind was that the secret things between man and woman were a sin, and that death was their unfailing companion."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ran away",
+      "t": "run away",
+      "n": "逃げる、駆け落ちする。"
+     },
+     {
+      "m": "failed to",
+      "t": "fail to ~",
+      "n": "〜しそこなう。"
+     },
+     {
+      "m": "took hold of",
+      "t": "take hold of ~",
+      "n": "〜をとらえる。"
+     },
+     {
+      "m": "sin",
+      "t": "sin",
+      "n": "（道徳的な）罪。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "giving birth to",
+      "t": "give birth to ~",
+      "n": "〜を産む。"
+     },
+     {
+      "m": "double suicide",
+      "t": "double suicide",
+      "n": "心中。"
+     },
+     {
+      "m": "resentment",
+      "t": "resentment",
+      "n": "怨み。"
+     },
+     {
+      "m": "seized",
+      "t": "seize",
+      "n": "とらえる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "surpassing",
+      "t": "surpassing",
+      "n": "並外れた。"
+     },
+     {
+      "m": "accomplishment",
+      "t": "accomplishment",
+      "n": "（芸事などの）たしなみ。"
+     },
+     {
+      "m": "eloped",
+      "t": "elope",
+      "n": "駆け落ちする。"
+     },
+     {
+      "m": "Some had it that",
+      "t": "~ have it that …",
+      "n": "〜は…だと言う。"
+     },
+     {
+      "m": "grudge",
+      "t": "grudge",
+      "n": "怨み。"
+     },
+     {
+      "m": "of no consequence",
+      "t": "of no consequence",
+      "n": "重要でない。"
+     },
+     {
+      "m": "unfailing",
+      "t": "unfailing",
+      "n": "必ずつきまとう。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「殺される、殺される」とお杉は云った、「いつもそのことが頭にありました、女はいつか男とそうならなくてはならない、けれども自分がそうなったときには殺されてしまう、母が殺されたように、自分もきっと殺されるだろう、いつもその考えがつきまとっていました」",
+   "easy": [
+    "\"'I will be killed.",
+    "I will be killed,'\" Osugi said.",
+    "\"That was always in her head.",
+    "A woman must be with a man someday.",
+    "But when that happens to me, I will be killed.",
+    "My mother was killed, and surely I will be killed, too.",
+    "That thought was always with her.\""
+   ],
+   "mid": [
+    "\"I'll be killed, I'll be killed,\" said Osugi.",
+    "\"That was always in her head; a woman must someday be with a man in that way, but when it happens to me, I'll be killed; just as my mother was killed, I'm sure to be killed, too... that idea was always haunting her.\""
+   ],
+   "adv": [
+    "\"Killed — I shall be killed,\" said Osugi.",
+    "\"It was forever in her head: a woman must one day come to that with a man, but when I come to it, I shall be killed; as my mother was killed, so I, too, shall surely be killed — the thought never ceased to dog her.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "someday",
+      "t": "someday",
+      "n": "いつか。"
+     },
+     {
+      "m": "surely",
+      "t": "surely",
+      "n": "きっと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "haunting",
+      "t": "haunt",
+      "n": "（考えなどが）つきまとう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "forever",
+      "t": "forever",
+      "n": "いつも、絶えず。"
+     },
+     {
+      "m": "never ceased to",
+      "t": "cease to ~",
+      "n": "〜するのをやめる。"
+     },
+     {
+      "m": "dog",
+      "t": "dog",
+      "n": "つきまとう。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は一種のぞっとする感じにおそわれた。お杉の声が変っていたのである。少しまえから耳についていて、そのときはっきり気づいたのだが、その声はもうしゃがれていないし、話す調子もいつものお杉のようではなかった。",
+   "easy": [
+    "Noboru suddenly felt a cold fear.",
+    "Osugi's voice had changed.",
+    "He had been feeling it for a little while, and now he was sure.",
+    "The voice was not hoarse anymore, and she did not talk in Osugi's usual way."
+   ],
+   "mid": [
+    "Noboru was struck by a kind of chilling sensation.",
+    "Osugi's voice had changed.",
+    "It had been bothering his ear for a little while, but now he noticed it clearly: the voice was no longer hoarse, and the way she spoke wasn't like the usual Osugi, either."
+   ],
+   "adv": [
+    "A kind of cold shudder came over Noboru.",
+    "Osugi's voice had altered.",
+    "For some little while it had been catching at his ear, and now he knew it for certain: the voice was hoarse no longer, nor was the manner of speaking that of the Osugi he knew."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fear",
+      "t": "fear",
+      "n": "恐怖。"
+     },
+     {
+      "m": "sure",
+      "t": "sure",
+      "n": "確信して。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "chilling",
+      "t": "chilling",
+      "n": "ぞっとする。"
+     },
+     {
+      "m": "no longer",
+      "t": "no longer",
+      "n": "もはや〜ない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "shudder",
+      "t": "shudder",
+      "n": "身震い。"
+     },
+     {
+      "m": "altered",
+      "t": "alter",
+      "n": "変わる。"
+     },
+     {
+      "m": "for certain",
+      "t": "for certain",
+      "n": "はっきりと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「これでおわかりでしょう」とお杉ではない声が云った、「男にそういうことをされかかると、ああ自分は殺されると思う、自分が悪いのではない、自分はこんなことは望まないのに、それでもこういうことをされ、そうして、そのあとできっと殺されるのだ」",
+   "easy": [
+    "\"Now you understand, don't you?\" said a voice that was not Osugi's.",
+    "\"When a man tries to do such a thing to me, I think, 'Ah, I will be killed.",
+    "I'm not the bad one.",
+    "I don't want this, but he does it to me, and after that he will surely kill me.'\""
+   ],
+   "mid": [
+    "\"Now you understand, don't you?\" said a voice that was not Osugi's.",
+    "\"When a man is about to do something like that to me, I think, 'Ah, I'm going to be killed; I'm not the one at fault, and I don't want such a thing, and yet it's done to me, and afterward I'll surely be killed.'\""
+   ],
+   "adv": [
+    "\"Now you will understand,\" said a voice that was not Osugi's.",
+    "\"When a man begins to do such things to me, I think, 'Ah, I shall be killed; the fault is not mine, I never wished for this, and yet it is done to me, and then, when it is over, I shall surely be killed.'\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the bad one",
+      "t": "one",
+      "n": "人、もの。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "about to",
+      "t": "be about to ~",
+      "n": "まさに〜しようとしている。"
+     },
+     {
+      "m": "at fault",
+      "t": "at fault",
+      "n": "責任がある、悪い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the fault is not mine",
+      "t": "fault",
+      "n": "責任、罪。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は頭がくらくらとなった。",
+   "easy": [
+    "Noboru's head began to spin."
+   ],
+   "mid": [
+    "Noboru's head reeled."
+   ],
+   "adv": [
+    "Noboru's head reeled."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "spin",
+      "t": "spin",
+      "n": "くるくる回る。原文の「くらくらと」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "reeled",
+      "t": "reel",
+      "n": "くらくらする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "reeled",
+      "t": "reel",
+      "n": "くらくらする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――おゆみだ。",
+   "easy": [
+    "\"This is Oyumi!\""
+   ],
+   "mid": [
+    "It's Oyumi!"
+   ],
+   "adv": [
+    "Oyumi!"
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Oyumi",
+      "t": "Oyumi",
+      "n": "おゆみ。登はここで、相手がお杉ではないと気づく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Oyumi",
+      "t": "Oyumi",
+      "n": "おゆみ。登はここで、相手がお杉ではないと気づく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Oyumi",
+      "t": "Oyumi",
+      "n": "おゆみ。登はここで、相手がお杉ではないと気づく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "と思ったのである。彼は握っていた女の手を放そうとしたが、手は動かなかった。女はすりよって来て、片手を彼の首へ巻きつけた。登は叫んだ。しかし声は出なかったし、舌が動かなかった。",
+   "easy": [
+    "That was his thought.",
+    "He tried to let go of the woman's hand, but his own hand did not move.",
+    "The woman came closer and put one arm around his neck.",
+    "Noboru shouted.",
+    "But no voice came out, and his tongue did not move."
+   ],
+   "mid": [
+    "That was what he thought.",
+    "He tried to let go of the woman's hand that he was holding, but his hand wouldn't move.",
+    "The woman pressed close and wound one arm around his neck.",
+    "Noboru screamed.",
+    "But no voice came out, and his tongue didn't move."
+   ],
+   "adv": [
+    "That was the thought that came to him.",
+    "He tried to release the hand he was holding, but his own would not move.",
+    "The woman pressed up against him and wound an arm about his neck.",
+    "Noboru cried out.",
+    "But no sound came, and his tongue would not stir."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "let go of",
+      "t": "let go of ~",
+      "n": "〜を放す。"
+     },
+     {
+      "m": "tongue",
+      "t": "tongue",
+      "n": "舌。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "wound",
+      "t": "wind",
+      "n": "巻きつける（過去形 wound）。"
+     },
+     {
+      "m": "screamed",
+      "t": "scream",
+      "n": "叫ぶ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "release",
+      "t": "release",
+      "n": "放す。"
+     },
+     {
+      "m": "cried out",
+      "t": "cry out",
+      "n": "叫ぶ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "――お杉ではない、これはおゆみだ。",
+   "easy": [
+    "\"This is not Osugi.",
+    "This is Oyumi.\""
+   ],
+   "mid": [
+    "This isn't Osugi, this is Oyumi."
+   ],
+   "adv": [
+    "This is not Osugi — this is Oyumi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "This is",
+      "t": "this is ~",
+      "n": "これは〜だ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "This is",
+      "t": "this is ~",
+      "n": "これは〜だ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "This is not",
+      "t": "this is not ~",
+      "n": "これは〜ではない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼は髪の逆立つような恐怖におそわれた。女は登を押えつけた。片手で首を抱き、ぴったりと胸を合わせ、口では話を続けながら、しだいに彼を仰向きに寝かせ、その上へやわらかにのしかかった。",
+   "easy": [
+    "He was so afraid that his hair seemed to stand up.",
+    "The woman pushed him down.",
+    "With one arm around his neck and her body against his, she kept talking.",
+    "Little by little she laid him on his back, and then she softly leaned over him."
+   ],
+   "mid": [
+    "He was seized by a terror that made his hair stand on end.",
+    "The woman held Noboru down.",
+    "With one arm around his neck and her body pressed against his, she went on talking while she gradually laid him on his back, and she softly leaned her weight on him."
+   ],
+   "adv": [
+    "A terror that made his hair stand on end took hold of him.",
+    "The woman held Noboru down.",
+    "One arm about his neck, her breast close against his, and talking all the while, she bore him by degrees onto his back and settled softly over him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "stand up",
+      "t": "stand up",
+      "n": "立つ、逆立つ。"
+     },
+     {
+      "m": "Little by little",
+      "t": "little by little",
+      "n": "少しずつ。"
+     },
+     {
+      "m": "on his back",
+      "t": "on one's back",
+      "n": "仰向けに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stand on end",
+      "t": "~'s hair stands on end",
+      "n": "髪が逆立つ。"
+     },
+     {
+      "m": "gradually",
+      "t": "gradually",
+      "n": "しだいに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "all the while",
+      "t": "all the while",
+      "n": "その間ずっと。"
+     },
+     {
+      "m": "by degrees",
+      "t": "by degrees",
+      "n": "しだいに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「初めて店の者が寝間へ忍んで来たとき」と彼女は続けていた、「あたしは同じことを考えたのです、いよいよ自分は殺されるだろう、こんどこそ殺されるだろうって、――それで、あたしは釵を取りました、ごらんなさい、この釵です」",
+   "easy": [
+    "\"The first time a man from the shop came secretly to my bedroom,\" she went on, \"I thought the same thing.",
+    "Now I will be killed.",
+    "This time I really will be killed.",
+    "So I took my hairpin.",
+    "Look, it was this hairpin.\""
+   ],
+   "mid": [
+    "\"The first time a man from the shop stole into my bedroom,\" she was saying, \"I thought the same thing: now at last I'll be killed, this time I really will be killed... and so I took my hairpin; look, this is the hairpin.\""
+   ],
+   "adv": [
+    "\"The first time one of the shop people came stealing into my bedchamber,\" she was saying, \"I thought the same thing: now I shall be killed, this time I shall be killed indeed — and so I took up my hairpin; look, this very hairpin.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "secretly",
+      "t": "secretly",
+      "n": "こっそり。"
+     },
+     {
+      "m": "hairpin",
+      "t": "hairpin",
+      "n": "かんざし。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stole into",
+      "t": "steal into ~",
+      "n": "〜に忍びこむ。"
+     },
+     {
+      "m": "at last",
+      "t": "at last",
+      "n": "ついに、いよいよ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "came stealing",
+      "t": "come ~ing",
+      "n": "〜しながら来る。"
+     },
+     {
+      "m": "this very hairpin",
+      "t": "this very ~",
+      "n": "まさにこの〜。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼女は片方の手を見せた。その手に平打の釵が光るのを登は見た。逆手に持ったその釵は銀であろうか、先のするどく尖った二本の足は、暗がりの中で鈍く光ってみえた。",
+   "easy": [
+    "She showed him one hand.",
+    "Noboru saw a flat hairpin shining in it.",
+    "She held it with the points down, like a knife.",
+    "It was perhaps silver, and its two sharp points shone darkly in the night."
+   ],
+   "mid": [
+    "She showed him her other hand.",
+    "In that hand, Noboru saw the gleam of a flat hairpin.",
+    "The hairpin, which she held point down like a dagger, was perhaps made of silver, and its two sharply pointed legs gleamed dully in the darkness."
+   ],
+   "adv": [
+    "She let him see her other hand.",
+    "In it Noboru saw the glint of a flat-hammered hairpin.",
+    "It was of silver, perhaps; she held it reversed, as one grips a dagger, and its two prongs, tapering to sharp points, shone dully in the gloom."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "flat",
+      "t": "flat",
+      "n": "平たい。原文の「平打の」。"
+     },
+     {
+      "m": "points",
+      "t": "point",
+      "n": "先、とがった所。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gleam",
+      "t": "gleam",
+      "n": "かすかな光。"
+     },
+     {
+      "m": "dagger",
+      "t": "dagger",
+      "n": "短剣。point down＝先を下に。原文の「逆手に持った」。"
+     },
+     {
+      "m": "dully",
+      "t": "dully",
+      "n": "鈍く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "glint",
+      "t": "glint",
+      "n": "きらめき。"
+     },
+     {
+      "m": "reversed",
+      "t": "reversed",
+      "n": "逆の。原文の「逆手に」。"
+     },
+     {
+      "m": "prongs",
+      "t": "prong",
+      "n": "（フォークなどの）とがった先、足。"
+     },
+     {
+      "m": "tapering to",
+      "t": "taper to ~",
+      "n": "先細りになって〜になる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「あたしは黙って待っていました」と彼女はささやいた。秘めた悦楽に酔ってでもいるような、熱い呼吸とひそめた声が、登の顔の寸前に近よった、「店の者ははいって来て、あたしの脇へ横になり、手を伸ばしてあたしをこう抱いたのです」彼女はその動作をしながら続けた、「こんなふうに、――あたしが釵でどうしたかわかりますか、自分が殺されるくらいなら相手も殺してやろうと思ったんです、悪いのはあたしだけではない、あたしはそんなことは望まなかったのだ、もしもそれが罪なことなら、男だって死ななければならない、――そう思ったんです」",
+   "easy": [
+    "\"I waited and said nothing,\" she whispered.",
+    "She sounded as if she were drunk with some secret joy.",
+    "Her hot breath and low voice came very close to Noboru's face.",
+    "\"He came in, lay down beside me, reached out his hand, and held me like this.\"",
+    "As she did the same thing, she went on.",
+    "\"Like this.",
+    "Do you know what I did with my hairpin?",
+    "I thought, if he is going to kill me, I will kill him, too.",
+    "I'm not the only bad one.",
+    "I didn't want this.",
+    "If this is a sin, then the man must die, too.",
+    "That was what I thought.\""
+   ],
+   "mid": [
+    "\"I waited in silence,\" she whispered.",
+    "Her hot breath and her hushed voice, as if she were drunk with some secret pleasure, came right up to Noboru's face: \"He came in, lay down beside me, reached out, and held me like this.\"",
+    "She went on, acting it out: \"In this way... do you know what I did with the hairpin; I thought that rather than be killed, I would kill him, that I wasn't the only one to blame, that I had never wanted such a thing, and that if it was a sin, then the man must die, too... that was what I thought.\""
+   ],
+   "adv": [
+    "\"I waited and did not say a word,\" she whispered.",
+    "Her hot breath and lowered voice, as of one drunk with some hidden rapture, came to within an inch of Noboru's face: \"He came in, and lay down at my side, and put out his hand and held me — so.\"",
+    "She suited the action to the words as she continued: \"Like this — and can you guess what I did with the hairpin? Sooner than be killed myself, I thought, I would kill him; the wrong is not mine alone, I never wished for such a thing, and if it is a sin, then the man, too, must die — that is what I thought.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "secret joy",
+      "t": "joy",
+      "n": "喜び。原文の「秘めた悦楽」。"
+     },
+     {
+      "m": "breath",
+      "t": "breath",
+      "n": "息。"
+     },
+     {
+      "m": "the only bad one",
+      "t": "the only ~",
+      "n": "ただ一人の〜。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in silence",
+      "t": "in silence",
+      "n": "黙って。"
+     },
+     {
+      "m": "hushed",
+      "t": "hushed",
+      "n": "ひそめた。"
+     },
+     {
+      "m": "acting it out",
+      "t": "act out ~",
+      "n": "〜を実際にやってみせる。"
+     },
+     {
+      "m": "rather than",
+      "t": "rather than ~",
+      "n": "〜するくらいなら。"
+     },
+     {
+      "m": "to blame",
+      "t": "be to blame",
+      "n": "責任がある、悪い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "rapture",
+      "t": "rapture",
+      "n": "歓喜、恍惚。"
+     },
+     {
+      "m": "within an inch of",
+      "t": "within an inch of ~",
+      "n": "〜のすぐ近くまで。"
+     },
+     {
+      "m": "suited the action to the words",
+      "t": "suit the action to the word",
+      "n": "言葉どおりに動作をする。"
+     },
+     {
+      "m": "Sooner than",
+      "t": "sooner than ~",
+      "n": "〜するくらいなら。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "登は女の顔に痙攣が起こり、表情が歪んで、唇のあいだから歯のあらわれるのを見た。彼は女のからだを押しのけようとした、けれども全身が脱力し、痺れたようになっていて、指を動かすことさえできないのを感じた。",
+   "easy": [
+    "Noboru saw the woman's face twist and shake, and he saw her teeth appear between her lips.",
+    "He tried to push her away.",
+    "But his whole body had no strength, and he could not feel it well.",
+    "He could not move even a finger."
+   ],
+   "mid": [
+    "Noboru saw a spasm run across the woman's face, saw her expression twist, and saw her teeth appear between her lips.",
+    "He tried to push her body away, but the strength had gone from his whole body and it was numb, and he felt that he couldn't move even a finger."
+   ],
+   "adv": [
+    "Noboru saw a convulsion pass over the woman's face, saw it contort, and saw the teeth show between her lips.",
+    "He tried to thrust her body away, but his strength had ebbed from every limb, a numbness lay upon him, and he found that he could not move so much as a finger."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "twist",
+      "t": "twist",
+      "n": "ゆがむ。"
+     },
+     {
+      "m": "push her away",
+      "t": "push ~ away",
+      "n": "〜を押しのける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "spasm",
+      "t": "spasm",
+      "n": "痙攣。"
+     },
+     {
+      "m": "numb",
+      "t": "numb",
+      "n": "しびれた。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "convulsion",
+      "t": "convulsion",
+      "n": "痙攣。"
+     },
+     {
+      "m": "contort",
+      "t": "contort",
+      "n": "ゆがむ。"
+     },
+     {
+      "m": "ebbed",
+      "t": "ebb",
+      "n": "（力が）引いていく。"
+     },
+     {
+      "m": "so much as",
+      "t": "not so much as ~",
+      "n": "〜さえ…ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――夢だ。これは夢だ。",
+   "easy": [
+    "\"It's a dream.",
+    "This is a dream.\""
+   ],
+   "mid": [
+    "It's a dream, this is a dream."
+   ],
+   "adv": [
+    "A dream — this is a dream."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dream",
+      "t": "dream",
+      "n": "夢。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "dream",
+      "t": "dream",
+      "n": "夢。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dream",
+      "t": "dream",
+      "n": "夢。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "悪夢にうなされているのだ、と登は思った。女は逆手に持った釵を、静かに、彼の左の耳のうしろへ押し当てた。",
+   "easy": [
+    "\"I'm having a bad dream,\" Noboru thought.",
+    "The woman quietly put the points of the hairpin behind his left ear."
+   ],
+   "mid": [
+    "He was having a nightmare, Noboru thought.",
+    "The woman quietly placed the hairpin, still held like a dagger, against the spot behind his left ear."
+   ],
+   "adv": [
+    "He was in the grip of a nightmare, Noboru thought.",
+    "Quietly the woman set the reversed hairpin against the place behind his left ear."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a bad dream",
+      "t": "have a bad dream",
+      "n": "悪い夢を見る。原文の「悪夢にうなされている」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nightmare",
+      "t": "nightmare",
+      "n": "悪夢。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in the grip of",
+      "t": "in the grip of ~",
+      "n": "〜にとらわれて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「あたしこうしたのよ」と女は云った、「店の者はなにも知らずに、もっと手を伸ばしてきたわ、あたしが自由になるものと思ったのね、うわ言のようなことを云いながら、手に力をいれはじめたわ、こんなふうに」",
+   "easy": [
+    "\"I did this,\" the woman said.",
+    "\"The man knew nothing, and he reached out more.",
+    "He thought he could do what he liked with me.",
+    "He was saying things as if he were dreaming, and he began to hold me harder, like this.\""
+   ],
+   "mid": [
+    "\"This is what I did,\" said the woman.",
+    "\"The man didn't know anything and went on reaching for me; he thought I was his to do as he liked with, and, muttering as if he were delirious, he began to tighten his hold, like this.\""
+   ],
+   "adv": [
+    "\"This is what I did,\" said the woman.",
+    "\"He suspected nothing, and his hand came farther; he thought I was his for the taking, you see, and, babbling like a man in a fever, he began to tighten his hold — like this.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "do what he liked with me",
+      "t": "do what one likes with ~",
+      "n": "〜を思いのままにする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "delirious",
+      "t": "delirious",
+      "n": "うわ言を言うような状態の。"
+     },
+     {
+      "m": "tighten his hold",
+      "t": "tighten one's hold",
+      "n": "抱く手に力をこめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "for the taking",
+      "t": "for the taking",
+      "n": "欲しければ自由に手に入る。"
+     },
+     {
+      "m": "babbling",
+      "t": "babble",
+      "n": "うわ言のように言う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "彼女は店の者を殺したことを、そのままやってみせようとしているのだ。登は眼がくらんだ。彼女の声が耳いっぱいに聞えた。彼女は勝ち誇ったように叫んだ。",
+   "easy": [
+    "She was trying to show him just how she had killed the man from the shop.",
+    "Everything went dark before Noboru's eyes.",
+    "Her voice filled his ears.",
+    "She shouted as if she had won."
+   ],
+   "mid": [
+    "She was about to act out, just as it had happened, how she had killed the man from the shop.",
+    "Noboru's sight grew dim.",
+    "Her voice filled his ears.",
+    "She cried out as if in triumph."
+   ],
+   "adv": [
+    "She meant to enact, exactly as it had been, her killing of the man from the shop.",
+    "Noboru's eyes grew dark.",
+    "Her voice rang in his ears till they could hold no more.",
+    "She cried aloud, as though in triumph."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "went dark",
+      "t": "go dark",
+      "n": "暗くなる。"
+     },
+     {
+      "m": "as if she had won",
+      "t": "win",
+      "n": "勝つ。原文の「勝ち誇ったように」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "grew dim",
+      "t": "dim",
+      "n": "かすんだ。"
+     },
+     {
+      "m": "in triumph",
+      "t": "in triumph",
+      "n": "勝ち誇って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "enact",
+      "t": "enact",
+      "n": "演じる、再現する。"
+     },
+     {
+      "m": "rang",
+      "t": "ring",
+      "n": "鳴り響く（過去形 rang）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「そのときあたし、この釵をぐっとやったの、ちょうどここのところよ、ここを力まかせにぐっと、力まかせに――」",
+   "easy": [
+    "\"Then I pushed this hairpin in hard.",
+    "It was right here.",
+    "Here, with all my strength, with all my strength!\""
+   ],
+   "mid": [
+    "\"And then I drove this hairpin in, right here, with all my might, right here, with all my might!\""
+   ],
+   "adv": [
+    "\"And then I drove this hairpin home — just here, just in this place, with all my might, with all my might!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "with all my strength",
+      "t": "with all one's strength",
+      "n": "力いっぱい。原文の「力まかせに」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "drove",
+      "t": "drive ~ in",
+      "n": "〜を打ちこむ（過去形 drove）。"
+     },
+     {
+      "m": "with all my might",
+      "t": "with all one's might",
+      "n": "力いっぱい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "drove this hairpin home",
+      "t": "drive ~ home",
+      "n": "〜を深く打ちこむ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は躯のどこかに激しい衝撃を感じ、女の悲鳴を聞き、そして気を失った。",
+   "easy": [
+    "Noboru felt something hit his body very hard.",
+    "He heard the woman scream, and then everything was gone."
+   ],
+   "mid": [
+    "Noboru felt a violent shock somewhere in his body, heard the woman scream, and lost consciousness."
+   ],
+   "adv": [
+    "Noboru felt a violent shock somewhere in his body, heard the woman shriek, and knew no more."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "scream",
+      "t": "scream",
+      "n": "悲鳴をあげる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "violent",
+      "t": "violent",
+      "n": "激しい。"
+     },
+     {
+      "m": "lost consciousness",
+      "t": "lose consciousness",
+      "n": "気を失う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "shriek",
+      "t": "shriek",
+      "n": "悲鳴をあげる。"
+     },
+     {
+      "m": "knew no more",
+      "t": "know no more",
+      "n": "気を失う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}
