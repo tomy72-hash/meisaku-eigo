@@ -273,5 +273,115 @@
     ]
    }
   ]
+ },
+ "mid/64": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"His lips, closed in an upside-down V, and those eyes showed both the sarcasm of a cynic and the open curiosity of a child.\" What is the main part of this sentence?",
+    "c": [
+     "His lips closed, and then his eyes showed something.",
+     "His lips and his eyes showed two different things.",
+     "His lips showed a cynic, and a child looked at his eyes.",
+     "His eyes were closed, and his lips made the shape of a V."
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Closed\" is not an action here. \"Closed in an upside-down V\" only describes the shape of his lips.",
+     "Yes. The subject is \"his lips ... and those eyes\". The verb is \"showed\". The two things come after \"both\": sarcasm and curiosity.",
+     "No. There is no real child in the room. \"Of a child\" only tells us what kind of curiosity it was.",
+     "No. His lips were closed, not his eyes. His eyes were open and shining."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does a mouth \"closed in an upside-down V\" look like?",
+    "c": [
+     "The mouth is open wide, as if he is laughing.",
+     "The ends of the mouth go up, as in a big smile.",
+     "The lips are round, as if he is blowing on hot tea.",
+     "The middle is high, and the two ends go down."
+    ],
+    "a": 3,
+    "why": [
+     "No. The lips are \"closed\", so the mouth is not open.",
+     "No. That is the shape of a normal V or U. \"Upside-down\" means the top and the bottom change places.",
+     "No. A V has a sharp point and two straight lines. It is not round.",
+     "Yes. Turn a V over and the point is at the top. A mouth like this looks hard and stern."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer put \"a cynic\" and \"a child\" together?",
+    "c": [
+     "To show that this man has two very different sides.",
+     "To show that this man is really much younger than he looks.",
+     "To show that this man does not care about Noboru at all.",
+     "To show that this man is weak and needs someone's help."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. A cynic does not trust people easily. A child looks at new things with open interest. \"Both\" tells us this man has the two sides at the same time.",
+     "No. The sentence is about the look on his face, not his age. Soon after this, Noboru guesses that he is between forty and sixty.",
+     "No. \"Open curiosity\" means he is interested and does not hide it. Soon he looks hard at Noboru for a long time.",
+     "No. His eyes are \"strong\" and his face is strong. Nothing here makes him look weak."
+    ]
+   }
+  ]
+ },
+ "adv/16": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Then, with a nod to Noboru and a somewhat affected bow — 'After you' — he fell into step beside him.\" Who are \"he\" and \"him\" at the end?",
+    "c": [
+     "\"He\" is Noboru, and \"him\" is the young man.",
+     "\"He\" is the gatekeeper, and \"him\" is Noboru.",
+     "\"He\" is the young man, and \"him\" is Noboru.",
+     "\"He\" is the young man, and \"him\" is the gatekeeper."
+    ],
+    "a": 2,
+    "why": [
+     "No. The nod is \"to Noboru\", so another person nodded. That same person is \"he\".",
+     "No. The young man told the gatekeeper, \"I'll take him in myself.\" So the gatekeeper does not go with Noboru.",
+     "Yes. The young man nods, bows, says \"After you\" and starts to walk. Noboru is the one he walks beside.",
+     "No. The young man has finished talking to the gatekeeper. Now he turns to Noboru and goes in with him."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"he fell into step beside him\" mean?",
+    "c": [
+     "He began to walk next to him at the same speed.",
+     "He fell down on a step next to him by accident.",
+     "He walked behind him and stepped where he stepped.",
+     "He stopped next to him and waited for him to go."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Fall into step\" means to start walking together with someone. Nobody really falls.",
+     "No. \"Fall\" has a different meaning in this phrase. And \"step\" here is a step in walking, not a stair.",
+     "No. \"Beside\" means next to him, not behind him.",
+     "No. \"Fall into step\" means to start walking, not to stop."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"a somewhat affected bow\" tell us about the young man?",
+    "c": [
+     "He was deeply moved to meet Noboru.",
+     "He was ill, so it was hard for him to bow.",
+     "He was angry that he had to bow to Noboru.",
+     "He was trying a little too hard to look elegant."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Affected\" can mean \"moved\" when we talk about feelings. But an \"affected\" bow, voice or smile is one that is not natural.",
+     "No. An illness can \"affect\" someone, but that is not the meaning here. Nothing in the story says he is ill.",
+     "No. He is not angry. Right after this he speaks to Noboru \"pleasantly\".",
+     "Yes. \"Affected\" means not natural, done to look good to others. \"Somewhat\" means a little."
+    ]
+   }
+  ]
  }
 }

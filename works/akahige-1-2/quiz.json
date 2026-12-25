@@ -53,5 +53,225 @@
     ]
    }
   ]
+ },
+ "easy/38": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"I don't get along with him, but he is very smart.\" Who are \"I\" and \"him\"?",
+    "c": [
+     "\"I\" is Noboru, and \"him\" is Tsugawa.",
+     "\"I\" is Tsugawa, and \"him\" is Mori Hantayu.",
+     "\"I\" is Mori Hantayu, and \"him\" is Tsugawa.",
+     "\"I\" is Tsugawa, and \"him\" is a rich farmer."
+    ],
+    "a": 1,
+    "why": [
+     "No. Noboru is only listening here. The words are part of what Tsugawa whispered.",
+     "Yes. Tsugawa is still whispering to Noboru. They have just left Hantayu's room, and he is talking about Hantayu.",
+     "No. Hantayu is not in the hallway. Tsugawa is the one who is whispering.",
+     "No. The rich farmer is the father. \"He\" is the second son of that farmer."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"I don't get along with him\" mean?",
+    "c": [
+     "I do not know him at all.",
+     "I do not walk with him.",
+     "He and I are not friendly.",
+     "He and I live far apart."
+    ],
+    "a": 2,
+    "why": [
+     "No. Tsugawa does know him. He knows about his family and that he is smart.",
+     "No. \"Along\" makes us think of a road, but \"get along with\" is about how two people feel together.",
+     "Yes. \"Get along with someone\" means to be on good terms with that person. \"Don't\" makes it the opposite.",
+     "No. It is not about where they live. In fact, their rooms are next to each other."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does Tsugawa say \"but\" before \"he is very smart\"?",
+    "c": [
+     "Because he does not like the man, but can still say something good about him.",
+     "Because he thinks that smart people are always hard to be friends with.",
+     "Because Noboru has just said that the man is not smart at all.",
+     "Because he wants to say that he himself is smarter than the man."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The first part is bad and the second part is good. \"But\" joins two ideas that go in different directions.",
+     "No. Then he would say \"because he is very smart\". He does not say that this is the reason.",
+     "No. Noboru has said nothing about this. He does not even pay much attention to Tsugawa's words.",
+     "No. Tsugawa does not talk about how smart he himself is. He only says that the other man is smart."
+    ]
+   }
+  ]
+ },
+ "easy/58": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"So they feel that way even more.\" What does \"that way\" mean here?",
+    "c": [
+     "That the hospital is kind to them",
+     "That the hospital costs too much money",
+     "That their illness is getting worse",
+     "That the place is like a prison"
+    ],
+    "a": 3,
+    "why": [
+     "No. They are not thankful here. Tsugawa is explaining why they say something bad about the place.",
+     "No. It is a free hospital, so they do not pay.",
+     "No. Nobody is talking about how ill they are. The talk is about the rooms.",
+     "Yes. Noboru said, \"It's like a prison,\" and Tsugawa answered, \"Everyone says that.\" \"That way\" goes back to this idea."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "\"They feel that way even more.\" More than what?",
+    "c": [
+     "More than they feel cold in their rooms",
+     "More than they would if they were not poor and ashamed",
+     "More than they did before Noboru came to the clinic",
+     "More than they like the clothes that they have to wear"
+    ],
+    "a": 1,
+    "why": [
+     "No. The sentence does not compare two feelings. It is about one feeling that gets stronger.",
+     "Yes. Anyone could feel this way about the rooms. But being poor and ashamed makes the feeling stronger. That is \"even more\".",
+     "No. Noboru has only just arrived. He has not changed how the patients feel.",
+     "No. They do not like the clothes. The clothes are one more reason for the same bad feeling."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What is the job of \"So\" in this sentence?",
+    "c": [
+     "It shows that the next idea is a surprise.",
+     "It makes a word stronger, as in \"so cold\".",
+     "It shows the result of what he has just said.",
+     "It starts a new topic about something else."
+    ],
+    "a": 2,
+    "why": [
+     "No. For a surprise we would use \"but\". This idea follows naturally from the one before.",
+     "No. That \"so\" comes just before a word like \"cold\". Here \"So\" starts the sentence and joins it to the one before.",
+     "Yes. The reason comes first: they are poor and ashamed. Then \"So\" gives the result: they feel that way even more.",
+     "No. He is still talking about the same patients and the same feeling."
+    ]
+   }
+  ]
+ },
+ "easy/79": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"It looks like you don't use braziers either.\" Why does the speaker say \"either\"?",
+    "c": [
+     "Because he has already learned that they do not use tatami",
+     "Because he wants Tsugawa to choose one of two braziers",
+     "Because he does not use a brazier in his own home",
+     "Because Tsugawa has just said that he hates braziers"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Earlier Noboru asked, \"Don't you put tatami on the floor?\" and the answer was \"Not anywhere.\" Braziers are a second thing that they do not use.",
+     "No. That is a different use: \"either this one or that one\". At the end of a \"not\" sentence, \"either\" means \"also not\".",
+     "No. He says nothing about his own home. He is talking about the clinic.",
+     "No. Tsugawa has not talked about braziers yet. He has just been talking about Red Beard."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Who says this sentence, and who is \"you\"?",
+    "c": [
+     "Tsugawa says it, and \"you\" is Noboru.",
+     "Noboru says it, and \"you\" is only Tsugawa.",
+     "Noboru says it, and \"you\" is the people at the clinic.",
+     "A patient says it, and \"you\" is the doctors."
+    ],
+    "a": 2,
+    "why": [
+     "No. Tsugawa gives the answer in the next line. So he is not the one who says this.",
+     "No. Tsugawa answers about the patients' rooms and about what Red Beard thinks. So \"you\" is not just one man.",
+     "Yes. Noboru is new here, so he asks about the way things are done. \"You\" means everyone at this place.",
+     "No. Only Noboru and Tsugawa are talking in this scene."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does he say \"It looks like\", not just \"You don't use braziers\"?",
+    "c": [
+     "He is saying that the room looks like a brazier.",
+     "He knows the rule well and wants to teach it.",
+     "He thinks that a brazier would look nice there.",
+     "He is making a guess from what he has seen."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"It looks like\" can compare two things. But here a full sentence follows, so it means \"it seems that\".",
+     "No. He has only just come here. Tsugawa is the one who explains the rules.",
+     "No. He is not talking about beauty. A brazier is used to keep people warm.",
+     "Yes. He is new and nobody has told him this. Tsugawa then tells him that they use them only in the patients' rooms."
+    ]
+   }
+  ]
+ },
+ "easy/85": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"First they saw the room where the doctor on duty stays.\" What does \"where the doctor on duty stays\" do?",
+    "c": [
+     "It tells us where the two men were standing.",
+     "It tells us which room they saw.",
+     "It asks a question about the doctor.",
+     "It tells us what the doctor did next."
+    ],
+    "a": 1,
+    "why": [
+     "No. They went to see the room. These words are about the room, not about where the men stood.",
+     "Yes. The words come right after \"the room\" and explain it. It is the room for the doctor on duty.",
+     "No. \"Where\" can start a question, but here it joins \"the room\" to more information about it.",
+     "No. The doctor does nothing in this story now. \"Stays\" tells us what the room is used for."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"the doctor on duty\" mean?",
+    "c": [
+     "The doctor who is the head of the clinic",
+     "The doctor who has finished work for the day",
+     "The doctor who visits sick people at home",
+     "The doctor whose turn it is to work now"
+    ],
+    "a": 3,
+    "why": [
+     "No. The head is Red Beard. \"On duty\" does not mean \"the most important\".",
+     "No. That is \"off duty\", the opposite.",
+     "No. \"On duty\" does not tell us that he goes out. This doctor stays in a room at the clinic.",
+     "Yes. \"On duty\" means working at that time. The doctors take turns, and this room is for the one who must be ready."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "The writer says \"the doctor stays\", not \"the doctor stayed\". Why?",
+    "c": [
+     "It is about what the room is always used for.",
+     "It is about what the doctor will do tomorrow.",
+     "It shows that the doctor never leaves the room.",
+     "It shows that the two men stayed there as well."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Saw\" is one action in the past. \"Stays\" tells us the usual use of the room, not one action on that day.",
+     "No. Nothing here is about tomorrow. \"Stays\" is about what usually happens.",
+     "No. \"Stays\" here means that he waits there while it is his turn. It does not mean he is always inside.",
+     "No. The two men only looked at the room. Then they went on to the next one."
+    ]
+   }
+  ]
  }
 }

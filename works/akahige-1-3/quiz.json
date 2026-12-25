@@ -1,0 +1,222 @@
+{
+ "easy/8": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"From her clothes and her way of speaking, she seemed to be a maid from a big merchant's house.\" What does \"From\" mean at the start?",
+    "c": [
+     "She came out of a place with many clothes.",
+     "She started to speak after she got new clothes.",
+     "Her clothes and her speech gave him the idea.",
+     "Her clothes were made at a merchant's house."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"From\" is not about a place here. \"Her way of speaking\" is not a place, either.",
+     "No. \"From\" is not about time here. The story says nothing about new clothes.",
+     "Yes. \"From\" shows what the guess comes from. He sees her clothes, hears her speak, and then has this idea about her.",
+     "No. The sentence does not say where the clothes were made. It says what kind of person she looked like."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"she seemed to be\" tell us?",
+    "c": [
+     "It is a guess from how she looks and speaks.",
+     "It is a fact that Tsugawa has told Noboru.",
+     "She is only acting as a maid to trick them.",
+     "She was a maid before, but she is not now."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Seem\" means it looks true, but we are not sure yet. Nobody has told Noboru who she is.",
+     "No. Tsugawa has not explained who she is yet. If it were a known fact, the writer could say \"she was\".",
+     "No. \"Seemed\" does not mean that she is lying. It only shows that this is a guess.",
+     "No. \"Seemed\" is past because the story is told in the past. It does not mean that her work has ended."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "She came from the patients' building. What does the writer want us to notice in this sentence?",
+    "c": [
+     "She looks like a patient who is very ill.",
+     "She does not look like one of the poor patients.",
+     "She looks like a doctor who works there.",
+     "She does not look like she can speak well."
+    ],
+    "a": 1,
+    "why": [
+     "No. Her clothes make her look like a maid, not a patient. She has come to ask for medicine for another person.",
+     "Yes. The patients here are poor and wear plain white clothes. A maid from a rich house is different, so we want to know why she is here.",
+     "No. The doctors all wear the same kind of clothes. Her clothes make people think of a maid.",
+     "No. Her \"way of speaking\" is one reason for the good guess about her. It does not mean that she speaks badly."
+    ]
+   }
+  ]
+ },
+ "easy/44": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"How is the 'Gohei' doing?\" Tsugawa asked Gohei. What is \"the 'Gohei'\" in his question?",
+    "c": [
+     "The old garden worker himself",
+     "The old man's son, who has the same name",
+     "A sick patient in the south building",
+     "Something the old man makes, called by his name"
+    ],
+    "a": 3,
+    "why": [
+     "No. Tsugawa is speaking to the old man. To ask about him, he would say \"How are you?\" Also, we do not put \"the\" before a person's name like this.",
+     "No. The story does not talk about a son. A little later, Tsugawa says that he wants to \"taste\" it.",
+     "No. They are in the garden, talking to a garden worker. Nobody says that a patient has this name.",
+     "Yes. \"The\" and the marks ' ' show a special use of the name. Soon we learn that Gohei is making wine from wild grapes."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"How is it doing?\" ask about here?",
+    "c": [
+     "How the old man makes it",
+     "How well it is coming along",
+     "How much of it he can sell",
+     "How many people know about it"
+    ],
+    "a": 1,
+    "why": [
+     "No. That would be \"How do you make it?\" \"How is ... doing?\" asks about the condition of something.",
+     "Yes. We often say \"How are you doing?\" to people. Tsugawa uses it for the wine, to ask if it is getting ready.",
+     "No. Nobody talks about selling it. Red Beard has him make it for medicine.",
+     "No. Tsugawa does not ask about other people. He wants to know if it is ready."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Tsugawa then says, \"Can't we have it yet?\" How does he feel?",
+    "c": [
+     "He is worried that it will make him ill.",
+     "He is angry because someone has taken it.",
+     "He is looking forward to it and cannot wait.",
+     "He is being polite, but he does not want any."
+    ],
+    "a": 2,
+    "why": [
+     "No. He says later that it is good wine. He is not afraid of it.",
+     "No. Nobody has taken it. It is just not quite ready.",
+     "Yes. \"Yet\" shows that he has been waiting. He wants to taste it before he leaves this job at the end of the month.",
+     "No. He does want some. He even says he will come to the old man's hut one day."
+    ]
+   }
+  ]
+ },
+ "easy/92": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"First, she uses love to make them helpless, and then she does it.\" What does \"does it\" mean?",
+    "c": [
+     "She kills them.",
+     "She falls in love.",
+     "She runs away.",
+     "She helps them."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The sentence before is \"And she doesn't just kill them.\" So \"it\" is the killing.",
+     "No. Love comes first, as a tool. \"Then she does it\" is the next step, after the love.",
+     "No. The story does not say that she runs away. Look at the sentence before to find \"it\".",
+     "No. \"Helpless\" does not mean that she helps. It means that the men cannot do anything."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"make them helpless\" mean here?",
+    "c": [
+     "Make them stop helping other people",
+     "Make them ask other people for help",
+     "Make them unable to fight back",
+     "Make them too ill to get out of bed"
+    ],
+    "a": 2,
+    "why": [
+     "No. \"Helpless\" is not about helping others. It is about not being able to protect yourself.",
+     "No. They do not call anyone. They come to her room in secret, so nobody knows.",
+     "Yes. Later Tsugawa says the man \"loses his head completely and can't fight back\". That is what \"helpless\" means here.",
+     "No. The men are not ill. They are so full of love that they cannot think clearly."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does Tsugawa say she \"uses\" love?",
+    "c": [
+     "Because she truly loves each of the men",
+     "Because she has been in love many times",
+     "Because the men ask her to love them",
+     "Because love is her way to trap the men"
+    ],
+    "a": 3,
+    "why": [
+     "No. If you \"use\" something, it is a tool to get what you want. Later he says that she only \"acts as if she is in love\".",
+     "No. \"Used to\" is about the past, but \"uses\" is different. It means that love is her tool.",
+     "No. In this story, the girl starts it. She gets the man to come to her bedroom.",
+     "Yes. For her, love is like a tool. It brings the man close and makes him weak, and then she can attack."
+    ]
+   }
+  ]
+ },
+ "easy/99": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"So it started because a man betrayed her.\" What does \"it\" mean?",
+    "c": [
+     "Her love for the man she was going to marry",
+     "Her illness, which makes her attack men",
+     "The building of the house in the bamboo",
+     "The story that Tsugawa has begun to tell"
+    ],
+    "a": 1,
+    "why": [
+     "No. That love was there before he left her. \"It\" is what started after that.",
+     "Yes. Tsugawa has just told Noboru how she attacks men. Noboru is now thinking about how this madness began.",
+     "No. The house was built because of her illness. It is a later result, not what Noboru is thinking about here.",
+     "No. Tsugawa did not start his story because of the man. \"It\" is something that happened to Yumi."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"a man betrayed her\" point to?",
+    "c": [
+     "A shop worker told people her secret.",
+     "Her father sent her away from the family home.",
+     "A man came into her room and hurt her.",
+     "The man she was going to marry chose another girl."
+    ],
+    "a": 3,
+    "why": [
+     "No. The man who was saved did tell his story, but that was after the attacks. Noboru is talking about the beginning.",
+     "No. Her parents built the house for her and pay for it. And this came much later.",
+     "No. People first believed something like that, but it was not true. She got the men to come.",
+     "Yes. He broke his promise and married someone else. \"Betray\" means to hurt a person who trusts you."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Noboru says \"So ...\" quietly to himself. What is he doing?",
+    "c": [
+     "He is putting the story together and finding a reason.",
+     "He is asking Tsugawa to stop telling this terrible story.",
+     "He is telling Tsugawa that Red Beard's idea is wrong.",
+     "He is saying that he does not believe any of the story."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"So\" here means \"I see, then\". He has heard the story, and now he says what he thinks the cause is. Red Beard thinks something different.",
+     "No. He frowns, but he does not ask Tsugawa to stop. He says the words \"to himself\".",
+     "No. He has not heard Red Beard's idea yet. Tsugawa tells him about it in the next line.",
+     "No. He uses the story to find a cause, so he takes it seriously. He does not say that it is untrue."
+    ]
+   }
+  ]
+ }
+}
