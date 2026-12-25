@@ -1,0 +1,1738 @@
+{
+ "id": "akahige-2-8",
+ "title": "赤ひげ診療譚 — 第二話 駆込み訴え (八)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "声が高かったので、登は驚いてわれに返った。",
+   "easy": [
+    "Her voice was loud, and Noboru was surprised and stopped thinking."
+   ],
+   "mid": [
+    "Her voice was so loud that Noboru came back to himself with a start."
+   ],
+   "adv": [
+    "So sharp was her voice that Noboru came to himself with a start."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "surprised",
+      "t": "surprised",
+      "n": "おどろいて。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "with a start",
+      "t": "with a start",
+      "n": "はっとして。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "came to himself",
+      "t": "come to oneself",
+      "n": "われに返る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「訴人したことが悪いとか、あの人が哀れだなんて、あたしこれっぽっちも思ってやしません」とおくには強い調子で続けた、「あの人は人でなしです、自分は稼ぎらしい稼ぎもせず、あたしや子供たちが食うに困っていても、平気で遊びまわったり悪い事をしたり、そうして、お父っさんのところへ金を貰いにゆけなんて、畜生だって口には出せないようなことを云いつづけました、――それだけは云ってはいけないんです、お父っさんをあんなひどいめにあわせた当人なんですから、それだけは口にしてはならないことだったんです」",
+   "easy": [
+    "\"I don't think at all that it was bad to tell on him, and I don't feel sorry for him,\" Okuni went on in a strong voice.",
+    "\"He is not human.",
+    "He never really worked.",
+    "When the children and I had nothing to eat, he didn't care, and he went out to play and did bad things.",
+    "And then he told me again and again to go and get money from my father.",
+    "Even an animal would not say such a thing.",
+    "That was the one thing that he must never say.",
+    "He was the very man who had been so cruel to my father.",
+    "So he must never, never say that.\""
+   ],
+   "mid": [
+    "\"I don't think in the least that it was wrong to inform on him, or that he's to be pitied,\" Okuni went on in a strong tone.",
+    "\"He's inhuman; he never earned anything worth speaking of, and even when the children and I had nothing to eat, he went around amusing himself and doing bad things as if it were nothing, and on top of that he kept telling me to go and get money from Father, a thing that even a beast couldn't bring itself to say.",
+    "That was the one thing he must not say; he was the very person who had treated Father so cruelly, and so that, of all things, should never have passed his lips.\""
+   ],
+   "adv": [
+    "\"That it was wrong to inform on him, or that he is to be pitied — I don't think so, not one little bit,\" Okuni went on vehemently.",
+    "\"The man is a monster; he never did a stroke of work worth the name, and when I and the children were in want of food he would go gadding about without a qualm, and getting into wickedness, and then to tell me, over and over, to go to my father and get money out of him — a thing that a very beast could not have brought out of its mouth!",
+    "That was what he must not say; he, the very one who had used my father so cruelly — whatever else he said, that he never ought to have let cross his lips.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "feel sorry for",
+      "t": "feel sorry for ~",
+      "n": "〜をかわいそうに思う。"
+     },
+     {
+      "m": "the very man",
+      "t": "the very ~",
+      "n": "まさにその〜。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "inhuman",
+      "t": "inhuman",
+      "n": "人でなしの。"
+     },
+     {
+      "m": "bring itself to",
+      "t": "bring oneself to ~",
+      "n": "〜する気になる。"
+     },
+     {
+      "m": "of all things",
+      "t": "of all things",
+      "n": "こともあろうに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "vehemently",
+      "t": "vehemently",
+      "n": "激しく。"
+     },
+     {
+      "m": "a stroke of work",
+      "t": "a stroke of work",
+      "n": "（否定文で）少しの仕事も。"
+     },
+     {
+      "m": "without a qualm",
+      "t": "qualm",
+      "n": "良心のとがめ。"
+     },
+     {
+      "m": "used my father so cruelly",
+      "t": "use",
+      "n": "（人を）扱う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「しかしおまえは云った筈だ、いや、捉まって牢屋の苦しみを味わえば、改心するかもしれないからと、差配に云ったそうではないか」",
+   "easy": [
+    "\"But you did say it, didn't you?",
+    "I heard that you told Matsuzo, 'If he is caught and learns how hard prison is, he may change.'\""
+   ],
+   "mid": [
+    "\"But you must have said it; I heard you told the caretaker that if he was caught and tasted the misery of prison, he might reform, didn't you?\""
+   ],
+   "adv": [
+    "\"And yet you must have said it; did you not, as I am told, say to the agent that if he were taken and had a taste of prison, he might perhaps mend his ways?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "change",
+      "t": "change",
+      "n": "変わる。ここでは改心する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tasted the misery",
+      "t": "taste",
+      "n": "（苦しみなどを）味わう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "had a taste of",
+      "t": "have a taste of ~",
+      "n": "〜を味わう。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「云いません」おくには首を振った、「差配さんにそう云えと教えられたんです、けれどあたしはそんなこと思いもしないし、お白洲でも云いはしませんでした、――正直なことを云っていいでしょうか」",
+   "easy": [
+    "\"I did not say it,\" Okuni said and shook her head.",
+    "\"Matsuzo taught me to say that.",
+    "But I never thought so, and I did not say it in the court.",
+    "May I tell you honestly?\""
+   ],
+   "mid": [
+    "\"I didn't,\" said Okuni, shaking her head.",
+    "\"The caretaker told me to say so, but I never thought any such thing, and I didn't say it in court, either; may I tell you the honest truth?\""
+   ],
+   "adv": [
+    "\"I did not,\" said Okuni, shaking her head.",
+    "\"It was the agent who instructed me to say so; but I never thought anything of the kind, nor did I say it before the court; may I speak honestly?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "honestly",
+      "t": "honestly",
+      "n": "正直に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "any such thing",
+      "t": "any such thing",
+      "n": "そんなこと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "instructed",
+      "t": "instruct ~ to …",
+      "n": "〜に…するよう教える、指示する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「云ってごらん」と去定は頷いた。",
+   "easy": [
+    "\"Tell me,\" Kyojo said and nodded."
+   ],
+   "mid": [
+    "\"Go on, tell me,\" said Kyojo with a nod."
+   ],
+   "adv": [
+    "\"Say it,\" said Kyojo with a nod."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Go on",
+      "t": "go on",
+      "n": "さあ（促す言葉）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "with a nod",
+      "t": "nod",
+      "n": "うなずき。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「もしできるなら」とおくには唇をきつく噛んでから云った、「もしもあたしにできるなら、自分の手であの人を殺してやりたいくらいです、子供のことさえなければとっくに殺していたでしょう、今日やろう、今夜やろうと、何十たび思ったかしれやしません、これがあたしの、――本当の、正直な気持です」",
+   "easy": [
+    "\"If I could,\" Okuni said, after she bit her lip hard, \"if I only could, I would want to kill that man with my own hands.",
+    "If I didn't have the children, I would have killed him long ago.",
+    "'I'll do it today, I'll do it tonight,' I thought, I don't know how many times.",
+    "This is my true and honest heart.\""
+   ],
+   "mid": [
+    "\"If it were possible,\" said Okuni, biting her lip hard, \"if it were only possible for me, I'd like to kill that man with my own hands; if it weren't for the children, I would have killed him long ago; I'll do it today, I'll do it tonight, I've thought so I don't know how many dozens of times; this is how I really, honestly feel.\""
+   ],
+   "adv": [
+    "\"If it could be,\" said Okuni, when she had bitten hard upon her lip, \"if it could only be, I would gladly kill that man with my own hands; but for the children I should have killed him long ago; today I will do it, tonight I will do it — I could not tell you how many scores of times I have thought it; and that is my true, my honest feeling.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bit her lip",
+      "t": "bite one's lip",
+      "n": "唇を噛む（過去形 bit）。"
+     },
+     {
+      "m": "long ago",
+      "t": "long ago",
+      "n": "とっくに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "if it weren't for",
+      "t": "if it weren't for ~",
+      "n": "もし〜がなければ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "but for",
+      "t": "but for ~",
+      "n": "〜がなければ。"
+     },
+     {
+      "m": "scores of",
+      "t": "scores of ~",
+      "n": "何十もの〜。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そしておくには初めて眼をぬぐった。さっきの涙はもう乾いていたが、手でぬぐうと、その涙の跡がひろがって、隈取りのようになった。",
+   "easy": [
+    "Then Okuni wiped her eyes for the first time.",
+    "The tears had already dried.",
+    "But when she wiped them with her hand, the marks spread and looked like the painted lines on an actor's face."
+   ],
+   "mid": [
+    "Then, for the first time, Okuni wiped her eyes.",
+    "The earlier tears had already dried, but when she rubbed them with her hand, the traces spread and looked like the dark lines of a kabuki actor's makeup."
+   ],
+   "adv": [
+    "And now for the first time Okuni wiped her eyes.",
+    "The tears of a while ago were dry already; but as she wiped, the stains of them spread beneath her hand, until they were like the painted shadows on an actor's face."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "marks",
+      "t": "mark",
+      "n": "跡。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "traces",
+      "t": "trace",
+      "n": "跡。"
+     },
+     {
+      "m": "kabuki actor's makeup",
+      "t": "makeup",
+      "n": "化粧。原文の「隈取り（くまどり）」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "stains",
+      "t": "stain",
+      "n": "しみ、汚れの跡。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「よくわかった」とやがて去定が云った、「よくわかったが、それは胸にしまっておけ、いいか、明日は間違いなくここから出してやれると思うが、いまのようなことを役人に云うとぶち毀しになる、黙って頭をさげていろ、なにか云われたら、ただ恐れいりましたとだけ云うんだ、子供たちのことを考えればできる筈だ。わかったか」",
+   "easy": [
+    "\"I understand well,\" Kyojo said after a while.",
+    "\"I understand, but keep it in your heart.",
+    "Listen.",
+    "I think I can surely get you out of here tomorrow.",
+    "But if you say such things to the officers, you will break everything.",
+    "Lower your head and be quiet.",
+    "If they say something to you, just say, 'I am very sorry.'",
+    "If you think of your children, you can do it.",
+    "Do you understand?\""
+   ],
+   "mid": [
+    "\"I quite understand,\" said Kyojo after a while.",
+    "\"I quite understand, but keep that locked in your heart; listen, I think I can certainly get you out of here tomorrow, but if you say things like that to the officials, it will ruin everything; keep your head bowed and say nothing, and if they say anything to you, just answer that you are deeply sorry; if you think of your children, you should be able to do it; do you understand?\""
+   ],
+   "adv": [
+    "\"I understand you very well,\" said Kyojo at length.",
+    "\"Very well indeed; but shut that away in your breast; now attend: tomorrow without fail, I believe, I can have you out of this, but if you say to the officials what you have said just now, you will wreck it all; bow your head and hold your tongue, and if anything is said to you, answer only that you are most humbly sorry; if you think of the children you will be able to do it. Is that clear?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "keep it in your heart",
+      "t": "keep ~ in one's heart",
+      "n": "〜を胸にしまっておく。"
+     },
+     {
+      "m": "Lower your head",
+      "t": "lower one's head",
+      "n": "頭をさげる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ruin everything",
+      "t": "ruin",
+      "n": "台なしにする。"
+     },
+     {
+      "m": "bowed",
+      "t": "bow",
+      "n": "（頭を）さげる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "attend",
+      "t": "attend",
+      "n": "よく聞く（古風）。"
+     },
+     {
+      "m": "wreck it all",
+      "t": "wreck",
+      "n": "ぶち毀す。"
+     },
+     {
+      "m": "hold your tongue",
+      "t": "hold one's tongue",
+      "n": "黙っている。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "おくには口の中ではいと答え、頭が膝へ届くほど低く、ゆっくりとおじぎをした。",
+   "easy": [
+    "Okuni said \"Yes\" in a very small voice.",
+    "Then she bowed slowly, so low that her head touched her knees."
+   ],
+   "mid": [
+    "Okuni answered \"Yes\" under her breath and bowed slowly, so low that her head reached her knees."
+   ],
+   "adv": [
+    "Okuni breathed a \"Yes,\" and slowly made a bow, so low that her head came down to her knees."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "so low that",
+      "t": "so ~ that …",
+      "n": "…するほど〜。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "under her breath",
+      "t": "under one's breath",
+      "n": "口の中で、小声で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "breathed",
+      "t": "breathe",
+      "n": "ささやくように言う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "牢屋から外へ出ると、去定は黙って北のほうへ歩きだした。柏屋では「晩飯の支度をどうするか」などというのを聞いたし、朝からいろいろな事を経験したので、もう日が昏れるころかと思ったが、戸外はまだ傾いた陽が明るくさしていたし、町筋も往来する人や駕籠で賑わっていた。――去定は疲れはてたように背中を跼め、ひきずるような足どりで歩きながら、頭を振ったり、ぶつぶつ独り言を云ったりした。人間とはばかなものだ。人間は愚かなものだ。人間はいいものだが愚かでばかだ、などというのが聞えた。そして、石町二丁目まで来ると、足をゆるめて登に問いかけた。",
+   "easy": [
+    "They went out of the prison, and Kyojo began to walk north without a word.",
+    "At the Kashiwaya, they had been talking about dinner, and Noboru had seen many things since the morning.",
+    "So he thought that it was almost evening.",
+    "But the sun was still bright, though it was low, and the streets were full of people and kago.",
+    "Kyojo's back was bent, as if he were very tired, and his feet were heavy.",
+    "As he walked, he shook his head and talked to himself.",
+    "\"People are fools,\" Noboru heard.",
+    "\"People are stupid.",
+    "People are good, but they are stupid and foolish.\"",
+    "When they came to the second block of Kokucho, Kyojo walked more slowly and asked Noboru a question."
+   ],
+   "mid": [
+    "When they came out of the jail, Kyojo began walking north in silence.",
+    "Since Noboru had heard them at the Kashiwaya asking what to do about supper, and since he had been through so many things since morning, he had thought it must be getting dark by now, but outside the declining sun was still shining brightly, and the streets were busy with passersby and palanquins.",
+    "Kyojo walked with his back bent as if he were exhausted, dragging his feet, now shaking his head, now muttering to himself.",
+    "Human beings are such fools, he could be heard saying.",
+    "Human beings are stupid.",
+    "Human beings are good, but stupid and foolish.",
+    "Then, when they had come as far as the second block of Kokucho, he slowed his pace and put a question to Noboru."
+   ],
+   "adv": [
+    "When they had come out from the jail, Kyojo set off northward without a word.",
+    "What with that inquiry about supper at the Kashiwaya, and with all that he had been through since the morning, Noboru had imagined it must be near nightfall; but out of doors the sun, though sinking, was bright as yet, and the streets were alive with palanquins and people coming and going.",
+    "Kyojo walked like a man spent, with back bowed and dragging step, now wagging his head, now mumbling to himself.",
+    "What a fool is man, he was heard to say.",
+    "Man is a witless creature.",
+    "Man is a good thing, but witless, and a fool.",
+    "And when they had got as far as the second block of Kokucho, he slackened his pace and turned to Noboru with a question."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "talked to himself",
+      "t": "talk to oneself",
+      "n": "独り言を言う。"
+     },
+     {
+      "m": "fools",
+      "t": "fool",
+      "n": "ばか者。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "declining",
+      "t": "decline",
+      "n": "（日が）傾く。"
+     },
+     {
+      "m": "exhausted",
+      "t": "exhausted",
+      "n": "疲れはてた。"
+     },
+     {
+      "m": "slowed his pace",
+      "t": "slow one's pace",
+      "n": "足をゆるめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "spent",
+      "t": "spent",
+      "n": "疲れきった。"
+     },
+     {
+      "m": "alive with",
+      "t": "alive with ~",
+      "n": "〜でにぎわって。"
+     },
+     {
+      "m": "witless",
+      "t": "witless",
+      "n": "愚かな。"
+     },
+     {
+      "m": "slackened",
+      "t": "slacken",
+      "n": "ゆるめる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "ja": "「あの女の云ったことをどう思う」",
+   "easy": [
+    "\"What do you think of the things that woman said?\""
+   ],
+   "mid": [
+    "\"What do you think about what that woman said?\""
+   ],
+   "adv": [
+    "\"What do you make of what that woman said?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "think of",
+      "t": "think of ~",
+      "n": "〜について思う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "think about",
+      "t": "think about ~",
+      "n": "〜について思う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "make of",
+      "t": "make of ~",
+      "n": "〜についてどう考える（what とともに）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は返答に困った、「――良人を殺すと云ったことですか」",
+   "easy": [
+    "Noboru did not know how to answer.",
+    "\"Do you mean that she wants to kill her husband?\""
+   ],
+   "mid": [
+    "Noboru was at a loss for an answer: \"You mean when she said she'd kill her husband?\""
+   ],
+   "adv": [
+    "Noboru was hard put to it for a reply: \"You mean, about killing her husband?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "how to answer",
+      "t": "how to ~",
+      "n": "どう〜したらよいか。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "at a loss for",
+      "t": "at a loss for ~",
+      "n": "〜に困って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hard put to it",
+      "t": "be hard put to it",
+      "n": "困りきっている。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「いや、云ったことの全部だ」去定はまた頭を振った、「間違いだ」と去定は云った、「富三郎だけを責めるのは間違いだ、岡野に訊いたら、彼はもうお縄になったそうだが、おそらく気の弱い、ぐうたらな人間、というだけだろう、しかも、そうなった原因の一つは六助の妻にある、十七という年で誘惑され、出奔してからは女に食わせてもらう習慣がついた、いちどのらくらして食う習慣がついてしまうと、そこからぬけだすことはひじょうに困難だし、やがては道を踏み外すことになるだろう、そういう例は幾らもあるし、彼はその哀れな一例にすぎない」",
+   "easy": [
+    "\"No, I mean everything she said.\"",
+    "Kyojo shook his head again.",
+    "\"It is wrong,\" he said.",
+    "\"It is wrong to blame only Tomisaburo.",
+    "I asked Okano, and he said that they have already caught him.",
+    "He is probably only a weak and lazy man.",
+    "And one reason he became so was Rokusuke's wife.",
+    "She led him wrong when he was seventeen, they ran away, and he got used to living on a woman's money.",
+    "When a man once learns to eat without working, it is very hard to stop.",
+    "After a while he leaves the right road.",
+    "I have seen many men like that, and he is only one of those poor men.\""
+   ],
+   "mid": [
+    "\"No, everything that she said,\" said Kyojo, and he shook his head again.",
+    "\"It's a mistake,\" he said.",
+    "\"It's a mistake to blame only Tomisaburo; I asked Okano, and he's been arrested already, it seems, but he's probably nothing more than a weak-willed, idle man; what's more, one of the causes of his becoming so lies with Rokusuke's wife; he was seduced at the age of seventeen, and after they ran away he got into the habit of being fed by a woman; once a man gets into the habit of living in idleness, it's extremely hard to break out of it, and in time he's likely to go astray; there are plenty of examples of that, and he's only one pitiful example.\""
+   ],
+   "adv": [
+    "\"No; about all of it,\" and Kyojo shook his head again.",
+    "\"It is a mistake,\" said Kyojo.",
+    "\"To lay the blame on Tomisaburo alone is a mistake; I inquired of Okano, and it seems he has been taken already, but in all probability he is a weak, shiftless creature, and no more than that; and one cause of his having become so is to be found in Rokusuke's wife: at seventeen he was seduced, and from the time they eloped he fell into the way of having a woman feed him; let a man once fall into the way of eating without working, and to struggle free of it is hard in the extreme, and sooner or later he will miss his footing altogether; of that there are instances in plenty, and he is but one, and a pitiful one, among them.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "blame",
+      "t": "blame",
+      "n": "責める。"
+     },
+     {
+      "m": "got used to",
+      "t": "get used to ~",
+      "n": "〜に慣れる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "weak-willed",
+      "t": "weak-willed",
+      "n": "気の弱い。"
+     },
+     {
+      "m": "seduced",
+      "t": "seduce",
+      "n": "誘惑する。"
+     },
+     {
+      "m": "break out of",
+      "t": "break out of ~",
+      "n": "〜からぬけだす。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "shiftless",
+      "t": "shiftless",
+      "n": "ぐうたらな。"
+     },
+     {
+      "m": "miss his footing",
+      "t": "miss one's footing",
+      "n": "足を踏み外す。"
+     },
+     {
+      "m": "in plenty",
+      "t": "in plenty",
+      "n": "たくさん。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "登はなにか云いかけて、急に口をつぐみ、顔を赤らめた。母親と通じながら、平気でその娘を妻にしたという、その男のけがらわしさを指摘したかったのだが、口を切るまえに自分のあやまちを思いだしたのだ。狂女おゆみとの、屈辱にまみれたあやまちを。――去定はそれには気づかなかったろう、また少しずつ足を早めながら、同じ調子で続けていた。",
+   "easy": [
+    "Noboru started to say something, but he suddenly closed his mouth, and his face became red.",
+    "He wanted to say how dirty that man was, because he had been the mother's lover and still made her daughter his wife.",
+    "But before he spoke, he remembered his own mistake.",
+    "It was the shameful mistake with the mad girl, Oyumi.",
+    "Kyojo probably did not notice this.",
+    "Little by little he walked faster again, and he went on talking in the same way."
+   ],
+   "mid": [
+    "Noboru began to say something, then suddenly shut his mouth and blushed.",
+    "He had wanted to point out the filthiness of a man who, while having an affair with the mother, had calmly made her daughter his wife, but before he opened his mouth, he remembered his own mistake.",
+    "That mistake with the madwoman Oyumi, steeped in humiliation.",
+    "Kyojo had probably not noticed this, for, gradually quickening his steps again, he went on in the same tone."
+   ],
+   "adv": [
+    "Noboru was about to say something, but abruptly he shut his mouth, and his face reddened.",
+    "He had wished to point to the foulness of the man, who, intimate with the mother, could coolly take the daughter to wife; but before he could open his lips he had recollected his own misstep.",
+    "That misstep with the mad Oyumi, all mired in humiliation.",
+    "Of this Kyojo can hardly have been aware; by degrees he was mending his pace again, and he continued in the same strain."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Little by little",
+      "t": "little by little",
+      "n": "少しずつ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "blushed",
+      "t": "blush",
+      "n": "顔を赤らめる。"
+     },
+     {
+      "m": "point out",
+      "t": "point out ~",
+      "n": "〜を指摘する。"
+     },
+     {
+      "m": "steeped in",
+      "t": "steeped in ~",
+      "n": "〜にまみれた、浸った。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "coolly",
+      "t": "coolly",
+      "n": "平然と。"
+     },
+     {
+      "m": "misstep",
+      "t": "misstep",
+      "n": "あやまち。"
+     },
+     {
+      "m": "mired in",
+      "t": "be mired in ~",
+      "n": "〜にまみれる。"
+     },
+     {
+      "m": "mending his pace",
+      "t": "mend one's pace",
+      "n": "足を早める。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「人生は教訓に満ちている、しかし万人にあてはまる教訓は一つもない、殺すな、盗むなという原則でさえ絶対ではないのだ」それから声を低くして云った、「おれはこのことを島田越後に云ってやる、そうしたくはない、それは卑劣な行為に条件はないが、そうしなければならないときにはやむを得ない、いまは教訓にそっぽを向いてもらうときだ」石町の堀端へ出たとき、去定は登に向かって先に養生所へ帰れと云った。",
+   "easy": [
+    "\"Life is full of lessons.",
+    "But there is not one lesson that is right for everybody.",
+    "Even the rules 'Do not kill' and 'Do not steal' are not always right.\"",
+    "Then he spoke in a lower voice.",
+    "\"I will tell Lord Shimada about this.",
+    "I don't want to do it.",
+    "A dirty act is a dirty act, whatever the reason.",
+    "But when I have to do it, I can't help it.",
+    "Now is a time when the lessons must look the other way.\"",
+    "When they came out by the castle moat at Kokucho, Kyojo told Noboru to go back to the clinic first."
+   ],
+   "mid": [
+    "\"Life is full of lessons, but there isn't a single lesson that applies to everyone; even principles like 'don't kill' and 'don't steal' aren't absolute.\"",
+    "Then he lowered his voice and said, \"I'm going to tell Shimada Echigo about this; I don't want to do so, since nothing can excuse a mean act, but when it has to be done, it can't be helped; now is a time to have the lessons look the other way.\"",
+    "When they came out beside the moat at Kokucho, Kyojo told Noboru to go back to the clinic ahead of him."
+   ],
+   "adv": [
+    "\"Life abounds in lessons; but of lessons that will fit all men there is not one; not even the principles that we shall not kill, that we shall not steal, are absolute.\"",
+    "And then, dropping his voice: \"I am going to put this to Shimada Echigo; I have no liking for it, for there are no terms on which a base act is anything but base; but where it must be done there is no help for it, and this is an hour when the lessons must be asked to turn their faces away.\"",
+    "When they came out on the moat at Kokucho, Kyojo told Noboru to go on ahead to the Yojosho."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lessons",
+      "t": "lesson",
+      "n": "教訓。"
+     },
+     {
+      "m": "I can't help it",
+      "t": "can't help it",
+      "n": "やむを得ない、しかたがない。"
+     },
+     {
+      "m": "look the other way",
+      "t": "look the other way",
+      "n": "見て見ぬふりをする。原文の「そっぽを向く」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "applies to",
+      "t": "apply to ~",
+      "n": "〜にあてはまる。"
+     },
+     {
+      "m": "principles",
+      "t": "principle",
+      "n": "原則。"
+     },
+     {
+      "m": "absolute",
+      "t": "absolute",
+      "n": "絶対の。"
+     },
+     {
+      "m": "mean",
+      "t": "mean",
+      "n": "卑劣な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "abounds in",
+      "t": "abound in ~",
+      "n": "〜に満ちている。"
+     },
+     {
+      "m": "base",
+      "t": "base",
+      "n": "卑劣な。"
+     },
+     {
+      "m": "there is no help for it",
+      "t": "there is no help for it",
+      "n": "やむを得ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「おれはこれから町奉行に会って来る、夕餉を馳走になる筈だから、帰りは少しおくれると云ってくれ」",
+   "easy": [
+    "\"I'm going to see the magistrate now.",
+    "I think that he will give me dinner, so please tell them that I'll be a little late.\""
+   ],
+   "mid": [
+    "\"I'm going to see the town magistrate now; I expect I'll be given supper, so tell them that I'll be back a little late.\""
+   ],
+   "adv": [
+    "\"I am off now to see the town magistrate; I shall no doubt be given supper there, so tell them that I shall be somewhat late in coming home.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a little late",
+      "t": "late",
+      "n": "遅れて。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "expect",
+      "t": "expect",
+      "n": "（たぶん）〜だろうと思う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "somewhat",
+      "t": "somewhat",
+      "n": "いくぶん。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は承知して去定と別れた。",
+   "easy": [
+    "Noboru said yes, and they parted."
+   ],
+   "mid": [
+    "Noboru agreed and parted from Kyojo."
+   ],
+   "adv": [
+    "Noboru undertook to do so, and parted from Kyojo."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "parted",
+      "t": "part",
+      "n": "別れる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "parted from",
+      "t": "part from ~",
+      "n": "〜と別れる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "undertook",
+      "t": "undertake to ~",
+      "n": "〜することを引き受ける（過去形 undertook）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "その翌日、おくには牢から出された。褒賞の銀は貰わなかった。むろん去定がそうさせたのだろうが、元の町内にも構いなしということで、そのまま柏屋にいる子供たちといっしょになった。",
+   "easy": [
+    "The next day, Okuni was let out of prison.",
+    "She did not get the reward money.",
+    "It was surely Kyojo who had done this for her.",
+    "She was also free to go back to her old town, and she joined her children at the Kashiwaya."
+   ],
+   "mid": [
+    "The next day Okuni was released from jail.",
+    "She didn't receive the reward silver.",
+    "No doubt it was Kyojo who had arranged this; she was also cleared to return to her old neighborhood, and so she rejoined her children at the Kashiwaya."
+   ],
+   "adv": [
+    "On the following day Okuni was let out of jail.",
+    "The silver of the reward she did not receive.",
+    "That was, of course, Kyojo's doing; nor was any restriction laid on her as regards her former ward, and she went as she was to be with the children at the Kashiwaya."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "let out of",
+      "t": "let ~ out of …",
+      "n": "〜を…から出す。"
+     },
+     {
+      "m": "reward",
+      "t": "reward",
+      "n": "褒美。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "released",
+      "t": "release",
+      "n": "釈放する。"
+     },
+     {
+      "m": "arranged",
+      "t": "arrange",
+      "n": "取り計らう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Kyojo's doing",
+      "t": "~'s doing",
+      "n": "〜のしたこと。"
+     },
+     {
+      "m": "restriction",
+      "t": "restriction",
+      "n": "制限。原文の「構いなし」＝おとがめも居住の制限もないこと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "次の日、登は去定に命じられて、柏屋へともを診にいったのであるが、そのとき去定は銀を五両包んで登に渡した。",
+   "easy": [
+    "The day after that, Kyojo told Noboru to go to the Kashiwaya and look at Tomo.",
+    "Then he wrapped five ryo of silver in paper and gave it to Noboru."
+   ],
+   "mid": [
+    "The day after that, Noboru was told by Kyojo to go to the Kashiwaya to examine Tomo, and on that occasion Kyojo wrapped up five ryo in silver and handed it to him."
+   ],
+   "adv": [
+    "The day after, Noboru went by Kyojo's order to the Kashiwaya to see Tomo; and Kyojo, before he left, wrapped five ryo in silver and passed it to him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "wrapped",
+      "t": "wrap",
+      "n": "包む。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "handed",
+      "t": "hand",
+      "n": "手渡す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "by Kyojo's order",
+      "t": "by ~'s order",
+      "n": "〜に命じられて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「これをおくにに遣れ、まだあとに十両あるが、必要なときまで預かって置く、近いうち相談にゆくと云ってくれ」",
+   "easy": [
+    "\"Give this to Okuni.",
+    "There are ten ryo more, but I'll keep them until she needs them.",
+    "Tell her that I'll come soon to talk with her.\""
+   ],
+   "mid": [
+    "\"Give this to Okuni; there are ten ryo more, but I'll hold on to them until they're needed; tell her that I'll come to discuss things in the near future.\""
+   ],
+   "adv": [
+    "\"Let Okuni have this; there are ten ryo besides, but I shall keep those by me until they are wanted; say that I will come before long to talk things over.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "keep them",
+      "t": "keep",
+      "n": "預かる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in the near future",
+      "t": "in the near future",
+      "n": "近いうちに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "talk things over",
+      "t": "talk ~ over",
+      "n": "〜を相談する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「しかしそんなに」と登が訊いた、「そんなに六助は金を遺していったんですか」",
+   "easy": [
+    "\"But so much?\" Noboru asked.",
+    "\"Did Rokusuke really leave so much money?\""
+   ],
+   "mid": [
+    "\"But that's so much,\" Noboru asked.",
+    "\"Did Rokusuke leave as much money as that?\""
+   ],
+   "adv": [
+    "\"But so much?\" asked Noboru.",
+    "\"Did Rokusuke leave as much as all that?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "leave",
+      "t": "leave",
+      "n": "遺（のこ）す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "as much money as that",
+      "t": "as much ~ as that",
+      "n": "そんなに多くの〜。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "as much as all that",
+      "t": "as ~ as all that",
+      "n": "それほど〜。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「五両と少しは遺したものだ、あとの十両は違う」と去定はきげんのいい眼つきで登を見た、「これは島田越後からめしあげたものだ」",
+   "easy": [
+    "\"Rokusuke left five ryo and a little more.",
+    "The other ten are different,\" Kyojo said, and he looked at Noboru with happy eyes.",
+    "\"I took them from Lord Shimada.\""
+   ],
+   "mid": [
+    "\"What Rokusuke left was five ryo and a bit; the other ten are different,\" said Kyojo, looking at Noboru with good-humored eyes.",
+    "\"Those I extracted from Shimada Echigo.\""
+   ],
+   "adv": [
+    "\"Five ryo and a little over is what he left; the other ten are another matter,\" said Kyojo, regarding Noboru with a good-humored eye.",
+    "\"Those I levied on Shimada Echigo.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "different",
+      "t": "different",
+      "n": "別の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "good-humored",
+      "t": "good-humored",
+      "n": "きげんのいい。"
+     },
+     {
+      "m": "extracted",
+      "t": "extract ~ from …",
+      "n": "…から〜を引き出す。原文の「めしあげた」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "another matter",
+      "t": "another matter",
+      "n": "別の問題。"
+     },
+     {
+      "m": "levied on",
+      "t": "levy ~ on …",
+      "n": "…から〜を取り立てる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登はけげんそうな眼をした。",
+   "easy": [
+    "Noboru looked at him as if he did not understand."
+   ],
+   "mid": [
+    "Noboru gave him a puzzled look."
+   ],
+   "adv": [
+    "Noboru looked mystified."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "as if he did not understand",
+      "t": "as if ~",
+      "n": "まるで〜のように。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "puzzled",
+      "t": "puzzled",
+      "n": "けげんそうな。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mystified",
+      "t": "mystified",
+      "n": "わけがわからない様子の。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「越後守は婿で、家付きの悋気ぶかい奥方がいる」と去定は続けた、「もう何年もまえから気鬱のやまいで、月に一度はおれが診察に呼ばれるし、おれの調合した持薬を絶やしたことがない、それでおれは、係りが島田でよかったと云ったのだ」",
+   "easy": [
+    "\"Lord Shimada married into his wife's family.",
+    "She is the daughter of the house, and she is very jealous,\" Kyojo went on.",
+    "\"For years, she has had an illness that makes her heart dark and heavy.",
+    "I am called to see her once a month, and she always takes the medicine that I make for her.",
+    "That was why I said that we were lucky it was Shimada.\""
+   ],
+   "mid": [
+    "\"Lord Echigo is an adopted son-in-law, and his wife, the heiress of the house, is a jealous woman,\" Kyojo went on.",
+    "\"For many years now she's suffered from melancholy, and I'm called in to examine her once a month, and she's never without the regular medicine that I mix for her; that's why I said it was a good thing that Shimada was in charge.\""
+   ],
+   "adv": [
+    "\"Lord Echigo came into the house as a son-in-law, and the lady, whose house it is, is of a jealous temper,\" Kyojo proceeded.",
+    "\"For a good many years she has been a sufferer from melancholia; once in the month I am sent for to examine her, and she has never been let go without the standing medicine that I compound for her; and that is why I said it was as well that the case was Shimada's.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "married into",
+      "t": "marry into ~",
+      "n": "（結婚して）〜家に入る。原文の「婿（むこ）」。"
+     },
+     {
+      "m": "jealous",
+      "t": "jealous",
+      "n": "嫉妬ぶかい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "heiress",
+      "t": "heiress",
+      "n": "家の跡継ぎの女性。原文の「家付きの奥方」。"
+     },
+     {
+      "m": "melancholy",
+      "t": "melancholy",
+      "n": "気鬱（きうつ）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "melancholia",
+      "t": "melancholia",
+      "n": "鬱病（古い医学用語）。"
+     },
+     {
+      "m": "standing medicine",
+      "t": "standing",
+      "n": "常に決まった。原文の「持薬（じやく）」。"
+     },
+     {
+      "m": "it was as well that",
+      "t": "it is as well that ~",
+      "n": "〜でよかった。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登はまだけげんそうな顔で、黙って去定を見ていた。",
+   "easy": [
+    "Noboru still did not understand.",
+    "He looked at Kyojo without a word."
+   ],
+   "mid": [
+    "Noboru, still looking puzzled, gazed silently at Kyojo."
+   ],
+   "adv": [
+    "Noboru, his face still blank, looked at Kyojo and said nothing."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "still",
+      "t": "still",
+      "n": "まだ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gazed",
+      "t": "gaze",
+      "n": "じっと見る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "blank",
+      "t": "blank",
+      "n": "（理解できず）ぽかんとした。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「黙っていると卑劣が二重になるようだから云うが、越後守は下屋敷に側室を隠している」と去定は眩しそうな眼をして云った、「妾を持つくらいのことにふしぎはないが、奥方の悋気は尋常なものではない、おれは、つまりそこだ、おれは、仄したのだ、――いいから云え、保本、おれのやりかたが卑劣だということは自分でよく知っているのだ」",
+   "easy": [
+    "\"If I say nothing, I will be twice as dirty, so I'll tell you.",
+    "Lord Shimada keeps a second woman secretly in his other house,\" Kyojo said, and his eyes looked as if the light were too bright for them.",
+    "\"It's not strange for a lord to have a second woman.",
+    "But his wife's jealousy is not a common thing.",
+    "I... well, that's it.",
+    "I let him know that I knew.",
+    "It's all right, say it, Yasumoto.",
+    "I know very well that my way was dirty.\""
+   ],
+   "mid": [
+    "\"I'll tell you, because if I kept silent, my meanness would be doubled: Lord Echigo has a concubine hidden away in his secondary residence,\" said Kyojo, narrowing his eyes as if dazzled.",
+    "\"There's nothing strange about his keeping a mistress, but his wife's jealousy is no ordinary thing, and I, well, that's just the point, I dropped a hint... it's all right, say it, Yasumoto; I'm well aware myself that my method was mean.\""
+   ],
+   "adv": [
+    "\"To hold my tongue would, I fancy, make the baseness double, and so I shall tell you: Lord Echigo has a concubine concealed at his villa,\" said Kyojo, with the look of one with the sun in his eyes.",
+    "\"That he should keep a mistress is nothing to wonder at, but his lady's jealousy is out of the common; and I — well, there you have it — I let fall a hint. Come, say it, Yasumoto; that my way of going about it was base, I know perfectly well myself.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "twice as",
+      "t": "twice as ~",
+      "n": "二倍〜。"
+     },
+     {
+      "m": "let him know",
+      "t": "let ~ know",
+      "n": "〜に知らせる。原文の「仄（ほのめか）した」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "concubine",
+      "t": "concubine",
+      "n": "側室。"
+     },
+     {
+      "m": "dazzled",
+      "t": "dazzle",
+      "n": "まぶしがらせる。"
+     },
+     {
+      "m": "dropped a hint",
+      "t": "drop a hint",
+      "n": "ほのめかす。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "baseness",
+      "t": "baseness",
+      "n": "卑劣さ。"
+     },
+     {
+      "m": "villa",
+      "t": "villa",
+      "n": "別邸。原文の「下屋敷」。"
+     },
+     {
+      "m": "out of the common",
+      "t": "out of the common",
+      "n": "並外れた。"
+     },
+     {
+      "m": "let fall a hint",
+      "t": "let fall ~",
+      "n": "〜をふと漏らす。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "だが去定の顔はやはりいいきげんそうで、自責の色などは少しもなかった。",
+   "easy": [
+    "But Kyojo's face still looked happy.",
+    "He did not look at all like a man who blamed himself."
+   ],
+   "mid": [
+    "But Kyojo's face still looked good-humored, and there wasn't the slightest sign of self-reproach in it."
+   ],
+   "adv": [
+    "Yet Kyojo's face, for all that, remained in the best of humors, and of self-reproach there was not a trace in it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "blamed himself",
+      "t": "blame oneself",
+      "n": "自分を責める。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "self-reproach",
+      "t": "self-reproach",
+      "n": "自責。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "for all that",
+      "t": "for all that",
+      "n": "それにもかかわらず。"
+     },
+     {
+      "m": "in the best of humors",
+      "t": "humor",
+      "n": "機嫌。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「おくにが放免されたのは当然であるし、十両は奥方の治療代だ、しかも、おれが卑劣だったことに変りはない」と去定は云った、「これからもしおれがえらそうな顔をしたら、遠慮なしにこのことを云ってくれ、――これだけだ、柏屋へいってやるがいい」",
+   "easy": [
+    "\"It was right that Okuni was let go, and the ten ryo are the money for treating his wife.",
+    "But still, what I did was dirty,\" Kyojo said.",
+    "\"From now on, if I ever act like a great man, tell me about this.",
+    "You don't have to be polite.",
+    "That's all.",
+    "Now go to the Kashiwaya.\""
+   ],
+   "mid": [
+    "\"It was only right that Okuni was released, and the ten ryo are the fee for his wife's treatment, but that doesn't change the fact that I acted meanly,\" said Kyojo.",
+    "\"If I ever put on airs after this, don't hesitate to remind me of it; that's all, so off you go to the Kashiwaya.\""
+   ],
+   "adv": [
+    "\"That Okuni was set free was no more than her due, and the ten ryo is the fee for the lady's treatment; it alters nothing, for all that, in the fact that I was base,\" said Kyojo.",
+    "\"Should I ever again give myself airs, bring this up to me, and do not stand on ceremony — that is all; now be off to the Kashiwaya.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "act like a great man",
+      "t": "act like ~",
+      "n": "〜のようにふるまう。原文の「えらそうな顔をしたら」。"
+     },
+     {
+      "m": "From now on",
+      "t": "from now on",
+      "n": "これからは。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "put on airs",
+      "t": "put on airs",
+      "n": "気取る、えらそうにする。"
+     },
+     {
+      "m": "hesitate",
+      "t": "hesitate",
+      "n": "遠慮する、ためらう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "her due",
+      "t": "one's due",
+      "n": "当然受けるべきもの。"
+     },
+     {
+      "m": "stand on ceremony",
+      "t": "stand on ceremony",
+      "n": "遠慮する、堅苦しくする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1724 @@
+{
+ "id": "akahige-2-2",
+ "title": "赤ひげ診療譚 — 第二話 駆込み訴え (二)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "去定は一方の肩をゆりあげた。",
+   "easy": [
+    "Kyojo raised one shoulder."
+   ],
+   "mid": [
+    "Kyojo shrugged up one shoulder."
+   ],
+   "adv": [
+    "Kyojo hitched up one shoulder."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "raised",
+      "t": "raise",
+      "n": "上げる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "shrugged up",
+      "t": "shrug",
+      "n": "（肩を）すくめる、ゆりあげる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hitched up",
+      "t": "hitch up",
+      "n": "ぐいと引き上げる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「養生所か」と去定は云った、その顔にはまた嘲笑とかなしみの色があらわれた、「ここにいてみればわかるだろう、ここで行われる施薬や施療もないよりはあったほうがいい、しかし問題はもっとまえにある、貧困と無知さえなんとかできれば、病気の大半は起こらずに済むんだ」",
+   "easy": [
+    "\"This clinic?\" Kyojo said.",
+    "Again his face looked sad, and he seemed to laugh at something.",
+    "\"You will understand if you stay here.",
+    "It is better to have the free medicine and the free care here than not to have them.",
+    "But the real problem comes before that.",
+    "If we could only do something about poverty and ignorance, most illnesses would never happen.\""
+   ],
+   "mid": [
+    "\"This clinic, you say?\" said Kyojo.",
+    "A look of scorn and sorrow appeared on his face again.",
+    "\"You'll understand once you've been here; the free medicine and treatment given here are better than nothing, but the problem lies further back; if only something could be done about poverty and ignorance, more than half of all illnesses would never occur.\""
+   ],
+   "adv": [
+    "\"The Yojosho, eh?\" said Kyojo.",
+    "Once more that look of mingled derision and sorrow came into his face.",
+    "\"Stay here and you'll see for yourself; the medicine and treatment dispensed here are better than none, but the trouble lies further back: could something but be done about poverty and ignorance, the greater part of all disease need never arise.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "free",
+      "t": "free",
+      "n": "無料の。原文の「施薬や施療」＝無料で薬を与え治療すること。"
+     },
+     {
+      "m": "most illnesses",
+      "t": "most ~",
+      "n": "たいていの〜。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "better than nothing",
+      "t": "better than nothing",
+      "n": "ないよりはまし。"
+     },
+     {
+      "m": "lies further back",
+      "t": "further back",
+      "n": "もっと前に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mingled",
+      "t": "mingled",
+      "n": "入りまじった。"
+     },
+     {
+      "m": "dispensed",
+      "t": "dispense",
+      "n": "（薬などを）施す、分け与える。"
+     },
+     {
+      "m": "could something but be done",
+      "t": "could + 主語 …",
+      "n": "もし〜できさえすれば（if の省略）。but＝only。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "そのとき森半太夫が来て、いまけが人が担ぎこまれた、ということを告げた。",
+   "easy": [
+    "Then Mori Hantayu came and said that an injured person had just been carried in."
+   ],
+   "mid": [
+    "Just then Mori Hantayu came and reported that an injured person had been carried in."
+   ],
+   "adv": [
+    "At that moment Mori Hantayu came to report that a casualty had just been brought in."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "injured",
+      "t": "injured",
+      "n": "けがをした。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "reported",
+      "t": "report",
+      "n": "報告する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "casualty",
+      "t": "casualty",
+      "n": "負傷者。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「若い女の人夫です、普請場でまちがいがあって、腰と腹に大きなけがをしています」と半太夫が云った、「牧野さんが診たんですが、自分だけでは手に負えないから、先生に来ていただきたいと云うんですが」",
+   "easy": [
+    "\"She is a young woman, a laborer.",
+    "There was an accident at a building site, and she has big injuries on her hip and belly,\" Hantayu said.",
+    "\"Dr. Makino looked at her.",
+    "But he says he can't do it alone, and he wants you to come, Doctor.\""
+   ],
+   "mid": [
+    "\"She's a young woman laborer; there was an accident at a construction site, and she's badly injured in the hip and abdomen,\" said Hantayu.",
+    "\"Dr. Makino has examined her, but he says it's more than he can handle alone and he'd like you to come, sir.\""
+   ],
+   "adv": [
+    "\"A young woman, a laborer; there was a mishap at a building site, and she has severe injuries to the hip and the abdomen,\" said Hantayu.",
+    "\"Dr. Makino has seen her, but he says that it is beyond him single-handed, and he would be glad if you would come, sir.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "building site",
+      "t": "building site",
+      "n": "工事現場。原文の「普請場（ふしんば）」。"
+     },
+     {
+      "m": "hip",
+      "t": "hip",
+      "n": "腰。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "construction site",
+      "t": "construction site",
+      "n": "工事現場。"
+     },
+     {
+      "m": "more than he can handle",
+      "t": "more than ~ can handle",
+      "n": "〜の手に負えない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mishap",
+      "t": "mishap",
+      "n": "事故、まちがい。"
+     },
+     {
+      "m": "single-handed",
+      "t": "single-handed",
+      "n": "一人だけで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "去定は疲れたような顔になった。牧野昌朔は外科の専任である。登は去定を見た。",
+   "easy": [
+    "Kyojo's face looked tired.",
+    "Makino Shosaku was the clinic's surgeon.",
+    "Noboru looked at Kyojo."
+   ],
+   "mid": [
+    "A tired look came over Kyojo's face.",
+    "Makino Shosaku was the doctor in charge of surgery.",
+    "Noboru looked at Kyojo."
+   ],
+   "adv": [
+    "Kyojo's face took on a weary look.",
+    "Surgery was the special province of Makino Shosaku.",
+    "Noboru looked at Kyojo."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "surgeon",
+      "t": "surgeon",
+      "n": "外科医。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in charge of",
+      "t": "in charge of ~",
+      "n": "〜を担当して。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "weary",
+      "t": "weary",
+      "n": "疲れた。"
+     },
+     {
+      "m": "province",
+      "t": "province",
+      "n": "（担当の）領分。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「よし」と去定は云った、「いまゆくから、できるだけ手当てしておくように云ってくれ」",
+   "easy": [
+    "\"All right,\" Kyojo said.",
+    "\"I'm coming now.",
+    "Tell him to do what he can until then.\""
+   ],
+   "mid": [
+    "\"All right,\" said Kyojo.",
+    "\"I'm on my way, so tell him to give her whatever treatment he can.\""
+   ],
+   "adv": [
+    "\"Very well,\" said Kyojo.",
+    "\"I am coming; tell him to do all he can for her in the meantime.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "until then",
+      "t": "until then",
+      "n": "それまで。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on my way",
+      "t": "on one's way",
+      "n": "向かっている途中で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in the meantime",
+      "t": "in the meantime",
+      "n": "その間に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "半太夫はすぐに去った。去定は病人の顔をじっと見まもっていて、それから眼をつむり、そっと頭を垂れた。低頭したようでもあるし、単にちょっと俯向いただけのようでもあった。",
+   "easy": [
+    "Hantayu left at once.",
+    "Kyojo looked at the patient's face for a long time.",
+    "Then he closed his eyes and quietly lowered his head.",
+    "Perhaps he was bowing to the man, or perhaps he was only looking down a little."
+   ],
+   "mid": [
+    "Hantayu left immediately.",
+    "Kyojo gazed steadily at the patient's face, then closed his eyes and gently lowered his head.",
+    "It looked as if he were bowing, and it also looked as if he had simply bent his head a little."
+   ],
+   "adv": [
+    "Hantayu went off at once.",
+    "Kyojo kept his eyes on the patient's face; then he closed them, and softly let his head sink.",
+    "It might have been a bow, or it might have been no more than a slight drooping of the head."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lowered his head",
+      "t": "lower one's head",
+      "n": "頭を下げる。"
+     },
+     {
+      "m": "bowing",
+      "t": "bow",
+      "n": "おじぎをする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "steadily",
+      "t": "steadily",
+      "n": "じっと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sink",
+      "t": "sink",
+      "n": "沈む、垂れる。"
+     },
+     {
+      "m": "drooping",
+      "t": "droop",
+      "n": "うなだれる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「この六助は蒔絵師だった」と去定は低い声で云った、「その道ではかなり知られた職人だったらしい、紀伊家や尾張家などにも、文台や手筥が幾つか買上げられているそうだが、妻も子もなく、親しい知人もないのだろう、木賃宿からはこびこまれたのだが、誰もみまいに来た者はないし、彼も黙ってなにも語らない、なにを訊いても答えないし、今日までいちども口をきいたことがないのだ」",
+   "easy": [
+    "\"This man Rokusuke was a maki-e artist,\" Kyojo said in a low voice.",
+    "\"He put gold pictures on black lacquer, and he was quite famous for it, it seems.",
+    "Even great lords like the Kii and Owari families bought some of his writing desks and boxes.",
+    "But he has no wife and no children, and probably no close friends.",
+    "He was carried here from a cheap inn, but nobody has come to see him.",
+    "He says nothing about himself.",
+    "He does not answer any question.",
+    "Until today, he has never spoken even once.\""
+   ],
+   "mid": [
+    "\"This Rokusuke was a maki-e craftsman,\" said Kyojo in a low voice.",
+    "\"It seems he was quite a well-known artisan in that line, and several of his writing stands and boxes were bought by houses like the Kii and the Owari; but he has no wife or child, and probably no close acquaintances; he was carried here from a cheap lodging house, but nobody has come to visit him, and he himself stays silent and tells us nothing; whatever we ask, he doesn't answer, and to this day he hasn't once opened his mouth.\""
+   ],
+   "adv": [
+    "\"This man Rokusuke was a master of maki-e lacquer,\" said Kyojo in a low voice.",
+    "\"He was an artisan of some note in his field, it appears — houses such as the Kii and the Owari are said to have bought a number of his writing stands and caskets — but he has neither wife nor child, nor, I suppose, any close acquaintance; he was brought here from a common lodging house, and not a soul has come to see him; and he, for his part, keeps silent and tells us nothing — ask him what you will, he gives no answer, and to this day he has never once uttered a word.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lacquer",
+      "t": "lacquer",
+      "n": "漆。蒔絵（まきえ）は、漆の上に金や銀の粉で絵を描く工芸。"
+     },
+     {
+      "m": "great lords",
+      "t": "lord",
+      "n": "大名、領主。"
+     },
+     {
+      "m": "cheap inn",
+      "t": "inn",
+      "n": "宿屋。原文の「木賃宿（きちんやど）」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "craftsman",
+      "t": "craftsman",
+      "n": "職人。"
+     },
+     {
+      "m": "acquaintances",
+      "t": "acquaintance",
+      "n": "知人。"
+     },
+     {
+      "m": "lodging house",
+      "t": "lodging house",
+      "n": "安い宿。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "of some note",
+      "t": "of note",
+      "n": "名の知れた。"
+     },
+     {
+      "m": "caskets",
+      "t": "casket",
+      "n": "小箱、手箱。原文の「手筥（てばこ）」。"
+     },
+     {
+      "m": "for his part",
+      "t": "for one's part",
+      "n": "〜のほうでは。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "去定は溜息をついた、「この病気はひじょうな苦痛を伴うものだが、苦しいということさえ口にしなかった、息をひきとるまでおそらくなにも云わぬだろう、――男はこんなふうに死にたいものだ」",
+   "easy": [
+    "Kyojo let out a deep breath.",
+    "\"This illness is terribly painful, but he did not even say that it hurt.",
+    "He will probably say nothing until he dies.",
+    "A man should wish to die like this.\""
+   ],
+   "mid": [
+    "Kyojo sighed: \"This disease brings terrible pain, but he never even said that he was suffering, and he'll probably say nothing until he draws his last breath... that is how a man would want to die.\""
+   ],
+   "adv": [
+    "Kyojo heaved a sigh: \"This disease is attended by frightful pain, yet he never so much as said that he suffered, and I daresay he will be silent until the breath leaves him — that is how a man would wish to die.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "terribly painful",
+      "t": "painful",
+      "n": "痛い、苦しい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "draws his last breath",
+      "t": "draw one's last breath",
+      "n": "息をひきとる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "attended by",
+      "t": "be attended by ~",
+      "n": "〜を伴う。"
+     },
+     {
+      "m": "I daresay",
+      "t": "I daresay ~",
+      "n": "おそらく〜だろう。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そして去定は立ちあがり、森をよこすから臨終をみとってやれと云った。",
+   "easy": [
+    "Then Kyojo stood up.",
+    "He said that he would send Mori, and he told Noboru to stay with the man to the end."
+   ],
+   "mid": [
+    "Then Kyojo stood up and said that he would send Mori over, and that Noboru should watch over the man's last moments."
+   ],
+   "adv": [
+    "And Kyojo rose, saying that he would send Mori along, and bidding Noboru see the man through his last moments."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "to the end",
+      "t": "to the end",
+      "n": "最後まで。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "last moments",
+      "t": "last moments",
+      "n": "臨終。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "see the man through",
+      "t": "see ~ through …",
+      "n": "〜に付き添って…を見届ける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「人間の一生で、臨終ほど荘厳なものはない、それをよく見ておけ」",
+   "easy": [
+    "\"In a person's life, nothing is as solemn as the last moments.",
+    "Watch them well.\""
+   ],
+   "mid": [
+    "\"In a person's whole life, nothing is as solemn as the moment of death; watch it well.\""
+   ],
+   "adv": [
+    "\"In all the life of man there is nothing so solemn as his dying; mark it well.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "solemn",
+      "t": "solemn",
+      "n": "荘厳な、おごそかな。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "solemn",
+      "t": "solemn",
+      "n": "荘厳な、おごそかな。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mark it well",
+      "t": "mark",
+      "n": "注意してよく見る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は黙って坐る位置を変えた。",
+   "easy": [
+    "Noboru said nothing and moved to another place beside the bed."
+   ],
+   "mid": [
+    "Noboru silently changed where he was sitting."
+   ],
+   "adv": [
+    "Without a word, Noboru shifted his place."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "moved",
+      "t": "move",
+      "n": "移る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "silently",
+      "t": "silently",
+      "n": "黙って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "shifted",
+      "t": "shift",
+      "n": "（位置を）変える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼は初めて病人の顔をつくづくと見た。それは醜悪なものであった。すでに死相があらわれているし、肉躰は消耗しつくしたため、生前のおもかげはなくなっているのであろうが、眼窩も頬も顎も、きれいに肉をそぎ取ったように落ち窪み、紫斑のあらわれた土色の、乾いた皺だらけの皮膚が、突き出た骨に貼りついているばかりだった。それは人間の顔というより、殆んど骸骨そのものという感じであった。",
+   "easy": [
+    "For the first time, he looked carefully at the patient's face.",
+    "It was ugly.",
+    "Death was already showing in it.",
+    "The body had used up all its strength, and the way he looked in life was probably gone.",
+    "The parts around his eyes, his cheeks, and his chin had sunk in, as if the flesh had been cut away.",
+    "The skin was dry, wrinkled, and the color of earth, with purple spots, and it was only stuck to the bones.",
+    "It was less like a person's face than like a skull."
+   ],
+   "mid": [
+    "For the first time he looked closely at the patient's face.",
+    "It was hideous.",
+    "The look of death had already appeared, and since his flesh was completely wasted, no trace probably remained of how he had looked in life, but his eye sockets, cheeks, and jaw were sunken as if the flesh had been neatly sliced away, and the dry, wrinkled, earth-colored skin with its purple spots was merely stuck to the protruding bones.",
+    "It seemed less a human face than a skeleton itself."
+   ],
+   "adv": [
+    "Now for the first time he looked hard at the patient's face.",
+    "It was a repulsive thing.",
+    "The mask of death was already on it, and with the flesh utterly consumed no vestige can have remained of the living man; eye sockets, cheeks, and jaw had fallen in as though the meat had been pared cleanly from them, and the parched, wrinkled skin, clay-colored and mottled with purple, simply clung to the jutting bones.",
+    "It gave the impression not so much of a human face as of a very skeleton."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "used up",
+      "t": "use up",
+      "n": "使い果たす。"
+     },
+     {
+      "m": "flesh",
+      "t": "flesh",
+      "n": "肉。"
+     },
+     {
+      "m": "skull",
+      "t": "skull",
+      "n": "頭蓋骨。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hideous",
+      "t": "hideous",
+      "n": "ひどく醜い。"
+     },
+     {
+      "m": "trace",
+      "t": "trace",
+      "n": "なごり、跡。"
+     },
+     {
+      "m": "protruding",
+      "t": "protrude",
+      "n": "突き出る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "repulsive",
+      "t": "repulsive",
+      "n": "ぞっとするほど醜い。"
+     },
+     {
+      "m": "vestige",
+      "t": "vestige",
+      "n": "なごり。"
+     },
+     {
+      "m": "pared",
+      "t": "pare",
+      "n": "そぎ取る。"
+     },
+     {
+      "m": "mottled",
+      "t": "mottled",
+      "n": "まだらの。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「赤髯があんなに饒舌るとは知らなかった」と登はつぶやいた、まったく無意識の独り言で、誰か他の者が云ったように思い、眼をあげて左右を見たが、もちろん誰もいるわけはなく、彼は病人に眼を戻しながら、低い声でまたつぶやいた、「ここではむだ口はきくな、といつか云ったくせに、――自分はずいぶん饒舌るじゃないか」",
+   "easy": [
+    "\"I didn't know that Red Beard talked so much,\" Noboru said.",
+    "He did not mean to say it, and it felt as if someone else had spoken.",
+    "He looked left and right, but of course nobody was there.",
+    "He looked back at the patient and spoke again in a low voice.",
+    "\"He told me once not to say useless things here.",
+    "But he talks a lot himself, doesn't he?\""
+   ],
+   "mid": [
+    "\"I didn't know Red Beard was such a talker,\" muttered Noboru; it was a completely unconscious remark to himself, and thinking that someone else had said it, he looked up to the left and right, but of course no one was there, and returning his eyes to the patient, he murmured again in a low voice: \"He once told me not to waste words here, but he talks quite a lot himself, doesn't he?\""
+   ],
+   "adv": [
+    "\"I never knew Red Beard was such a talker,\" muttered Noboru; the words had escaped him quite unawares, so that he thought another had spoken, and lifted his eyes to look about him; but there was, of course, no one there, and turning back to the patient he murmured once more, under his breath: \"And this is the man who told me there was to be no idle talk here — he does pretty well at it himself.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "useless",
+      "t": "useless",
+      "n": "むだな。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "talker",
+      "t": "talker",
+      "n": "おしゃべりな人。"
+     },
+     {
+      "m": "unconscious",
+      "t": "unconscious",
+      "n": "無意識の。"
+     },
+     {
+      "m": "waste words",
+      "t": "waste words",
+      "n": "むだ口をきく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "unawares",
+      "t": "unawares",
+      "n": "知らないうちに。"
+     },
+     {
+      "m": "under his breath",
+      "t": "under one's breath",
+      "n": "小声で。"
+     },
+     {
+      "m": "idle talk",
+      "t": "idle talk",
+      "n": "むだ話。（第一話の四で去定が言った言葉。）"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "病人の呼吸は短く切迫していて、ときどきかすかに呻いたり、苦しげに喘いだりした。もう意識はない、僅かに残った生命が、その躯からぬけだすためにもがいている、というだけのことだ。",
+   "easy": [
+    "The patient's breaths were short and hard.",
+    "Sometimes he made a weak sound or fought for air.",
+    "His mind was already gone.",
+    "The little life that was left was only fighting to get out of his body."
+   ],
+   "mid": [
+    "The patient's breathing was short and labored, and from time to time he groaned faintly or gasped painfully.",
+    "He was no longer conscious; it was only that the little life left in him was struggling to escape from the body."
+   ],
+   "adv": [
+    "The patient's breath came short and hard, and now and then he moaned faintly, or gasped as if in distress.",
+    "There was no consciousness any longer; it was only that the scant life left in him was struggling to be quit of the body."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fought for air",
+      "t": "fight for air",
+      "n": "息をしようともがく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "labored",
+      "t": "labored",
+      "n": "苦しそうな。"
+     },
+     {
+      "m": "groaned",
+      "t": "groan",
+      "n": "うめく。"
+     },
+     {
+      "m": "gasped",
+      "t": "gasp",
+      "n": "あえぐ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "scant",
+      "t": "scant",
+      "n": "わずかな。"
+     },
+     {
+      "m": "be quit of",
+      "t": "be quit of ~",
+      "n": "〜から離れる、自由になる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「醜悪というだけだ」と彼は口の中で云った、「――荘厳なものか、死は醜悪だ」",
+   "easy": [
+    "\"It is only ugly,\" he said to himself.",
+    "\"Is this solemn?",
+    "No, death is ugly.\""
+   ],
+   "mid": [
+    "\"It's nothing but ugly,\" he said under his breath.",
+    "\"What's solemn about it; death is ugly.\""
+   ],
+   "adv": [
+    "\"Ugly, and that is all,\" he said under his breath.",
+    "\"Solemn, indeed! Death is ugly.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ugly",
+      "t": "ugly",
+      "n": "醜い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nothing but",
+      "t": "nothing but ~",
+      "n": "〜でしかない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "indeed",
+      "t": "~, indeed!",
+      "n": "〜だなんて（反発・皮肉）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "やがて森半太夫が来た。たぶんその老人の使っていたものだろう、飯茶碗と、尖端に綿を巻いた一本の箸を持っており、病人の枕元に坐って、登のほうは見ずに云った。",
+   "easy": [
+    "Before long, Mori Hantayu came.",
+    "He had a rice bowl and one chopstick with cotton around its end.",
+    "They were probably the old man's own things.",
+    "He sat down by the patient's pillow and spoke without looking at Noboru."
+   ],
+   "mid": [
+    "After a while Mori Hantayu came.",
+    "He was carrying a rice bowl, probably one the old man had used, and a single chopstick with cotton wrapped around its tip; sitting down by the patient's pillow, he spoke without looking at Noboru."
+   ],
+   "adv": [
+    "Presently Mori Hantayu came.",
+    "He was carrying a rice bowl, most likely the old man's own, and a single chopstick with cotton wound about the tip; and seating himself at the patient's pillow, he spoke without looking Noboru's way."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "cotton",
+      "t": "cotton",
+      "n": "綿。水をふくませ、亡くなる人の唇をぬらす「末期（まつご）の水」のためのもの。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "single",
+      "t": "single",
+      "n": "たった一つの。原文の「一本の」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wound about",
+      "t": "wind ~ about …",
+      "n": "〜を…に巻く（過去分詞 wound）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「ここは私がやります、新出先生のところへいって下さい」",
+   "easy": [
+    "\"I'll take care of this.",
+    "Please go to Dr. Niide.\""
+   ],
+   "mid": [
+    "\"I'll take over here, so please go to Dr. Niide.\""
+   ],
+   "adv": [
+    "\"I will see to this; please go to Dr. Niide.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "take care of",
+      "t": "take care of ~",
+      "n": "〜を引き受ける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "take over",
+      "t": "take over",
+      "n": "引き継ぐ、代わる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "see to",
+      "t": "see to ~",
+      "n": "〜を引き受ける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は半太夫を見た。",
+   "easy": [
+    "Noboru looked at Hantayu."
+   ],
+   "mid": [
+    "Noboru looked at Hantayu."
+   ],
+   "adv": [
+    "Noboru looked at Hantayu."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "looked at",
+      "t": "look at ~",
+      "n": "〜を見る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "looked at",
+      "t": "look at ~",
+      "n": "〜を見る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "looked at",
+      "t": "look at ~",
+      "n": "〜を見る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「表の三番です」と半太夫はやはりよそを見たままで云った、「傷の縫合をするそうですから、いそいでいって下さい」",
+   "easy": [
+    "\"It's Room Three in the front,\" Hantayu said, still looking away.",
+    "\"They are going to sew up the wound, so please go quickly.\""
+   ],
+   "mid": [
+    "\"It's Number Three in the front building,\" said Hantayu, still looking the other way.",
+    "\"I hear they're going to stitch up the wound, so please hurry.\""
+   ],
+   "adv": [
+    "\"Number Three, in the front,\" said Hantayu, his eyes still elsewhere.",
+    "\"The wound is to be sutured, I understand, so pray make haste.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "looking away",
+      "t": "look away",
+      "n": "目をそらす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stitch up",
+      "t": "stitch up",
+      "n": "縫い合わせる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "pray",
+      "t": "pray",
+      "n": "どうか（古風な丁寧表現）。"
+     },
+     {
+      "m": "make haste",
+      "t": "make haste",
+      "n": "いそぐ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登はそのとき、赤髯は夜も日もなく人をこき使う、と云った津川玄三の言葉を思いだし、どこかで玄三が皮肉な眼くばせをしているように感じられた。",
+   "easy": [
+    "Noboru remembered what Tsugawa Genzo had said: \"Red Beard makes people work day and night.\"",
+    "He felt as if Genzo were somewhere near, winking at him."
+   ],
+   "mid": [
+    "At that moment Noboru remembered Tsugawa Genzo's words, that Red Beard worked people hard day and night, and he felt as if Genzo were giving him an ironic wink from somewhere."
+   ],
+   "adv": [
+    "There came back to Noboru then the words of Tsugawa Genzo, that Red Beard drove people night and day without mercy, and he had the feeling that from somewhere or other Genzo was tipping him a sardonic wink."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "winking",
+      "t": "wink",
+      "n": "片目をつぶって合図する。原文の「眼くばせ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ironic",
+      "t": "ironic",
+      "n": "皮肉な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "drove",
+      "t": "drive",
+      "n": "こき使う（過去形 drove）。"
+     },
+     {
+      "m": "tipping him a sardonic wink",
+      "t": "tip ~ a wink",
+      "n": "〜に目くばせする。sardonic＝皮肉な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "表というのは、かよい療治に来る者たちを診察するところで、その三番は外科の専用になっていた。登がはいっていって、まず眼についたのは白い裸の肉躰であった。そこは八帖ばかりの広さで、光るほど拭きこんだ板敷の上に薄縁が敷かれ、――それは白い晒木綿で掩われていたが、女の裸の躯はその上へ仰向けに寝かされてあったのだ。登がはいるとすぐに、牧野昌朔が屏風をまわしたので、それはいったん彼の眼から隠されたが、去定に呼ばれてその屏風の中へはいってゆき、こんどはもっと近く、眼の前にそのあらわな裸躰を見なければならなかった。",
+   "easy": [
+    "\"The front\" was the place where they saw patients who came from outside, and Room Three was only for surgery.",
+    "When Noboru went in, the first thing he saw was a white body without clothes.",
+    "The room was about eight mats in size.",
+    "On the floor, which was so clean that it shone, there was a thin mat covered with white cotton.",
+    "The woman was lying on her back on it with nothing on.",
+    "As soon as Noboru came in, Makino Shosaku moved a folding screen around her, so he could not see her anymore.",
+    "But then Kyojo called him behind the screen, and he had to look at her from very near."
+   ],
+   "mid": [
+    "\"The front\" was where they examined patients who came for treatment from outside, and Number Three was reserved for surgery.",
+    "When Noboru entered, the first thing that met his eyes was a white, naked body.",
+    "The room was about eight mats in size, with thin matting laid on a wooden floor that had been polished until it shone, and on this, covered with white bleached cotton, the woman was lying naked on her back.",
+    "As soon as Noboru came in, Makino Shosaku drew a folding screen around her, so that she was hidden from his eyes for a moment, but then he was called by Kyojo to come behind the screen, and now he had to look at the uncovered body from even closer, right before his eyes."
+   ],
+   "adv": [
+    "\"The front\" was where those who came in for treatment were examined, and Number Three was set apart for surgery.",
+    "As Noboru entered, what first met his eye was a body, white and unclothed.",
+    "The room was one of some eight mats; over a board floor scrubbed to a shine rush matting had been spread, and on this, covered with white bleached cotton, the woman had been laid naked on her back.",
+    "No sooner was Noboru inside than Makino Shosaku drew a folding screen about her, and she was for the moment hidden from him; but Kyojo called him in behind the screen, and now he was obliged to look upon that uncovered body from closer still, directly before his eyes."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "folding screen",
+      "t": "folding screen",
+      "n": "屏風（びょうぶ）。"
+     },
+     {
+      "m": "on her back",
+      "t": "on one's back",
+      "n": "仰向けに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "reserved for",
+      "t": "be reserved for ~",
+      "n": "〜専用である。"
+     },
+     {
+      "m": "bleached cotton",
+      "t": "bleach",
+      "n": "さらす、漂白する。原文の「晒木綿（さらしもめん）」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "set apart for",
+      "t": "set apart for ~",
+      "n": "〜専用に取ってある。"
+     },
+     {
+      "m": "No sooner",
+      "t": "no sooner ~ than …",
+      "n": "〜するやいなや…。"
+     },
+     {
+      "m": "obliged to",
+      "t": "be obliged to ~",
+      "n": "〜せざるを得ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "二十四五歳と思えるその女の躯は、肉付きがよく、陽にやけた逞しい手足のほかは、おどろくほど白くなめらかで、美しくさえあった。豊かに張った双の乳房の、乳首が黒く色づいているのと、晒木綿で一部を掩われている広い腹部の、やや眼だつふくらみとで、妊娠の初期だということが認められた。――登はすぐに眼をそらした。長崎で修業ちゅう、女の患者を診察し治療した例は少なくないが、そのようにあからさまな、しかも若さと力の充実した裸躰を見たことはなかった。",
+   "easy": [
+    "The woman was perhaps twenty-four or twenty-five.",
+    "Her body was well built.",
+    "Her strong arms and legs were brown from the sun, but the rest was surprisingly white and smooth, and even beautiful.",
+    "Her breasts and her belly, partly covered with cotton, showed that a baby had started to grow in her.",
+    "Noboru quickly looked away.",
+    "When he studied in Nagasaki, he had treated quite a few women.",
+    "But he had never seen a body like this, so open to the eye and so full of youth and strength."
+   ],
+   "mid": [
+    "The woman seemed to be twenty-four or twenty-five, with a well-fleshed body that, apart from the sturdy, sunburned arms and legs, was astonishingly white and smooth, and even beautiful.",
+    "From the color of her full breasts and the slightly noticeable swelling of her broad abdomen, partly covered with cotton, it could be seen that she was in the early stage of pregnancy.",
+    "Noboru immediately looked away.",
+    "During his training in Nagasaki he had examined and treated quite a few women patients, but he had never seen a naked body so openly exposed, and one so full of youth and strength."
+   ],
+   "adv": [
+    "The woman looked to be twenty-four or -five; her body was well fleshed and, but for the sturdy, sun-browned arms and legs, startlingly white and smooth, beautiful even.",
+    "The darkened tips of her full breasts, and the just perceptible swell of the broad abdomen, partly covered by its cotton cloth, told that she was in the early months of pregnancy.",
+    "Noboru at once averted his eyes.",
+    "In the course of his studies at Nagasaki he had examined and treated women often enough, but never had he seen a body so plainly exposed, and one, moreover, in the fullness of its youth and vigor."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "surprisingly",
+      "t": "surprisingly",
+      "n": "おどろくほど。"
+     },
+     {
+      "m": "looked away",
+      "t": "look away",
+      "n": "目をそらす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sturdy",
+      "t": "sturdy",
+      "n": "たくましい。"
+     },
+     {
+      "m": "pregnancy",
+      "t": "pregnancy",
+      "n": "妊娠。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "but for",
+      "t": "but for ~",
+      "n": "〜を除けば。"
+     },
+     {
+      "m": "averted his eyes",
+      "t": "avert one's eyes",
+      "n": "目をそらす。"
+     },
+     {
+      "m": "in the fullness of",
+      "t": "in the fullness of ~",
+      "n": "〜の真っ盛りの。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「足を押えろ」と去定が云った、「薬を与えてあるが暴れるかもしれない、はねとばされないように気をつけろ」",
+   "easy": [
+    "\"Hold her legs,\" Kyojo said.",
+    "\"I gave her medicine, but she may fight.",
+    "Be careful, or she will throw you off.\""
+   ],
+   "mid": [
+    "\"Hold down her legs,\" said Kyojo.",
+    "\"I've given her medicine, but she may struggle, so be careful not to get thrown off.\""
+   ],
+   "adv": [
+    "\"Hold her legs down,\" said Kyojo.",
+    "\"She has been given a drug, but she may struggle; take care that you aren't flung off.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "throw you off",
+      "t": "throw ~ off",
+      "n": "〜をはねとばす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "struggle",
+      "t": "struggle",
+      "n": "もがく、暴れる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "flung off",
+      "t": "fling ~ off",
+      "n": "〜をはねとばす（過去分詞 flung）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そのとき気がついたのだが、女の両手は左右にひろげられ、手首のところを縛った紐が、それぞれ柱に結びつけられてあった。登は去定の指図にしたがって、女の両足を伸ばしてそのあいだに腰を据え、両手で双の膝頭を押えた。彼は眼のやりばに困り、顔が赤くなるのを感じた。その位置は譬えようもなく刺戟的で、滑稽なほど恥ずかしいものであった。",
+   "easy": [
+    "Then he saw that the woman's arms were spread to the left and right.",
+    "Her wrists were tied, and the cords were tied to posts.",
+    "As Kyojo told him, Noboru held her legs straight, sat between them, and pushed down on her knees with both hands.",
+    "He did not know where to look, and he felt his face become red.",
+    "He was so embarrassed there that it was almost funny."
+   ],
+   "mid": [
+    "It was then that he noticed that the woman's arms were stretched out to both sides, and that the cords binding her wrists were tied to posts.",
+    "Following Kyojo's instructions, Noboru straightened the woman's legs, settled himself between them, and held down her knees with both hands.",
+    "He was at a loss where to look and felt his face turning red.",
+    "It was an indescribably disturbing position, and so embarrassing that it was almost comical."
+   ],
+   "adv": [
+    "Only then did he notice that the woman's arms had been spread out to either side, and that the cords which bound her wrists were made fast to the pillars.",
+    "As Kyojo directed, Noboru stretched out the woman's legs, planted himself between them, and pinned down her knees with both hands.",
+    "He did not know where to turn his eyes, and he felt his face redden.",
+    "It was a position disturbing beyond description, and mortifying to the point of absurdity."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "wrists",
+      "t": "wrist",
+      "n": "手首。"
+     },
+     {
+      "m": "embarrassed",
+      "t": "embarrassed",
+      "n": "恥ずかしく思って。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "at a loss",
+      "t": "at a loss",
+      "n": "途方にくれて。"
+     },
+     {
+      "m": "embarrassing",
+      "t": "embarrassing",
+      "n": "恥ずかしい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "made fast to",
+      "t": "make ~ fast to …",
+      "n": "〜を…に固く結びつける。"
+     },
+     {
+      "m": "mortifying",
+      "t": "mortifying",
+      "n": "ひどく恥ずかしい。"
+     },
+     {
+      "m": "absurdity",
+      "t": "absurdity",
+      "n": "滑稽さ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「眼をそらすな」と去定が云った、「縫合のしかたをよく見るんだ」",
+   "easy": [
+    "\"Don't look away,\" Kyojo said.",
+    "\"Watch well how I sew it.\""
+   ],
+   "mid": [
+    "\"Don't turn your eyes away,\" said Kyojo.",
+    "\"Watch closely how I do the stitching.\""
+   ],
+   "adv": [
+    "\"Don't look away,\" said Kyojo.",
+    "\"Watch carefully how the suturing is done.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "how I sew it",
+      "t": "how ~",
+      "n": "〜する方法。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "closely",
+      "t": "closely",
+      "n": "注意深く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "is done",
+      "t": "do",
+      "n": "行う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そして、腹の一部を掩っていた、晒木綿の布を取りのけた。右手に持った針は尖端が少し鉤なりに曲っており、めど（針穴）には二本よりの絹糸がとおしてある。布をとりのけると、傷口が見えた。それは左の脇腹から臍の下まで、五寸以上もあるほど大きく、創面は不規則に歪んでいた。むろん消毒したあとだろう、厚い皮下脂肪のために、傷口は上下にはぜたように口をあいていて、去定が布をとりのけたとき、少量の血が流れだし、腹部ぜんたいに痙攣が起こって、女が呻き声をあげた。すると、傷口から腸がはみ出て来た。太くて、青みがかった灰色の大腸は、まるで生き物のようにうごめきながら、ずるっとはみだして来、そして傷口の外で蛇のようにくねった。登はそこで失神した。急に眼の前がぼうとなり、頭が浮きあがるように感じて、ああ、おれははねとばされるぞと思ったが、そのまま意識を失ってしまった。",
+   "easy": [
+    "Then he took away the cotton cloth that covered part of her belly.",
+    "The needle in his right hand was bent a little at the end, like a hook, and a silk thread was in its eye.",
+    "Without the cloth, they could see the wound.",
+    "It was very big, more than fifteen centimeters, from her left side to below the navel, and its edges were not straight.",
+    "They had surely cleaned it already.",
+    "There was thick fat under the skin, so the wound was wide open.",
+    "When Kyojo took the cloth away, a little blood came out, the whole belly shook, and the woman cried out in pain.",
+    "Then part of her bowel came out of the wound.",
+    "It was thick and blue-gray.",
+    "It moved like a living thing, slid out, and turned like a snake.",
+    "Then Noboru fainted.",
+    "Everything before his eyes became unclear, and his head seemed to float up.",
+    "\"Ah, she will throw me off,\" he thought, and then he knew nothing."
+   ],
+   "mid": [
+    "Then he removed the bleached cotton cloth that covered part of her abdomen.",
+    "The tip of the needle in his right hand was bent slightly like a hook, and a double-twisted silk thread had been passed through its eye.",
+    "When the cloth was removed, the wound could be seen.",
+    "It was more than five sun long, running from the left side to below the navel, and its surface was irregularly distorted.",
+    "It had no doubt been disinfected already; because of the thick layer of fat under the skin, the wound gaped open above and below as if it had burst, and when Kyojo removed the cloth, a small amount of blood flowed out, a spasm ran through the whole abdomen, and the woman groaned.",
+    "With that, part of her intestine came out of the wound.",
+    "The thick, bluish-gray large intestine slid out, squirming like a living creature, and twisted outside the wound like a snake.",
+    "At that point Noboru fainted.",
+    "Everything before his eyes suddenly went hazy, his head felt as if it were floating, and he thought, ah, I'm going to be thrown off, and then he lost consciousness."
+   ],
+   "adv": [
+    "With that he drew off the cloth of bleached cotton that had covered a part of the abdomen.",
+    "The needle he held in his right hand was curved a little at the tip, like a hook, and threaded with a double-twisted strand of silk.",
+    "With the cloth gone, the wound was laid bare.",
+    "It was a great one, better than five sun long, running from the left flank to below the navel, and its surface was jagged and distorted.",
+    "It had doubtless been disinfected already; owing to the thickness of the fat beneath the skin, it gaped above and below as though it had burst, and as Kyojo took away the cloth a little blood ran out, a convulsion passed over the whole of the abdomen, and the woman groaned.",
+    "And with that, a length of bowel protruded from the wound.",
+    "Thick, of a bluish grey, the great intestine slithered out, writhing as if it had a life of its own, and coiled like a snake outside the wound.",
+    "It was then that Noboru fainted.",
+    "All at once everything swam before him, his head seemed to be floating upward; ah, he thought, I shall be flung off — and with that his senses left him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hook",
+      "t": "hook",
+      "n": "鉤（かぎ）。"
+     },
+     {
+      "m": "navel",
+      "t": "navel",
+      "n": "へそ。"
+     },
+     {
+      "m": "centimeters",
+      "t": "centimeter",
+      "n": "センチ。原文の「五寸」は約15センチ。"
+     },
+     {
+      "m": "bowel",
+      "t": "bowel",
+      "n": "腸。"
+     },
+     {
+      "m": "fainted",
+      "t": "faint",
+      "n": "気を失う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sun",
+      "t": "sun",
+      "n": "寸（すん）。長さの単位で、約3センチ。"
+     },
+     {
+      "m": "disinfected",
+      "t": "disinfect",
+      "n": "消毒する。"
+     },
+     {
+      "m": "gaped open",
+      "t": "gape",
+      "n": "ぱっくり開く。"
+     },
+     {
+      "m": "intestine",
+      "t": "intestine",
+      "n": "腸。"
+     },
+     {
+      "m": "squirming",
+      "t": "squirm",
+      "n": "うごめく、くねる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "laid bare",
+      "t": "lay ~ bare",
+      "n": "〜をむき出しにする。"
+     },
+     {
+      "m": "flank",
+      "t": "flank",
+      "n": "脇腹。"
+     },
+     {
+      "m": "jagged",
+      "t": "jagged",
+      "n": "ぎざぎざの。"
+     },
+     {
+      "m": "slithered",
+      "t": "slither",
+      "n": "ずるずると滑る。"
+     },
+     {
+      "m": "writhing",
+      "t": "writhe",
+      "n": "身をよじる。"
+     },
+     {
+      "m": "his senses left him",
+      "t": "one's senses leave ~",
+      "n": "気を失う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     4,
+     4,
+     5,
+     6,
+     6,
+     7,
+     8,
+     8
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  }
+ ]
+}

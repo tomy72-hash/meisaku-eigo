@@ -1,0 +1,1773 @@
+{
+ "id": "akahige-2-5",
+ "title": "赤ひげ診療譚 — 第二話 駆込み訴え (五)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "「それでその、松蔵という差配は帰っちまいました、ええ」と金兵衛は云った、「私は六助さんのことを話し、いま養生所にはいっているような始末だからと云ったんですが、自分のほうではもうするだけのことをしたし、本人のおくにが望むのだから、子供たちのことはその人に任せる、というわけです、私にどうしようがありますか、おまけにこの子はひどい熱をだしている、しようがあるもんですか、かかあが文句を云うのを叱りつけてこの子を寝かし、とにかく新出先生に診ていただいたうえ、お知恵を借りようと思ってでかけたというわけなんです」",
+   "easy": [
+    "\"And then that man Matsuzo went home,\" Kinbei said.",
+    "\"I told him about Rokusuke and said that he was in the clinic now.",
+    "But he said that he had done all he could, and that Okuni herself wanted this, so he would leave the children to him.",
+    "What could I do?",
+    "And this child had a terrible fever, too.",
+    "My wife complained, but I shouted at her and put the child to bed.",
+    "Then I went out to ask Dr. Niide to look at her and to tell me what to do.\""
+   ],
+   "mid": [
+    "\"And with that, the caretaker Matsuzo went off home,\" said Kinbei.",
+    "\"I told him about Rokusuke, that he was in the clinic now and so on, but he said that he'd done everything he could for his part, and since it was what Okuni herself wished, he was leaving the children to that person; what was I supposed to do, and on top of that this child had a terrible fever, so there was nothing for it but to scold my wife for complaining and put the child to bed, and then I set out, thinking I'd have Dr. Niide examine her and ask him for some advice.\""
+   ],
+   "adv": [
+    "\"And with that, if you please, this Matsuzo, this agent, took himself off home,\" said Kinbei.",
+    "\"I told him about Rokusuke, how he was in the Yojosho at present and all the rest of it, but he'd done as much as could be asked of him, says he, and as it was Okuni's own wish, the children were that person's affair; and what was I to do about it? And here's this child burning with fever into the bargain, so what help was there — I gave the wife a piece of my mind for grumbling, and put the child to bed, and off I went, meaning to have Dr. Niide look at her first of all and then to beg the loan of his wits.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "leave the children to him",
+      "t": "leave ~ to …",
+      "n": "〜を…に任せる。"
+     },
+     {
+      "m": "complained",
+      "t": "complain",
+      "n": "文句を言う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on top of that",
+      "t": "on top of that",
+      "n": "おまけに。"
+     },
+     {
+      "m": "scold",
+      "t": "scold",
+      "n": "叱る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "took himself off",
+      "t": "take oneself off",
+      "n": "立ち去る。"
+     },
+     {
+      "m": "into the bargain",
+      "t": "into the bargain",
+      "n": "おまけに。"
+     },
+     {
+      "m": "a piece of my mind",
+      "t": "give ~ a piece of one's mind",
+      "n": "〜を叱りつける。"
+     },
+     {
+      "m": "the loan of his wits",
+      "t": "wits",
+      "n": "知恵。原文の「お知恵を借りよう」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "金兵衛の子供の一人が、晩飯の支度をどうするかと、「かあちゃんが訊いている」と伝えに来た。金兵衛は溜息をつき、草臥れはてたように立ちあがった。",
+   "easy": [
+    "One of Kinbei's children came and said, \"Mother wants to know what to do about dinner.\"",
+    "Kinbei let out a deep breath and stood up, looking very tired."
+   ],
+   "mid": [
+    "One of Kinbei's children came to say that \"Mother is asking\" what to do about getting supper ready.",
+    "Kinbei sighed and got up as if he were utterly worn out."
+   ],
+   "adv": [
+    "One of Kinbei's children came in with word that \"Mother wants to know\" what was to be done about supper.",
+    "Kinbei sighed, and got up like a man dead beat."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dinner",
+      "t": "dinner",
+      "n": "夕食。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "worn out",
+      "t": "worn out",
+      "n": "疲れきった。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dead beat",
+      "t": "dead beat",
+      "n": "くたくたに疲れた。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「どうしてこう厄介な事ばかり背負いこむのかわかりません」と金兵衛はなげいた、「いつか易者が十日ばかり泊りまして、その易者が云うのには、この家は釘がぜんぶ逆に打ってある、つまりさかさ釘というやつで、それが悪運を呼ぶのだというんです、釘が逆に打ってあるというのはどういうことかというと、それは頭のほうを打ち込んだというような俗なことではなくって、易学のほうの眼力がないと見ぬけないものだそうで、それはそうかもしれませんが、だからといってあなた、この古家の釘をぜんぶ抜いて打ち直すなんていうことができるわけのものじゃありませんからな」そして金兵衛は立ちあがりながら付け加えた、「――その易者は十日間の旅籠賃をふみ倒していっちまいました、自分でさかさ釘の証拠をみせたつもりですかな、ひどいもんです」",
+   "easy": [
+    "\"I don't know why so much trouble comes to us,\" Kinbei said sadly.",
+    "\"Once, a fortune-teller stayed here for about ten days.",
+    "He told us that all the nails in this house were put in upside down, and that they call bad luck.",
+    "He didn't mean that somebody hit them in head first.",
+    "He said that only people who study fortunes have the eyes to see it.",
+    "Well, maybe he is right.",
+    "But I can't pull all the nails out of this old house and put them in again, can I?\"",
+    "Then, as he stood up, Kinbei added, \"That fortune-teller left without paying for his ten days here.",
+    "Maybe he wanted to show us that the nails really bring bad luck.",
+    "What a terrible man!\""
+   ],
+   "mid": [
+    "\"I just can't understand why we keep getting saddled with nothing but trouble,\" Kinbei lamented.",
+    "\"Once a fortune-teller stayed here for about ten days, and he told us that every nail in this house had been driven in backward, what they call upside-down nails, and that they bring bad luck; as for what that means, it isn't anything as simple as the nails being driven in head first, he said, but something that can't be detected without the insight that comes from studying divination; well, that may be so, but even if it is, I ask you, it's hardly possible to pull out all the nails in this old house and drive them in again.\"",
+    "And as he rose, Kinbei added, \"That fortune-teller went off without paying for his ten days' lodging, and maybe he thought he was giving us proof of the upside-down nails himself; it's a disgrace.\""
+   ],
+   "adv": [
+    "\"Why it is that we should be loaded with nothing but trouble is beyond me,\" Kinbei lamented.",
+    "\"There was a diviner once who put up here for ten days or so, and what he tells us is that the nails in this house have been driven in the wrong way round, every last one — inverted nails, as they're called — and that's what draws the bad luck; and what might that mean, the wrong way round? Why, nothing so vulgar as their being knocked in by the head; it's a thing you can't see into, it seems, without the penetration that comes of the science of divination; and that's as may be, but I put it to you, sir, a man can't very well draw all the nails out of an old house like this and hammer them in afresh.\"",
+    "And getting to his feet Kinbei added: \"That diviner made off without paying for his ten days — I suppose he thought he was giving us a proof of the inverted nails in his own person; it's a wicked shame.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fortune-teller",
+      "t": "fortune-teller",
+      "n": "占い師。原文の「易者（えきしゃ）」。"
+     },
+     {
+      "m": "nails",
+      "t": "nail",
+      "n": "釘。"
+     },
+     {
+      "m": "upside down",
+      "t": "upside down",
+      "n": "逆さまに。"
+     },
+     {
+      "m": "without paying",
+      "t": "without ~ing",
+      "n": "〜しないで。原文の「ふみ倒して」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "lamented",
+      "t": "lament",
+      "n": "なげく。"
+     },
+     {
+      "m": "detected",
+      "t": "detect",
+      "n": "見つける、見ぬく。"
+     },
+     {
+      "m": "divination",
+      "t": "divination",
+      "n": "占い、易学。"
+     },
+     {
+      "m": "proof",
+      "t": "proof",
+      "n": "証拠。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "beyond me",
+      "t": "be beyond ~",
+      "n": "〜には理解できない。"
+     },
+     {
+      "m": "inverted",
+      "t": "inverted",
+      "n": "逆さまの。"
+     },
+     {
+      "m": "penetration",
+      "t": "penetration",
+      "n": "眼力、洞察力。"
+     },
+     {
+      "m": "that's as may be",
+      "t": "that's as may be",
+      "n": "そうかもしれないが。"
+     },
+     {
+      "m": "in his own person",
+      "t": "in one's own person",
+      "n": "身をもって。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "半刻あまり経って去定が来た。",
+   "easy": [
+    "A little more than an hour later, Kyojo came."
+   ],
+   "mid": [
+    "A little over an hour later, Kyojo came."
+   ],
+   "adv": [
+    "Something over an hour later, Kyojo came."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "A little more than",
+      "t": "more than ~",
+      "n": "〜より多い。原文の「半刻あまり」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "A little over",
+      "t": "a little over ~",
+      "n": "〜を少し過ぎた。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Something over",
+      "t": "something over ~",
+      "n": "〜を少し過ぎた。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼がともを診察し始めるとすぐに、登は金兵衛から聞いた話を伝えた。去定は黙って診察を終り、金兵衛の持って来た茶を啜りながら、薬籠を取りよせて二種類の（すでに調合してある）薬を十帖そこへ出し、手当のしかたと投薬の回数を教えた。",
+   "easy": [
+    "As soon as he began to examine Tomo, Noboru told him what he had heard from Kinbei.",
+    "Kyojo finished without a word.",
+    "As he drank the tea that Kinbei had brought, he pulled the medicine box to him and took out ten packs of two medicines that were already made.",
+    "He taught them how to care for the girl and how often to give her the medicine."
+   ],
+   "mid": [
+    "As soon as he began to examine Tomo, Noboru passed on the story that he had heard from Kinbei.",
+    "Kyojo finished the examination in silence, and while sipping the tea that Kinbei had brought, he drew the medicine chest toward him, laid out ten packets of two kinds of medicine (already prepared), and explained how to nurse the girl and how many times a day to give the medicine."
+   ],
+   "adv": [
+    "No sooner had he begun to examine Tomo than Noboru gave him the story as he had it from Kinbei.",
+    "Kyojo completed the examination without a word, and then, sipping the tea that Kinbei had brought, he had the medicine chest handed to him, set out ten doses of two sorts of medicine (ready compounded), and explained how the girl was to be tended and how often she must be dosed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "As soon as",
+      "t": "as soon as ~",
+      "n": "〜するとすぐに。"
+     },
+     {
+      "m": "packs",
+      "t": "pack",
+      "n": "包み。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nurse",
+      "t": "nurse",
+      "n": "看病する。"
+     },
+     {
+      "m": "packets",
+      "t": "packet",
+      "n": "小さな包み。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "doses",
+      "t": "dose",
+      "n": "（薬の）一服。"
+     },
+     {
+      "m": "tended",
+      "t": "tend",
+      "n": "看病する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「すると、なんですかな、その」金兵衛は当惑したように云った、「私どもでこの子供たちの面倒をみる、というわけですかな」",
+   "easy": [
+    "\"Then, well,\" Kinbei said, not knowing what to do, \"you mean that we must take care of these children?\""
+   ],
+   "mid": [
+    "\"Then, that is to say,\" said Kinbei in confusion, \"you mean that we're to look after these children?\""
+   ],
+   "adv": [
+    "\"Then, sir, does this mean,\" said Kinbei, much put out, \"that the looking after of these children falls to us?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "take care of",
+      "t": "take care of ~",
+      "n": "〜の世話をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in confusion",
+      "t": "confusion",
+      "n": "当惑。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "much put out",
+      "t": "put out",
+      "n": "困惑した、迷惑して。"
+     },
+     {
+      "m": "falls to us",
+      "t": "fall to ~",
+      "n": "〜の役目になる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「どうなるかわからぬ」と去定が云った、「町奉行へいって話してみるが、小田原町の長屋で引取ればよし、さもなければ住居のきまるまで、ここで面倒をみることになるかもしれぬ、不承知か」",
+   "easy": [
+    "\"I don't know what will happen,\" Kyojo said.",
+    "\"I will go to the magistrate and talk to him.",
+    "If the people in Odawaracho take them back, that is fine.",
+    "If not, you may have to take care of them here until they have a home.",
+    "Don't you want to?\""
+   ],
+   "mid": [
+    "\"I don't know how it will turn out,\" said Kyojo.",
+    "\"I'm going to go and talk to the town magistrate, and if the row house in Odawaracho takes them, well and good; if not, you may have to look after them here until they have a place to live; do you object?\""
+   ],
+   "adv": [
+    "\"I cannot say how it will turn out,\" said Kyojo.",
+    "\"I am going to the town magistrate to talk to him; if the tenement at Odawaracho will have them, well and good; if not, it may be that they must be looked after here until some dwelling is settled for them — do you object?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "take them back",
+      "t": "take ~ back",
+      "n": "〜を引き取る、戻す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "turn out",
+      "t": "turn out",
+      "n": "（結果が）〜になる。"
+     },
+     {
+      "m": "well and good",
+      "t": "well and good",
+      "n": "それならそれでよい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "dwelling",
+      "t": "dwelling",
+      "n": "住居。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「その」金兵衛は音をさせて唾をのんだ、「いまもこちらの先生に話したところなんですが、私どもはしょうばいもずっと左前、一家の暮しもかつかつのところへ、絶えずこういう厄介を背負いこむので」",
+   "easy": [
+    "\"Well,\" Kinbei said and swallowed loudly.",
+    "\"I just told this doctor, too.",
+    "Our business has been bad for a long time, and we can hardly live ourselves.",
+    "And trouble like this always comes to us.\""
+   ],
+   "mid": [
+    "\"Well...\" Kinbei swallowed audibly.",
+    "\"I was just telling the young doctor here, our business has been going downhill for years, my family can barely scrape by, and on top of that we're constantly getting saddled with troubles like this, so...\""
+   ],
+   "adv": [
+    "\"Well, sir...\" Kinbei swallowed audibly.",
+    "\"I was telling the gentleman here only just now: trade's been going downhill with us all this long while, it's as much as we can do to keep ourselves alive, and then to be forever having this sort of trouble loaded on us...\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hardly",
+      "t": "hardly",
+      "n": "ほとんど〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "audibly",
+      "t": "audibly",
+      "n": "聞こえるほどに。"
+     },
+     {
+      "m": "scrape by",
+      "t": "scrape by",
+      "n": "なんとか暮らす。原文の「かつかつ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "it's as much as we can do to",
+      "t": "it is as much as ~ can do to …",
+      "n": "…するのが精いっぱいだ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「六助は金を残していった」と去定が遮って云った、「死んだらこれであと始末を頼むと云って、五両と二分おれに預けた、ここの旅籠賃は払ってあると聞いたが、そうではなかったのか」",
+   "easy": [
+    "\"Rokusuke left some money,\" Kyojo said, before Kinbei could finish.",
+    "\"He gave me five ryo and two bu to keep, and he asked me to use it to take care of things after he died.",
+    "I heard that he had paid you for his room.",
+    "Is that wrong?\""
+   ],
+   "mid": [
+    "\"Rokusuke left some money,\" Kyojo interrupted.",
+    "\"He left five ryo and two bu in my care, saying that it was for settling his affairs when he died; I heard that his lodging here had been paid for, but wasn't that so?\""
+   ],
+   "adv": [
+    "\"Rokusuke left money,\" said Kyojo, cutting him short.",
+    "\"He placed five ryo and two bu in my hands, and asked that it be used to settle his affairs when he was dead; I was told that he had paid what he owed for his lodging here — was that not the case?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ryo",
+      "t": "ryo",
+      "n": "両（りょう）。昔の金貨の単位。一両は四分（ぶ）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "interrupted",
+      "t": "interrupt",
+      "n": "話を遮る。"
+     },
+     {
+      "m": "settling his affairs",
+      "t": "settle ~'s affairs",
+      "n": "〜の身辺を整理する。原文の「あと始末」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "cutting him short",
+      "t": "cut ~ short",
+      "n": "〜の話を遮る。"
+     },
+     {
+      "m": "was that not the case",
+      "t": "the case",
+      "n": "事実。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「それはその、なんです、へえ」と云って金兵衛は急に顔をあげた、「その、六助さんが金を残していった、と仰しゃるんですか」",
+   "easy": [
+    "\"Well, yes, that is...\" Kinbei said, and then he suddenly looked up.",
+    "\"Did you say that Rokusuke left money?\""
+   ],
+   "mid": [
+    "\"Ah, as to that, well, yes,\" said Kinbei, and suddenly he raised his face: \"Er, did you say that Rokusuke left some money?\""
+   ],
+   "adv": [
+    "\"Ah, now, as to that, sir, well, yes,\" said Kinbei, and all of a sudden his head came up: \"Did I hear you say, sir, that Rokusuke left money?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "looked up",
+      "t": "look up",
+      "n": "顔をあげる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "as to that",
+      "t": "as to ~",
+      "n": "〜については。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "all of a sudden",
+      "t": "all of a sudden",
+      "n": "急に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「そうでなくともおまえに損はさせない」と去定は云った、「しかし不承知なら子供はほかへ預ける」",
+   "easy": [
+    "\"Even if he had not, I would not let you lose money,\" Kyojo said.",
+    "\"But if you don't want to do it, I will leave the children with someone else.\""
+   ],
+   "mid": [
+    "\"Even without that, I wouldn't let you suffer a loss,\" said Kyojo.",
+    "\"But if you're unwilling, I'll leave the children somewhere else.\""
+   ],
+   "adv": [
+    "\"With it or without it, you shall not be the loser,\" said Kyojo.",
+    "\"But if you are unwilling, the children can be placed elsewhere.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "lose money",
+      "t": "lose money",
+      "n": "損をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "suffer a loss",
+      "t": "suffer a loss",
+      "n": "損をする。"
+     },
+     {
+      "m": "unwilling",
+      "t": "unwilling",
+      "n": "気が進まない、不承知の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the loser",
+      "t": "loser",
+      "n": "損をする人。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "金兵衛は面倒をみると答えた。",
+   "easy": [
+    "Kinbei answered that he would take care of them."
+   ],
+   "mid": [
+    "Kinbei replied that he would look after them."
+   ],
+   "adv": [
+    "Kinbei answered that he would look after them."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "answered",
+      "t": "answer",
+      "n": "答える。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "replied",
+      "t": "reply",
+      "n": "答える。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "look after",
+      "t": "look after ~",
+      "n": "〜の面倒をみる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「亭主のほうはどうした」と去定が訊いた、「その富三郎とかいう男だ、まだ捉まらずにいるのか」",
+   "easy": [
+    "\"What about the husband?\" Kyojo asked.",
+    "\"I mean that man called Tomisaburo.",
+    "Have they not caught him yet?\""
+   ],
+   "mid": [
+    "\"What's become of the husband?\" asked Kyojo.",
+    "\"That man Tomisaburo, or whatever his name is; is he still at large?\""
+   ],
+   "adv": [
+    "\"What of the husband?\" asked Kyojo.",
+    "\"This Tomisaburo, or whatever he's called — has he still not been taken?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "caught",
+      "t": "catch",
+      "n": "捕まえる（過去分詞 caught）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "What's become of",
+      "t": "what has become of ~",
+      "n": "〜はどうなったか。"
+     },
+     {
+      "m": "at large",
+      "t": "at large",
+      "n": "捕まらずに、逃亡中で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "been taken",
+      "t": "take",
+      "n": "捕らえる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「さあて、どういうことでしたかな、お縄になったと聞いたように思いますが、まだお縄にはならないということだったかもしれません、つまりこっちはそれどころではなかったわけでして」",
+   "easy": [
+    "\"Let me see, what did he say?",
+    "I think I heard that he was caught.",
+    "But maybe he said that he was not caught yet.",
+    "You see, I had too many other things to think about.\""
+   ],
+   "mid": [
+    "\"Let me see, how was it now; I have a feeling I heard that he'd been arrested, but maybe it was that he hadn't been arrested yet; you see, that was the last thing on my mind.\""
+   ],
+   "adv": [
+    "\"Well, now, how did it go? I've a notion I heard that they had the ropes on him, but then it may have been that they hadn't got the ropes on him yet; the fact is, sir, I'd other things than that to think about.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Let me see",
+      "t": "let me see",
+      "n": "ええと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "arrested",
+      "t": "arrest",
+      "n": "逮捕する。"
+     },
+     {
+      "m": "the last thing on my mind",
+      "t": "the last thing on one's mind",
+      "n": "まったく頭にないこと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "had the ropes on him",
+      "t": "rope",
+      "n": "縄。原文の「お縄になった」＝逮捕された。"
+     },
+     {
+      "m": "notion",
+      "t": "have a notion ~",
+      "n": "〜という気がする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "去定は子供たちのほうを見、一人ずつ名と年を訊いた。哀れさといじらしさとで、かれらをまともに見られないらしい。子供たちはまた容貌いかめしい髯だらけの去定に怖れたようで、幼ない三人は固く身を寄せあったまま、満足には返辞もできなかった。",
+   "easy": [
+    "Kyojo turned to the children and asked their names and ages, one by one.",
+    "They were so poor and so sweet that he could not look straight at them, it seemed.",
+    "The children were afraid of Kyojo, with his hard face and his thick beard.",
+    "The three little ones held each other tightly and could not answer well."
+   ],
+   "mid": [
+    "Kyojo looked toward the children and asked each of them their name and age.",
+    "It seemed that, out of pity and tenderness, he couldn't look straight at them.",
+    "The children, for their part, seemed frightened of the stern-faced, heavily bearded Kyojo, and the three little ones, huddled tightly together, couldn't even give him proper answers."
+   ],
+   "adv": [
+    "Kyojo turned toward the children, and asked the name and age of each in turn.",
+    "So pitiful were they, and so touching, that he seemed unable to look them full in the face.",
+    "The children for their part appeared to be in terror of Kyojo, with his forbidding countenance and his bristling beard; the three little ones, clinging fast together, could scarcely bring out an answer."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "one by one",
+      "t": "one by one",
+      "n": "一人ずつ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "out of pity",
+      "t": "out of ~",
+      "n": "〜の気持ちから。"
+     },
+     {
+      "m": "stern-faced",
+      "t": "stern",
+      "n": "いかめしい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "touching",
+      "t": "touching",
+      "n": "いじらしい、胸を打つ。"
+     },
+     {
+      "m": "forbidding",
+      "t": "forbidding",
+      "n": "いかめしい、怖い。"
+     },
+     {
+      "m": "bristling",
+      "t": "bristling",
+      "n": "（毛が）逆立った、もじゃもじゃの。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「大丈夫だ、心配するな」と去定は怒っているような声で云った、「おっ母さんはすぐに帰って来る、姉さんの病気もすぐに治る、え、おまえたち、大きくなったらなんになる」",
+   "easy": [
+    "\"It's all right, don't worry,\" Kyojo said in a voice that sounded angry.",
+    "\"Your mother will be back very soon, and your sister will get well soon, too.",
+    "So, what do you want to be when you grow up?\""
+   ],
+   "mid": [
+    "\"It's all right, don't worry,\" said Kyojo in an angry-sounding voice.",
+    "\"Your mother will be back right away, and your sister will soon get well, too; so, you children, what are you going to be when you grow up?\""
+   ],
+   "adv": [
+    "\"It's all right, there's no need to worry,\" said Kyojo, in a voice that might have been a scolding.",
+    "\"Your mother will be home directly, and your sister will soon be well — so, then, what are you all going to be when you grow up?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "get well",
+      "t": "get well",
+      "n": "（病気が）治る。"
+     },
+     {
+      "m": "grow up",
+      "t": "grow up",
+      "n": "大きくなる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "angry-sounding",
+      "t": "~-sounding",
+      "n": "〜のように聞こえる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "directly",
+      "t": "directly",
+      "n": "すぐに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "気分をほぐすために云ったらしいが、唐突でもあるしまのぬけた質問である。子供たちは口をつぐんだまま去定を眺めており、去定はその問いのまぬけさかげんに自分ではらを立てたのだろう、心配するなおっ母さんはすぐに帰るぞと云って、顔を赤くしながら立ちあがった。",
+   "easy": [
+    "He probably said it to make them feel better.",
+    "But it was sudden, and it was a silly question.",
+    "The children closed their mouths and only looked at him.",
+    "Kyojo was perhaps angry at himself for asking such a silly thing.",
+    "He said, \"Don't worry, your mother will be back soon,\" and stood up with a red face."
+   ],
+   "mid": [
+    "He seemed to have said it to relax them, but it was an abrupt and foolish question.",
+    "The children stared at Kyojo with their mouths shut, and Kyojo, no doubt angry with himself over the sheer stupidity of the question, said, \"Don't worry, your mother will be back soon,\" and stood up, turning red."
+   ],
+   "adv": [
+    "It was meant, apparently, to put them at their ease; but as a question it was as abrupt as it was fatuous.",
+    "The children gazed at Kyojo with their lips sealed, and Kyojo, enraged in all likelihood at the very fatuity of what he had asked, told them that they were not to worry, their mother would be home directly, and got to his feet with a crimson face."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "silly",
+      "t": "silly",
+      "n": "まぬけな。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "relax",
+      "t": "relax",
+      "n": "（気分を）ほぐす。"
+     },
+     {
+      "m": "abrupt",
+      "t": "abrupt",
+      "n": "唐突な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "put them at their ease",
+      "t": "put ~ at one's ease",
+      "n": "〜をくつろがせる。"
+     },
+     {
+      "m": "fatuous",
+      "t": "fatuous",
+      "n": "まぬけな。"
+     },
+     {
+      "m": "in all likelihood",
+      "t": "in all likelihood",
+      "n": "おそらく。"
+     },
+     {
+      "m": "crimson",
+      "t": "crimson",
+      "n": "真っ赤な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "竹造を養生所へ帰らせた去定は、登を伴れて伝通院の前まで歩き、そこで辻駕籠をひろって、小伝馬町へゆけと命じた。いそげ、とどなったので、駕籠屋の一人がとびあがりそうになったのを、登は見た。",
+   "easy": [
+    "Kyojo sent Takezo back to the clinic.",
+    "He walked with Noboru to the front of the temple, found two kago there, and told the men to go to Kodenmacho.",
+    "\"Hurry!\" he shouted, and Noboru saw one of the men almost jump."
+   ],
+   "mid": [
+    "After sending Takezo back to the clinic, Kyojo walked with Noboru as far as the front of the Denzuin, where he hired palanquins and ordered the bearers to go to Kodenmacho.",
+    "\"Hurry!\" he roared, and Noboru saw one of the bearers nearly jump into the air."
+   ],
+   "adv": [
+    "Having sent Takezo home to the Yojosho, Kyojo walked with Noboru as far as the front of the Denzuin, where he picked up palanquins for hire and ordered them to Kodenmacho.",
+    "\"Be quick!\" he bellowed, and Noboru saw one of the bearers all but leap out of his skin."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "kago",
+      "t": "kago",
+      "n": "駕籠（かご）。人がかついで運ぶ乗り物。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "palanquins",
+      "t": "palanquin",
+      "n": "駕籠。"
+     },
+     {
+      "m": "bearers",
+      "t": "bearer",
+      "n": "かつぐ人。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bellowed",
+      "t": "bellow",
+      "n": "どなる。"
+     },
+     {
+      "m": "leap out of his skin",
+      "t": "leap out of one's skin",
+      "n": "とびあがるほど驚く。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「なにを始めるんだ」と駕籠の中で登はつぶやいた、「いったいどうするつもりなんだ」",
+   "easy": [
+    "\"What is he going to do?\" Noboru said to himself in the kago.",
+    "\"What is his plan?\""
+   ],
+   "mid": [
+    "\"What's he up to?\" muttered Noboru in the palanquin.",
+    "\"What on earth does he intend to do?\""
+   ],
+   "adv": [
+    "\"What is he about to start now?\" muttered Noboru in his palanquin.",
+    "\"What in the world does he mean to do?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "said to himself",
+      "t": "say to oneself",
+      "n": "独り言を言う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "up to",
+      "t": "be up to ~",
+      "n": "〜をたくらんでいる。"
+     },
+     {
+      "m": "What on earth",
+      "t": "what on earth",
+      "n": "いったい何を。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "What in the world",
+      "t": "what in the world",
+      "n": "いったい何を。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "小伝馬町の牢屋へ着くと、去定は奉行に面会を求めた。ここでもよく知られているようすで、取次の者も極めて鄭重だったし、奉行の島田氏は登城しているからといって、代りに出迎えた岡野という同心の態度も慇懃であった。去定は接待へとおるとすぐに、小田原町の五郎兵衛店からおくにという女が入牢している筈であるが、と訊いた。岡野は頷いて、入牢していると答えた。",
+   "easy": [
+    "When they reached the prison in Kodenmacho, Kyojo asked to see the magistrate.",
+    "He seemed to be well known here, too.",
+    "The man at the door was very polite.",
+    "Lord Shimada was at the castle, so an officer named Okano came out in his place, and he was very polite, too.",
+    "As soon as Kyojo was shown into the guest room, he said, \"There should be a woman in prison here called Okuni, from Odawaracho.\"",
+    "Okano nodded and said that she was there."
+   ],
+   "mid": [
+    "When they arrived at the jail in Kodenmacho, Kyojo asked for an interview with the magistrate.",
+    "He seemed to be well known here, too, for the man who received them was extremely respectful, and the officer named Okano, who came out in place of Magistrate Shimada, saying that he had gone to the castle, was courteous as well.",
+    "As soon as he was shown into the reception room, Kyojo said that a woman named Okuni from Gorobe-dana in Odawaracho should be in jail there, and asked if that was so.",
+    "Okano nodded and answered that she was."
+   ],
+   "adv": [
+    "Arrived at the jail in Kodenmacho, Kyojo requested an interview with the magistrate.",
+    "Here, too, it appeared, he was a familiar figure: the usher was deferential in the extreme, and the constable, one Okano, who came to receive them in place of Lord Shimada — his lordship being in attendance at the castle — was no less civil in his bearing.",
+    "No sooner had he been shown into the reception room than Kyojo said that there should be a woman in custody there, Okuni by name, from Gorobe-dana in Odawaracho.",
+    "Okano inclined his head and replied that there was."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "polite",
+      "t": "polite",
+      "n": "ていねいな。"
+     },
+     {
+      "m": "in his place",
+      "t": "in ~'s place",
+      "n": "〜の代わりに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "interview",
+      "t": "interview",
+      "n": "面会。"
+     },
+     {
+      "m": "respectful",
+      "t": "respectful",
+      "n": "うやうやしい、鄭重な。"
+     },
+     {
+      "m": "courteous",
+      "t": "courteous",
+      "n": "礼儀正しい、慇懃な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "deferential",
+      "t": "deferential",
+      "n": "うやうやしい。"
+     },
+     {
+      "m": "constable",
+      "t": "constable",
+      "n": "役人、警吏。原文の「同心（どうしん）」。"
+     },
+     {
+      "m": "in custody",
+      "t": "in custody",
+      "n": "拘留されて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「その女の診察をしたい」と去定は云った、「むろん島田越後どのには話してある、珍らしい病気をもっているので治療ちゅうだったが、与えた薬の効果をしらべたいのだ」",
+   "easy": [
+    "\"I want to examine that woman,\" Kyojo said.",
+    "\"Of course, I have already told Lord Shimada.",
+    "She has a rare illness, and I was treating her.",
+    "I want to see how my medicine has worked.\""
+   ],
+   "mid": [
+    "\"I want to examine that woman,\" said Kyojo.",
+    "\"Naturally I've spoken to Lord Shimada Echigo about it; she has a rare disease that I was treating, and I want to check the effect of the medicine I gave her.\""
+   ],
+   "adv": [
+    "\"I wish to examine the woman,\" said Kyojo.",
+    "\"I have, of course, spoken to Lord Shimada Echigo; she has a rare disease, for which she was under my treatment, and I want to look into the effect of a drug that I gave her.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "worked",
+      "t": "work",
+      "n": "（薬が）効く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "effect",
+      "t": "effect",
+      "n": "効果。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "under my treatment",
+      "t": "under ~'s treatment",
+      "n": "〜の治療を受けて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "岡野は去定の顔をみつめた、「よほど暇どりますか」",
+   "easy": [
+    "Okano looked hard at Kyojo's face.",
+    "\"Will it take a long time?\""
+   ],
+   "mid": [
+    "Okano looked intently at Kyojo's face: \"Will it take very long?\""
+   ],
+   "adv": [
+    "Okano gazed at Kyojo's face: \"Will it be a lengthy business?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "take a long time",
+      "t": "take a long time",
+      "n": "時間がかかる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "intently",
+      "t": "intently",
+      "n": "じっと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "lengthy",
+      "t": "lengthy",
+      "n": "長くかかる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「半刻はかかるまいと思う」",
+   "easy": [
+    "\"I don't think it will take even an hour.\""
+   ],
+   "mid": [
+    "\"I don't think it will take an hour.\""
+   ],
+   "adv": [
+    "\"Not so much as an hour, I should think.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "even",
+      "t": "even",
+      "n": "〜さえも。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "take",
+      "t": "take",
+      "n": "（時間が）かかる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Not so much as",
+      "t": "not so much as ~",
+      "n": "〜さえも…ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「一存でははからいかねますが、新出先生のことですから」岡野はちょっと考えてから云った、「よろしゅうございます、では薬部屋へおいで下さい」",
+   "easy": [
+    "\"I can't decide this alone,\" Okano said.",
+    "\"But because it is you, Dr. Niide...\"",
+    "He thought for a little and then said, \"All right.",
+    "Please come to the medicine room.\""
+   ],
+   "mid": [
+    "\"It isn't something I can decide on my own, but since it's you, Dr. Niide...\" After thinking for a moment, Okano said, \"Very well, then please come to the medicine room.\""
+   ],
+   "adv": [
+    "\"It is hardly for me to decide on my sole discretion; but seeing that it is you, Dr. Niide...\" Okano reflected briefly, and said, \"Very good; if you will come to the dispensary, then.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "decide",
+      "t": "decide",
+      "n": "決める。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on my own",
+      "t": "on one's own",
+      "n": "自分だけで。原文の「一存で」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "discretion",
+      "t": "discretion",
+      "n": "判断、裁量。"
+     },
+     {
+      "m": "seeing that",
+      "t": "seeing that ~",
+      "n": "〜であるからには。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そして彼は自分で案内に立った。",
+   "easy": [
+    "And he showed them the way himself."
+   ],
+   "mid": [
+    "And he led the way himself."
+   ],
+   "adv": [
+    "And he himself went before to show the way."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "showed them the way",
+      "t": "show ~ the way",
+      "n": "〜に道を案内する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "led the way",
+      "t": "lead the way",
+      "n": "先に立って案内する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "went before",
+      "t": "go before",
+      "n": "先に立つ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "廊下を曲っていくと、中庭に面して幾つかの部屋が並んでい、岡野はその端にある一と間へ二人をみちびいた。それは六帖ほどの広さで、片方は造り付けの戸納、片方は壁で、壁際に渋紙で包んだ物が積んであり、その包みから発するらしい一種の、ひなた臭い匂いが、部屋いっぱいにこもっていた。",
+   "easy": [
+    "They went around the corner of the hallway.",
+    "There were some rooms in a row that faced the inner garden, and Okano took them into the last one.",
+    "It was about six mats in size.",
+    "On one side there were cupboards, and on the other a wall, with things wrapped in strong paper piled against it.",
+    "A smell like old, dry things in the sun filled the room, and it seemed to come from them."
+   ],
+   "mid": [
+    "When they turned along the corridor, there were several rooms in a row facing the inner courtyard, and Okano led the two of them into the one at the end.",
+    "It was about six mats in size, with built-in cupboards on one side and a wall on the other, against which things wrapped in waterproofed paper were piled up, and the room was filled with a peculiar sun-baked smell that seemed to come from those packages."
+   ],
+   "adv": [
+    "Where the corridor turned, a number of rooms stood in a row looking on an inner court, and into the last of these Okano ushered the pair.",
+    "It was a room of some six mats, having built-in cupboards along one side and on the other a bare wall, at the foot of which were stacked objects done up in tanned paper; and from these packages, it seemed, there came an odd, sun-baked sort of odor that hung thick in the room."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in a row",
+      "t": "in a row",
+      "n": "一列に並んで。"
+     },
+     {
+      "m": "inner garden",
+      "t": "inner",
+      "n": "内側の。原文の「中庭」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "built-in",
+      "t": "built-in",
+      "n": "造り付けの。"
+     },
+     {
+      "m": "peculiar",
+      "t": "peculiar",
+      "n": "独特の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "ushered",
+      "t": "usher",
+      "n": "案内する。"
+     },
+     {
+      "m": "hung thick",
+      "t": "hang thick",
+      "n": "（においなどが）濃くこもる（過去形 hung）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「係りが島田越後だったのは幸いだ」と去定は口の中で独り言を云った、「これがもし津々井だったら、――あの石頭は梃子でも動くまいからな、島田なら、……なにか云ったか」",
+   "easy": [
+    "\"We are lucky that this is Shimada Echigo's job,\" Kyojo said to himself.",
+    "\"If it were Tsutsui, that man with a head like a stone, nothing would move him.",
+    "But with Shimada...",
+    "Did you say something?\""
+   ],
+   "mid": [
+    "\"It's lucky that the one in charge is Shimada Echigo,\" Kyojo said to himself under his breath.",
+    "\"If it had been Tsutsui, now, that blockhead couldn't be budged with a lever, but with Shimada... did you say something?\""
+   ],
+   "adv": [
+    "\"It's a mercy that the case is Shimada Echigo's,\" Kyojo was saying to himself under his breath.",
+    "\"Had it been Tsutsui, now — wild horses wouldn't shift that stone-headed fellow — but Shimada... did you say something?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nothing would move him",
+      "t": "move",
+      "n": "動かす。原文の「梃子（てこ）でも動くまい」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "blockhead",
+      "t": "blockhead",
+      "n": "石頭、わからずや。"
+     },
+     {
+      "m": "budged",
+      "t": "budge",
+      "n": "動かす。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a mercy",
+      "t": "a mercy",
+      "n": "幸い、ありがたいこと。"
+     },
+     {
+      "m": "wild horses wouldn't",
+      "t": "wild horses wouldn't ~",
+      "n": "どんなことをしても〜しない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「いや」と登は頭を振った。",
+   "easy": [
+    "\"No,\" Noboru said and shook his head."
+   ],
+   "mid": [
+    "\"No,\" said Noboru, shaking his head."
+   ],
+   "adv": [
+    "\"No,\" said Noboru, with a shake of the head."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "shook his head",
+      "t": "shake one's head",
+      "n": "首を振る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "shaking his head",
+      "t": "shake one's head",
+      "n": "首を振る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a shake of the head",
+      "t": "shake",
+      "n": "振ること。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "去定はいま夢からさめたような眼つきで、しげしげと登の顔を見まもり、なにか云いそうにしたが、憤然とした表情で口をつぐんだ、――まもなく岡野がおくにを伴れて来、終ったら知らせてくれと云って、おくにを置いて去っていった。",
+   "easy": [
+    "Kyojo looked at Noboru's face for a long time, as if he had just woken from a dream.",
+    "He was about to say something, but he closed his mouth with an angry look.",
+    "Soon Okano brought Okuni.",
+    "He asked them to tell him when they finished, and then he left her there and went away."
+   ],
+   "mid": [
+    "With eyes that looked as if he had just awakened from a dream, Kyojo gazed long at Noboru's face and seemed about to say something, but then he shut his mouth with an indignant expression.",
+    "Before long Okano brought Okuni in, asked them to let him know when they were finished, and went away, leaving her there."
+   ],
+   "adv": [
+    "With the look of a man that instant roused from a dream, Kyojo studied Noboru's face at length, and seemed on the point of speaking, but with an air of indignation he shut his mouth.",
+    "Before long Okano came with Okuni, and asking that they would let him know when they had done, he left her with them and withdrew."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "about to",
+      "t": "be about to ~",
+      "n": "〜しようとしている。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "awakened from",
+      "t": "awaken from ~",
+      "n": "〜から覚める。"
+     },
+     {
+      "m": "indignant",
+      "t": "indignant",
+      "n": "憤然とした。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "roused from",
+      "t": "rouse ~ from …",
+      "n": "〜を…から目覚めさせる。"
+     },
+     {
+      "m": "on the point of",
+      "t": "on the point of ~ing",
+      "n": "まさに〜しようとして。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「こっちへ寄れ」と去定はおくにに云った、「おれは新出去定という医者で、おまえの父だという六助の治療をしていた者だ、おまえをここから出してやろうと思ってきたのだ、こっちへ寄って事情を話してくれ」",
+   "easy": [
+    "\"Come here,\" Kyojo said to Okuni.",
+    "\"I'm a doctor, and my name is Niide Kyojo.",
+    "I treated Rokusuke, who you say is your father.",
+    "I have come because I want to get you out of here.",
+    "Come closer and tell me what happened.\""
+   ],
+   "mid": [
+    "\"Come over here,\" Kyojo said to Okuni.",
+    "\"I'm a doctor named Niide Kyojo, and I was the one treating Rokusuke, who is said to be your father; I've come because I want to get you out of here, so come closer and tell me the circumstances.\""
+   ],
+   "adv": [
+    "\"Come over here,\" said Kyojo to Okuni.",
+    "\"I am a physician, Niide Kyojo by name, and it was I who had the care of Rokusuke, your father, as you say he was; I have come here because I mean to get you out; come closer, and tell me how it all came about.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "get you out of here",
+      "t": "get ~ out of …",
+      "n": "〜を…から出す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "circumstances",
+      "t": "circumstance",
+      "n": "事情。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "how it all came about",
+      "t": "come about",
+      "n": "（事が）起こる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}
