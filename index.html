@@ -62,6 +62,21 @@
   .ghead h1 { margin: 0; font-size: 26px; line-height: 1.2; }
   .ghead .meta { color: var(--muted); font-size: 13px; }
   .gabout { margin: 0; font-size: 15px; }
+  .ep { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: clip; }
+  .ep summary { display: flex; align-items: center; gap: 12px; padding: 14px 18px; min-height: 64px; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
+  .ep summary::-webkit-details-marker { display: none; }
+  .ep summary::after { content: "›"; margin-left: auto; font-size: 26px; line-height: 1; color: var(--accent); transform: rotate(90deg); transition: transform .15s; }
+  .ep[open] summary::after { transform: rotate(-90deg); }
+  @media (prefers-reduced-motion: reduce) { .ep summary::after { transition: none; } }
+  .ep[open] summary { background: var(--accent-soft); }
+  .ep summary:focus-visible { outline-offset: -3px; }
+  .ep-t b { display: block; font-size: 20px; line-height: 1.35; }
+  .ep-t small { display: block; font-size: 13px; color: var(--muted); }
+  .ch { padding: 14px 18px 16px; border-top: 1px solid var(--line); }
+  .ch h2 { margin: 0; font-size: 18px; line-height: 1.3; }
+  .ch p { margin: 4px 0 10px; font-size: 15px; }
+  .ch .bmline { margin: -4px 0 10px; }
+  .ch .row { display: flex; flex-wrap: wrap; gap: 8px; }
   .storage { font-size: 13px; color: var(--muted); margin: 4px 2px 12px; }
   .status, .bmline { font-size: 13px; color: var(--muted); }
   .bmline { margin: -4px 0 10px; }
@@ -73,6 +88,7 @@
   .toprow { flex: 1 1 100%; display: flex; align-items: center; gap: 8px; }
   .toprow .tabs { margin-right: auto; }
   .back { font-size: 24px; min-width: 48px; height: 48px; justify-content: center; padding: 0; }
+  .home svg { width: 24px; height: 24px; fill: currentColor; }
   .fsz { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
   .fsz button { border: 0; background: var(--bg); min-width: 48px; height: 48px; font-weight: 700; cursor: pointer; padding: 0 6px; }
   .fsz button + button { border-left: 1px solid var(--line); }
@@ -157,6 +173,13 @@
     .ctrls { flex: 1 1 auto; justify-content: space-between; }
     .speeds { flex: 1 1 100%; } .speeds button { flex: 1; min-width: 0; }
   }
+  @media (max-width: 430px) {   /* ‹, home, levels, text size and fold share one row on a phone */
+    .toprow { gap: 5px; }
+    .tabs button { padding: 0 5px; font-size: 14px; }
+    .toprow .back, .toprow .fold { min-width: 40px; width: 40px; }
+    .fsz button { min-width: 36px; padding: 0 2px; }
+  }
+  @media (max-width: 345px) { .toprow .back, .toprow .fold { min-width: 34px; width: 34px; } .tabs button { padding: 0 3px; } .fsz .lg { font-size: 17px; } }
   .wakenote { display: block; margin-top: 4px; font-size: 13px; }
 
   /* ---------- listening mode: black, dim, few pixels lit (saves power on OLED screens) ---------- */
@@ -325,7 +348,8 @@
 <section id="reader" hidden>
   <div id="pbar"><div class="wrap pb">
     <div class="toprow">
-      <button class="btn back" id="back" aria-label="作品一覧へ戻る">‹</button>
+      <button class="btn back" id="back" aria-label="章えらびへ戻る">‹</button>
+      <button class="btn back home" data-home aria-label="ホーム画面へ戻る" title="ホームへ"><svg viewBox="0 0 24 24"><path d="M12 3 2.5 11.2l1.3 1.5L5 11.7V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1v-8.3l1.2 1 1.3-1.5z"/></svg></button>
       <div class="tabs" role="group" aria-label="レベル">
         <button data-lv="easy">簡単</button><button data-lv="mid">中級</button><button data-lv="adv">上級</button>
       </div>
@@ -356,7 +380,7 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルごとに記憶され、レベルを切り替えるとそのレベルのしおりの文に移ります（まだ読んでいないレベルでは最初の文）。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、再生・速さなどのボタンが上に出ます（<b>✕ 閉じる</b>で隠れます）。左上の<b>‹</b>で章えらび、<b>家のボタン</b>でホームに戻ります。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かします。しおりの文がわからないときは、文の後ろの<b>🤔 理解できない</b>を押すと、数日後にその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。送った文の語数は「読んだ語数」、音声で最後まで聞いた文の語数は「聞いた語数」として、レベルごとに<b>📊 学習記録</b>に記録されます。しおりはレベルごとに記憶され、レベルを切り替えるとそのレベルのしおりの文に移ります（まだ読んでいないレベルでは最初の文）。文字の大きさは上の <b>A− / A+</b> で変えられます。再生中に<b>🎧 聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <div class="nextpart" id="nextPart" hidden></div>
     <footer id="src"></footer>
@@ -608,6 +632,11 @@ async function paintStorage() {
     const n = g.parts.filter(w => size[w.id]).length, b = g.parts.reduce((t, w) => t + size[w.id], 0);
     e.textContent = n ? `オフライン保存：${n}章（${mb(b)}）` : '';
   }
+  for (const g of groups()) for (const e of episodes(g)) {
+    const s = $(`[data-esize="${e.id}"]`); if (!s) continue;
+    const n = e.chapters.filter(c => size[c.w.id]).length;
+    s.textContent = n ? `・保存済み ${n}章（${mb(e.chapters.reduce((a, c) => a + size[c.w.id], 0))}）` : '';
+  }
   el.textContent = total ? `この端末に保存している音声：合計 ${mb(total)}` : '';
   el.hidden = !total;
 }
@@ -646,6 +675,19 @@ function groups() {
   }
   return out;
 }
+// The stories (話) of a book: "第一話 狂女の話 (一)" is chapter (一) of the story "第一話 狂女の話".
+function episodes(g) {
+  const out = [];
+  for (const w of g.parts) {
+    const m = /^(.*\S)\s*(\([^()]+\))$/.exec(w.part), name = m ? m[1] : w.part;
+    let e = out.find(x => x.name === name);
+    if (!e) out.push(e = { id: w.id, name, chapters: [] });
+    e.chapters.push({ w, label: m ? m[2] : w.part });
+  }
+  return out;
+}
+const countText = g => { const n = episodes(g).length; return `${n > 1 ? `全${n}話・` : '全'}${g.parts.length}章`; };
+let cameFrom = null;   // chapter that was just open in the reader: its story is shown open in the menu
 const groupOf = id => groups().find(g => g.parts.some(w => w.id === id));
 function showLibrary(groupId) {
   if (listening) setListen(false);
@@ -665,42 +707,55 @@ function showLibrary(groupId) {
   $('#hero').hidden = !!g; res.hidden = res.hidden || !!g;
   $('#storage').hidden = true;
   if (g) {
-    // One title: its chapters.
+    // One title: its stories; tapping a story opens its chapters below it.
+    const eps = episodes(g);
     document.title = `${g.title} — 名作で英語`;
     $('#works').innerHTML = `<div class="ghead">
         <button class="btn back" data-home aria-label="作品一覧へ戻る">‹</button>
-        <div><h1>${esc(g.title)}</h1><div class="meta">${esc(g.author)} ／ 全${g.parts.length}章</div></div>
+        <div><h1>${esc(g.title)}</h1><div class="meta">${esc(g.author)} ／ ${countText(g)}</div></div>
       </div>
-      ${g.about ? `<p class="gabout">${esc(g.about)}</p>` : ''}` + g.parts.map(w => {
-      const b = all[w.id];
-      return `<article class="work">
-        <h2>${esc(w.part)}</h2>
-        <p>${esc(w.desc)}</p>
-        ${b ? `<div class="bmline">🔖 しおり：${esc(bmLabel(b))}</div>` : ''}
-        <div class="row">
-          <a class="btn primary" href="#${esc(w.id)}">${b ? '続きから読む' : '読む'}</a>
-        </div>
-        <div class="dl" role="group" aria-label="音声をオフライン用に保存">
-          <span class="dl-h">音声をオフライン用に保存（✓ を押すと削除）</span>
-          ${LEVELS.map(lv => `<button class="btn" data-save="${esc(w.id)}" data-slv="${lv}">⬇ ${LV_NAME[lv]}</button>`).join('')}
-          <span class="status" data-status="${esc(w.id)}" role="status"></span>
-        </div>
-      </article>`;
+      ${g.about ? `<p class="gabout">${esc(g.about)}</p>` : ''}` + eps.map(e => {
+      const marks = e.chapters.filter(c => all[c.w.id]).sort((a, b) => all[b.w.id].at - all[a.w.id].at), m = marks[0];
+      const open = eps.length === 1 || e.chapters.some(c => c.w.id === cameFrom);
+      return `<details class="ep"${open ? ' open' : ''}>
+        <summary><span class="ep-t"><b>${esc(e.name)}</b>
+          <small>全${e.chapters.length}章<span data-esize="${esc(e.id)}"></span></small>
+          ${m ? `<small>🔖 ${e.chapters.length > 1 ? esc(m.label) + '　' : ''}${esc(bmLabel(all[m.w.id]))}</small>` : ''}</span></summary>
+        <div class="ep-in">${e.chapters.map(({ w, label }) => {
+        const b = all[w.id];
+        return `<article class="ch" data-ch="${esc(w.id)}">
+          <h2>${esc(label)}</h2>
+          <p>${esc(w.desc)}</p>
+          ${b ? `<div class="bmline">🔖 しおり：${esc(bmLabel(b))}</div>` : ''}
+          <div class="row">
+            <a class="btn primary" href="#${esc(w.id)}" aria-label="${esc(w.part)}を${b ? '続きから読む' : '読む'}">${b ? '続きから読む' : '読む'}</a>
+          </div>
+          <div class="dl" role="group" aria-label="${esc(w.part)}の音声をオフライン用に保存">
+            <span class="dl-h">音声をオフライン用に保存（✓ を押すと削除）</span>
+            ${LEVELS.map(lv => `<button class="btn" data-save="${esc(w.id)}" data-slv="${lv}">⬇ ${LV_NAME[lv]}</button>`).join('')}
+            <span class="status" data-status="${esc(w.id)}" role="status"></span>
+          </div>
+        </article>`;
+      }).join('')}</div>
+      </details>`;
     }).join('');
-    scrollTo(0, 0);
+    const from = cameFrom && $(`[data-ch="${cameFrom}"]`);
+    scrollTo(0, from ? Math.max(0, from.getBoundingClientRect().top + scrollY - 80) : 0);
   } else {
     // Home: one card per title.
+    cameFrom = null;
     $('#works').innerHTML = groups().map(g => {
       const marks = g.parts.filter(w => all[w.id]).sort((a, b) => all[b.id].at - all[a.id].at);
       const m = marks[0];
       return `<a class="work gcard" href="#w/${esc(g.id)}">
         <h2>${esc(g.title)}</h2>
-        <div class="meta">${esc(g.author)} ／ 全${g.parts.length}章</div>
+        <div class="meta">${esc(g.author)} ／ ${countText(g)}</div>
         ${g.about ? `<p>${esc(g.about)}</p>` : ''}
         ${m ? `<div class="bmline">🔖 しおり：${esc(m.part)}　${esc(bmLabel(all[m.id]))}</div>` : ''}
         <div class="row"><span class="btn primary">章を選ぶ ›</span><span class="status" data-gsize="${esc(g.id)}"></span></div>
       </a>`;
     }).join('');
+    scrollTo(0, 0);
   }
   paintStorage().catch(() => {});
   showInstallTip();
@@ -729,6 +784,7 @@ async function showReader(id) {
   $('#library').hidden = true; $('#stats').hidden = true; $('#reader').hidden = false; setSpeaking(false);
   level = store.get(id + '-lv') || bmAll()[id]?.level || 'easy';
   const b = bmOf(id, level);
+  cameFrom = id;
   document.title = `${story.title} — 名作で英語`;
   $('#rTitle').innerHTML = `${esc(story.title)}<small>${esc(story.author)}</small>`;
   renderReader(b ? { p: b.p, s: b.s } : null);

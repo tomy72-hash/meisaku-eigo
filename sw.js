@@ -2,7 +2,7 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved only by the page's per-level save buttons (never just by playing), and then
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v32';
+const VERSION = 'v33';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v5';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v5: constant bitrate, exact jumps to a sentence)
 const SHELL_FILES = [
