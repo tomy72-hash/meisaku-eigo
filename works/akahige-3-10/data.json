@@ -1,0 +1,1164 @@
+{
+ "id": "akahige-3-10",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (十)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "それから二年、太吉という子供も生れて、その男との生活も、それなりにおちついて来たと思ったとき、浅草寺で佐八と出会った。",
+   "easy": [
+    "Two years passed.",
+    "The child, Takichi, was born, and her life with the man began to feel settled in its own way.",
+    "Just when she thought so, she met Sahachi at the Sensoji temple."
+   ],
+   "mid": [
+    "Two years went by, the child Takichi was born, and just when she thought that life with that man, too, had settled down in its own way, she ran into Sahachi at Sensoji temple."
+   ],
+   "adv": [
+    "Two years went by, and the child Takichi was born; and just when it seemed to her that life with the man, too, had after its own fashion come to rest, she met with Sahachi at the Sensoji."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "settled",
+      "t": "settled",
+      "n": "落ちついた。"
+     },
+     {
+      "m": "in its own way",
+      "t": "in one's own way",
+      "n": "それなりに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ran into",
+      "t": "run into ~",
+      "n": "〜に偶然出会う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "after its own fashion",
+      "t": "after one's own fashion",
+      "n": "それなりに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかは眼がさめたように思ったという。長いこと眠っていて、そのときふっと眼がさめたような気持だった。神隠しにあった者がひょいと自分の家へ帰った、とでもいうような気持で、火事からあとのことは、現実のものではないように感じられてきた。",
+   "easy": [
+    "Onaka said that it felt as if her eyes had opened.",
+    "She had been asleep for a long time, and then she suddenly woke up.",
+    "In old stories, a spirit takes a person away, and one day that person is suddenly home again.",
+    "She felt like that.",
+    "Everything that happened after the fire began to feel as if it were not real."
+   ],
+   "mid": [
+    "Onaka said that it was as if she had awakened.",
+    "It felt as though she had been asleep for a long time and at that moment had suddenly opened her eyes.",
+    "It was like the feeling of someone who has been spirited away and one day finds himself back in his own home, and everything after the fire began to seem unreal to her."
+   ],
+   "adv": [
+    "It was, Onaka said, as if her eyes had come open.",
+    "It was as if she had lain a long while asleep, and then and there had all at once awakened.",
+    "She was like one who has been spirited away, and who of a sudden is home again; and all that had come after the fire began to seem to her a thing that had never really been."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "woke up",
+      "t": "wake up",
+      "n": "眼がさめる。"
+     },
+     {
+      "m": "spirit",
+      "t": "spirit",
+      "n": "精霊、神。原文の「神隠し」の説明。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "awakened",
+      "t": "awaken",
+      "n": "眼がさめる。"
+     },
+     {
+      "m": "spirited away",
+      "t": "spirit ~ away",
+      "n": "〜を神隠しにする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "of a sudden",
+      "t": "of a sudden",
+      "n": "ふいに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "――いまでもそうなの、いまこうして話しているのがあたしだということはわかるけれど、ほかに良人や子供を持った自分がいるとは、どうしても考えられないのよ。",
+   "easy": [
+    "\"I feel like that even now.",
+    "I know that this is me, talking to you here.",
+    "But there is another me with a husband and a child, and I just can't believe it.\""
+   ],
+   "mid": [
+    "\"It's like that even now; I know that it's me talking to you like this, but I simply can't believe that there's another me somewhere who has a husband and a child.\""
+   ],
+   "adv": [
+    "\"It's so with me even now; that this is I, sitting here and talking to you, I can tell; but that there should be somewhere another I, with a husband and a child, I can't, do what I will, believe.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "husband",
+      "t": "husband",
+      "n": "夫。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "simply can't",
+      "t": "simply can't ~",
+      "n": "どうしても〜できない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "do what I will",
+      "t": "do what one will",
+      "n": "どうしても。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そう云っておなかは身もだえをした。",
+   "easy": [
+    "As Onaka said this, her whole body twisted with pain."
+   ],
+   "mid": [
+    "Saying this, Onaka writhed in anguish."
+   ],
+   "adv": [
+    "And as she said it, Onaka's whole body writhed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "twisted",
+      "t": "twist",
+      "n": "よじれる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "writhed",
+      "t": "writhe",
+      "n": "身もだえする。"
+     },
+     {
+      "m": "anguish",
+      "t": "anguish",
+      "n": "苦悩。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "writhed",
+      "t": "writhe",
+      "n": "身もだえする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――あたしそれで、あなたのところへ帰って来たの、わかってくれるわね、あなた、あたし帰って来たのよ。",
+   "easy": [
+    "\"So I came back to you.",
+    "You understand, don't you?",
+    "I have come home to you.\""
+   ],
+   "mid": [
+    "\"That's why I've come back to you; you understand, don't you, dear? I've come back.\""
+   ],
+   "adv": [
+    "\"And so I've come home to you; you do understand, don't you? My dear, I've come home.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "come home",
+      "t": "come home",
+      "n": "（家に）帰ってくる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "come back",
+      "t": "come back",
+      "n": "帰ってくる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "come home",
+      "t": "come home",
+      "n": "（家に）帰ってくる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――それは本気で云うのか。",
+   "easy": [
+    "\"Do you really mean that?\""
+   ],
+   "mid": [
+    "\"Do you mean that seriously?\""
+   ],
+   "adv": [
+    "\"Are you in earnest?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "mean",
+      "t": "mean ~",
+      "n": "本気で〜と言う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "seriously",
+      "t": "seriously",
+      "n": "本気で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in earnest",
+      "t": "in earnest",
+      "n": "本気で。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――抱いてちょうだい。",
+   "easy": [
+    "\"Hold me.\""
+   ],
+   "mid": [
+    "\"Hold me.\""
+   ],
+   "adv": [
+    "\"Hold me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Hold",
+      "t": "hold",
+      "n": "抱く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Hold",
+      "t": "hold",
+      "n": "抱く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Hold",
+      "t": "hold",
+      "n": "抱く。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――また向うへ戻りたくなるんじゃあないのか。",
+   "easy": [
+    "\"Won't you want to go back there again?\""
+   ],
+   "mid": [
+    "\"Won't you start wanting to go back there again?\""
+   ],
+   "adv": [
+    "\"You'll not be wanting to go back there again?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "go back",
+      "t": "go back",
+      "n": "戻る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "go back",
+      "t": "go back",
+      "n": "戻る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "go back",
+      "t": "go back",
+      "n": "戻る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――お願いよ、抱いて。",
+   "easy": [
+    "\"Please, hold me.\""
+   ],
+   "mid": [
+    "\"Please, hold me.\""
+   ],
+   "adv": [
+    "\"I beg of you; hold me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Please",
+      "t": "please",
+      "n": "お願いだから。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Please",
+      "t": "please",
+      "n": "お願いだから。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "I beg of you",
+      "t": "I beg of you.",
+      "n": "お願いです。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八はそっと、おなかを抱きよせた。おなかは片手でなにかを直し、それから双の腕を佐八に掛けて、力いっぱい抱きつき、同時に「ひ」と短く、するどい悲鳴をあげた。",
+   "easy": [
+    "Sahachi gently took Onaka in his arms.",
+    "With one hand, Onaka moved something into place.",
+    "Then she put both arms around Sahachi and held him with all her strength.",
+    "At the same time, she gave a short, sharp cry."
+   ],
+   "mid": [
+    "Sahachi gently drew Onaka to him.",
+    "With one hand Onaka adjusted something, and then she put both arms around Sahachi and embraced him with all her might, and at the same moment she let out a short, sharp cry."
+   ],
+   "adv": [
+    "Sahachi softly drew Onaka into his arms.",
+    "With one hand Onaka set something to rights; then, flinging both arms about Sahachi, she clasped him with all her might, and in the same instant gave a cry, brief and piercing."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sharp cry",
+      "t": "sharp",
+      "n": "鋭い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "adjusted",
+      "t": "adjust",
+      "n": "直す、整える。"
+     },
+     {
+      "m": "embraced",
+      "t": "embrace",
+      "n": "抱きしめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "set something to rights",
+      "t": "set ~ to rights",
+      "n": "〜を直す。"
+     },
+     {
+      "m": "piercing",
+      "t": "piercing",
+      "n": "するどい、突き刺すような。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――放さないで。",
+   "easy": [
+    "\"Don't let me go.\""
+   ],
+   "mid": [
+    "\"Don't let go of me.\""
+   ],
+   "adv": [
+    "\"Don't let me go.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "let me go",
+      "t": "let ~ go",
+      "n": "〜を放す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "let go of",
+      "t": "let go of ~",
+      "n": "〜を放す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "let me go",
+      "t": "let ~ go",
+      "n": "〜を放す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかはしがみついたまま云った。",
+   "easy": [
+    "Onaka said this and still held on to him."
+   ],
+   "mid": [
+    "Onaka said this, still clinging to him."
+   ],
+   "adv": [
+    "Clinging to him still, Onaka said it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "held on to",
+      "t": "hold on to ~",
+      "n": "〜にしがみつく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "clinging to",
+      "t": "cling to ~",
+      "n": "〜にしがみつく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Clinging to",
+      "t": "cling to ~",
+      "n": "〜にしがみつく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――あたしを放さないで。",
+   "easy": [
+    "\"Please don't let me go.\""
+   ],
+   "mid": [
+    "\"Please, don't let go of me.\""
+   ],
+   "adv": [
+    "\"Never let me go.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "let me go",
+      "t": "let ~ go",
+      "n": "〜を放す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "let go of",
+      "t": "let go of ~",
+      "n": "〜を放す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Never",
+      "t": "never",
+      "n": "決して〜ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そしておなかは絶息した。",
+   "easy": [
+    "And then Onaka stopped breathing."
+   ],
+   "mid": [
+    "And Onaka breathed her last."
+   ],
+   "adv": [
+    "And Onaka breathed no more."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "breathing",
+      "t": "breathe",
+      "n": "息をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "breathed her last",
+      "t": "breathe one's last",
+      "n": "息をひきとる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "breathed no more",
+      "t": "no more",
+      "n": "もはや〜ない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「左の乳の下を、匕首で一と突きでした」と佐八は云った、「医者を呼ぶまでもない、一と突きで即死です、……これでもうおわかりでしょう、あいつは放さないでくれと云いました、私も放したくはなかった、いちどはその匕首を手に取ってみたが、おなかのやつが死んではいけないと云っているようで、死ぬことは諦めました、そして、そうです」",
+   "easy": [
+    "\"She had a short knife, and it went in under her left breast,\" said Sahachi.",
+    "\"There was no need to call a doctor.",
+    "She died at once.",
+    "Now I'm sure you understand.",
+    "She said, 'Don't let me go.'",
+    "And I did not want to let her go, either.",
+    "Once I took the knife in my own hand.",
+    "But it seemed that Onaka was telling me, 'You must not die.'",
+    "So I gave up the idea of dying, and then... yes...\""
+   ],
+   "mid": [
+    "\"It was a single thrust of a dagger, under the left breast,\" said Sahachi.",
+    "\"There was no need to call a doctor; she died instantly from that one thrust... Now you'll have understood, I'm sure; she told me not to let go of her, and I didn't want to let go of her either; once I did take that dagger in my hand, but it was as if Onaka were telling me that I mustn't die, so I gave up the idea of dying, and then, yes...\""
+   ],
+   "adv": [
+    "\"It was under the left breast; a dagger, and one thrust of it,\" said Sahachi.",
+    "\"No call to send for a doctor; one thrust, and she was gone... By now you'll have seen how it is; she bade me not let her go, and I'd no wish to let her go; once I did take that dagger in my hand, but it seemed as if she was telling me that I mustn't die, and so I gave up the thought of dying, and then, yes...\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at once",
+      "t": "at once",
+      "n": "すぐに。"
+     },
+     {
+      "m": "gave up",
+      "t": "give up",
+      "n": "諦める。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "dagger",
+      "t": "dagger",
+      "n": "短刀。原文の「匕首（あいくち）」。"
+     },
+     {
+      "m": "instantly",
+      "t": "instantly",
+      "n": "即座に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "No call to",
+      "t": "no call to ~",
+      "n": "〜する必要はない。"
+     },
+     {
+      "m": "bade",
+      "t": "bid",
+      "n": "頼む、命じる（過去形 bade）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "佐八は咳こんだ。躰力が消耗しきっているため、躯を折り曲げ、枕を両手で掴んで、いまにも息が絶えるかと思うほど、苦しげに咳いった。登はすり寄って、骨のあらわな背を撫でてやり、咳がおさまるのを待って、そっと水をすすらせた。「そうです」佐八は暫くして、しゃがれた弱よわしい声で云った、「昨日この裏で掘り出されたのが、おなかです、崖崩れのあるまえには、あそこが私の仕事場でした、私は仕事場の下におなかを埋めて、ずっといっしょにくらして来たのです」",
+   "easy": [
+    "Sahachi began to cough.",
+    "He had no strength left.",
+    "His body bent forward, he held the pillow with both hands, and he coughed so hard that it seemed he might die at any moment.",
+    "Noboru moved close and rubbed his bony back.",
+    "He waited until the coughing stopped, and then he gently gave him a little water.",
+    "\"Yes,\" said Sahachi after a while in a weak, rough voice.",
+    "\"The bones they dug up behind here yesterday are Onaka's.",
+    "Before the cliff fell, my workroom was there.",
+    "I put Onaka in the ground under my workroom, and I have lived with her all this time.\""
+   ],
+   "mid": [
+    "Sahachi broke into a fit of coughing.",
+    "Because his strength was completely exhausted, he bent double, clutched the pillow with both hands, and coughed so painfully that it seemed his breath might give out at any moment.",
+    "Noboru moved close to him, stroked his back, where the bones stood out, waited for the coughing to subside, and gently let him sip some water.",
+    "\"Yes,\" said Sahachi after a while in a hoarse, feeble voice, \"the one they dug up at the back here yesterday is Onaka; before the landslide that was where my workshop was; I buried Onaka under the workshop, and I've been living together with her ever since.\""
+   ],
+   "adv": [
+    "Sahachi was seized with coughing.",
+    "His strength was spent to the last, and doubled over, clutching the pillow in both hands, he coughed in such anguish that one would have thought each breath must be the end of him.",
+    "Noboru drew close, and stroked the back where the bones stood bare, and when the fit had passed off gently gave him water to sip.",
+    "\"Yes,\" said Sahachi after some time, in a voice cracked and faint, \"her they dug up behind here yesterday, that's Onaka; before the slide came down, that was where I had my workshop; I buried her beneath it, and we've been living together, she and I, all along.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rubbed",
+      "t": "rub",
+      "n": "さする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "exhausted",
+      "t": "exhausted",
+      "n": "使いはたされた。"
+     },
+     {
+      "m": "bent double",
+      "t": "bend double",
+      "n": "体を折り曲げる。"
+     },
+     {
+      "m": "subside",
+      "t": "subside",
+      "n": "おさまる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "seized with",
+      "t": "be seized with ~",
+      "n": "〜におそわれる。"
+     },
+     {
+      "m": "fit",
+      "t": "fit",
+      "n": "発作。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "近所の人たちにしたことは、おなかに対する供養の気持だった。決して感謝されたり、褒められたりするいわれはない。おなかの良人や子供がどうなったかは知らないが、自分はかれらに悲しいおもいをさせ、おなかを殺したも同然である。いつかはこの事実のあばかれるときが来るだろう、それまではおなかへの供養と、自分の罪ほろぼしのために、少しでも人の役に立ってゆきたいと思った。",
+   "easy": [
+    "What he did for his neighbors, he did for Onaka's soul.",
+    "\"Nobody should thank me or praise me,\" he said.",
+    "\"I don't know what happened to her husband and her child.",
+    "But I gave them great sadness, and it is the same as if I had killed Onaka myself.",
+    "I always thought that one day people would find out the truth.",
+    "Until then, I wanted to be useful to people, even a little.",
+    "I did it for Onaka's soul, and to pay for what I did wrong.\""
+   ],
+   "mid": [
+    "What he had done for his neighbors had been done as an offering for the repose of Onaka's soul.",
+    "There was no reason at all why he should be thanked or praised.",
+    "He didn't know what had become of Onaka's husband and child, but he had brought sorrow on them, and it was the same as if he had killed Onaka.",
+    "The time would surely come some day when this fact would be brought to light; until then, for the repose of Onaka's soul and to atone for his own sin, he had wanted to go on being of some use to people, however little."
+   ],
+   "adv": [
+    "All that he had done for his neighbors had been done by way of prayer for Onaka's soul.",
+    "There was no ground whatever for his being thanked, or for his being praised.",
+    "What had become of Onaka's husband and child he did not know, but he had brought grief upon them, and he had as good as killed Onaka himself.",
+    "The day would come when it was all laid bare; and until that day, for the peace of her soul, and in expiation of his own guilt, he had wished to be of what little use he might to others."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "soul",
+      "t": "soul",
+      "n": "魂。"
+     },
+     {
+      "m": "useful",
+      "t": "useful",
+      "n": "役に立つ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "the repose of",
+      "t": "the repose of one's soul",
+      "n": "魂の安らぎ。原文の「供養」。"
+     },
+     {
+      "m": "atone for",
+      "t": "atone for ~",
+      "n": "〜の罪をつぐなう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "laid bare",
+      "t": "lay ~ bare",
+      "n": "〜をあばく。"
+     },
+     {
+      "m": "expiation",
+      "t": "expiation",
+      "n": "罪ほろぼし。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「迎えが来た、と云ったのはこういうわけだったのです」と佐八は云った、「――昨日、裏で人の騒ぐ声を聞いたとき、私はああそうかと思いました、おなかが迎えに来た、これで本当に二人がいっしょになれる、これでやっと安楽になれるんだって」",
+   "easy": [
+    "\"I told you that someone came to take me.",
+    "This is what I meant,\" said Sahachi.",
+    "\"Yesterday, when I heard the noise of people at the back, I thought, 'Ah, so that's it.",
+    "Onaka has come to take me.",
+    "Now the two of us can really be together.",
+    "Now at last I can have peace.'\""
+   ],
+   "mid": [
+    "\"This is what I meant when I said that someone had come to fetch me,\" said Sahachi.",
+    "\"When I heard the people making a commotion out back yesterday, I thought, 'Ah, so that's it: Onaka's come to fetch me; now the two of us can truly be together; now at last I can be at ease.'\""
+   ],
+   "adv": [
+    "\"So that was what I meant, when I told you I'd been sent for,\" said Sahachi.",
+    "\"When I heard them shouting behind there yesterday, 'Ah,' I thought, 'so that's it; Onaka's come for me; now we can be together, the two of us, in very truth; now I can have rest at last.'\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "meant",
+      "t": "mean",
+      "n": "意味する（過去形 meant）。"
+     },
+     {
+      "m": "peace",
+      "t": "peace",
+      "n": "安らぎ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "commotion",
+      "t": "commotion",
+      "n": "騒ぎ。"
+     },
+     {
+      "m": "at ease",
+      "t": "at ease",
+      "n": "安楽で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in very truth",
+      "t": "in very truth",
+      "n": "本当に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "上り框にごろ寝をしていた平吉が、とつぜん唸り声をあげ、水を持って来い、とばかげた高声で喚きだした。",
+   "easy": [
+    "Heikichi was sleeping on the floor by the door.",
+    "Suddenly he groaned and began to shout in a very loud voice, \"Bring me some water!\""
+   ],
+   "mid": [
+    "Heikichi, who had been sleeping where he lay by the entrance, suddenly let out a groan and began to bawl in an absurdly loud voice, \"Bring me some water!\""
+   ],
+   "adv": [
+    "Heikichi, asleep where he had dropped on the sill of the entry, gave a sudden growl, and in a preposterously loud voice began to bellow for water."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "loud",
+      "t": "loud",
+      "n": "（声が）大きい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "bawl",
+      "t": "bawl",
+      "n": "わめく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "preposterously",
+      "t": "preposterously",
+      "n": "ばかげて。"
+     },
+     {
+      "m": "bellow",
+      "t": "bellow",
+      "n": "大声でどなる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「差配の因業じじい、お梅ばばあのしみったれ」と彼は喚いた、「佐八のばか野郎、赤髯のへちゃむくれ、おめえらはみんな大ばかのひょっとこだ、へっ、どうせこの世は二合五勺よ、むずかしい面あしたって底は知れてらあ、酒でもひっかけて酔っぱらうほかに、――やい、聞えねえのか、水を持って来い」",
+   "easy": [
+    "\"The caretaker is a mean old man, and old Oume never gives anything to anyone!\" he shouted.",
+    "\"Sahachi is a fool, and Red Beard has an ugly face!",
+    "You are all big, stupid clowns!",
+    "Ha!",
+    "This world is only one small cup of sake.",
+    "You can make a serious face, but I can see the bottom of it.",
+    "There is nothing to do but drink and get drunk.",
+    "Hey, can't you hear me?",
+    "Bring me some water!\""
+   ],
+   "mid": [
+    "\"That heartless old codger of a caretaker, and that stingy old hag Oume!\" he yelled.",
+    "\"Sahachi, you damn fool, and Red Beard, you ugly mug, you're all a bunch of big stupid clowns! Hah! This world's only half a pint of sake anyway; you can put on a solemn face, but anyone can see to the bottom of it; what is there to do but have a drink and get drunk, and... hey, can't you hear me? Bring me some water!\""
+   ],
+   "adv": [
+    "\"That skinflint of an agent, the old brute, and that old miser of an Oume!\" he yelled.",
+    "\"Sahachi, you blockhead; Red Beard, you ugly mug; you're a pack of zanies, the whole great stupid lot of you! Bah! What's this world but a half-pint of sake? Pull as long a face as you like, there's the bottom staring at you; there's nothing for it but to toss one down, and get drunk, and — hi, are you deaf? Bring me some water!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "mean",
+      "t": "mean",
+      "n": "いじわるな、けちな。原文の「因業（いんごう）」。"
+     },
+     {
+      "m": "clowns",
+      "t": "clown",
+      "n": "道化者。原文の「ひょっとこ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stingy",
+      "t": "stingy",
+      "n": "けちな。原文の「しみったれ」。"
+     },
+     {
+      "m": "half a pint of sake",
+      "t": "half a pint",
+      "n": "約0.25リットル。原文の「二合五勺（こなから）」。"
+     },
+     {
+      "m": "solemn",
+      "t": "solemn",
+      "n": "まじめくさった。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "skinflint",
+      "t": "skinflint",
+      "n": "ひどいけちんぼう。"
+     },
+     {
+      "m": "zanies",
+      "t": "zany",
+      "n": "道化者。"
+     },
+     {
+      "m": "Pull as long a face",
+      "t": "pull a long face",
+      "n": "むずかしい顔をする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「保本先生」と佐八が云った、「どうか、差配のところへいって、そう仰しゃって下さい、その骨はおなかで、私が埋めたものだって、――よけいな手数が省けますからね」",
+   "easy": [
+    "\"Dr. Yasumoto,\" said Sahachi, \"please go to the caretaker and tell him this.",
+    "The bones are Onaka's, and I was the one who put her there.",
+    "Then they won't have to do so much work.\""
+   ],
+   "mid": [
+    "\"Dr. Yasumoto,\" said Sahachi, \"please go to the caretaker and tell him so: tell him that those bones are Onaka, and that I was the one who buried them; it'll save them unnecessary trouble, you see.\""
+   ],
+   "adv": [
+    "\"Dr. Yasumoto,\" said Sahachi, \"will you go to the agent, please, and tell him — that those bones are Onaka, and that it was I who buried them there? It will spare them, you see, a deal of needless trouble.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bones",
+      "t": "bone",
+      "n": "骨。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "save them unnecessary trouble",
+      "t": "save ~ trouble",
+      "n": "〜の手数を省く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "spare them",
+      "t": "spare ~ ...",
+      "n": "〜に…をかけないですませる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}

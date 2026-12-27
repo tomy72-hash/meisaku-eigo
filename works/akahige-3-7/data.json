@@ -1,0 +1,1716 @@
+{
+ "id": "akahige-3-7",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (七)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "「よけいな口をきくな」と治兵衛はきめつけてから、登に向かって云った、「お聞きのとおりですから、私はちょっといって来ますが」",
+   "easy": [
+    "\"Don't talk so much,\" Jihei told him sharply.",
+    "Then he turned to Noboru.",
+    "\"You heard him, Doctor.",
+    "I have to go for a little while.\""
+   ],
+   "mid": [
+    "\"Keep your unnecessary remarks to yourself,\" snapped Jihei, and then said to Noboru, \"As you've heard, I have to go there for a moment.\""
+   ],
+   "adv": [
+    "\"None of your lip,\" Jihei snapped at him; and then, to Noboru, \"You hear how it is, sir; I must just step round there.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sharply",
+      "t": "sharply",
+      "n": "きつく、鋭く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "unnecessary",
+      "t": "unnecessary",
+      "n": "よけいな。"
+     },
+     {
+      "m": "snapped",
+      "t": "snap",
+      "n": "きつい調子で言う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "lip",
+      "t": "lip",
+      "n": "生意気な口（口語）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は頷いた。",
+   "easy": [
+    "Noboru nodded."
+   ],
+   "mid": [
+    "Noboru nodded."
+   ],
+   "adv": [
+    "Noboru nodded."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "治兵衛がその男と出ていくと、手伝いの老婆も、うちをみて来ると云って、裏口からたち去った。するとまもなく、治兵衛といっしょに出ていった男が、一人でふらふらと戻って来、あいそ笑いをしながら、上り框へどしんと腰をおろした。",
+   "easy": [
+    "When Jihei had gone out with the man, the old woman who was helping said, \"I'll go and look at my house,\" and left by the back door.",
+    "Soon after that, the man who had gone out with Jihei came back alone on unsteady feet.",
+    "With a friendly smile, he sat down heavily on the step at the door."
+   ],
+   "mid": [
+    "When Jihei had left with the man, the old woman who was helping also went away by the back door, saying that she was going to check on her own house.",
+    "Not long afterward the man who had left with Jihei came tottering back alone and, with an ingratiating smile, plumped himself down on the edge of the raised floor at the entrance."
+   ],
+   "adv": [
+    "When Jihei had gone off with the man, the old woman who was lending a hand said she would just see how things were at home, and took herself off by the back door.",
+    "In no time the man who had gone with Jihei came reeling back by himself, and with a propitiatory grin dropped down with a thud upon the sill of the entry."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "unsteady",
+      "t": "unsteady",
+      "n": "ふらふらした。"
+     },
+     {
+      "m": "friendly smile",
+      "t": "friendly",
+      "n": "親しげな。原文の「あいそ笑い」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tottering",
+      "t": "totter",
+      "n": "よろよろ歩く。"
+     },
+     {
+      "m": "ingratiating",
+      "t": "ingratiating",
+      "n": "愛想のよい、とりいるような。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "propitiatory",
+      "t": "propitiatory",
+      "n": "機嫌をとるような。"
+     },
+     {
+      "m": "sill",
+      "t": "sill",
+      "n": "敷居。ここでは家に上がるところの横木、「上り框」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「だめよ平さん」若い女房が勝手から出て云った、「差配さんに怒られたばかりじゃないの、御病人に障るから帰ってちょうだい」",
+   "easy": [
+    "\"No, Hei-san!\" said the young wife, and she came out of the kitchen.",
+    "\"The caretaker was angry with you only a minute ago, wasn't he?",
+    "It's bad for the sick man, so please go home.\""
+   ],
+   "mid": [
+    "\"You mustn't, Hei-san,\" said the young wife, coming out of the kitchen.",
+    "\"Didn't the caretaker scold you just now? It's bad for the patient, so please go home.\""
+   ],
+   "adv": [
+    "\"Now, Hei-san, you can't,\" said the young wife, coming out from the kitchen.",
+    "\"Haven't you just had a scolding from the agent? You'll upset the patient; do go home.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Hei-san",
+      "t": "Hei-san",
+      "n": "平さん。平吉の呼び名。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "scold",
+      "t": "scold",
+      "n": "しかる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "upset the patient",
+      "t": "upset",
+      "n": "（体の）具合を悪くさせる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「養生所の先生ですね」男は登に向かって云った、「おらあ平吉ってもんで、新出先生とは古い馴染です、ええ、このむじな長屋では佐八とおいらがいちばん古い店子でしてね、その佐八が重病だってえのに、おいらに会わせてくれねえ、――そこにいるお松なんぞはよそから来たくせにしやがって、病人に障るから帰れなんてぬかしゃあがる」",
+   "easy": [
+    "\"You are a doctor from the clinic, aren't you?\" the man said to Noboru.",
+    "\"I'm Heikichi, and Dr. Niide is an old friend of mine.",
+    "Yes, sir!",
+    "Sahachi and I have lived in this Badger Row longer than anyone else.",
+    "Now Sahachi is terribly sick, but they won't let me see him.",
+    "Look at Omatsu there.",
+    "She came here from another place, and she tells me, 'It's bad for the sick man, so go home!'\""
+   ],
+   "mid": [
+    "\"You're a doctor from the clinic, aren't you?\" the man said to Noboru.",
+    "\"My name's Heikichi, and Dr. Niide and I are old acquaintances; yes, sir, in this Badger Row Sahachi and me are the oldest tenants there are; and now that this same Sahachi's seriously ill, they won't let me see him; and that Omatsu there, who's only come here from somewhere else, has the nerve to say, 'It's bad for the patient, go home.'\""
+   ],
+   "adv": [
+    "\"You'll be a doctor from the Yojosho,\" said the man to Noboru.",
+    "\"Heikichi's the name, and me and Dr. Niide's old friends; yes, sir, of all the tenants in this here Badger Row, me and Sahachi's the oldest; and here's Sahachi took bad, and they won't so much as let me see him; and that Omatsu there, that's nothing but a come-lately from other parts, she has the cheek to tell me I'll upset the patient and to go home.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "longer than anyone else",
+      "t": "than anyone else",
+      "n": "ほかのだれよりも。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "acquaintances",
+      "t": "acquaintance",
+      "n": "知り合い、なじみ。"
+     },
+     {
+      "m": "has the nerve to",
+      "t": "have the nerve to ~",
+      "n": "ずうずうしくも〜する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "took bad",
+      "t": "be took bad",
+      "n": "病気になる（くだけた言い方）。"
+     },
+     {
+      "m": "has the cheek to",
+      "t": "have the cheek to ~",
+      "n": "ずうずうしくも〜する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「酔ってなければ云やしないわ」と若い女房が云った、「酔ってる平さんは事のみさかいがつかないんだもの、差配さんだってそう云ったでしょ」",
+   "easy": [
+    "\"I wouldn't say it if you were not drunk,\" said the young wife.",
+    "\"When you drink, Hei-san, you don't know what is right and what is wrong.",
+    "The caretaker said so, too, didn't he?\""
+   ],
+   "mid": [
+    "\"I wouldn't say so if you weren't drunk,\" said the young wife.",
+    "\"When you're drunk, Hei-san, you can't tell what's right from what's wrong; the caretaker said the same thing, didn't he?\""
+   ],
+   "adv": [
+    "\"I'd say no such thing if you weren't drunk,\" said the young wife.",
+    "\"When you've drink in you, Hei-san, you don't know what's what; and didn't the agent tell you the same?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "drunk",
+      "t": "drunk",
+      "n": "酔った。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tell what's right from what's wrong",
+      "t": "tell ~ from ...",
+      "n": "〜と…を見分ける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "know what's what",
+      "t": "know what's what",
+      "n": "ものの道理がわかる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「うるせえうるせえ」平吉という男は首を振って遮った、「おらあ九つの年から飲み始めて、四十年ちかいあいだ酒の気の切れたことのねえ人間だ、素面のときは知らねえが、酔ってるときに事のみさかいのつかねえようなためしはありゃあしねえ、嘘だと思うなら赤髯の先生に訊いてみろ」",
+   "easy": [
+    "\"Be quiet, be quiet!\" said Heikichi, and he shook his head to stop her.",
+    "\"I started to drink when I was nine years old.",
+    "For almost forty years, I have always had sake in my body.",
+    "I don't know how I am without it.",
+    "But when I'm drunk, I always, always know what is right and what is wrong.",
+    "If you think that's a lie, ask Doctor Red Beard!\""
+   ],
+   "mid": [
+    "\"Shut up, shut up,\" the man called Heikichi interrupted, shaking his head.",
+    "\"I started drinking at the age of nine, and for close to forty years I've never once been without liquor in me; I don't know about when I'm sober, but there's never been a time when I was drunk and couldn't tell right from wrong; if you think I'm lying, ask Dr. Red Beard.\""
+   ],
+   "adv": [
+    "\"Hold your noise, hold your noise,\" broke in the man Heikichi, wagging his head.",
+    "\"I took to drink when I was nine years old, and for nigh on forty years there's not been a day the liquor was out of me; how I'd be sober I couldn't tell you, but drunk, there never was the time I didn't know what was what; and if you think I'm lying, you go and ask Dr. Red Beard.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "that's a lie",
+      "t": "lie",
+      "n": "うそ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "liquor",
+      "t": "liquor",
+      "n": "酒。"
+     },
+     {
+      "m": "sober",
+      "t": "sober",
+      "n": "しらふの。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Hold your noise",
+      "t": "Hold your noise.",
+      "n": "うるさい、黙れ。"
+     },
+     {
+      "m": "nigh on",
+      "t": "nigh on ~",
+      "n": "ほとんど〜（古風）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "平吉はそこでにやっと笑った、「――いつか赤髯先生がおれに云ったっけ、おれがやけ酒を飲みすぎて、妙な物を吐いてぶっ倒れたときだ、先生はこんなおっかねえ顔をして、病気になるほど飲む金があるんなら、ちっとは女房子のことも考えろってな、冗談じゃねえ、ええ、先生は外側からおれのことを見るからそんなことが云えるんだ、おらあそ云ってやった、いっぺんおいらのような人間の心の中へへえってみてくれって、……金持や学のある人なら、これはしちゃあいけねえとか、こうしちゃあ損だからこうしようとか、為になることとならねえことの区別ができるだろう、が、そいつは金や暇があるか、学のある人間のこって、おれっちにゃあそんな器用な芸当はできやあしねえ、そうじゃあねえか、おれっちのような人間は夜昼なしに稼いでも、満足におまんまも食えねえ、毎日々々、今日はどうやって食おうか、今日は凌ぎがついたが明日はどうする、嬶がとやについた、がきが生れそうだ、店賃が溜って追い立てをくってる、どこでどうくめんしたらいいか、――毎日毎晩、何十年となくそんなくらしをしているんだ、ええ、外側から見ればただ飲んだくれてるようにみえるだろうけれども、心の中はそういったようなもんだ、冗談じゃあねえ、嬶やがきのことなんぞ考えてみろ、とたんに飲まずにゃあいられなくなるんだから」",
+   "easy": [
+    "Then Heikichi smiled.",
+    "\"Doctor Red Beard once said something to me.",
+    "I was angry with life and drank too much, and I threw up something strange and fell down.",
+    "He made a terrible face like this and said, 'If you have enough money to drink until you are sick, think a little about your wife and children!'",
+    "That's no joke!",
+    "You see, he looks at me from outside, so he can say that.",
+    "So I told him, 'Just once, try to go inside the heart of a man like me!'",
+    "Rich men, and men who have studied, can say, 'I must not do this,' or 'I will lose by that, so I will do this.'",
+    "They can tell what is good for them and what is not.",
+    "But only people with money and time, or people who have studied, can do that.",
+    "We can't do such a clever thing.",
+    "Isn't that right?",
+    "People like us work day and night, and we still can't eat enough rice.",
+    "Every day, every day, we think, 'How will we eat today?'",
+    "'We got through today, but what about tomorrow?'",
+    "The wife is sick in bed, and a baby is going to be born.",
+    "We can't pay for the house, and they tell us to get out.",
+    "Where can we get the money, and how?",
+    "Every day and every night, for tens of years, we have lived like that.",
+    "Yes, from outside I may look like a man who only drinks.",
+    "But inside my heart, that's how it is.",
+    "It's no joke!",
+    "When I start to think about my wife and children, right away I have to drink!\""
+   ],
+   "mid": [
+    "Heikichi grinned at that point.",
+    "\"Once Dr. Red Beard said to me, it was the time I'd drunk too much out of despair and thrown up some funny stuff and collapsed, he made a scary face like this and said, 'If you've got money enough to drink till you're ill, think a little about your wife and children,' he said; that's no joke.",
+    "You see, Doctor, he can say that because he's looking at me from the outside, so I told him, 'Just once, try getting inside the heart of a man like me.'",
+    "Rich people and people with learning may be able to tell what's good for them from what isn't, saying 'I mustn't do this,' or 'I'd lose by doing that, so I'll do this instead,' but that's for people who have money and leisure, or learning; the likes of us can't manage such a clever trick, now can we?",
+    "People like us can work day and night and still not get enough rice to eat; day after day it's how are we going to eat today, we've scraped through today but what about tomorrow, the wife's laid up in bed, there's a kid about to be born, the rent's piled up and we're being thrown out, where and how can we raise the money; every day and every night, for decades, that's the kind of life we've been living.",
+    "Yes, seen from the outside it may look as if I'm just a drunkard, but that's what it's like inside my heart; it's no joke; you try thinking about your wife and kids, and the very next moment you can't help drinking.\""
+   ],
+   "adv": [
+    "Here Heikichi gave a grin.",
+    "\"There was once Dr. Red Beard says to me — it was the time I'd gone and drunk too much, being sick of everything, and fetched up some queer stuff, and dropped where I stood — he pulls a fearful face, like this, and he says, 'If you have the money to drink yourself ill, you might spare a thought for your wife and children'; well, that's a good one, that is.",
+    "You see, Doctor, it's from the outside he's looking at me, and that's how he can say it; and I told him so — 'You just try getting inside the heart of a fellow like me,' I says, 'the once.'",
+    "Folk with money, now, or folk with schooling, they can say, 'This won't do,' or, 'I'd be the loser by that, so I'll do this,' and tell what's to their good and what isn't; but that's for them that has money and time, or schooling; the likes of us can't bring off anything so neat, now can we?",
+    "The likes of us can slave night and day, and never get our bellyful of rice; day in, day out, it's what are we to eat today, and we've got by today but what of tomorrow, and the wife's took to her bed, and there's a brat on the way, and the rent's behind and they're turning us out, and where's it to come from, and how — every day and every night, year upon year, scores of years, that's how we've lived.",
+    "Oh, aye, from the outside I dare say it looks like I'm just a sot, but inside, that's the way of it, and it's no laughing matter; you go thinking of the wife and the brats, and that very minute you've got to have a drink.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "That's no joke",
+      "t": "no joke",
+      "n": "冗談ではない。"
+     },
+     {
+      "m": "got through",
+      "t": "get through ~",
+      "n": "〜を切りぬける。"
+     },
+     {
+      "m": "right away",
+      "t": "right away",
+      "n": "すぐに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "out of despair",
+      "t": "out of ~",
+      "n": "〜から。原文の「やけ酒」。"
+     },
+     {
+      "m": "leisure",
+      "t": "leisure",
+      "n": "暇。"
+     },
+     {
+      "m": "scraped through",
+      "t": "scrape through",
+      "n": "どうにか切りぬける。"
+     },
+     {
+      "m": "decades",
+      "t": "decade",
+      "n": "十年間。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "spare a thought for",
+      "t": "spare a thought for ~",
+      "n": "〜のことを少しは考える。"
+     },
+     {
+      "m": "bring off",
+      "t": "bring off",
+      "n": "うまくやってのける。"
+     },
+     {
+      "m": "brat",
+      "t": "brat",
+      "n": "がき。"
+     },
+     {
+      "m": "sot",
+      "t": "sot",
+      "n": "飲んだくれ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "佐八が呻き声をあげ、なにか云った。登がすり寄って覗くと、あなたに話がある、としゃがれ声で、囁いた。",
+   "easy": [
+    "Sahachi groaned and said something.",
+    "Noboru moved close and looked at his face.",
+    "\"I have something to tell you,\" Sahachi said in a weak, rough voice."
+   ],
+   "mid": [
+    "Sahachi let out a groan and said something.",
+    "When Noboru moved up and bent over him, he whispered in a hoarse voice that he had something to tell him."
+   ],
+   "adv": [
+    "Sahachi uttered a groan, and said something.",
+    "Noboru edged close and bent over him, and in a hoarse whisper he said that he had something to say to him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "groaned",
+      "t": "groan",
+      "n": "うめく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hoarse",
+      "t": "hoarse",
+      "n": "しゃがれた。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "edged close",
+      "t": "edge",
+      "n": "少しずつ動く、にじり寄る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「お松さんも、平さんにも帰ってもらって下さい」",
+   "easy": [
+    "\"Please ask Omatsu-san and Hei-san to go home.\""
+   ],
+   "mid": [
+    "\"Please have Omatsu-san and Hei-san go home, too.\""
+   ],
+   "adv": [
+    "\"Have Omatsu-san go home, please, and Hei-san, too.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ask",
+      "t": "ask ~ to ...",
+      "n": "〜に…するよう頼む。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "have",
+      "t": "have ~ ...",
+      "n": "〜に…してもらう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Have",
+      "t": "have ~ ...",
+      "n": "〜に…してもらう。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は頷いて、二人にそのことを告げた。",
+   "easy": [
+    "Noboru nodded and told them."
+   ],
+   "mid": [
+    "Noboru nodded and told the two of them so."
+   ],
+   "adv": [
+    "Noboru nodded, and gave the two of them the message."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "told",
+      "t": "tell",
+      "n": "伝える（過去形 told）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "told",
+      "t": "tell",
+      "n": "伝える（過去形 told）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "message",
+      "t": "message",
+      "n": "伝言。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "平吉は立たなかった。お松はうちに用もあるからと云って、すぐに帰っていったが、平吉はぐずぐず文句を並べ、しまいにはそこへごろっと寝ころんでしまった。",
+   "easy": [
+    "Heikichi did not get up.",
+    "Omatsu said that she had things to do at home, and she left at once.",
+    "But Heikichi went on complaining, and in the end he lay down right there."
+   ],
+   "mid": [
+    "Heikichi didn't get up.",
+    "Omatsu, saying that she had things to do at home, left right away, but Heikichi kept grumbling, and in the end he flopped down on the spot."
+   ],
+   "adv": [
+    "Heikichi did not budge.",
+    "Omatsu said that she had things to see to at home in any case, and went off directly; but Heikichi hung about finding fault, and ended by rolling over on the floor where he was."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "complaining",
+      "t": "complain",
+      "n": "文句を言う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "grumbling",
+      "t": "grumble",
+      "n": "ぶつぶつ文句を言う。"
+     },
+     {
+      "m": "flopped down",
+      "t": "flop down",
+      "n": "ごろりと横になる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "budge",
+      "t": "budge",
+      "n": "ちょっと動く。"
+     },
+     {
+      "m": "finding fault",
+      "t": "find fault",
+      "n": "文句をつける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「そのままにしといて下さい」と佐八が云った、「それで眠ってしまうでしょう、――済みませんが水を一杯いただけませんか」",
+   "easy": [
+    "\"Leave him there, please,\" said Sahachi.",
+    "\"He will soon fall asleep.",
+    "I'm sorry, but could I have a cup of water?\""
+   ],
+   "mid": [
+    "\"Please leave him as he is,\" said Sahachi.",
+    "\"He'll fall asleep like that; I'm sorry, but may I have a cup of water?\""
+   ],
+   "adv": [
+    "\"Let him be, please,\" said Sahachi.",
+    "\"He'll drop off like that; I'm sorry to trouble you, but might I have a cup of water?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fall asleep",
+      "t": "fall asleep",
+      "n": "眠りこむ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "leave him as he is",
+      "t": "leave ~ as it is",
+      "n": "〜をそのままにしておく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "drop off",
+      "t": "drop off",
+      "n": "眠りこむ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は平吉の寝ぐあいを直してやり、それから病人の湯呑を取って、火鉢にかかっている鉄瓶の湯を注ごうとした。しかし佐八は水が欲しいと云った。",
+   "easy": [
+    "Noboru moved Heikichi so that he could sleep better.",
+    "Then he took Sahachi's cup and began to pour hot water from the kettle on the fire.",
+    "But Sahachi said that he wanted cold water."
+   ],
+   "mid": [
+    "Noboru shifted Heikichi into a more comfortable position, and then took the patient's cup and was about to pour hot water from the iron kettle on the brazier.",
+    "But Sahachi said that he wanted cold water."
+   ],
+   "adv": [
+    "Noboru settled Heikichi more easily where he lay, and then, taking the patient's cup, would have filled it with hot water from the iron kettle over the brazier.",
+    "But it was cold water, Sahachi said, that he wanted."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "pour",
+      "t": "pour",
+      "n": "注ぐ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "brazier",
+      "t": "brazier",
+      "n": "火鉢。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "settled",
+      "t": "settle",
+      "n": "落ちつける、楽な姿勢にする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「もう、なにを飲んでもいいのじゃありませんか」佐八は弱よわしく微笑した、「どうぞお願いします」",
+   "easy": [
+    "\"I can drink anything now, can't I?\" said Sahachi, and he smiled weakly.",
+    "\"Please, Doctor.\""
+   ],
+   "mid": [
+    "\"It doesn't matter any more what I drink, does it?\" said Sahachi with a feeble smile.",
+    "\"Please, I beg you.\""
+   ],
+   "adv": [
+    "\"It's all one by now what I drink, isn't it?\" said Sahachi, and smiled faintly.",
+    "\"If you'd be so kind.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "weakly",
+      "t": "weakly",
+      "n": "弱々しく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "feeble",
+      "t": "feeble",
+      "n": "弱々しい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "It's all one",
+      "t": "it's all one",
+      "n": "どちらでも同じことだ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は勝手へいって水を汲んで来てやった。",
+   "easy": [
+    "Noboru went to the kitchen and brought him some water."
+   ],
+   "mid": [
+    "Noboru went to the kitchen, drew some water, and brought it to him."
+   ],
+   "adv": [
+    "Noboru went to the kitchen, drew some water, and gave it to him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "brought",
+      "t": "bring",
+      "n": "持ってくる（過去形 brought）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "drew",
+      "t": "draw",
+      "n": "（水を）汲む（過去形 drew）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "drew",
+      "t": "draw",
+      "n": "（水を）汲む（過去形 drew）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「私は貴方が、その上衣を着て下さるようになったので、うれしく思ってました」佐八は水を一と口すすってから云った、「それでまた何十人かの貧乏人が助かることでしょう」",
+   "easy": [
+    "\"I was happy when you began to wear that uniform,\" Sahachi said after he took a little water.",
+    "\"Now many more poor people will be helped.\""
+   ],
+   "mid": [
+    "\"I was glad that you'd come to wear that uniform,\" said Sahachi after taking a sip of water.",
+    "\"Now dozens more poor people will be saved.\""
+   ],
+   "adv": [
+    "\"It's made me glad, sir, that you've taken to wearing that coat,\" said Sahachi, when he had sipped a mouthful of the water.",
+    "\"There'll be some dozens more of the poor that are helped by it.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "many more",
+      "t": "many more",
+      "n": "もっと多くの。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "a sip of",
+      "t": "a sip of ~",
+      "n": "〜の一口。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mouthful",
+      "t": "mouthful",
+      "n": "一口の量。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は来る途中のことを思いだし、おまえの云うとおりだった、と心の中で答えた。",
+   "easy": [
+    "Noboru remembered the woman he had met on the way.",
+    "\"You were right,\" he answered in his heart."
+   ],
+   "mid": [
+    "Noboru recalled what had happened on the way there, and answered in his heart, \"It was just as you said.\""
+   ],
+   "adv": [
+    "Noboru thought of what had befallen him on the way, and answered inwardly, \"It was as you said.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "on the way",
+      "t": "on the way",
+      "n": "来る途中で。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "recalled",
+      "t": "recall",
+      "n": "思いだす。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "befallen",
+      "t": "befall",
+      "n": "（身に）起こる（過去分詞 befallen）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「いま平吉の云ったことも、ただ飲んだくれのくだだと、笑ってしまわないで下さい、貧乏人はたいてい、あんなふうに考えているものです」と佐八はまた云った、「一日々々がぎりぎりいっぱい、食うことだけに追われていると、せめて酔いでもしなければ生きてはいられないものです」",
+   "easy": [
+    "\"And please don't laugh at what Heikichi said just now.",
+    "Please don't think that it is only a drunk man's talk.",
+    "Most poor people think like that,\" Sahachi went on.",
+    "\"They have only just enough for one day, and then one more day.",
+    "They think only about how to eat.",
+    "They can't go on living unless they can at least get drunk.\""
+   ],
+   "mid": [
+    "\"And what Heikichi said just now; please don't laugh it off as just a drunkard's rambling; most poor people think that way,\" Sahachi went on.",
+    "\"When every single day it's all you can do to get by, and you're driven by nothing but getting something to eat, you can't go on living unless you can at least get drunk.\""
+   ],
+   "adv": [
+    "\"And what Heikichi was saying just now — don't laugh it away as a sot's maundering; it's the way that most of the poor think,\" Sahachi continued.",
+    "\"When it's touch and go with you every day that comes, and you're hounded by the one thing, how to eat, why, then, if you couldn't so much as get drunk, there'd be no staying alive.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at least",
+      "t": "at least",
+      "n": "せめて。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "laugh it off",
+      "t": "laugh ~ off",
+      "n": "〜を笑ってすませる。"
+     },
+     {
+      "m": "rambling",
+      "t": "rambling",
+      "n": "とりとめのない話。原文の「くだ」。"
+     },
+     {
+      "m": "it's all you can do to",
+      "t": "it is all one can do to ~",
+      "n": "〜するのがやっとだ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "maundering",
+      "t": "maunder",
+      "n": "とりとめなくしゃべる。"
+     },
+     {
+      "m": "touch and go",
+      "t": "touch and go",
+      "n": "きわどい、ぎりぎりの。"
+     },
+     {
+      "m": "hounded",
+      "t": "hound",
+      "n": "追いたてる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「それもわからないことはないが、中には佐八さんのような人もいるからな」",
+   "easy": [
+    "\"I can understand that.",
+    "But there are also people like you, Sahachi-san.\""
+   ],
+   "mid": [
+    "\"It's not that I can't understand that, but there are also people among them like you, Sahachi-san.\""
+   ],
+   "adv": [
+    "\"That I can understand, in a way; but then there are some, too, like you, Sahachi-san.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "also",
+      "t": "also",
+      "n": "〜もまた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "among them",
+      "t": "among ~",
+      "n": "〜の中に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in a way",
+      "t": "in a way",
+      "n": "ある意味では。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「私ですか」",
+   "easy": [
+    "\"Like me?\""
+   ],
+   "mid": [
+    "\"Me?\""
+   ],
+   "adv": [
+    "\"Like me?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Like me",
+      "t": "like ~",
+      "n": "〜のような。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Me",
+      "t": "me",
+      "n": "私。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Like me",
+      "t": "like ~",
+      "n": "〜のような。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八はぼんやりとそう云い、湯呑を取って、寝たまま巧みにもう一と口水をすすった。",
+   "easy": [
+    "Sahachi said this in an empty voice.",
+    "He picked up his cup and took another mouthful of water, and he did it well without getting up."
+   ],
+   "mid": [
+    "Sahachi said this vaguely, took up his cup, and, still lying down, skillfully took another sip of water."
+   ],
+   "adv": [
+    "Sahachi said it absently, and taking the cup, contrived, without raising himself, to sip another mouthful of water."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "mouthful",
+      "t": "mouthful",
+      "n": "一口の量。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "vaguely",
+      "t": "vaguely",
+      "n": "ぼんやりと。"
+     },
+     {
+      "m": "skillfully",
+      "t": "skillfully",
+      "n": "巧みに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "absently",
+      "t": "absently",
+      "n": "ぼんやりと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「私は、この長屋の人たちに、自分がなんと云われているか、知っています」佐八は湯呑を置いて云った、「差配の治兵衛さんが、新出先生や貴方に話したことも、みんな聞いていました、――とんでもない、勿体ない、みなさんはなにも知らないから、私のことを褒めたりするんです、本当のことを知ったら、私がどんな人非人かということを知ったら、みんなは睡もひっかけやしないでしょう」",
+   "easy": [
+    "\"I know what the people of this row house say about me,\" said Sahachi, and he put the cup down.",
+    "\"I heard everything that Jihei-san, the caretaker, told Dr. Niide and you.",
+    "It's all wrong!",
+    "They are too kind to me.",
+    "They praise me because they know nothing.",
+    "If they knew the truth, if they knew what a terrible man I am, they would not even spit on me.\""
+   ],
+   "mid": [
+    "\"I know what the people of this row house say about me,\" said Sahachi, putting down the cup.",
+    "\"I heard everything Jihei-san, the caretaker, told Dr. Niide and you; it's absurd, I don't deserve it; they praise me because they know nothing; if they knew the truth, if they knew what an inhuman creature I am, they wouldn't even think me worth spitting on.\""
+   ],
+   "adv": [
+    "\"I know what it is they say of me, the people of this row,\" said Sahachi, setting down the cup.",
+    "\"Whatever Jihei-san, the agent, told Dr. Niide and you, I heard it all; it's preposterous, it's more than I've any right to; it's because they know nothing that they speak well of me; if they knew the truth of it, if they knew what a monster of a man I am, there's not one would so much as waste his spittle on me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "praise",
+      "t": "praise",
+      "n": "褒める。"
+     },
+     {
+      "m": "spit on",
+      "t": "spit on ~",
+      "n": "〜につばを吐きかける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "absurd",
+      "t": "absurd",
+      "n": "とんでもない、ばかげた。"
+     },
+     {
+      "m": "deserve",
+      "t": "deserve",
+      "n": "〜に値する。"
+     },
+     {
+      "m": "inhuman",
+      "t": "inhuman",
+      "n": "人でなしの。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "preposterous",
+      "t": "preposterous",
+      "n": "とんでもない。"
+     },
+     {
+      "m": "spittle",
+      "t": "spittle",
+      "n": "つば。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「話というのはそのことか」",
+   "easy": [
+    "\"Is that what you want to tell me about?\""
+   ],
+   "mid": [
+    "\"Is that what you wanted to tell me?\""
+   ],
+   "adv": [
+    "\"Is it of that you wished to speak?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "want to",
+      "t": "want to ~",
+      "n": "〜したい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "wanted to",
+      "t": "want to ~",
+      "n": "〜したい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wished to",
+      "t": "wish to ~",
+      "n": "〜したいと思う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「そうです」と佐八は頷いた、「これまでは誰にも云わなかったし、人に気づかれはしないかと、いつもはらはらしていました、しかしもう、私も長いことはない、今日のうちか、もっても明日いっぱいでしょう、いや、なにも仰しゃらないで下さい、つまらないことを云うとお思いになるかもしれませんが、昨日から迎えが来ているんです」",
+   "easy": [
+    "\"Yes, it is,\" said Sahachi, and he nodded.",
+    "\"I have never told anyone before.",
+    "I was always afraid that people would find out.",
+    "But I don't have long to live now.",
+    "It will be today, or tomorrow at the latest.",
+    "No, please say nothing.",
+    "You may think that this is silly, but someone has been here since yesterday to take me with her.\""
+   ],
+   "mid": [
+    "\"Yes,\" Sahachi nodded.",
+    "\"Until now I've never told anyone, and I was always on edge, afraid that people might notice; but I don't have long now; it'll be sometime today, or, if I last, by the end of tomorrow; no, please don't say anything; you may think I'm talking nonsense, but someone has been here to fetch me since yesterday.\""
+   ],
+   "adv": [
+    "\"It is,\" said Sahachi with a nod.",
+    "\"I've never told it to a soul before this, and I've gone always in dread that somebody might guess; but I haven't long now; it'll be today, or if I hold out, tomorrow at the very latest; no, sir, don't say anything, please; you may think it foolish talk, but since yesterday there's been one here come to fetch me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at the latest",
+      "t": "at the latest",
+      "n": "おそくとも。"
+     },
+     {
+      "m": "find out",
+      "t": "find out",
+      "n": "気づく、知る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on edge",
+      "t": "on edge",
+      "n": "はらはらして。"
+     },
+     {
+      "m": "fetch me",
+      "t": "fetch",
+      "n": "迎えに来る、連れに来る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in dread",
+      "t": "in dread",
+      "n": "恐れて。"
+     },
+     {
+      "m": "hold out",
+      "t": "hold out",
+      "n": "もちこたえる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は黙っていた。佐八の口ぶりはむぞうさだが、ひやりとするほど実感がこもっていて、登は一種の圧迫を感じたのであった。",
+   "easy": [
+    "Noboru was silent.",
+    "Sahachi said it in a very simple way.",
+    "But it felt so real that Noboru became cold, and something seemed to press on him."
+   ],
+   "mid": [
+    "Noboru was silent.",
+    "Sahachi's way of speaking was casual, but it was filled with such a sense of reality that it sent a chill through him, and Noboru felt a kind of pressure."
+   ],
+   "adv": [
+    "Noboru made no answer.",
+    "Sahachi spoke with no kind of emphasis, yet with so chilling a weight of conviction that Noboru was sensible of something like oppression."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "press",
+      "t": "press",
+      "n": "押しつける、圧迫する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "casual",
+      "t": "casual",
+      "n": "むぞうさな。"
+     },
+     {
+      "m": "sent a chill through",
+      "t": "send a chill through ~",
+      "n": "〜をひやりとさせる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "emphasis",
+      "t": "emphasis",
+      "n": "強調。"
+     },
+     {
+      "m": "conviction",
+      "t": "conviction",
+      "n": "確信。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「聞いていただきたいのは女房のことです」と佐八は穏やかに話しだした、「名前はおなかといって、私とは三つ違い、知りあってから一年めに夫婦になりました」",
+   "easy": [
+    "\"I want you to hear about my wife,\" Sahachi began quietly.",
+    "\"Her name was Onaka, and she was three years younger than I was.",
+    "We married one year after we met.\""
+   ],
+   "mid": [
+    "\"What I'd like you to hear is about my wife,\" Sahachi began calmly.",
+    "\"Her name was Onaka, and she was three years younger than me; we became man and wife a year after we got to know each other.\""
+   ],
+   "adv": [
+    "\"It's about my wife I'd have you hear,\" began Sahachi in a tranquil voice.",
+    "\"Onaka was her name, and there were three years between us; it was a year after we came to know each other that we were man and wife.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "married",
+      "t": "marry",
+      "n": "結婚する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "got to know",
+      "t": "get to know ~",
+      "n": "〜と知りあう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tranquil",
+      "t": "tranquil",
+      "n": "穏やかな。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "のろけのように聞えるかもしれないが、そこを話さないとわかってもらえないから、不愉快だろうが、辛抱してもらいたい。そう断わってから、佐八は語りだした。",
+   "easy": [
+    "\"It may sound as if I am only talking about how much I loved her.",
+    "But you can't understand if I don't tell you that part.",
+    "I'm sorry if it is not nice to hear, but please listen.\"",
+    "After he said this, Sahachi began his story."
+   ],
+   "mid": [
+    "It might sound as if he were boasting of his love, but she couldn't be understood unless he told about that, and so, unpleasant as it might be, he hoped that Noboru would be patient.",
+    "With this apology, Sahachi began his story."
+   ],
+   "adv": [
+    "It might sound as though he were doting, but without his going into that there would be no understanding the matter; and tiresome though it must be, he would ask Noboru to bear with him.",
+    "Having thus made his excuses, Sahachi entered on his tale."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sound",
+      "t": "sound",
+      "n": "〜のように聞える。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "boasting",
+      "t": "boast",
+      "n": "自慢する。原文の「のろけ」。"
+     },
+     {
+      "m": "apology",
+      "t": "apology",
+      "n": "ことわり、おわび。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "doting",
+      "t": "dote",
+      "n": "溺愛する、のろける。"
+     },
+     {
+      "m": "bear with",
+      "t": "bear with ~",
+      "n": "〜に辛抱する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "彼はもと下谷の金杉に住んでいた。親方の家に住込みで、やはり車の輻を作る職人だったが、早く亡くなった両親は、奥州のどこやらの出だと聞いただけで、彼は十五の年にみなし児になり、親方夫婦を親ともみよりとも頼んで育った。おなかは隣り町の「越徳」という呉服屋の女中で、知りあったときは二十一になっていた。初めて口をきいたのは春の早朝のことで、佐八は新吉原からの帰りだった。――友達とのつきあいで、前の晩おそく京町の妓楼にあがり、友達は居続けときめたが、彼は親方の気を兼ねて、一人だけさきに帰った。外はようやく白みかけた時刻で、大音寺の前まで来ると、雨がぱらついて来、彼は裾を端折って、小走りに道をいそいだ。",
+   "easy": [
+    "He had once lived in Kanasugi in Shitaya.",
+    "He lived in his master's house, and he made wheel spokes there, too.",
+    "His parents had died early, and he had only heard that they came from somewhere in the far north.",
+    "He lost them when he was fifteen, and after that he grew up with his master and his master's wife as his only family.",
+    "Onaka was a maid at a kimono shop called Echitoku in the next town.",
+    "When they met, she was already twenty-one.",
+    "They first spoke to each other early one spring morning.",
+    "Sahachi was on his way back from the pleasure quarter in Yoshiwara.",
+    "The night before, he had gone late with his friends to a house in Kyomachi, because they asked him to come.",
+    "His friends decided to stay longer, but he was worried about what his master would think, so he started home alone.",
+    "The sky was just beginning to get light.",
+    "When he came to the front of the Daionji temple, drops of rain began to fall.",
+    "He pulled up the bottom of his kimono and hurried along, half running."
+   ],
+   "mid": [
+    "He had originally lived in Kanasugi in Shitaya.",
+    "He lived in at his master's house and worked there, too, as a craftsman making wheel spokes; about his parents, who had died early, he had heard only that they came from somewhere in the northern provinces, and, left an orphan at fifteen, he had grown up depending on his master and his master's wife as parents and as his only relations.",
+    "Onaka was a maid at a kimono shop called Echitoku in the next neighborhood, and when they got to know each other she was already twenty-one.",
+    "It was early one spring morning that they first spoke, when Sahachi was on his way back from the pleasure quarter of Shin-Yoshiwara.",
+    "To keep his friends company he had gone late the night before to a house in Kyomachi; his friends had decided to stay on, but he was worried about what his master would think, and went home ahead of them, alone.",
+    "It was the hour when the sky outside was finally beginning to turn pale, and when he had come as far as Daionji temple a sprinkle of rain began, so he tucked up the hem of his kimono and hurried along the road at a trot."
+   ],
+   "adv": [
+    "He had lived at first at Kanasugi in Shitaya.",
+    "He was a maker of wheel spokes then as now, and lodged under his master's roof; of his parents, who had died early, he had been told no more than that they hailed from somewhere in the northern provinces; orphaned in his fifteenth year, he had grown up looking to his master and his master's wife for father, mother, and all the kin he had.",
+    "Onaka was in service at a draper's called the Echitoku, in the next street, and was one-and-twenty already when they came to know each other.",
+    "The first words they exchanged were in the early morning, one day in spring, as Sahachi was on his way home from the pleasure quarter of Shin-Yoshiwara.",
+    "For good fellowship's sake he had gone with some friends, late the evening before, to a house in Kyomachi; the friends had resolved to make a longer stay of it, but he, mindful of what his master would say, set off home before them by himself.",
+    "It was the hour when the world was just growing gray, and as he came by the Daionji it began to spit with rain; and tucking up his skirts, he hastened along at a trot."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "master's",
+      "t": "master",
+      "n": "親方。"
+     },
+     {
+      "m": "maid",
+      "t": "maid",
+      "n": "女中。"
+     },
+     {
+      "m": "pleasure quarter",
+      "t": "pleasure quarter",
+      "n": "遊郭。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "orphan",
+      "t": "orphan",
+      "n": "みなし児。"
+     },
+     {
+      "m": "keep his friends company",
+      "t": "keep ~ company",
+      "n": "〜につきあう。"
+     },
+     {
+      "m": "tucked up",
+      "t": "tuck up",
+      "n": "（裾を）はしょる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hailed from",
+      "t": "hail from ~",
+      "n": "〜の出身である。"
+     },
+     {
+      "m": "draper's",
+      "t": "draper",
+      "n": "呉服屋。"
+     },
+     {
+      "m": "mindful of",
+      "t": "mindful of ~",
+      "n": "〜を気にかけて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1741 @@
+{
+ "id": "akahige-3-3",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (三)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "去定のいった先は松平壱岐守邸であった。それは牛込御門をはいって約二丁、定火消のあるちょっと手前だったが、そこへいき着くまで、去定は絶えまなしに独り言を云い続けた。「かれらにそんな権利があるのか、あるとすれば誰に与えられたのか」去定は片手の手首だけを振る、「乱世ならともかく、天下は泰平であり秩序もととのっている、幕府の権威は天下を押えてゆるがず、四民は怯々とその命にたがわざらんことを怖れている、かれらにはなんでもできるのだ、どんな無法なことでもどんなに残酷なことでも、幕府の名をもって公然と押しつけることができる、そして現にそのとおりやっているんだ」",
+   "easy": [
+    "Kyojo went to the house of Lord Matsudaira Iki.",
+    "It was about two hundred meters inside the Ushigome Gate, just before the fire station.",
+    "Until they got there, Kyojo talked to himself all the time.",
+    "\"Do they have such a right?",
+    "If they do, who gave it to them?\"",
+    "Kyojo shook only the wrist of one hand.",
+    "\"If this were a time of war, I could understand it.",
+    "But the country is at peace, and there is good order.",
+    "The government's power holds the whole country and does not move.",
+    "The people are afraid, and they only worry that they may break its orders.",
+    "Those men can do anything.",
+    "They can do things that are against all law, and things that are terribly cruel.",
+    "They can use the government's name and push these things on people openly.",
+    "And in fact, that is just what they are doing.\""
+   ],
+   "mid": [
+    "The place Kyojo went to was the residence of Matsudaira, Lord of Iki.",
+    "It was about two hundred meters inside the Ushigome Gate, just short of the fire brigade station, but until they reached it Kyojo kept up an unceasing monologue.",
+    "\"Do they have such a right? If they do, who gave it to them?\" Kyojo shook one hand from the wrist.",
+    "\"In an age of war it might be another matter, but the realm is at peace and in good order; the authority of the shogunate holds the country down and is never shaken, and the people live trembling, afraid of disobeying its commands.",
+    "They can do anything; however lawless it may be, however cruel it may be, they can force it on people openly in the name of the shogunate, and that's exactly what they are doing now.\""
+   ],
+   "adv": [
+    "Kyojo's destination was the mansion of Matsudaira, Lord of Iki.",
+    "It lay some two hundred yards within the Ushigome Gate, a little short of the fire brigade's quarters; and the whole of the way there Kyojo talked to himself without intermission.",
+    "\"Have they any such right? And if they have, by whom was it conferred on them?\" Kyojo gave a shake of one hand, from the wrist only.",
+    "\"In time of war, well and good; but the realm is at peace, and order established; the authority of the shogunate bears down upon the land, not to be shaken, and high and low go in fear and trembling lest they transgress its commands.",
+    "There is nothing they cannot do; be it never so lawless, be it never so cruel, they can impose it openly in the shogunate's name — and that is precisely what they are doing.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "talked to himself",
+      "t": "talk to oneself",
+      "n": "独り言を言う。"
+     },
+     {
+      "m": "right",
+      "t": "right",
+      "n": "権利。"
+     },
+     {
+      "m": "cruel",
+      "t": "cruel",
+      "n": "残酷な。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "monologue",
+      "t": "monologue",
+      "n": "独り言。"
+     },
+     {
+      "m": "the realm",
+      "t": "realm",
+      "n": "国、天下。"
+     },
+     {
+      "m": "shogunate",
+      "t": "shogunate",
+      "n": "幕府。"
+     },
+     {
+      "m": "lawless",
+      "t": "lawless",
+      "n": "無法な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "without intermission",
+      "t": "without intermission",
+      "n": "絶え間なく。"
+     },
+     {
+      "m": "conferred",
+      "t": "confer",
+      "n": "（権利などを）与える。"
+     },
+     {
+      "m": "transgress",
+      "t": "transgress",
+      "n": "（命令に）そむく。"
+     },
+     {
+      "m": "be it never so",
+      "t": "be it never so ~",
+      "n": "どんなに〜であっても（古風）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "「おれはごまかされないぞ」と去定は下唇をそらす、「おれは老いぼれのお人好しかもしれないが、こんなふうに人間を愚弄するやりかたに眼をつむってはいない、人間を愚弄し軽侮するような政治に、黙って頭をさげるほど老いぼれでもお人好しでもないんだ」",
+   "easy": [
+    "\"They can't fool me,\" said Kyojo, and he pushed out his lower lip.",
+    "\"Maybe I am a silly old man who is too kind.",
+    "But I will not close my eyes when they play with people like this.",
+    "This government plays with people and looks down on them.",
+    "I am not so old, and I am not so kind, that I will bow my head to it and say nothing.\""
+   ],
+   "mid": [
+    "\"I won't be fooled,\" said Kyojo, thrusting out his lower lip.",
+    "\"I may be a doddering old man who's too good-natured, but I'm not shutting my eyes to this way of making fools of human beings; I'm not so senile or so good-natured that I'll bow my head in silence to a government that mocks people and despises them.\""
+   ],
+   "adv": [
+    "\"They'll not hoodwink me,\" said Kyojo, his lower lip jutting.",
+    "\"I may be a soft-hearted old dotard, but I do not shut my eyes to it when men are made sport of in this fashion; I am not yet such a dotard, nor so soft of heart, as to bow my head without a word to a government that makes sport of its people and holds them cheap.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fool",
+      "t": "fool",
+      "n": "だます、ごまかす。"
+     },
+     {
+      "m": "close my eyes",
+      "t": "close one's eyes",
+      "n": "眼をつむる、見ぬふりをする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "good-natured",
+      "t": "good-natured",
+      "n": "お人好しの。"
+     },
+     {
+      "m": "senile",
+      "t": "senile",
+      "n": "老いぼれた。"
+     },
+     {
+      "m": "despises",
+      "t": "despise",
+      "n": "軽蔑する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hoodwink",
+      "t": "hoodwink",
+      "n": "ごまかす。"
+     },
+     {
+      "m": "dotard",
+      "t": "dotard",
+      "n": "老いぼれ。"
+     },
+     {
+      "m": "made sport of",
+      "t": "make sport of ~",
+      "n": "〜をなぶりものにする。"
+     },
+     {
+      "m": "holds them cheap",
+      "t": "hold ~ cheap",
+      "n": "〜を軽んじる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "ほんの暫く独り言がとだえた。去定は大股の歩度をゆるめながら、片手で髯をごしごしとこすった。「無法には無法を」と去定は呟いた、「残酷には、残酷をだ、――無力な人間に絶望や苦痛を押しつけるやつには、絶望や苦痛がどんなものか味わわせてやらなければならない、そうじゃないか」",
+   "easy": [
+    "For a short time he stopped talking.",
+    "Kyojo began to walk more slowly, and he rubbed his beard hard with one hand.",
+    "\"If they break the law, I will break the law, too,\" he said quietly.",
+    "\"If they are cruel, I will be cruel, too.",
+    "They push pain on weak people and take away their hope.",
+    "I must make them taste that pain, and teach them what it is to have no hope.",
+    "Isn't that right?\""
+   ],
+   "mid": [
+    "For a little while the monologue broke off.",
+    "Slowing his long strides, Kyojo rubbed his beard roughly with one hand.",
+    "\"Lawlessness for lawlessness,\" he muttered.",
+    "\"Cruelty for cruelty: those who force despair and suffering on helpless people must be made to taste what despair and suffering are, isn't that so?\""
+   ],
+   "adv": [
+    "For a brief space the soliloquy ceased.",
+    "Kyojo slackened his great strides, and with one hand rasped at his beard.",
+    "\"Lawlessness for lawlessness,\" he muttered.",
+    "\"And for cruelty, cruelty; those who thrust despair and torment upon the powerless must be given to taste what despair and torment are — is it not so?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rubbed his beard",
+      "t": "rub",
+      "n": "こする。"
+     },
+     {
+      "m": "taste",
+      "t": "taste",
+      "n": "味わう。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "strides",
+      "t": "stride",
+      "n": "大またの歩み。"
+     },
+     {
+      "m": "despair",
+      "t": "despair",
+      "n": "絶望。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "soliloquy",
+      "t": "soliloquy",
+      "n": "独り言、独白。"
+     },
+     {
+      "m": "slackened",
+      "t": "slacken",
+      "n": "ゆるめる。"
+     },
+     {
+      "m": "rasped",
+      "t": "rasp",
+      "n": "ごしごしこする。"
+     },
+     {
+      "m": "torment",
+      "t": "torment",
+      "n": "苦痛。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "長いことそういう憎悪の独り言が続いた。去定の心は怒りと憎悪とで、どす黒く沸きたっているらしい。彼は幕府閣僚を呪い、ついには、そういう権力に対する自分の無能を呪った。しかしやがて、牛込御門をはいったとき、去定は力なく首を振り、右手の手首だけで、なにかをぬぐい去るような動作をした。",
+   "easy": [
+    "He said such hateful things to himself for a long time.",
+    "His heart seemed to be boiling, black with anger and hate.",
+    "He cursed the shogun's ministers.",
+    "At last he cursed himself, too, because he could do nothing against their power.",
+    "But when they went through the Ushigome Gate, Kyojo shook his head weakly.",
+    "He moved only the wrist of his right hand, as if he were wiping something away."
+   ],
+   "mid": [
+    "His hate-filled muttering went on for a long time.",
+    "Kyojo's heart seemed to be seething, black with anger and hatred.",
+    "He cursed the shogunate's ministers, and in the end he cursed his own powerlessness in the face of such authority.",
+    "But at length, when they had entered the Ushigome Gate, Kyojo shook his head feebly and made a movement with just the wrist of his right hand, as if wiping something away."
+   ],
+   "adv": [
+    "For a long while he continued to mutter to himself in this vein of hatred.",
+    "Kyojo's heart, one would have said, was at a black boil with wrath and loathing.",
+    "He cursed the counselors of the shogunate, and finished by cursing his own impotence before such power.",
+    "But by and by, when they had passed in at the Ushigome Gate, Kyojo wearily shook his head, and with a turn of the right wrist made as if to wipe something out."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "boiling",
+      "t": "boil",
+      "n": "煮えたぎる。"
+     },
+     {
+      "m": "cursed",
+      "t": "curse",
+      "n": "呪う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "seething",
+      "t": "seethe",
+      "n": "煮えくりかえる。"
+     },
+     {
+      "m": "in the face of",
+      "t": "in the face of ~",
+      "n": "〜を前にして。"
+     },
+     {
+      "m": "feebly",
+      "t": "feebly",
+      "n": "力なく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in this vein",
+      "t": "in this vein",
+      "n": "この調子で。"
+     },
+     {
+      "m": "loathing",
+      "t": "loathing",
+      "n": "憎悪、嫌悪。"
+     },
+     {
+      "m": "impotence",
+      "t": "impotence",
+      "n": "無力、無能。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「いや、そうじゃない」と去定はくたびれたように呟いた、「おれにはそんなことはできない、おれはやっぱり老いぼれのお人好しだ、かれらも人間だということを信じよう、かれらの罪は真の能力がないのに権威の座についたことと、知らなければならないことを知らないところにある、かれらは」と去定はそこで口をへの字なりにひきむすんだ、「かれらはもっとも貧困であり、もっとも愚かな者より愚かで無知なのだ、かれらこそ憐れむべき人間どもなのだ」",
+   "easy": [
+    "\"No, that is not right,\" said Kyojo in a tired voice.",
+    "\"I can't do such a thing.",
+    "I am a silly, kind old man after all.",
+    "Let me believe that they are human beings, too.",
+    "They have done two wrong things.",
+    "They have no real ability, but they sit in high places.",
+    "And they do not know the things that they must know.",
+    "They...\"",
+    "Kyojo stopped, and he pressed his lips together hard, with the corners turned down.",
+    "\"They are the poorest people of all.",
+    "They are more foolish than the most foolish man, and they know nothing.",
+    "They are the ones we should feel sorry for.\""
+   ],
+   "mid": [
+    "\"No, that's not it,\" murmured Kyojo, as if worn out.",
+    "\"I can't do a thing like that; I'm a good-natured old dodderer after all, so let me believe that they're human beings, too.",
+    "Their crime lies in having taken seats of authority without real ability, and in not knowing what they ought to know.",
+    "They...\" Here Kyojo pressed his lips tightly together, with the corners turned down.",
+    "\"They are the poorest of all, and more foolish and ignorant than the most foolish; it's they who are the pitiable human beings.\""
+   ],
+   "adv": [
+    "\"No; it is not so,\" murmured Kyojo, like a man tired out.",
+    "\"I am not capable of such a thing; I am a soft-hearted old dotard still, and I will believe that they, too, are human.",
+    "Their offense lies in this, that they have seated themselves in authority without true ability, and that what they are bound to know they do not know.",
+    "They...\" And here Kyojo clamped his mouth shut in a downward curve.",
+    "\"They are the poorest of the poor, more foolish than the greatest fool, and more ignorant; it is they, if anyone, who are the creatures to be pitied.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ability",
+      "t": "ability",
+      "n": "能力。"
+     },
+     {
+      "m": "feel sorry for",
+      "t": "feel sorry for ~",
+      "n": "〜を気の毒に思う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "worn out",
+      "t": "worn out",
+      "n": "くたびれはてた。"
+     },
+     {
+      "m": "ignorant",
+      "t": "ignorant",
+      "n": "無知な。"
+     },
+     {
+      "m": "pitiable",
+      "t": "pitiable",
+      "n": "哀れむべき。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "offense",
+      "t": "offense",
+      "n": "罪。"
+     },
+     {
+      "m": "are bound to",
+      "t": "be bound to ~",
+      "n": "〜する義務がある。"
+     },
+     {
+      "m": "clamped",
+      "t": "clamp",
+      "n": "固く締める。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "薬籠を背負って、登といっしょに供をしていた竹造が、壱岐さまのお屋敷です、とうしろから吃りながら声をかけた。去定はびっくりしたように立停り、左手を見て、それから竹造を睨みつけた。竹造は困ったように登を見、登は門番小屋のほうへ歩みよっていった。",
+   "easy": [
+    "Takezo was walking with Noboru behind Kyojo, and he carried the medicine box on his back.",
+    "He called from behind, and the words did not come out easily: \"Th-this is Lord Iki's house.\"",
+    "Kyojo stopped as if he were surprised.",
+    "He looked to the left, and then he looked hard at Takezo.",
+    "Takezo looked at Noboru.",
+    "He did not know what to do.",
+    "Noboru walked over to the gatekeeper's small house."
+   ],
+   "mid": [
+    "Takezo, who was attending Kyojo together with Noboru and carrying the medicine chest on his back, called out from behind with a stammer, \"Th-this is Lord Iki's residence.\"",
+    "Kyojo stopped as if startled, looked to his left, and then glared at Takezo.",
+    "Takezo looked at Noboru in embarrassment, and Noboru walked over to the gatekeeper's lodge."
+   ],
+   "adv": [
+    "Takezo, who with the medicine chest on his back was in attendance along with Noboru, called out from behind them, stuttering, that this was Lord Iki's mansion.",
+    "Kyojo pulled up as though startled, looked to his left, and then glowered at Takezo.",
+    "Takezo looked helplessly at Noboru, and Noboru went across to the porter's lodge."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "gatekeeper's",
+      "t": "gatekeeper",
+      "n": "門番。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "medicine chest",
+      "t": "medicine chest",
+      "n": "薬箱。原文の「薬籠（やくろう）」。"
+     },
+     {
+      "m": "stammer",
+      "t": "stammer",
+      "n": "どもること。"
+     },
+     {
+      "m": "glared at",
+      "t": "glare at ~",
+      "n": "〜をにらむ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "stuttering",
+      "t": "stutter",
+      "n": "どもる。"
+     },
+     {
+      "m": "glowered",
+      "t": "glower",
+      "n": "にらみつける。"
+     },
+     {
+      "m": "porter's lodge",
+      "t": "porter's lodge",
+      "n": "門番小屋。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "去定と登は脇玄関からあがっていった。",
+   "easy": [
+    "Kyojo and Noboru went in by the side door."
+   ],
+   "mid": [
+    "Kyojo and Noboru went in by the side entrance."
+   ],
+   "adv": [
+    "Kyojo and Noboru were admitted by the side entrance."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "side door",
+      "t": "side door",
+      "n": "脇の入口。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "entrance",
+      "t": "entrance",
+      "n": "玄関、入口。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "were admitted",
+      "t": "admit",
+      "n": "中に入れる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "接待で茶菓のもてなしがあり、川本靱負という家老が挨拶に出た。去定は茶にも手をつけず、挨拶が終るとすぐに、「今日は薬礼をもらって帰るから御用意を願いたい」と切り口上で云った。金五十両と聞いて靱負は、とつぜん額を小突かれでもしたように、ぐいと顎を反らした。",
+   "easy": [
+    "In the guest room, tea and cakes were served, and Kawamoto Yukie, the lord's chief officer, came to greet them.",
+    "Kyojo did not touch his tea.",
+    "As soon as the greetings were over, he said coldly, \"Today I will take my doctor's fee home with me.",
+    "Please get it ready.\"",
+    "When Yukie heard that it was fifty ryo in gold, he pulled his chin back, as if someone had suddenly hit him on the forehead."
+   ],
+   "mid": [
+    "In the reception room they were offered tea and sweets, and a chief retainer named Kawamoto Yukie came out to greet them.",
+    "Kyojo didn't touch even the tea, and as soon as the greetings were over he said stiffly, \"I should like to take my fee home with me today, so please have it ready.\"",
+    "When he heard that it was fifty ryo in gold, Yukie jerked up his chin, just as if he had suddenly been poked in the forehead."
+   ],
+   "adv": [
+    "In the reception room they were regaled with tea and cakes, and a chief retainer by the name of Kawamoto Yukie presented himself to bid them welcome.",
+    "Kyojo left even his tea untouched, and the civilities were no sooner over than he said curtly, \"I propose to take my fee away with me today; be so good as to have it in readiness.\"",
+    "On hearing the sum of fifty ryo in gold, Yukie jerked back his chin, for all the world as though he had been rapped without warning on the brow."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fee",
+      "t": "fee",
+      "n": "（医者などへの）謝礼、料金。"
+     },
+     {
+      "m": "ryo",
+      "t": "ryo",
+      "n": "両。江戸時代のお金の単位。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "retainer",
+      "t": "retainer",
+      "n": "家来。chief retainer＝家老。"
+     },
+     {
+      "m": "stiffly",
+      "t": "stiffly",
+      "n": "堅苦しく。原文の「切り口上」。"
+     },
+     {
+      "m": "poked",
+      "t": "poke",
+      "n": "小突く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "regaled with",
+      "t": "regale ~ with ...",
+      "n": "〜を…でもてなす。"
+     },
+     {
+      "m": "civilities",
+      "t": "civilities",
+      "n": "丁寧な挨拶。"
+     },
+     {
+      "m": "curtly",
+      "t": "curtly",
+      "n": "そっけなく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「そのうち十両だけは小粒にしていただきたい」と去定は平気な顔で云った、「では先日のものを拝見しましょう」",
+   "easy": [
+    "\"Please give me ten of them in small coins,\" said Kyojo calmly.",
+    "\"Now, let me see what I asked for last time.\""
+   ],
+   "mid": [
+    "\"I'd like ten ryo of it in small coins,\" said Kyojo with an unconcerned face.",
+    "\"Now, let me see what we spoke of the other day.\""
+   ],
+   "adv": [
+    "\"Ten ryo of it I should like in small pieces,\" said Kyojo, quite unruffled.",
+    "\"And now I will look over that matter of the other day.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in small coins",
+      "t": "coin",
+      "n": "硬貨。原文の「小粒」は一両より小さい金貨。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "unconcerned",
+      "t": "unconcerned",
+      "n": "平気な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "unruffled",
+      "t": "unruffled",
+      "n": "落ちつきはらった。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「御診察は」",
+   "easy": [
+    "\"And will you look at our lord?\""
+   ],
+   "mid": [
+    "\"And the examination?\""
+   ],
+   "adv": [
+    "\"And your examination of His Lordship?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "our lord",
+      "t": "lord",
+      "n": "殿様。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "examination",
+      "t": "examination",
+      "n": "診察。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "His Lordship",
+      "t": "His Lordship",
+      "n": "殿様、閣下。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「献立を拝見してからです」",
+   "easy": [
+    "\"After I see the list of his meals.\""
+   ],
+   "mid": [
+    "\"After I've seen the menus.\""
+   ],
+   "adv": [
+    "\"After I have seen the bill of fare.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the list of his meals",
+      "t": "meal",
+      "n": "食事。原文の「献立」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "menus",
+      "t": "menu",
+      "n": "献立。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bill of fare",
+      "t": "bill of fare",
+      "n": "献立表。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "靱負はいそいで出ていった。",
+   "easy": [
+    "Yukie hurried out."
+   ],
+   "mid": [
+    "Yukie hurried out of the room."
+   ],
+   "adv": [
+    "Yukie withdrew in haste."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hurried out",
+      "t": "hurry out",
+      "n": "急いで出ていく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hurried out of",
+      "t": "hurry out of ~",
+      "n": "〜から急いで出ていく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in haste",
+      "t": "in haste",
+      "n": "急いで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「壱岐どのは三万二千石だが、奏者番をながく勤めているので内福だ」と去定は云った、登に云ったのか独り言かよくわからないが、その口ぶりには嘲笑のようなひびきが感じられた、「なんの五十金や百金、どうせ自分で稼ぐわけではなし、痛くも痒くもないだろう」",
+   "easy": [
+    "\"Lord Iki's land gives him only thirty-two thousand koku of rice.",
+    "But he has had an important post under the shogun for many years, so he is secretly rich,\" said Kyojo.",
+    "It was not clear if he was speaking to Noboru or to himself, but he sounded as if he were laughing at the lord.",
+    "\"What is fifty or a hundred ryo to him?",
+    "He does not earn it himself.",
+    "It will not hurt him at all.\""
+   ],
+   "mid": [
+    "\"Lord Iki's domain is worth only thirty-two thousand koku, but he's served for many years as a master of ceremonies to the shogun, so he's richer than he looks,\" said Kyojo.",
+    "It wasn't clear whether he was speaking to Noboru or to himself, but there was something like a sneer in his tone.",
+    "\"What's fifty or a hundred in gold? He doesn't earn it himself, after all, so it won't hurt him in the least.\""
+   ],
+   "adv": [
+    "\"Lord Iki has but thirty-two thousand koku, but he has long held office as a master of ceremonies at the castle, and is a warmer man than he appears,\" said Kyojo.",
+    "Whether this was addressed to Noboru or to himself it was hard to say, but there was a ring of derision in his tone.",
+    "\"What are fifty pieces of gold to him, or a hundred? It is not as though he earned them; he'll feel neither ache nor itch.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "koku",
+      "t": "koku",
+      "n": "石（こく）。米の量の単位で、大名の領地の大きさを表した。"
+     },
+     {
+      "m": "post",
+      "t": "post",
+      "n": "役職。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "domain",
+      "t": "domain",
+      "n": "領地。"
+     },
+     {
+      "m": "master of ceremonies",
+      "t": "master of ceremonies",
+      "n": "儀式の進行役。原文の「奏者番（そうしゃばん）」。"
+     },
+     {
+      "m": "sneer",
+      "t": "sneer",
+      "n": "嘲笑。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a warmer man",
+      "t": "warm",
+      "n": "裕福な（古い口語）。"
+     },
+     {
+      "m": "a ring of derision",
+      "t": "a ring of ~",
+      "n": "〜のひびき。"
+     },
+     {
+      "m": "neither ache nor itch",
+      "t": "ache / itch",
+      "n": "痛み／かゆみ。原文の「痛くも痒くもない」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "そしてまた口の中で、なんの五十金や百金、といまいましそうに呟いた。",
+   "easy": [
+    "And he said again in a low, angry voice, \"What is fifty or a hundred ryo?\""
+   ],
+   "mid": [
+    "And once more he muttered in his mouth, as if annoyed, \"What's fifty or a hundred in gold?\""
+   ],
+   "adv": [
+    "And again, under his breath and with vexation, he muttered, \"Fifty pieces of gold, or a hundred!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in a low, angry voice",
+      "t": "voice",
+      "n": "声。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "annoyed",
+      "t": "annoyed",
+      "n": "いまいましい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "under his breath",
+      "t": "under one's breath",
+      "n": "小声で。"
+     },
+     {
+      "m": "vexation",
+      "t": "vexation",
+      "n": "いらだち。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "まもなく岩橋隼人という用人が来て、巻紙に書いたものを差出した。五日間の献立表で、むろん壱岐守の膳にのせるのだろう、去定は矢立を取って、記してある品名を次つぎと消し、そして数行の品目を書き加えた。",
+   "easy": [
+    "Soon another officer of the house, Iwahashi Hayato, came in and held out a roll of paper with writing on it.",
+    "It was a list of meals for five days.",
+    "Of course, these were the meals that would be served to Lord Iki.",
+    "Kyojo took out his brush and crossed out the dishes one after another.",
+    "Then he added several lines of other foods."
+   ],
+   "mid": [
+    "Before long a steward named Iwahashi Hayato came and presented something written on a roll of paper.",
+    "It was the menu for five days, no doubt for Lord Iki's table; Kyojo took out his portable brush and ink, crossed out one after another the names of the dishes written there, and added several lines of other items."
+   ],
+   "adv": [
+    "Presently there came a steward, one Iwahashi Hayato, who tendered him a scroll with something written on it.",
+    "It was the bill of fare for five days, intended, of course, for Lord Iki's own table; and Kyojo, taking his writing case from his belt, struck out the dishes set down there one after another, and wrote in several lines of items in their stead."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "crossed out",
+      "t": "cross out",
+      "n": "線を引いて消す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "steward",
+      "t": "steward",
+      "n": "用人（家の事務をとる家来）。"
+     },
+     {
+      "m": "portable",
+      "t": "portable",
+      "n": "持ち運びできる。portable brush and ink＝原文の「矢立」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tendered",
+      "t": "tender",
+      "n": "差し出す。"
+     },
+     {
+      "m": "struck out",
+      "t": "strike out",
+      "n": "線を引いて消す。"
+     },
+     {
+      "m": "in their stead",
+      "t": "in one's stead",
+      "n": "その代わりに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「百日間このとおりに差上げて下さい」と去定は巻紙を隼人に返しながら云った、「鳥肉卵は厳禁です、魚介と塩梅もこの指定を越えてはなりません、飯はこのまえにも固く申した筈だが、精げた米はお命をちぢめるばかりですから、麦七に米三の割をきっと守って下さい」そして隼人の返辞を待たずに、ではお脈を拝見しましょうと云った。",
+   "easy": [
+    "\"Give him this, and only this, for one hundred days,\" said Kyojo, and he gave the paper back to Hayato.",
+    "\"He must not eat any chicken or other birds, or any eggs.",
+    "He must not have more fish or salt than I wrote here.",
+    "I told you this strongly last time, too: white rice only makes his life shorter.",
+    "So you must mix seven parts of barley with three parts of rice.\"",
+    "And before Hayato could answer, he said, \"Now I will see our lord.\""
+   ],
+   "mid": [
+    "\"Serve him exactly this for a hundred days,\" said Kyojo, handing the scroll back to Hayato.",
+    "\"Fowl and eggs are strictly forbidden; the fish and the seasoning must not exceed what's specified here either; and as for his rice, I'm sure I told you firmly last time as well, polished rice does nothing but shorten his life, so be certain to keep to seven parts of barley and three of rice.\"",
+    "And without waiting for Hayato's reply, he said that he would now take His Lordship's pulse."
+   ],
+   "adv": [
+    "\"You will serve him according to this for one hundred days,\" said Kyojo, returning the scroll to Hayato.",
+    "\"Fowl and eggs are absolutely prohibited; fish and seasoning, too, are on no account to go beyond what I have laid down; and as for his rice — I believe I was explicit about it on the last occasion — polished grain can only shorten his days, and you will adhere without fail to seven parts of barley and three of rice.\"",
+    "And not staying for Hayato's answer, he announced that he would now take His Lordship's pulse."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "barley",
+      "t": "barley",
+      "n": "大麦。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Fowl",
+      "t": "fowl",
+      "n": "鳥肉。"
+     },
+     {
+      "m": "exceed",
+      "t": "exceed",
+      "n": "超える。"
+     },
+     {
+      "m": "polished rice",
+      "t": "polished rice",
+      "n": "精米、白米。"
+     },
+     {
+      "m": "take His Lordship's pulse",
+      "t": "take one's pulse",
+      "n": "脈をとる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "prohibited",
+      "t": "prohibit",
+      "n": "禁止する。"
+     },
+     {
+      "m": "on no account",
+      "t": "on no account",
+      "n": "決して〜ない。"
+     },
+     {
+      "m": "explicit",
+      "t": "explicit",
+      "n": "はっきりした。"
+     },
+     {
+      "m": "adhere",
+      "t": "adhere to ~",
+      "n": "〜を固く守る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "壱岐守の診察には登も立会わされた。壱岐守は四十五歳だそうであるが、絵で見た海象のように肥満し、坐っているのも苦しそうであった。腹部は信じがたいほど巨大で、身動きをするたびにゆたゆたと波を打ち、顎の肉は三重にくびれて、頸は見えず、じかに胸へ垂れさがっていた。顔はまるく、頬は張り切れるばかりにふくれ、そのために眼がふさがれて細くなっていた。――去定はなにもせずに、下段からじっと眺めるばかりだった。脈をみようともしない。ただじっと、憐れむような眼で、ものも云わずに眺めており、すると壱岐守はしだいにおちつきをなくし、息苦しそうに襟をゆるめたり、懐紙で口を拭いたりしながら、ぜいぜいと喉を鳴らせた。",
+   "easy": [
+    "Noboru had to be there, too, when Kyojo saw Lord Iki.",
+    "Lord Iki was said to be forty-five.",
+    "He was as fat as a walrus that Noboru had seen in a picture, and it looked hard for him even to sit.",
+    "His stomach was so big that it was hard to believe.",
+    "It moved like waves every time he moved.",
+    "The meat of his chin hung in three folds, and it came right down to his chest, so his neck could not be seen.",
+    "His face was round, and his cheeks were so full that they seemed ready to burst.",
+    "They pushed his eyes almost closed and made them narrow.",
+    "Kyojo did nothing.",
+    "He only looked at him quietly from his lower seat.",
+    "He did not even try to take his pulse.",
+    "He just looked, with eyes full of pity, and said nothing.",
+    "Little by little Lord Iki became uneasy.",
+    "He opened his collar as if he could not breathe, and he wiped his mouth with paper, and air whistled in his throat."
+   ],
+   "mid": [
+    "Noboru, too, was made to be present at Lord Iki's examination.",
+    "Lord Iki was said to be forty-five, but he was as fat as a walrus Noboru had seen in a picture, and it seemed painful for him even to sit.",
+    "His belly was so huge that it was hard to believe, and it rippled heavily every time he moved; the flesh of his chin lay in three folds, hiding his neck, and hung straight down on to his chest.",
+    "His face was round, and his cheeks were swollen as if about to burst, so that his eyes were squeezed into narrow slits.",
+    "Kyojo did nothing but gaze at him steadily from the lower part of the room.",
+    "He didn't even try to take his pulse.",
+    "He simply gazed at him without a word, with a look of pity, and as he did so Lord Iki gradually lost his composure, loosening his collar as if he had trouble breathing and wiping his mouth with tissue paper, while the breath wheezed in his throat."
+   ],
+   "adv": [
+    "Noboru, too, was required to attend at Lord Iki's examination.",
+    "Lord Iki was, it seemed, a man of forty-five, but he was obese as a walrus Noboru had seen in a picture, and even to be seated appeared a labor to him.",
+    "The belly was of incredible bulk, and undulated ponderously with his every movement; the flesh of the jowl, creased into three, abolished the neck altogether and hung directly upon the chest.",
+    "The face was round, the cheeks distended to bursting, so that the eyes were all but buried and reduced to slits.",
+    "Kyojo did nothing whatever but contemplate him fixedly from the lower end of the chamber.",
+    "He made no motion even to feel the pulse.",
+    "He merely contemplated him, with eyes of compassion and without a word; and under that gaze Lord Iki by degrees lost countenance, and fell to loosening his collar as though short of breath, and dabbing at his mouth with paper, while the air wheezed in his throat."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "walrus",
+      "t": "walrus",
+      "n": "セイウチ。原文の「海象」。"
+     },
+     {
+      "m": "burst",
+      "t": "burst",
+      "n": "はち切れる。"
+     },
+     {
+      "m": "pity",
+      "t": "pity",
+      "n": "哀れみ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "rippled",
+      "t": "ripple",
+      "n": "波打つ。"
+     },
+     {
+      "m": "slits",
+      "t": "slit",
+      "n": "細いすき間。"
+     },
+     {
+      "m": "composure",
+      "t": "composure",
+      "n": "落ちつき。"
+     },
+     {
+      "m": "wheezed",
+      "t": "wheeze",
+      "n": "ぜいぜい鳴る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "obese",
+      "t": "obese",
+      "n": "肥満した。"
+     },
+     {
+      "m": "undulated",
+      "t": "undulate",
+      "n": "波打つ。"
+     },
+     {
+      "m": "jowl",
+      "t": "jowl",
+      "n": "あごの下のたるんだ肉。"
+     },
+     {
+      "m": "distended",
+      "t": "distended",
+      "n": "ふくれた。"
+     },
+     {
+      "m": "lost countenance",
+      "t": "lose countenance",
+      "n": "落ちつきを失う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     6,
+     6,
+     6
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "ja": "「ただいま御膳の品書を拝見いたしました」とやがて去定が云った、「かねて申上げるとおり、お上は御病気ではなく、御病気よりはるかに好ましからぬ状態におわすのです、どこかに疾患があるなら、疾患を治療すればよろしいが、お上のお躯は厚味の御膳を多食なさるため、内臓ぜんたいに脂が溜って衰弱し、吸収と排泄の調和がまったく失われているのです」",
+   "easy": [
+    "\"I have just seen the list of your meals,\" Kyojo said at last.",
+    "\"I have told you this before.",
+    "You are not sick, my lord.",
+    "You are in a much worse condition than sickness.",
+    "If one part of your body were sick, we could treat that part.",
+    "But you eat too much rich food.",
+    "So all the inside of your body is full of fat and has become weak.",
+    "Your body can no longer take in food and send out waste in the right way.\""
+   ],
+   "mid": [
+    "\"I have just looked over the list of Your Lordship's meals,\" said Kyojo at length.",
+    "\"As I have told you before, Your Lordship is not ill, but is in a condition far more undesirable than illness.",
+    "If there were a disease somewhere, it would be enough to treat the disease; but because Your Lordship eats rich food in great quantities, fat has collected in all your internal organs and weakened them, and the balance between absorption and elimination has been completely lost.\""
+   ],
+   "adv": [
+    "\"I have this moment seen the particulars of Your Lordship's table,\" said Kyojo at last.",
+    "\"As I have had the honor to say before, Your Lordship is not ill; you are in a condition far less desirable than illness.",
+    "Were there disease in some one part, one need only treat the disease; but by reason of Your Lordship's inordinate consumption of rich dishes, fat has accumulated in the whole of the viscera and debilitated them, and all harmony between absorption and excretion is lost.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "condition",
+      "t": "condition",
+      "n": "状態。"
+     },
+     {
+      "m": "waste",
+      "t": "waste",
+      "n": "老廃物、排泄物。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "undesirable",
+      "t": "undesirable",
+      "n": "好ましくない。"
+     },
+     {
+      "m": "internal organs",
+      "t": "internal organ",
+      "n": "内臓。"
+     },
+     {
+      "m": "absorption",
+      "t": "absorption",
+      "n": "吸収。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "inordinate",
+      "t": "inordinate",
+      "n": "度を越した。"
+     },
+     {
+      "m": "viscera",
+      "t": "viscera",
+      "n": "内臓。"
+     },
+     {
+      "m": "debilitated",
+      "t": "debilitate",
+      "n": "衰弱させる。"
+     },
+     {
+      "m": "excretion",
+      "t": "excretion",
+      "n": "排泄。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "約四半刻、去定は容赦のない口ぶりで、壱岐守を威しつけた。聞いている登も、途中で威しだと気づいたが、それにしても、食事の制限のきびしさにはおどろいた。飯が麦七米三、鳥や卵を禁ずることは接待で聞いたが、壱岐守を前にして用人に繰り返すのを聞くと、その量と内容とは、極貧者の食事にも劣るものであった。白い革袋のように肥えふくれた壱岐守の顔には、表情らしい動きは殆んど見られなかったが、その小さな細い眼だけには、怯えた幼児のような怖れと、悲しそうな色があらわれていた。",
+   "easy": [
+    "For about half an hour, Kyojo frightened Lord Iki with very hard words.",
+    "Noboru was listening, and halfway through he understood that Kyojo was doing it to frighten him.",
+    "Even so, he was surprised at how strict the rules about food were.",
+    "He had already heard in the guest room about the seven parts of barley and three parts of rice, and about no birds and no eggs.",
+    "But now Kyojo said it all again to the officer in front of Lord Iki.",
+    "The amount and the kind of food were worse than the meals of the poorest people.",
+    "Lord Iki's face was fat and swollen like a white leather bag, and almost nothing moved in it.",
+    "Only his small, narrow eyes showed sadness and fear, like the eyes of a frightened little child."
+   ],
+   "mid": [
+    "For about half an hour Kyojo intimidated Lord Iki in merciless terms.",
+    "Even Noboru, as he listened, realized partway through that it was a threat, but all the same he was surprised at the strictness of the restrictions on food.",
+    "He had heard in the reception room about the seven parts of barley to three of rice and the ban on fowl and eggs, but when he heard it repeated to the steward in Lord Iki's presence, both the amount and the contents were inferior even to the meals of the very poor.",
+    "On Lord Iki's face, swollen with fat like a white leather bag, hardly any movement that could be called an expression was to be seen, but in his small, narrow eyes alone there appeared a fear like that of a frightened infant, and a look of sadness."
+   ],
+   "adv": [
+    "For something like half an hour, in language that spared him nothing, Kyojo browbeat Lord Iki.",
+    "Noboru himself, as he listened, perceived before it was over that this was intimidation; but even so he was taken aback at the severity of the regimen.",
+    "The seven parts of barley to three of rice, the prohibition of fowl and eggs, he had heard of in the reception room; but as it was now rehearsed to the steward in Lord Iki's presence, the fare, in quantity and in kind, fell below even that of the utterly destitute.",
+    "In Lord Iki's face, bloated like a bag of white leather, scarcely a movement that might be called expression was to be detected; only in the little narrow eyes there showed a dread as of a terrified infant, and a look of grief."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "frightened",
+      "t": "frighten",
+      "n": "おびえさせる、おどす。"
+     },
+     {
+      "m": "strict",
+      "t": "strict",
+      "n": "きびしい。"
+     },
+     {
+      "m": "swollen",
+      "t": "swollen",
+      "n": "ふくれた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "intimidated",
+      "t": "intimidate",
+      "n": "おどす。"
+     },
+     {
+      "m": "merciless",
+      "t": "merciless",
+      "n": "容赦のない。"
+     },
+     {
+      "m": "restrictions",
+      "t": "restriction",
+      "n": "制限。"
+     },
+     {
+      "m": "inferior even to",
+      "t": "inferior to ~",
+      "n": "〜に劣る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "browbeat",
+      "t": "browbeat",
+      "n": "おどしつける。"
+     },
+     {
+      "m": "regimen",
+      "t": "regimen",
+      "n": "（食事などの）養生法。"
+     },
+     {
+      "m": "rehearsed",
+      "t": "rehearse",
+      "n": "くり返して述べる。"
+     },
+     {
+      "m": "bloated",
+      "t": "bloated",
+      "n": "ふくれあがった。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「貧しい人間が病気にかかるのは、大部分が食事の粗悪なためだ」接待へ戻ってから、去定は登にそう云った、「金持や大名が病むのは、たいてい美味の過食ときまっている、世の中に貪食で身を亡ぼすほどあさましいことはない、あの恰好を見るとおれは胸が悪くなる」そして唾でも吐きそうな顔をした。",
+   "easy": [
+    "\"When poor people get sick, it is mostly because their food is bad,\" Kyojo said to Noboru when they were back in the guest room.",
+    "\"When rich men and lords get sick, it is almost always because they eat too much good food.",
+    "Nothing in the world is so shameful as to kill yourself by eating too much.",
+    "When I see that body, I feel sick.\"",
+    "And he looked as if he wanted to spit."
+   ],
+   "mid": [
+    "\"When poor people fall ill, it's mostly because their food is so bad,\" Kyojo told Noboru after they had returned to the reception room.",
+    "\"When rich men and lords fall ill, it's almost always from eating too much delicious food; there's nothing in the world so shameful as destroying oneself through gluttony, and the sight of that figure turns my stomach.\"",
+    "And he made a face as if he were about to spit."
+   ],
+   "adv": [
+    "\"When the poor fall sick, it is for the most part because of the wretchedness of their food,\" Kyojo said to Noboru when they were back in the reception room.",
+    "\"When the rich and the great fall sick, it is as a rule from a surfeit of good things; there is nothing on earth so contemptible as to ruin oneself by gluttony, and the spectacle of that carcass turns my stomach.\"",
+    "And he looked as though he would have liked to spit."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "shameful",
+      "t": "shameful",
+      "n": "恥ずべき、あさましい。"
+     },
+     {
+      "m": "spit",
+      "t": "spit",
+      "n": "つばを吐く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gluttony",
+      "t": "gluttony",
+      "n": "貪食、大食い。"
+     },
+     {
+      "m": "turns my stomach",
+      "t": "turn one's stomach",
+      "n": "〜の胸を悪くする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "surfeit",
+      "t": "surfeit",
+      "n": "過食、過度。"
+     },
+     {
+      "m": "contemptible",
+      "t": "contemptible",
+      "n": "見下げはてた、あさましい。"
+     },
+     {
+      "m": "spectacle",
+      "t": "spectacle",
+      "n": "光景。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "用人の岩橋隼人が金を持って来ると、去定は薬を調合すると云って、薬籠をとりよせた。そして用人が去ると、小粒の十両の中から二両だけ紙に包み、これを持ってむじな長屋へいけと、登に云った。",
+   "easy": [
+    "Officer Iwahashi Hayato brought the money.",
+    "Kyojo said that he would now make up some medicine, and he sent for his medicine box.",
+    "When the officer had gone, Kyojo took only two ryo from the ten ryo in small coins and put them in paper.",
+    "\"Take this to Badger Row,\" he said to Noboru."
+   ],
+   "mid": [
+    "When the steward, Iwahashi Hayato, brought the money, Kyojo said that he would mix some medicine and had his medicine chest brought to him.",
+    "And when the steward had left, he took just two of the ten ryo in small coins, wrapped them in paper, and told Noboru to take them to Badger Row."
+   ],
+   "adv": [
+    "When the steward, Iwahashi Hayato, had brought in the money, Kyojo said that he would compound a medicine, and called for his chest.",
+    "Then, the steward having withdrawn, he took from the ten ryo in small pieces two ryo only, wrapped them in paper, and told Noboru to go with them to Badger Row."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "make up some medicine",
+      "t": "make up",
+      "n": "（薬を）調合する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "wrapped",
+      "t": "wrap",
+      "n": "包む。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "compound",
+      "t": "compound",
+      "n": "（薬を）調合する。"
+     },
+     {
+      "m": "withdrawn",
+      "t": "withdraw",
+      "n": "引きさがる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「おれは黄鶴堂へ寄って、それから廻るところがある」と去定は云った、「経費削減となると、まず薬に手を打たなければならない、黄鶴堂の主人を云いくるめるのは一と仕事だろうが、――まあいい、先にむじな長屋へいって、治兵衛にこれを渡してくれ」",
+   "easy": [
+    "\"I will go to the Okakudo, and then I have other places to visit,\" said Kyojo.",
+    "\"If our money is cut, I must do something about the medicines first.",
+    "It will be hard work to talk the owner of the Okakudo into it.",
+    "Well, never mind.",
+    "You go to Badger Row first and give this to Jihei.\""
+   ],
+   "mid": [
+    "\"I'm going to stop at the Okakudo, and after that I have other places to visit,\" said Kyojo.",
+    "\"If our expenses are cut, the first thing I have to deal with is medicine, and it'll be quite a job to talk the owner of the Okakudo round, but, well, never mind; you go on ahead to Badger Row and give this to Jihei.\""
+   ],
+   "adv": [
+    "\"I shall look in at the Okakudo, and I have calls to make after that,\" said Kyojo.",
+    "\"With our expenses to be cut, medicines are the first thing I must take measures about; it will be no light task to talk the master of the Okakudo over — but no matter; go you on ahead to Badger Row, and hand this to Jihei.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Okakudo",
+      "t": "Okakudo",
+      "n": "黄鶴堂。薬種問屋（薬を売る店）の名前。"
+     },
+     {
+      "m": "talk the owner of the Okakudo into it",
+      "t": "talk ~ into ...",
+      "n": "〜を説得して…させる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "deal with",
+      "t": "deal with ~",
+      "n": "〜に対処する。"
+     },
+     {
+      "m": "talk the owner of the Okakudo round",
+      "t": "talk ~ round",
+      "n": "〜を言いくるめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "take measures",
+      "t": "take measures",
+      "n": "手を打つ。"
+     },
+     {
+      "m": "talk the master of the Okakudo over",
+      "t": "talk ~ over",
+      "n": "〜を言いくるめる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は紙包みを袂に入れて立ちあがった。",
+   "easy": [
+    "Noboru put the paper with the money into his sleeve and stood up."
+   ],
+   "mid": [
+    "Noboru put the paper packet in his sleeve and stood up."
+   ],
+   "adv": [
+    "Noboru slipped the packet into his sleeve, and rose."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "into his sleeve",
+      "t": "sleeve",
+      "n": "そで。着物のたもとに物を入れた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "packet",
+      "t": "packet",
+      "n": "小さな包み。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "slipped",
+      "t": "slip",
+      "n": "そっと入れる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}

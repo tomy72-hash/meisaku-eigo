@@ -2,7 +2,7 @@
 // - App shell + data: cached on install, served cache-first and refreshed in the background.
 // - Audio: saved only by the page's per-level save buttons (never just by playing), and then
 //   served from the cache with Range support (iOS Safari requests audio in byte ranges).
-const VERSION = 'v35';
+const VERSION = 'v36';
 const SHELL = `eigo-shell-${VERSION}`;
 const AUDIO = 'eigo-audio-v5';   // kept across app updates so saved audio is not lost; bump only when the audio itself changes (v5: constant bitrate, exact jumps to a sentence)
 const SHELL_FILES = [
@@ -30,6 +30,16 @@ const SHELL_FILES = [
   'works/akahige-2-6/data.json', 'works/akahige-2-6/timings.json',
   'works/akahige-2-7/data.json', 'works/akahige-2-7/timings.json',
   'works/akahige-2-8/data.json', 'works/akahige-2-8/timings.json',
+  'works/akahige-3-1/data.json', 'works/akahige-3-1/timings.json',
+  'works/akahige-3-2/data.json', 'works/akahige-3-2/timings.json',
+  'works/akahige-3-3/data.json', 'works/akahige-3-3/timings.json',
+  'works/akahige-3-4/data.json', 'works/akahige-3-4/timings.json',
+  'works/akahige-3-5/data.json', 'works/akahige-3-5/timings.json',
+  'works/akahige-3-6/data.json', 'works/akahige-3-6/timings.json',
+  'works/akahige-3-7/data.json', 'works/akahige-3-7/timings.json',
+  'works/akahige-3-8/data.json', 'works/akahige-3-8/timings.json',
+  'works/akahige-3-9/data.json', 'works/akahige-3-9/timings.json',
+  'works/akahige-3-10/data.json', 'works/akahige-3-10/timings.json',
   'works/kumo-no-ito/data.json', 'works/kumo-no-ito/timings.json',
 ];
 

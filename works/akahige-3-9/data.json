@@ -1,0 +1,2089 @@
+{
+ "id": "akahige-3-9",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (九)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "境内を一と廻りしたうえ、随身門から外へ出ると、佐八は蕎麦屋をみつけて、おなかといっしょにはいり、その二階へあがった。二階には客がいず、おなかは赤児をおろして、乳を含ませた。",
+   "easy": [
+    "They walked around the temple grounds once and went out by the Zuishin Gate.",
+    "Sahachi found a noodle shop, went in with Onaka, and went up to the second floor.",
+    "There were no other guests there.",
+    "Onaka took the baby off her back and gave him her milk."
+   ],
+   "mid": [
+    "After going once around the grounds they went out through the Zuishin Gate, and Sahachi found a soba shop, went in with Onaka, and went up to the second floor.",
+    "There were no customers upstairs, and Onaka took the baby down from her back and nursed him."
+   ],
+   "adv": [
+    "When they had made one circuit of the precincts and come out by the Zuishin Gate, Sahachi discovered a noodle shop, and going in with Onaka, went up to the floor above.",
+    "There was no one else upstairs; Onaka took down the baby, and gave him the breast."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "noodle shop",
+      "t": "noodle",
+      "n": "めん類。原文の「蕎麦屋」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nursed",
+      "t": "nurse",
+      "n": "授乳する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "circuit",
+      "t": "circuit",
+      "n": "一周。"
+     },
+     {
+      "m": "gave him the breast",
+      "t": "give ~ the breast",
+      "n": "〜に乳を含ませる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――おまえの子だね。",
+   "easy": [
+    "\"Is he your child?\""
+   ],
+   "mid": [
+    "\"He's your child, isn't he?\""
+   ],
+   "adv": [
+    "\"That's your child.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "child",
+      "t": "child",
+      "n": "子供。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "child",
+      "t": "child",
+      "n": "子供。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "child",
+      "t": "child",
+      "n": "子供。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――ええ、太吉っていうんです。",
+   "easy": [
+    "\"Yes, his name is Takichi.\""
+   ],
+   "mid": [
+    "\"Yes, his name's Takichi.\""
+   ],
+   "adv": [
+    "\"Yes; Takichi, we call him.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Takichi",
+      "t": "Takichi",
+      "n": "太吉。赤ん坊の名前。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Takichi",
+      "t": "Takichi",
+      "n": "太吉。赤ん坊の名前。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "we call him",
+      "t": "call ~ ...",
+      "n": "〜を…と呼ぶ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――もう誕生ぐらいか。",
+   "easy": [
+    "\"Is he about one year old?\""
+   ],
+   "mid": [
+    "\"Is he about a year old now?\""
+   ],
+   "adv": [
+    "\"He'll be about a year old?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "about",
+      "t": "about",
+      "n": "およそ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "about",
+      "t": "about",
+      "n": "およそ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "He'll be",
+      "t": "will",
+      "n": "〜だろう（推量）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――九月めです。",
+   "easy": [
+    "\"He is in his ninth month.\""
+   ],
+   "mid": [
+    "\"He's in his ninth month.\""
+   ],
+   "adv": [
+    "\"He's in his ninth month.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ninth",
+      "t": "ninth",
+      "n": "九番目の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ninth",
+      "t": "ninth",
+      "n": "九番目の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "ninth",
+      "t": "ninth",
+      "n": "九番目の。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八は胸を抉られるように感じた。",
+   "easy": [
+    "Sahachi felt as if something were cutting deep into his chest."
+   ],
+   "mid": [
+    "Sahachi felt as if his chest were being gouged out."
+   ],
+   "adv": [
+    "To Sahachi it was as though his breast had been gouged."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "chest",
+      "t": "chest",
+      "n": "胸。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gouged out",
+      "t": "gouge out",
+      "n": "えぐり取る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "gouged",
+      "t": "gouge",
+      "n": "えぐる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「鑿かなんか突込まれて、ぐいぐい抉られるような気持でした」佐八はちょっと眉をしかめた、「――憎らしいとか、くやしいとかいうのではなく、ただもういじらしくって哀れで、……おかしなはなしです、自分の女房が他人の子を産み、眼の前でその子に乳を飲ませているんですから、本当なら思う存分やりこめたうえ、半殺しにでもしてやるところでしょう、それがただもう哀れで、哀れで、もしできることなら、抱き緊めていっしょに泣いてやりたいような気持でした」",
+   "easy": [
+    "\"It felt as if someone had pushed a carpenter's knife into me and was turning it round and round,\" said Sahachi.",
+    "His face showed a little pain.",
+    "\"I did not hate her, and I was not angry.",
+    "I only felt so sorry for her, so very sorry.",
+    "It's a strange story, isn't it?",
+    "My own wife had another man's child, and she was giving him milk in front of my eyes.",
+    "I should have said every hard thing I could and hit her until she was half dead.",
+    "But I was only sorry, so sorry for her.",
+    "If I could, I wanted to hold her tight and cry with her.\""
+   ],
+   "mid": [
+    "\"It felt as if a chisel or something had been thrust into me and was being twisted round and round,\" said Sahachi, frowning slightly.",
+    "\"It wasn't that I hated her or resented it; I just felt so sorry for her, so full of pity... It's a funny story, isn't it? My own wife had borne another man's child and was feeding him at her breast before my very eyes, so by rights I ought to have given her a piece of my mind and then beaten her half to death; but I felt nothing but pity, only pity, and if it had been possible, I'd have liked to hold her tight and weep with her.\""
+   ],
+   "adv": [
+    "\"It was like having a chisel, say, driven into you, and screwed round and round,\" said Sahachi, and his brows drew together a little.",
+    "\"There was no hatred in it, no bitterness; I only felt that she was so touching, so much to be pitied... It's an odd tale, to be sure; your own wife bears a child to another man, and gives it suck under your very nose, and by rights you'd think I'd have let her have it to my heart's content, and thrashed her within an inch of her life; and there was I, with nothing in me but pity, nothing but pity, and only wishing, if it could have been, to take her in my arms and cry along with her.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "felt so sorry for",
+      "t": "feel sorry for ~",
+      "n": "〜をかわいそうに思う。"
+     },
+     {
+      "m": "hold her tight",
+      "t": "hold ~ tight",
+      "n": "〜を抱きしめる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "chisel",
+      "t": "chisel",
+      "n": "のみ。"
+     },
+     {
+      "m": "resented",
+      "t": "resent",
+      "n": "くやしく思う、恨む。"
+     },
+     {
+      "m": "a piece of my mind",
+      "t": "give ~ a piece of one's mind",
+      "n": "〜に思いきり文句を言う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "to my heart's content",
+      "t": "to one's heart's content",
+      "n": "思う存分。"
+     },
+     {
+      "m": "within an inch of her life",
+      "t": "within an inch of one's life",
+      "n": "半殺しになるほど。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登はふところ紙を出して、そっと佐八の額の汗を拭いてやった。",
+   "easy": [
+    "Noboru took out some soft paper and gently wiped the sweat from Sahachi's forehead."
+   ],
+   "mid": [
+    "Noboru took some tissue paper from the breast of his jacket and gently wiped the sweat from Sahachi's forehead."
+   ],
+   "adv": [
+    "Noboru drew paper from his breast, and softly wiped the sweat from Sahachi's brow."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sweat",
+      "t": "sweat",
+      "n": "汗。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sweat",
+      "t": "sweat",
+      "n": "汗。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "brow",
+      "t": "brow",
+      "n": "額。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そのときはそれで別れた。佐八はなにも訊かず、おなかもなにも話さなかった。蕎麦が来たが、二人とも箸をつけないままで、やがて立ちあがり、佐八が赤児を背負わせてやった。",
+   "easy": [
+    "That day they parted like that.",
+    "Sahachi asked nothing, and Onaka told him nothing.",
+    "The noodles came, but neither of them ate any.",
+    "After a while they stood up, and Sahachi helped her to put the baby on her back."
+   ],
+   "mid": [
+    "That time they parted just like that.",
+    "Sahachi asked nothing, and Onaka told him nothing.",
+    "The soba came, but neither of them touched it, and before long they stood up, and Sahachi helped her get the baby on to her back."
+   ],
+   "adv": [
+    "On that occasion they parted so.",
+    "Sahachi asked no question, and Onaka offered no word.",
+    "The noodles were brought, but the chopsticks of neither had been lifted when by and by they rose; and Sahachi helped the baby on to her back."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "neither of them",
+      "t": "neither of ~",
+      "n": "〜のどちらも…ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "touched",
+      "t": "touch",
+      "n": "手をつける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "offered no word",
+      "t": "offer",
+      "n": "（言葉を）さし出す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "――仕合せにやってるんだね、と佐八が訊いた。",
+   "easy": [
+    "\"Are you happy with your life?\" asked Sahachi."
+   ],
+   "mid": [
+    "\"You're happy, aren't you?\" asked Sahachi."
+   ],
+   "adv": [
+    "\"You're getting on happily, are you?\" asked Sahachi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "happy with",
+      "t": "happy with ~",
+      "n": "〜に満足して、幸せで。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "happy",
+      "t": "happy",
+      "n": "幸せな。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "getting on",
+      "t": "get on",
+      "n": "暮らしていく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――ええ、とおなかは口の中で答えた。",
+   "easy": [
+    "\"Yes,\" said Onaka, but he could hardly hear her."
+   ],
+   "mid": [
+    "\"Yes,\" answered Onaka in a mumble."
+   ],
+   "adv": [
+    "\"Yes,\" replied Onaka indistinctly."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hardly",
+      "t": "hardly ~",
+      "n": "ほとんど〜ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "mumble",
+      "t": "mumble",
+      "n": "つぶやき、もごもごした声。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "indistinctly",
+      "t": "indistinctly",
+      "n": "はっきりしない声で。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――もう逢えないだろうな。",
+   "easy": [
+    "\"I suppose we can't meet again.\""
+   ],
+   "mid": [
+    "\"I don't suppose we can ever meet again.\""
+   ],
+   "adv": [
+    "\"I don't suppose we'll be meeting again.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "suppose",
+      "t": "suppose",
+      "n": "〜だろうと思う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "suppose",
+      "t": "suppose",
+      "n": "〜だろうと思う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "suppose",
+      "t": "suppose",
+      "n": "〜だろうと思う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかは答えずに、背中の子をゆすっていた。蕎麦屋を出たところで別れ、佐八が見送っていると、曲り角のところでおなかが振返り、こっちを見ておじぎをした。",
+   "easy": [
+    "Onaka did not answer, and she rocked the baby on her back.",
+    "They parted outside the noodle shop, and Sahachi watched her walk away.",
+    "At the corner Onaka turned, looked at him, and bowed."
+   ],
+   "mid": [
+    "Without answering, Onaka rocked the child on her back.",
+    "They parted in front of the soba shop, and as Sahachi stood watching her go, Onaka turned around at the corner, looked his way, and bowed."
+   ],
+   "adv": [
+    "Onaka gave no answer, but jogged the child upon her back.",
+    "They separated outside the noodle shop; and as Sahachi stood gazing after her, Onaka, at the bend of the street, looked round, and saw him, and bowed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rocked",
+      "t": "rock",
+      "n": "ゆする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "bowed",
+      "t": "bow",
+      "n": "おじぎをする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "jogged",
+      "t": "jog",
+      "n": "そっとゆする。"
+     },
+     {
+      "m": "gazing after",
+      "t": "gaze after ~",
+      "n": "〜を見送る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「それから五六日、私はまったく仕事が手につかず、久しいこと口にしなかった酒を飲んで、酔っては寝、酔っては寝るという始末でした」佐八はそっと頭を振った、「自分の躯の半分がおなかのほうへ取られて、おなかのやつといっしょに苦しんでいる、といったような気持でした、どういうわけなのか、やっぱり憎いとかくやしいという気は少しも起こらない、別れたときのうしろ姿、振返っておじぎをした姿が眼にうかぶと、ただもう哀れで哀れで、息が止まるように苦しくなるんです」",
+   "easy": [
+    "\"For five or six days after that, I could not work at all.",
+    "I had not drunk sake for a long time, but I began again.",
+    "I got drunk and slept, and then got drunk and slept again.\"",
+    "Sahachi moved his head slowly from side to side.",
+    "\"I felt as if half of my body had gone to Onaka and was in pain together with her.",
+    "I don't know why, but I still did not hate her, and I was not angry at all.",
+    "I saw her back as she walked away, and I saw her turn and bow.",
+    "When these came before my eyes, I was only sorry, so sorry for her.",
+    "It hurt so much that I could not breathe.\""
+   ],
+   "mid": [
+    "\"For five or six days after that I couldn't put my hand to any work at all; I drank sake, which I hadn't touched for a long time, and it was nothing but getting drunk and sleeping, getting drunk and sleeping,\" said Sahachi, gently shaking his head.",
+    "\"I felt as if half my own body had been taken away to Onaka's side and was suffering there together with her; I don't know why, but still I hadn't the least feeling of hatred or resentment, and when I saw in my mind the sight of her back as we parted, and her figure as she turned and bowed, I was filled with nothing but pity, only pity, and it hurt so much that I felt my breath would stop.\""
+   ],
+   "adv": [
+    "\"Five or six days after that I couldn't settle to a stroke of work; I went back to the drink, that I hadn't tasted for I don't know how long, and it was drink and sleep, drink and sleep, and that was all I was good for,\" said Sahachi, with a slight motion of the head.",
+    "\"It was as if half of my own body had been taken over to Onaka's side, and was suffering there along with her; why it should be so I can't say, but still there wasn't in me one spark of hatred or of rancor, and when I saw her again, the back of her as she left me, and the way she turned and bowed, it was pity, only pity, and such a pain that my breath stopped.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in pain",
+      "t": "in pain",
+      "n": "苦しんで。"
+     },
+     {
+      "m": "breathe",
+      "t": "breathe",
+      "n": "息をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "resentment",
+      "t": "resentment",
+      "n": "くやしさ、恨み。"
+     },
+     {
+      "m": "saw in my mind",
+      "t": "see ~ in one's mind",
+      "n": "〜を思いうかべる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a stroke of work",
+      "t": "a stroke of work",
+      "n": "ほんのひと仕事。"
+     },
+     {
+      "m": "rancor",
+      "t": "rancor",
+      "n": "深い恨み。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そして或る日の夕方、むじな長屋へおなかが訪ねて来た。",
+   "easy": [
+    "Then, one evening, Onaka came to see him at Badger Row."
+   ],
+   "mid": [
+    "And then, toward evening one day, Onaka came to visit him at Badger Row."
+   ],
+   "adv": [
+    "And then one day, toward evening, Onaka came to him at Badger Row."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "evening",
+      "t": "evening",
+      "n": "夕方。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "toward evening",
+      "t": "toward ~",
+      "n": "〜近く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "toward evening",
+      "t": "toward ~",
+      "n": "〜近く。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八は酔って寝ころんでいた。おなかは赤児を伴れていず、うちへはいるとその手で入口の雨戸を閉め、あがって来て、そっと佐八の側へ坐った。佐八はおなかだということにすぐ感づいた。雨戸を閉める音でおなかだなと思い、それが少しも意外でないことに気づいて、却っておどろいたくらいであった。",
+   "easy": [
+    "Sahachi was drunk and lying on the floor.",
+    "Onaka did not have the baby with her.",
+    "She came into the house and closed the outside door behind her at once.",
+    "Then she came up and sat down quietly by his side.",
+    "Sahachi knew right away that it was Onaka.",
+    "When he heard the door close, he thought, \"It's Onaka.\"",
+    "And he was not surprised at all.",
+    "That was the thing that surprised him."
+   ],
+   "mid": [
+    "Sahachi was lying down drunk.",
+    "Onaka didn't have the baby with her; on entering the house she closed the rain shutters at the entrance with the same hand, came up, and sat down softly at Sahachi's side.",
+    "Sahachi sensed immediately that it was Onaka.",
+    "At the sound of the shutters closing he thought, \"That's Onaka,\" and he was if anything astonished to realize that this didn't surprise him in the least."
+   ],
+   "adv": [
+    "Sahachi lay sprawled in drink.",
+    "Onaka had not the child with her; no sooner was she inside than with the same motion she had closed the shutter of the entry, and she came up and sat down softly beside him.",
+    "Sahachi was aware at once that it was she.",
+    "At the noise of the closing shutter he had thought, That will be Onaka; and what did astonish him was to find that he was not in the least taken by surprise."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "right away",
+      "t": "right away",
+      "n": "すぐに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "shutters",
+      "t": "shutter",
+      "n": "雨戸。"
+     },
+     {
+      "m": "sensed",
+      "t": "sense",
+      "n": "感づく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sprawled",
+      "t": "sprawl",
+      "n": "手足をのばして寝そべる。"
+     },
+     {
+      "m": "taken by surprise",
+      "t": "take ~ by surprise",
+      "n": "〜の不意をつく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――車坂の利助さんに訊いて来ました、とおなかは囁き声で云った。",
+   "easy": [
+    "\"I asked Risuke-san of Kurumazaka, and he told me where you were,\" said Onaka in a very low voice."
+   ],
+   "mid": [
+    "\"I asked Risuke-san at Kurumazaka for the way here,\" said Onaka in a whisper."
+   ],
+   "adv": [
+    "\"It was Risuke-san, at Kurumazaka, told me where to come,\" said Onaka in a whisper."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in a very low voice",
+      "t": "in a low voice",
+      "n": "小声で。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in a whisper",
+      "t": "in a whisper",
+      "n": "ささやき声で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in a whisper",
+      "t": "in a whisper",
+      "n": "ささやき声で。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――ああ、利助にはいろいろ世話になった。",
+   "easy": [
+    "\"Oh, Risuke has helped me a lot.\""
+   ],
+   "mid": [
+    "\"Ah, Risuke's done a great deal for me.\""
+   ],
+   "adv": [
+    "\"Ah, I've a deal to thank Risuke for.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "helped me a lot",
+      "t": "a lot",
+      "n": "たくさん。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "done a great deal for",
+      "t": "do a great deal for ~",
+      "n": "〜にいろいろとしてくれる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a deal",
+      "t": "a deal",
+      "n": "たくさん（口語）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――その話も聞きました、済みません、かんにんして下さい。",
+   "easy": [
+    "\"I heard about that, too.",
+    "I'm sorry.",
+    "Please forgive me.\""
+   ],
+   "mid": [
+    "\"I heard about that, too; I'm sorry; please forgive me.\""
+   ],
+   "adv": [
+    "\"He told me about that, too; I'm sorry — forgive me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "forgive",
+      "t": "forgive",
+      "n": "ゆるす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "forgive",
+      "t": "forgive",
+      "n": "ゆるす。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "forgive",
+      "t": "forgive",
+      "n": "ゆるす。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八は呻き声のもれるのを抑えるために、全身の力をふり絞った。彼は静かに起きあがって、行燈をひきよせた。すでに時刻でもあるし、表の雨戸を閉めたので、部屋の中は夜のように暗かったのだ。",
+   "easy": [
+    "Sahachi used all the strength in his body to stop a groan from coming out.",
+    "He sat up quietly and pulled the paper lamp near him.",
+    "It was already that time of day, and the front door was closed, so the room was as dark as night."
+   ],
+   "mid": [
+    "Sahachi summoned all the strength in his body to hold back the groan that was about to escape him.",
+    "He sat up quietly and drew the paper lamp toward him.",
+    "It was already that hour, and as the front shutters had been closed, the room was as dark as night."
+   ],
+   "adv": [
+    "To keep back the groan that was rising in him, Sahachi strained with the strength of his whole body.",
+    "Quietly he sat up, and drew the paper lamp to him.",
+    "The hour being what it was, and the front shutter closed, the room was as black as at night."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "strength",
+      "t": "strength",
+      "n": "力。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "summoned",
+      "t": "summon",
+      "n": "（力を）ふりしぼる。"
+     },
+     {
+      "m": "hold back",
+      "t": "hold back",
+      "n": "抑える。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "strained",
+      "t": "strain",
+      "n": "力をふりしぼる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "――どうか灯をつけないで下さい。",
+   "easy": [
+    "\"Please don't light the lamp.\""
+   ],
+   "mid": [
+    "\"Please don't light the lamp.\""
+   ],
+   "adv": [
+    "\"Don't light it, please.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "light",
+      "t": "light",
+      "n": "火をつける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "light",
+      "t": "light",
+      "n": "火をつける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "light",
+      "t": "light",
+      "n": "火をつける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかはそう云って泣きだした。",
+   "easy": [
+    "Onaka said this and began to cry."
+   ],
+   "mid": [
+    "Saying this, Onaka burst into tears."
+   ],
+   "adv": [
+    "And with those words Onaka began to weep."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "began to cry",
+      "t": "begin to ~",
+      "n": "〜し始める。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "burst into tears",
+      "t": "burst into tears",
+      "n": "わっと泣きだす。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "weep",
+      "t": "weep",
+      "n": "泣く。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――かんにんして下さらないんですか。",
+   "easy": [
+    "\"Won't you forgive me?\""
+   ],
+   "mid": [
+    "\"Won't you forgive me?\""
+   ],
+   "adv": [
+    "\"You'll not forgive me?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Won't you",
+      "t": "Won't you ~?",
+      "n": "〜してくれませんか。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Won't you",
+      "t": "Won't you ~?",
+      "n": "〜してくれませんか。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "You'll not",
+      "t": "will not",
+      "n": "〜してくれない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――わからない、と佐八は呻くように云った。自分でもそこがわからない、けれども、生きていてくれてうれしかったとは思うよ。",
+   "easy": [
+    "\"I don't know,\" said Sahachi, and it was like a groan.",
+    "\"I don't know that part of my heart myself.",
+    "But I do think I'm happy that you were alive.\""
+   ],
+   "mid": [
+    "\"I don't know,\" said Sahachi as if groaning.",
+    "\"That's the part I don't understand myself; but I do think I was glad that you were alive.\""
+   ],
+   "adv": [
+    "\"I don't know,\" said Sahachi, as though it were wrung from him.",
+    "\"There's the thing I can't tell myself; but that you were alive, that I was glad of, I do know.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "alive",
+      "t": "alive",
+      "n": "生きている。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "groaning",
+      "t": "groan",
+      "n": "うめく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wrung from him",
+      "t": "wring ~ from ...",
+      "n": "…から〜をしぼり出す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――わけを聞いて下さいますか。",
+   "easy": [
+    "\"Will you listen to my reasons?\""
+   ],
+   "mid": [
+    "\"Will you let me tell you the reason?\""
+   ],
+   "adv": [
+    "\"Will you hear how it was?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "reasons",
+      "t": "reason",
+      "n": "わけ、理由。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "reason",
+      "t": "reason",
+      "n": "わけ、理由。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "how it was",
+      "t": "how it was",
+      "n": "どういうわけだったか。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――おまえがつらくなければな。",
+   "easy": [
+    "\"Yes, if it doesn't hurt you.\""
+   ],
+   "mid": [
+    "\"If it isn't painful for you.\""
+   ],
+   "adv": [
+    "\"If it's not too hard on you.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hurt",
+      "t": "hurt",
+      "n": "苦しめる、傷つける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "painful",
+      "t": "painful",
+      "n": "つらい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hard on",
+      "t": "hard on ~",
+      "n": "〜にとってつらい。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかは沈黙した。嗚咽をしずめるためだったろう、暫くしてそっと洟をかみ、そうして、感情をころした平べったいような調子で語った。",
+   "easy": [
+    "Onaka was silent.",
+    "She was probably trying to stop crying.",
+    "After a while she quietly blew her nose, and then she told her story.",
+    "Her voice was flat, and she kept her feelings out of it."
+   ],
+   "mid": [
+    "Onaka fell silent.",
+    "It was probably to calm her sobbing, and after a while she quietly blew her nose and told her story in a flat tone from which all feeling had been suppressed."
+   ],
+   "adv": [
+    "Onaka was silent.",
+    "She was subduing her sobs, no doubt; for in a little she softly blew her nose, and then, in a level sort of tone with all feeling stifled in it, she told him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "blew her nose",
+      "t": "blow one's nose",
+      "n": "鼻をかむ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sobbing",
+      "t": "sob",
+      "n": "すすり泣く。原文の「嗚咽」。"
+     },
+     {
+      "m": "suppressed",
+      "t": "suppress",
+      "n": "抑える。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "subduing",
+      "t": "subdue",
+      "n": "しずめる。"
+     },
+     {
+      "m": "stifled",
+      "t": "stifle",
+      "n": "押し殺す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "彼女には約束した男があったのだ。山谷にいる父の友達の子で、親の家をとびだして来、同じ町内に住んで、大工の手間取りをしていた。おなかと同い年だったが、十六七のころから「おれはこのうちの人間になるんだ」と云って、稼いだ物をおなかの家族に貢いでいた。二十歳になったとき、はっきりおなかが欲しいといい、彼女の親達はよろこんで承知した。",
+   "easy": [
+    "There was a man she had promised to marry.",
+    "He was the son of her father's friend in Sanya.",
+    "He had run away from his parents' house, and he lived in the same town and worked for a carpenter for daily pay.",
+    "He was the same age as Onaka.",
+    "From the time he was sixteen or seventeen, he said, \"I'm going to be one of this family,\" and he gave the money he earned to Onaka's family.",
+    "When he was twenty, he clearly said that he wanted to marry Onaka, and her parents were happy and agreed."
+   ],
+   "mid": [
+    "There was a man she was promised to.",
+    "He was the son of a friend of her father's in Sanya; he had run away from his parents' house, was living in the same neighborhood, and worked as a hired carpenter by the day.",
+    "He was the same age as Onaka, but from about sixteen or seventeen he had been saying, \"I'm going to become one of this family,\" and giving what he earned to Onaka's family.",
+    "When he turned twenty he said plainly that he wanted Onaka, and her parents gladly consented."
+   ],
+   "adv": [
+    "There had been a man to whom she was promised.",
+    "He was the son of a friend of her father's in Sanya, who had broken away from his parents' house, and lived in the same street, and worked as a carpenter for day wages.",
+    "He was of an age with Onaka, but from the time he was sixteen or seventeen he used to say, \"I'm to be one of this family,\" and what he earned he had given to her people.",
+    "When he was twenty he had said outright that he wanted Onaka, and her parents had been overjoyed to agree."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "promised to marry",
+      "t": "promise to ~",
+      "n": "〜すると約束する。"
+     },
+     {
+      "m": "daily pay",
+      "t": "daily pay",
+      "n": "日給。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "consented",
+      "t": "consent",
+      "n": "承知する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "of an age with",
+      "t": "be of an age with ~",
+      "n": "〜と同い年である。"
+     },
+     {
+      "m": "outright",
+      "t": "outright",
+      "n": "はっきりと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――あたしがそれを知ったのは、あなたから話を聞くちょっとまえのことでした。",
+   "easy": [
+    "\"I learned about it only a little before you told me how you felt.\""
+   ],
+   "mid": [
+    "\"I only found out about it a little before I heard your feelings from you.\""
+   ],
+   "adv": [
+    "\"I only came to know of it a little while before you spoke to me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "learned about",
+      "t": "learn about ~",
+      "n": "〜を知る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "found out",
+      "t": "find out",
+      "n": "知る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "came to know of",
+      "t": "come to know of ~",
+      "n": "〜を知るようになる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼女の気持はまだはっきりしていなかった。その男が嫌いではなかったし、自分たちの家族がして貰ったことに恩義も感じていた。しかし、その男の妻になるということは、まるでひとごとのように実感がもてなかった。そのとき佐八に会ったのである。おなかは佐八に強くひきつけられた。はっきり事実を云って、断わらなければいけないと思いながら、自分で自分がどうにもならず、なかば夢中で、佐八にひきずられていった。",
+   "easy": [
+    "She was not yet sure of her own feelings.",
+    "She did not hate the man, and she was thankful for what he had done for her family.",
+    "But to be his wife did not feel real.",
+    "It was as if it were about some other person.",
+    "Then she met Sahachi.",
+    "Onaka was strongly drawn to him.",
+    "\"I must tell him the truth and say no,\" she thought.",
+    "But she could not control herself, and, half in a dream, she was pulled along by Sahachi."
+   ],
+   "mid": [
+    "Her own feelings weren't clear yet.",
+    "She didn't dislike the man, and she also felt a debt of gratitude for what he had done for her family.",
+    "But becoming that man's wife had no reality for her, as if it were someone else's affair.",
+    "It was then that she met Sahachi.",
+    "Onaka was powerfully attracted to him.",
+    "Although she thought that she must tell him the facts plainly and refuse him, she couldn't do anything with herself, and, half in a daze, she let herself be pulled along by Sahachi."
+   ],
+   "adv": [
+    "Her heart had not yet declared itself.",
+    "She had no dislike for the man, and she was sensible, too, of what was owing to him for all he had done for her family.",
+    "But that she should be his wife was a thing with no more reality to her than if it concerned a stranger.",
+    "And at that moment she met Sahachi.",
+    "Onaka was powerfully drawn to him.",
+    "She must tell him plainly how matters stood, she thought, and refuse him; and all the while, helpless to do anything with herself, and half in a trance, she was swept along after Sahachi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "thankful",
+      "t": "thankful",
+      "n": "感謝して。"
+     },
+     {
+      "m": "control herself",
+      "t": "control oneself",
+      "n": "自分をおさえる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gratitude",
+      "t": "gratitude",
+      "n": "感謝。debt of gratitude＝恩義。"
+     },
+     {
+      "m": "in a daze",
+      "t": "in a daze",
+      "n": "ぼうっとして。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "declared itself",
+      "t": "declare oneself",
+      "n": "はっきり現れる。"
+     },
+     {
+      "m": "in a trance",
+      "t": "in a trance",
+      "n": "夢うつつで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     4,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "――だってどうしようもなかったのよ。",
+   "easy": [
+    "\"But I couldn't do anything about it!\""
+   ],
+   "mid": [
+    "\"But I just couldn't help it.\""
+   ],
+   "adv": [
+    "\"But what was I to do? There was no help for it.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "do anything about it",
+      "t": "do ~ about ...",
+      "n": "…について〜する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "couldn't help it",
+      "t": "can't help it",
+      "n": "どうしようもない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "no help for it",
+      "t": "there is no help for it",
+      "n": "どうしようもない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかはそう云いながらまた泣きだし、声を忍んで、ながいこと嗚咽していた。",
+   "easy": [
+    "As she said this, Onaka began to cry again.",
+    "She tried to keep her voice low, and she cried for a long time."
+   ],
+   "mid": [
+    "Saying this, Onaka began to cry again, and, stifling her voice, she sobbed for a long time."
+   ],
+   "adv": [
+    "With this Onaka broke down again, and for a long while, muffling the sound of it, she sobbed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "keep her voice low",
+      "t": "keep one's voice low",
+      "n": "声を低くする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stifling",
+      "t": "stifle",
+      "n": "（声を）押し殺す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "broke down",
+      "t": "break down",
+      "n": "泣きくずれる。"
+     },
+     {
+      "m": "muffling",
+      "t": "muffle",
+      "n": "（音を）消す。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "やがておなかは心をきめた。佐八といっしょになろう、恩義は恩義、あとでどうとでも返す法はあろうから。そう決心して、越徳の主人にも話し、山谷の親たちにも話した。自分でもこわいほど強い気持になり、涙もこぼさずにねばりぬいた。……佐八の親方が話しにいったとき、越徳の主人が渋ったのも、また佐八が山谷の家を訪ねたとき、家族の者がひどく冷淡だったのも、それだけの理由があったからなのだ。そして二人はいっしょになった。約一年の生活は、おなかにとって一生に代えても惜しくないほど、仕合せな、満ち足りたものであった。",
+   "easy": [
+    "At last Onaka had made up her mind.",
+    "\"I will be with Sahachi,\" she thought.",
+    "\"I must thank that man, but I can surely find some way to do that later.\"",
+    "She decided this, and she told the master of the Echitoku and her parents in Sanya.",
+    "She became so strong that she was afraid of herself.",
+    "She did not cry at all, and she would not give up.",
+    "When Sahachi's master went to talk to the Echitoku, they did not want to let her go.",
+    "And when Sahachi visited the house in Sanya, her family was very cold.",
+    "This was the reason for both of these things.",
+    "And so the two of them were married.",
+    "Their life together lasted for about one year.",
+    "For Onaka it was so happy and full that she would have given her whole life for it."
+   ],
+   "mid": [
+    "In time Onaka had made up her mind.",
+    "She would be with Sahachi; as for her debt of gratitude, there would surely be some way to repay it later.",
+    "Having decided this, she told the master of the Echitoku and her parents in Sanya as well.",
+    "She became so strong-willed that it frightened even herself, and she held out to the end without shedding a tear.",
+    "That the master of the Echitoku had been reluctant when Sahachi's master went to talk to him, and that her family had been so cold when Sahachi visited the house in Sanya, was because there was this reason behind it.",
+    "And so the two of them were united.",
+    "Their life of about one year was so happy and so fulfilled that Onaka wouldn't have regretted giving her whole life in exchange for it."
+   ],
+   "adv": [
+    "In the end Onaka had made her choice.",
+    "She would go to Sahachi; a debt was a debt, but there would be some means or other of repaying it by and by.",
+    "So resolved, she had spoken to the master of the Echitoku, and spoken to her parents in Sanya.",
+    "She found in herself a strength of will that frightened her, and without letting fall a tear she had held out to the last.",
+    "If the master of the Echitoku had hung back when Sahachi's master went to treat with him, if her family had been so chilling when Sahachi called at the house in Sanya, it was that they had this reason for it.",
+    "And so the two had come together.",
+    "That one year of their life had been to Onaka a time so happy, so replete, that she would not have grudged her whole life in exchange for it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "give up",
+      "t": "give up",
+      "n": "諦める。"
+     },
+     {
+      "m": "lasted",
+      "t": "last",
+      "n": "続く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "strong-willed",
+      "t": "strong-willed",
+      "n": "意志の強い。"
+     },
+     {
+      "m": "shedding a tear",
+      "t": "shed a tear",
+      "n": "涙をこぼす。"
+     },
+     {
+      "m": "in exchange for",
+      "t": "in exchange for ~",
+      "n": "〜とひきかえに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "treat with",
+      "t": "treat with ~",
+      "n": "〜と交渉する。"
+     },
+     {
+      "m": "replete",
+      "t": "replete",
+      "n": "満ち足りた。"
+     },
+     {
+      "m": "grudged",
+      "t": "grudge",
+      "n": "惜しむ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     5,
+     6,
+     6
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "ja": "――あなたとの一年で、あたしはこの世に生れて来た甲斐があったと思いました、こんなに仕合せでいい筈はない、このままではいまに罰が当るにちがいないって、独りのときはよく考えたものです。",
+   "easy": [
+    "\"I had one year with you, and I thought, 'It was good that I was born into this world.'",
+    "But it isn't right to be so happy.",
+    "If this goes on, one day I will surely be punished.",
+    "When I was alone, I often thought like that.\""
+   ],
+   "mid": [
+    "\"In that one year with you I felt that it had been worth being born into this world; when I was by myself I often used to think, 'It can't be right to be as happy as this; if it goes on, before long I'll surely be punished.'\""
+   ],
+   "adv": [
+    "\"That one year with you, and I thought, 'It was worth while my having been born'; and then, when I was alone, I'd often think, 'It can't be right that I should be so happy; if it goes on like this, there'll be a judgment on me one day, as sure as fate.'\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "punished",
+      "t": "punish",
+      "n": "罰する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "worth being born",
+      "t": "be worth ~ing",
+      "n": "〜するかいがある。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a judgment on me",
+      "t": "judgment",
+      "n": "天罰、ばち。"
+     },
+     {
+      "m": "as sure as fate",
+      "t": "as sure as fate",
+      "n": "まちがいなく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "火事のとき、おなかの頭に閃いたのは、この「罰が当るにちがいない」という考えであった。そんなばかなことがと、火に追われて逃げながら、自分の愚かしい考えを、否定したが、否定すればするほど、そのおもいは強くなるばかりだった。",
+   "easy": [
+    "At the time of the fire, this thought came to Onaka's mind like a flash of light: \"I will surely be punished.\"",
+    "\"That's silly,\" she told herself as she ran away from the fire.",
+    "But the more she said no to this foolish thought, the stronger it became."
+   ],
+   "mid": [
+    "At the time of the fire, what flashed through Onaka's mind was this thought: \"I'll surely be punished.\"",
+    "That's absurd, she told herself as she fled with the fire at her heels, and denied her own foolish idea; but the more she denied it, the stronger the feeling grew."
+   ],
+   "adv": [
+    "At the time of the fire, what flashed upon Onaka was this very thought: There will be a judgment on me, as sure as fate.",
+    "What nonsense, she told herself, running before the flames, and denied her own foolish fancy; but the more she denied it, the stronger did the conviction grow."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a flash of light",
+      "t": "flash",
+      "n": "ひらめき、閃光。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "flashed through",
+      "t": "flash through ~",
+      "n": "（考えが）〜にひらめく。"
+     },
+     {
+      "m": "at her heels",
+      "t": "at one's heels",
+      "n": "〜のすぐうしろに迫って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "fancy",
+      "t": "fancy",
+      "n": "思いこみ、空想。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "もう人の一生分も仕合せにくらした、この火事がその証拠だ。",
+   "easy": [
+    "\"I have already been happy enough for one whole life.",
+    "This fire shows it.\""
+   ],
+   "mid": [
+    "I've already lived a whole lifetime's worth of happiness, and this fire is the proof of it."
+   ],
+   "adv": [
+    "I have had the happiness of a whole lifetime already, and this fire is the proof."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "enough",
+      "t": "enough",
+      "n": "十分な。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "proof",
+      "t": "proof",
+      "n": "証拠。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "proof",
+      "t": "proof",
+      "n": "証拠。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "この火事が、区切りをつけろという証拠だ。そういう言葉が、誰かの囁きのように、頭の中ではっきりと聞えるようであった。佐八は自分が焼け死んだと思うだろう、それで一切のけりがつく、けりをつけるときが来たのだ。そんなふうに思いながら、ふと気がつくと、山谷のうちの前に立っていた。",
+   "easy": [
+    "\"This fire tells me that now I must end it.\"",
+    "She seemed to hear these words clearly in her head, as if someone were speaking softly to her.",
+    "\"Sahachi will think that I died in the fire.",
+    "Then everything will be finished.",
+    "The time has come to finish it.\"",
+    "She was thinking like this, and suddenly she saw that she was standing in front of her parents' house in Sanya."
+   ],
+   "mid": [
+    "This fire is the proof that I must draw a line here.",
+    "It was as if she could hear those words distinctly in her head, like somebody's whisper.",
+    "Sahachi will think that I was burned to death, and that will settle everything; the time has come to settle it.",
+    "While she was thinking such things, she suddenly came to herself and found that she was standing in front of the house in Sanya."
+   ],
+   "adv": [
+    "This fire is the sign that I am to make an end.",
+    "It was as though the words were spoken distinctly within her head, like a whisper from someone.",
+    "Sahachi will suppose that I was burned to death, and with that all will be over and done with; the time has come to be done.",
+    "And while such thoughts were passing in her, she came to herself, and was standing before the house in Sanya."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "end",
+      "t": "end",
+      "n": "終わらせる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "draw a line",
+      "t": "draw a line",
+      "n": "区切りをつける。"
+     },
+     {
+      "m": "settle",
+      "t": "settle",
+      "n": "けりをつける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "came to herself",
+      "t": "come to oneself",
+      "n": "われに返る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――それからのあたしは、本当のあたしじゃあなく、べつの人間になったような気持でした。",
+   "easy": [
+    "\"After that, I was not the real me.",
+    "I felt as if I had become another person.\""
+   ],
+   "mid": [
+    "\"From then on I felt as if I weren't my real self, but had become a different person.\""
+   ],
+   "adv": [
+    "\"From then on I wasn't my true self; it was as though I'd turned into another creature altogether.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the real me",
+      "t": "real",
+      "n": "本当の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "real self",
+      "t": "self",
+      "n": "自分、自己。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "turned into",
+      "t": "turn into ~",
+      "n": "〜に変わる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "本当の自分は佐八のところにいる、ここにいるのは自分とは違う人間だ、おなかはそう思った。事実、それからは腑抜けにでもなったようで、親の云うままにその男と夫婦になり、本所のほうで世帯をもった。",
+   "easy": [
+    "\"The real me is with Sahachi.",
+    "The person here is someone else,\" Onaka thought.",
+    "In fact, after that she was like an empty shell.",
+    "She did what her parents told her, and she married the man and began to live with him in Honjo."
+   ],
+   "mid": [
+    "Her true self was with Sahachi, and the one here was a person different from herself: so Onaka believed.",
+    "And in fact, from then on she was like someone who has lost her soul; she did just as her parents told her, became that man's wife, and set up house with him in Honjo."
+   ],
+   "adv": [
+    "The true self was there with Sahachi, and this one here was not she, but some other: so it seemed to Onaka.",
+    "And indeed she was thenceforward like one with the pith gone out of her; at her parents' bidding she became the man's wife, and they set up house over in Honjo."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "empty shell",
+      "t": "shell",
+      "n": "ぬけがら。原文の「腑抜け」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "set up house",
+      "t": "set up house",
+      "n": "世帯をもつ。"
+     },
+     {
+      "m": "soul",
+      "t": "soul",
+      "n": "魂。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "pith",
+      "t": "pith",
+      "n": "髄、芯。"
+     },
+     {
+      "m": "at her parents' bidding",
+      "t": "at one's bidding",
+      "n": "〜の言いつけで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  }
+ ]
+}

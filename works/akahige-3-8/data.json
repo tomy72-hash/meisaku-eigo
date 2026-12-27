@@ -1,0 +1,1916 @@
+{
+ "id": "akahige-3-8",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (八)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "春の雨だとたかをくくっていたが、金杉の通りへ出ると降りが強くなり、やがてどしゃ降りになった。佐八はままよと思い、手拭をかむった頭からずぶ濡れになりながら、ゆっくり歩いていくと、若い女中が呼びかけ、印のある番傘を貸してくれたのである。",
+   "easy": [
+    "\"It's only spring rain,\" he thought.",
+    "But when he came out on the main street of Kanasugi, it rained harder, and soon it was pouring.",
+    "\"I don't care,\" thought Sahachi.",
+    "He walked slowly, and he got wet to the skin from the cloth on his head down to his feet.",
+    "Then a young maid called to him and lent him a paper umbrella with the shop's mark on it."
+   ],
+   "mid": [
+    "He had made light of it as mere spring rain, but when he came out on to the main street of Kanasugi it grew heavier, and before long it was a downpour.",
+    "What does it matter, thought Sahachi, and he was walking slowly along, getting soaked from the towel on his head on down, when a young maid called out to him and lent him an oiled-paper umbrella bearing a shop's mark."
+   ],
+   "adv": [
+    "He had thought little of it, it being only a spring rain; but when he came out into the high road of Kanasugi it fell harder, and presently it was coming down in torrents.",
+    "Let it, thought Sahachi, and was sauntering along, drenched through from the towel about his head downward, when a young servant girl called to him, and lent him an umbrella of oiled paper with the mark of a shop on it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "pouring",
+      "t": "pour",
+      "n": "（雨が）激しく降る。"
+     },
+     {
+      "m": "lent",
+      "t": "lend",
+      "n": "貸す（過去形 lent）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "made light of",
+      "t": "make light of ~",
+      "n": "〜を軽く見る。"
+     },
+     {
+      "m": "soaked",
+      "t": "soak",
+      "n": "ずぶ濡れにする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in torrents",
+      "t": "in torrents",
+      "n": "どしゃ降りに。"
+     },
+     {
+      "m": "sauntering",
+      "t": "saunter",
+      "n": "ぶらぶら歩く。"
+     },
+     {
+      "m": "drenched",
+      "t": "drench",
+      "n": "ずぶ濡れにする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――どうせ濡れちまってるんだ。",
+   "easy": [
+    "\"I'm already wet, so it doesn't matter.\""
+   ],
+   "mid": [
+    "\"I'm soaked already, anyway.\""
+   ],
+   "adv": [
+    "\"I'm wet through as it is.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "already",
+      "t": "already",
+      "n": "もう、すでに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "anyway",
+      "t": "anyway",
+      "n": "どうせ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "as it is",
+      "t": "as it is",
+      "n": "すでにこのままで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――でも躯に悪いから。",
+   "easy": [
+    "\"But it's bad for your body.\""
+   ],
+   "mid": [
+    "\"But it's bad for you.\""
+   ],
+   "adv": [
+    "\"But it's bad for your health.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bad for",
+      "t": "bad for ~",
+      "n": "〜に悪い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "bad for",
+      "t": "bad for ~",
+      "n": "〜に悪い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "health",
+      "t": "health",
+      "n": "健康。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そんなやりとりをしたうえ、彼はその傘を借りて帰った。それがおなかであった。",
+   "easy": [
+    "They said this to each other, and then he borrowed the umbrella and went home.",
+    "That girl was Onaka."
+   ],
+   "mid": [
+    "After this exchange he borrowed the umbrella and went home.",
+    "That was Onaka."
+   ],
+   "adv": [
+    "Some such words passed between them, and then he took the loan of the umbrella and went home.",
+    "That was Onaka."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "borrowed",
+      "t": "borrow",
+      "n": "借りる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "exchange",
+      "t": "exchange",
+      "n": "やりとり。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "loan",
+      "t": "take the loan of ~",
+      "n": "〜を借りる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "傘を返しにいってから、佐八はおなかが忘れられなくなった。雨の中をとんで来て、「でも躯に悪いから」と傘を貸してくれたとき、すでにその眼顔や声にひきつけられたらしい。それからむりに呼びだして、幾たびか入谷の田圃で逢った。むりではあったが、おなかは拒まなかった。そのうちに休みの日ができて、二人は谷中の天王寺でおちあい、佐八は自分の気持をうちあけた。",
+   "easy": [
+    "After Sahachi went to give the umbrella back, he could not forget Onaka.",
+    "She had run out into the rain and lent him the umbrella and said, \"But it's bad for your body.\"",
+    "It seemed that her face, her eyes, and her voice had already caught his heart then.",
+    "After that, he pushed her to come out, and they met several times in the rice fields of Iriya.",
+    "He pushed her, but Onaka did not say no.",
+    "Then they both had a day off.",
+    "They met at the Tennoji temple in Yanaka, and Sahachi told her how he felt."
+   ],
+   "mid": [
+    "After going to return the umbrella, Sahachi found that he couldn't forget Onaka.",
+    "When she had come running through the rain and lent him the umbrella, saying, \"But it's bad for you,\" he seemed already to have been drawn to her expression and her voice.",
+    "After that he pressed her to come out, and met her a number of times among the rice fields of Iriya.",
+    "He was being insistent, but Onaka didn't refuse.",
+    "By and by there came a day when they were both off work, and the two of them met at Tennoji temple in Yanaka, where Sahachi confessed his feelings."
+   ],
+   "adv": [
+    "Once he had gone to return the umbrella, Sahachi could not get Onaka out of his mind.",
+    "Already in the moment when she flew out to him through the rain, and lent him the umbrella with that \"But it's bad for your health,\" he had been captivated, it would seem, by the look in her eyes and the sound of her voice.",
+    "Thereafter he would importune her to come out to him, and several times they met among the paddies of Iriya.",
+    "Importunate he was, but Onaka did not repulse him.",
+    "In time there came a holiday for them both, and they met at the Tennoji in Yanaka, and there Sahachi declared himself."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a day off",
+      "t": "a day off",
+      "n": "休みの日。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "drawn to",
+      "t": "be drawn to ~",
+      "n": "〜にひきつけられる。"
+     },
+     {
+      "m": "insistent",
+      "t": "insistent",
+      "n": "しつこい、むりじいの。"
+     },
+     {
+      "m": "confessed",
+      "t": "confess",
+      "n": "うちあける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "captivated",
+      "t": "captivate",
+      "n": "心をとらえる。"
+     },
+     {
+      "m": "importune",
+      "t": "importune",
+      "n": "しつこくせがむ。"
+     },
+     {
+      "m": "repulse",
+      "t": "repulse",
+      "n": "拒む。"
+     },
+     {
+      "m": "declared himself",
+      "t": "declare oneself",
+      "n": "愛をうちあける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "――うれしいわ。",
+   "easy": [
+    "\"I'm so happy.\""
+   ],
+   "mid": [
+    "\"I'm so happy.\""
+   ],
+   "adv": [
+    "\"I'm glad.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "happy",
+      "t": "happy",
+      "n": "うれしい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "happy",
+      "t": "happy",
+      "n": "うれしい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "glad",
+      "t": "glad",
+      "n": "うれしい。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかは蒼ざめた顔でそう云った。その「うれしいわ」という単純な言葉が、まるで朝顔の花が咲くのを見るような、新鮮ですがすがしい感動を佐八に与えた。",
+   "easy": [
+    "Onaka's face was pale when she said that.",
+    "The simple words \"I'm so happy\" moved Sahachi's heart.",
+    "It felt new and clean, as if he were watching a morning glory open."
+   ],
+   "mid": [
+    "So Onaka said, with a pale face.",
+    "Those simple words, \"I'm so happy,\" gave Sahachi a fresh and pure emotion, as if he were watching a morning glory come into bloom."
+   ],
+   "adv": [
+    "So Onaka said, her face very pale.",
+    "And that simple \"I'm glad\" stirred in Sahachi an emotion as fresh and as limpid as if he had been watching a morning glory unfold."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "pale",
+      "t": "pale",
+      "n": "蒼ざめた。"
+     },
+     {
+      "m": "morning glory",
+      "t": "morning glory",
+      "n": "朝顔。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "emotion",
+      "t": "emotion",
+      "n": "感動。"
+     },
+     {
+      "m": "come into bloom",
+      "t": "come into bloom",
+      "n": "花が咲く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "limpid",
+      "t": "limpid",
+      "n": "澄みきった。"
+     },
+     {
+      "m": "unfold",
+      "t": "unfold",
+      "n": "（花が）ひらく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――うれしいけれど、だめなの。",
+   "easy": [
+    "\"I'm happy, but I can't.\""
+   ],
+   "mid": [
+    "\"I'm happy, but it's impossible.\""
+   ],
+   "adv": [
+    "\"I'm glad, but it can't be.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "I can't",
+      "t": "can't",
+      "n": "できない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "impossible",
+      "t": "impossible",
+      "n": "むりな、不可能な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "it can't be",
+      "t": "it can't be",
+      "n": "それはできないことだ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "蒼ざめた顔のままで、おなかはそっとかぶりを振った。彼女には七人の弟妹があり、父が病身なので仕送りをしている。それに女中奉公にはいるとき、向う十年の年期で、給銀を借りているし、仕送りの金も他の奉公人よりも多かった。それはおなかの父がもと越徳の店に勤めていたことと、店を出て担ぎ呉服をやって来たが、その品も越徳から仕入れていた、という縁もあったのだが、いずれにせよ自分で自分のからだが自由にならないのだとおなかは話した。",
+   "easy": [
+    "Her face was still pale, and Onaka gently shook her head.",
+    "She had seven younger brothers and sisters, and her father was sick, so she was sending money home.",
+    "And there was more.",
+    "When she began to work at the shop, she promised to work there for ten years, and she borrowed her pay for those years.",
+    "The shop also gave her more money to send home than it gave the other workers.",
+    "There was a reason for that.",
+    "Her father had once worked at the Echitoku.",
+    "After he left the shop, he walked from house to house and sold kimono cloth, and he bought that cloth from the Echitoku, too.",
+    "\"So I am not free to do what I want with my own life,\" said Onaka."
+   ],
+   "mid": [
+    "Her face still pale, Onaka quietly shook her head.",
+    "She had seven younger brothers and sisters, and because her father was in poor health she was sending money home.",
+    "In addition, when she entered service she had borrowed her wages on a contract for the next ten years, and the amount she received to send home was also greater than that of the other servants.",
+    "This was partly due to the connection that her father had once worked at the Echitoku, and that after leaving the shop he had made his living as a peddler of kimono cloth, with goods that he also bought from the Echitoku; but in any case, said Onaka, she was not free to do as she liked with herself."
+   ],
+   "adv": [
+    "Her face pale still, Onaka gently shook her head.",
+    "She had seven younger brothers and sisters, and, her father being an ailing man, it was she who sent home money for their keep.",
+    "On going into service, moreover, she had been bound for a term of ten years and had her wages advanced to her; and the sums she was allowed for sending home, too, were larger than those of any other servant.",
+    "It was owing in part to an old tie, in that her father had formerly been employed at the Echitoku, and that when he left it, and turned to hawking cloth from door to door, it was still from the Echitoku that he had his wares; but be that as it might, said Onaka, she was not her own mistress."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "from house to house",
+      "t": "from house to house",
+      "n": "家から家へ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in poor health",
+      "t": "in poor health",
+      "n": "病身の。"
+     },
+     {
+      "m": "wages",
+      "t": "wage",
+      "n": "給金。"
+     },
+     {
+      "m": "contract",
+      "t": "contract",
+      "n": "契約。原文の「年期」は奉公する約束の年数。"
+     },
+     {
+      "m": "peddler",
+      "t": "peddler",
+      "n": "行商人。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "their keep",
+      "t": "keep",
+      "n": "生活費。"
+     },
+     {
+      "m": "advanced",
+      "t": "advance",
+      "n": "前貸しする。"
+     },
+     {
+      "m": "hawking",
+      "t": "hawk",
+      "n": "行商する。"
+     },
+     {
+      "m": "her own mistress",
+      "t": "one's own mistress",
+      "n": "（女性が）自由の身である。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――年期はどのくらい残ってるんだ。",
+   "easy": [
+    "\"How many years do you still have to work?\""
+   ],
+   "mid": [
+    "\"How much of your contract is left?\""
+   ],
+   "adv": [
+    "\"How much of your term is left?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "still have to",
+      "t": "have to ~",
+      "n": "〜しなければならない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "is left",
+      "t": "be left",
+      "n": "残っている。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "term",
+      "t": "term",
+      "n": "期間、年期。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――あと一年だけれど、仕送りの金が借りになっているから、年期が明けても出るわけにはいかないのよ。",
+   "easy": [
+    "\"Only one more year.",
+    "But I also owe them the money that they gave me to send home.",
+    "So even when my time is finished, I can't leave.\""
+   ],
+   "mid": [
+    "\"Just one more year, but the money I've sent home has become a debt, so even when my contract is up I can't leave.\""
+   ],
+   "adv": [
+    "\"One year more; but the money I've sent home is all owing, so I can't leave even when my term is out.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "owe",
+      "t": "owe",
+      "n": "借りがある。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "debt",
+      "t": "debt",
+      "n": "借金。"
+     },
+     {
+      "m": "is up",
+      "t": "be up",
+      "n": "（期間が）終わる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "owing",
+      "t": "owing",
+      "n": "（金が）借りになっている。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――借りた金を返せばいいだろう。",
+   "easy": [
+    "\"You can just give the money back, can't you?\""
+   ],
+   "mid": [
+    "\"All you have to do is pay back the money you borrowed, isn't it?\""
+   ],
+   "adv": [
+    "\"You've only to pay back what you owe, haven't you?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "give the money back",
+      "t": "give ~ back",
+      "n": "〜を返す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "All you have to do is",
+      "t": "all one has to do is ~",
+      "n": "〜しさえすればよい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "You've only to",
+      "t": "have only to ~",
+      "n": "〜しさえすればよい。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――義理というものがあるわ。",
+   "easy": [
+    "\"But they were good to us, and I can't forget that.\""
+   ],
+   "mid": [
+    "\"There's such a thing as obligation.\""
+   ],
+   "adv": [
+    "\"There's what one owes besides money.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "were good to us",
+      "t": "be good to ~",
+      "n": "〜に親切にする。原文の「義理」を説明した訳。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "obligation",
+      "t": "obligation",
+      "n": "義理。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "besides",
+      "t": "besides ~",
+      "n": "〜のほかに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――人間の一生を縛るような義理はない、おれに任せてくれないか。",
+   "easy": [
+    "\"Nobody has to give up a whole life for that.",
+    "Won't you leave it to me?\""
+   ],
+   "mid": [
+    "\"There's no obligation that can bind a person's whole life; won't you leave it to me?\""
+   ],
+   "adv": [
+    "\"There's no debt of that kind can tie a body down for life; won't you leave it in my hands?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "leave it to me",
+      "t": "leave ~ to ...",
+      "n": "〜を…に任せる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "bind",
+      "t": "bind",
+      "n": "縛る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tie a body down",
+      "t": "tie ~ down",
+      "n": "〜を縛りつける。a body＝人（口語）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "おなかはかぶりを振った。店を出るにしても、病身の父と弟妹が多いから、いっしょになればあなたの重荷になるだけだ、というのであった。そのくらいのことはしようじゃないか、と佐八は云った。自分には親もきょうだいもない、おまえの親はおれの親、おまえのきょうだいはおれのきょうだいだ。親きょうだいに貢ぐくらいのことはできるよ、と佐八は云ったのだ。",
+   "easy": [
+    "Onaka shook her head.",
+    "\"Even if I leave the shop, my father is sick, and I have many brothers and sisters,\" she said.",
+    "\"If I marry you, I will only be a heavy weight for you.\"",
+    "\"I can do that much,\" said Sahachi.",
+    "\"I have no parents and no brothers or sisters.",
+    "Your parents are my parents, and your brothers and sisters are my brothers and sisters.",
+    "I can surely help my own parents and brothers and sisters,\" Sahachi told her."
+   ],
+   "mid": [
+    "Onaka shook her head.",
+    "Even if she left the shop, she said, she had a sick father and many brothers and sisters, so if they got together she would only be a burden to him.",
+    "That much I'm ready to do, said Sahachi.",
+    "I have no parents and no brothers or sisters; your parents are my parents, and your brothers and sisters are my brothers and sisters.",
+    "I can manage something like supporting my own parents and brothers and sisters, he told her."
+   ],
+   "adv": [
+    "Onaka shook her head.",
+    "Even supposing that she left the shop, there was her sick father, there were all those brothers and sisters; were she to come to him, she would be nothing but a millstone about his neck.",
+    "That much we'll do and gladly, said Sahachi.",
+    "I've neither parents nor brothers and sisters of my own; your parents are my parents, and your brothers and sisters mine.",
+    "To do a little something for one's parents and one's brothers and sisters is no more than I'm able for, Sahachi had told her."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "weight",
+      "t": "weight",
+      "n": "重荷、重さ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "burden",
+      "t": "burden",
+      "n": "重荷。"
+     },
+     {
+      "m": "supporting",
+      "t": "support",
+      "n": "養う。原文の「貢ぐ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a millstone about his neck",
+      "t": "a millstone about one's neck",
+      "n": "重荷。直訳は「首にかけた石うす」。"
+     },
+     {
+      "m": "able for",
+      "t": "able for ~",
+      "n": "〜に耐えられる、〜ができる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "佐八はそれから精いっぱい稼いだ。月にいちど、入谷の田圃でおなかと逢った。おなかの家は浅草山谷にあり、毎月いちど、暇が出て父のみまいにいく、その日にうち合せをして逢い、田圃道を山谷の近くまで送るのであった。佐八は酒の飲めるたちだったが、その酒もやめ、つきあいの遊びもやめた。ちょうど友達なかまで新内節がはやっていて、佐八も半年ばかり稽古にかよっていたときだったが、それもぴたりとやめて稼ぎに稼いだ。",
+   "easy": [
+    "After that, Sahachi worked as hard as he could.",
+    "Once a month, he met Onaka in the rice fields of Iriya.",
+    "Onaka's family lived at Sanya in Asakusa, and once a month she got time off to visit her father.",
+    "They planned to meet on that day, and he walked with her along the path through the fields until they were near Sanya.",
+    "Sahachi liked to drink, but he stopped drinking, and he stopped going out with his friends, too.",
+    "At that time many of his friends were learning a kind of song called shinnai, and he had taken lessons for about half a year.",
+    "He stopped that at once, too, and he worked and worked."
+   ],
+   "mid": [
+    "From then on Sahachi worked with all his might.",
+    "Once a month he met Onaka in the rice fields of Iriya.",
+    "Onaka's home was at Sanya in Asakusa, and once every month she was given leave to visit her father; by arrangement they would meet on that day, and he would see her along the path through the rice fields until they were close to Sanya.",
+    "Sahachi was a man who could hold his drink, but he gave up even that, and he gave up going out for pleasure with his friends as well.",
+    "Just at that time the ballads called shinnai were in fashion among his friends, and he, too, had been going to lessons for about half a year, but he dropped this completely and worked and worked."
+   ],
+   "adv": [
+    "From that time forth Sahachi worked with every ounce of his strength.",
+    "Once a month he met Onaka in the paddies of Iriya.",
+    "Onaka's home was at Sanya, in Asakusa, and one day in each month she had leave to go and see how her father did; they would arrange beforehand to meet that day, and he would bring her by the field paths to within a little way of Sanya.",
+    "Sahachi had a head for liquor, but liquor he gave up, and gave up, too, the outings that good fellowship demanded.",
+    "It happened that shinnai balladry was then the rage among his friends, and Sahachi had himself been going some half a year for lessons; but this also he broke off short, and worked, and went on working."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "taken lessons",
+      "t": "take lessons",
+      "n": "稽古。"
+     },
+     {
+      "m": "time off",
+      "t": "time off",
+      "n": "休み、暇。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "with all his might",
+      "t": "with all one's might",
+      "n": "精いっぱい。"
+     },
+     {
+      "m": "ballads",
+      "t": "ballad",
+      "n": "語り歌。shinnai＝新内節（三味線に合わせて語る歌）。"
+     },
+     {
+      "m": "in fashion",
+      "t": "in fashion",
+      "n": "はやって。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "every ounce of",
+      "t": "every ounce of ~",
+      "n": "ありったけの〜。"
+     },
+     {
+      "m": "the rage",
+      "t": "be the rage",
+      "n": "大流行である。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "こういうひたむきな気持が通じたのだろう、おなかもやがて心をきめ、年期があけたらいっしょになろうと約束した。佐八は家族に会いたいと云ったが、それだけはおなかが承知せず、家の近所へ近よることさえ、いこじなくらい強く拒みとおした。",
+   "easy": [
+    "Perhaps she understood how serious he was.",
+    "At last Onaka made up her mind, and she promised to marry him when her time at the shop was finished.",
+    "Sahachi said that he wanted to meet her family.",
+    "But Onaka would not agree to that.",
+    "She strongly refused, and she did not even let him go near the house."
+   ],
+   "mid": [
+    "Perhaps such single-minded feeling got through to her, for before long Onaka, too, made up her mind and promised that they would be together when her contract was up.",
+    "Sahachi said that he wanted to meet her family, but to that alone Onaka wouldn't consent, and she refused to the end, almost obstinately, to let him even go near the neighborhood of her house."
+   ],
+   "adv": [
+    "So single-hearted a devotion had its way with her in the end; and Onaka, too, came at length to a resolution, and promised that when her term was out she would be his.",
+    "Sahachi asked to meet her family; but to this, and this alone, Onaka would not agree, and so much as to go near the neighborhood of the house she forbade him to the last with a vehemence that was all but perverse."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "made up her mind",
+      "t": "make up one's mind",
+      "n": "心をきめる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "single-minded",
+      "t": "single-minded",
+      "n": "ひたむきな。"
+     },
+     {
+      "m": "consent",
+      "t": "consent",
+      "n": "承知する。"
+     },
+     {
+      "m": "obstinately",
+      "t": "obstinately",
+      "n": "いこじに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "resolution",
+      "t": "resolution",
+      "n": "決心。"
+     },
+     {
+      "m": "vehemence",
+      "t": "vehemence",
+      "n": "激しさ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――いまはどうしてもいやなの、いっしょになるまで待ってちょうだい。",
+   "easy": [
+    "\"Not now.",
+    "I really don't want it now.",
+    "Please wait until we are married.\""
+   ],
+   "mid": [
+    "\"Not now, I just don't want you to; please wait until we're together.\""
+   ],
+   "adv": [
+    "\"Not now — I couldn't bear it now; wait till we're together, please.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "until",
+      "t": "until ~",
+      "n": "〜するまで。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "together",
+      "t": "be together",
+      "n": "いっしょになる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bear it",
+      "t": "bear",
+      "n": "がまんする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "理由はあんまりみじめだから恥ずかしい、ということであり、佐八もしいてとは云いかねた。けれども、あとでわかったことだが、もっと深い、ぬきさしならぬ理由がほかにあったのだ。",
+   "easy": [
+    "Her family was too poor, and she was ashamed of it.",
+    "That was the reason she gave, so Sahachi could not ask any more.",
+    "But he learned later that there was another reason.",
+    "It was much deeper, and she could not get away from it."
+   ],
+   "mid": [
+    "Her reason was that it was so wretched there that she was ashamed, and Sahachi couldn't very well insist.",
+    "But, as he learned later, there was another, deeper reason, from which she could not escape."
+   ],
+   "adv": [
+    "Her reason was that she was ashamed of it, everything there being so wretched; and Sahachi could hardly press her further.",
+    "Yet there was, as he was to learn, another reason, and a deeper, that held her fast."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "get away from",
+      "t": "get away from ~",
+      "n": "〜からのがれる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "insist",
+      "t": "insist",
+      "n": "しいて言う。"
+     },
+     {
+      "m": "escape",
+      "t": "escape",
+      "n": "のがれる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "held her fast",
+      "t": "hold ~ fast",
+      "n": "〜をしっかりとらえる。原文の「ぬきさしならぬ」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "一年のち二人は夫婦になった。佐八が親方へすべてを話し、親方が越徳へいってくれた。越徳では渋ったが、借金をきれいに返し、自分が親代りになると云って、ようやく承知をさせたのである。二人は下谷の山崎町に家を持ち、佐八は親方の店へ働きにかよった。そうして約一年、穏やかでたのしい日が続いた。――佐八はしんそこおなかが可愛かった。夫婦になるまえよりも、夫婦になってからのほうがずっと可愛く、云いようのないほどいとしい者になった。",
+   "easy": [
+    "One year later they were married.",
+    "Sahachi told his master everything, and the master went to the Echitoku for him.",
+    "The people at the Echitoku did not want to let her go.",
+    "But the master paid back all the money and said, \"I will be like a father to them,\" and at last they agreed.",
+    "Sahachi and Onaka began to live in a house in Yamazakicho in Shitaya, and he went to work at his master's shop.",
+    "For about a year, quiet, happy days went on.",
+    "Sahachi loved Onaka with all his heart.",
+    "He loved her much more after they were married than before.",
+    "She was so dear to him that he had no words for it."
+   ],
+   "mid": [
+    "A year later the two of them became man and wife.",
+    "Sahachi told his master everything, and the master went to the Echitoku on his behalf.",
+    "The people at the Echitoku were reluctant, but when he had repaid the debt in full and said that he would stand in for a parent, he finally got them to agree.",
+    "The two set up house in Yamazakicho in Shitaya, and Sahachi went every day to work at his master's shop.",
+    "And so for about a year calm and happy days continued.",
+    "Sahachi loved Onaka from the bottom of his heart.",
+    "He loved her far more after they were married than before, and she became unspeakably dear to him."
+   ],
+   "adv": [
+    "A year later, they were man and wife.",
+    "Sahachi made a clean breast of it to his master, and it was the master who went for him to the Echitoku.",
+    "At the Echitoku they hung back; but he paid off the whole of the debt, and undertook to stand to the pair as a father, and so at last won their consent.",
+    "The two set up house at Yamazakicho in Shitaya, and Sahachi went daily to his work at the master's shop.",
+    "And thus, for a year or so, one quiet and pleasant day followed upon another.",
+    "Sahachi loved Onaka from the depths of his being.",
+    "She was dearer by far to him wedded than ever she had been unwed, and he came to cherish her beyond anything that words could tell."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "with all his heart",
+      "t": "with all one's heart",
+      "n": "心から。"
+     },
+     {
+      "m": "dear",
+      "t": "dear",
+      "n": "いとしい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on his behalf",
+      "t": "on one's behalf",
+      "n": "〜に代わって。"
+     },
+     {
+      "m": "reluctant",
+      "t": "reluctant",
+      "n": "気が進まない。"
+     },
+     {
+      "m": "unspeakably",
+      "t": "unspeakably",
+      "n": "言いようもなく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "made a clean breast of",
+      "t": "make a clean breast of ~",
+      "n": "〜をすっかりうちあける。"
+     },
+     {
+      "m": "hung back",
+      "t": "hang back",
+      "n": "しりごみする、渋る。"
+     },
+     {
+      "m": "cherish",
+      "t": "cherish",
+      "n": "いとおしむ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     4,
+     5,
+     6,
+     6
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "ja": "「そして丙午の年の火事になりました」と佐八は静かに続けた、「――あれは二月末の昼火事で、下谷一帯から浅草橋まで焼けたものですが、私が金杉の店から駆けつけてみると、うちのあたりはいちめんの火で、近よることもできませんでした」",
+   "easy": [
+    "\"And then came the fire, in the year of the Fire Horse,\" Sahachi went on quietly.",
+    "\"It started at noon one day at the end of February.",
+    "It burned everything from Shitaya to Asakusabashi.",
+    "I ran home from the shop in Kanasugi, but there was fire everywhere around our house.",
+    "I could not go near it.\""
+   ],
+   "mid": [
+    "\"And then came the fire in the year of the Fire Horse,\" Sahachi continued quietly.",
+    "\"It was a daytime fire at the end of February, and it burned the whole of Shitaya as far as Asakusabashi; when I came running from the shop in Kanasugi, the area around our house was a sea of flames, and I couldn't even get near it.\""
+   ],
+   "adv": [
+    "\"And then there was the fire, in the year of the Fire Horse,\" Sahachi went on quietly.",
+    "\"It was at the end of the second month, by daylight, and it took everything from Shitaya clear to Asakusabashi; I came running from the shop at Kanasugi, but round our place it was flames wherever you looked, and there was no getting near.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the year of the Fire Horse",
+      "t": "the year of the Fire Horse",
+      "n": "丙午（ひのえうま）の年。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "a sea of flames",
+      "t": "a sea of flames",
+      "n": "火の海。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "clear to",
+      "t": "clear to ~",
+      "n": "〜までずっと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "佐八はそこでまた水をすすった。",
+   "easy": [
+    "Here Sahachi drank a little water again."
+   ],
+   "mid": [
+    "Here Sahachi took another sip of water."
+   ],
+   "adv": [
+    "Here Sahachi sipped again at his water."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "again",
+      "t": "again",
+      "n": "また。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "took another sip",
+      "t": "sip",
+      "n": "一口、ひとすすり。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sipped",
+      "t": "sip",
+      "n": "すする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼は気が狂いそうな思いで、おなかを捜し歩いた。そのとき金杉の店も飛び火で焼けたのだが、彼はそれさえも知らなかった。昼間ではあるし若い女一人の身軽だから、まさか焼け死ぬようなことはあるまい、どこかに逃げているのだと信じて、焼け出された人たちの集まっているところを、次から次と捜しまわった。そして明くる日、山谷は焼けなかったので、そこへ訪ねていったが、「おなかは来ない」というだけだった。それまで毎月の仕送りはしていたが、おなかが嫌うので、佐八がその家を訪ねたのは二度めであり、家族の態度は冷淡を極めていた。",
+   "easy": [
+    "He walked around looking for Onaka, and he almost went mad.",
+    "The shop in Kanasugi had also caught fire from flying sparks and burned, but he did not even know that.",
+    "\"It was daytime, and she is young and was alone,\" he thought.",
+    "\"So she can't have died in the fire.",
+    "She has run away to some place.\"",
+    "He believed this, and he went from one place to the next, wherever people who had lost their houses came together.",
+    "Sanya did not burn, so the next day he visited Onaka's family there.",
+    "But they only said, \"Onaka hasn't come here.\"",
+    "He had sent them money every month, but this was only his second visit, because Onaka did not like him to go there.",
+    "Her family was very, very cold to him."
+   ],
+   "mid": [
+    "Feeling as if he would go mad, he walked about searching for Onaka.",
+    "The shop in Kanasugi, too, had caught fire from flying sparks and burned down, but he didn't even know that.",
+    "It had been daytime, and she was a young woman alone with nothing to carry, so she couldn't have been burned to death; believing that she must have escaped somewhere, he went round and searched, one after another, the places where the people who had been burned out were gathered.",
+    "The next day, since Sanya hadn't burned, he went to call there, but all they said was, \"Onaka hasn't come.\"",
+    "He had been sending them money every month, but because Onaka disliked it, this was only the second time that Sahachi had visited the house, and the family's attitude was cold in the extreme."
+   ],
+   "adv": [
+    "Half out of his mind, he went about searching for Onaka.",
+    "The shop at Kanasugi had likewise burned, from flying sparks, but not even this was known to him.",
+    "It had been broad day, and she a young woman, alone and unencumbered; she could not surely have perished in the flames; she had got away somewhere — in this faith he scoured one after another the places where the homeless were collected.",
+    "Next day, as Sanya had been spared, he went to ask there; but \"Onaka's not come here\" was all they told him.",
+    "Though he had never missed sending them money each month, this was but the second time that Sahachi had set foot in the house, because Onaka so disliked it; and the family's manner to him was cold to a degree."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "went mad",
+      "t": "go mad",
+      "n": "気が狂う。"
+     },
+     {
+      "m": "caught fire",
+      "t": "catch fire",
+      "n": "火がつく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sparks",
+      "t": "spark",
+      "n": "火の粉。"
+     },
+     {
+      "m": "burned out",
+      "t": "burn out",
+      "n": "（火事で）焼け出す。"
+     },
+     {
+      "m": "in the extreme",
+      "t": "in the extreme",
+      "n": "極端に。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "unencumbered",
+      "t": "unencumbered",
+      "n": "身軽な。"
+     },
+     {
+      "m": "perished",
+      "t": "perish",
+      "n": "死ぬ。"
+     },
+     {
+      "m": "scoured",
+      "t": "scour",
+      "n": "くまなく捜す。"
+     },
+     {
+      "m": "to a degree",
+      "t": "to a degree",
+      "n": "極度に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "「まるで、娘を一人ぬすまれた、とでもいうようなあんばいでした」",
+   "easy": [
+    "\"It was just as if I had stolen their daughter from them.\""
+   ],
+   "mid": [
+    "\"It was just as if I'd stolen a daughter from them.\""
+   ],
+   "adv": [
+    "\"You'd have thought I'd robbed them of a daughter.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "stolen",
+      "t": "steal",
+      "n": "ぬすむ（過去分詞 stolen）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stolen",
+      "t": "steal",
+      "n": "ぬすむ（過去分詞 stolen）。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "robbed them of",
+      "t": "rob ~ of ...",
+      "n": "〜から…を奪う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八はそう云って太息をついた。",
+   "easy": [
+    "Sahachi said this and took a deep breath."
+   ],
+   "mid": [
+    "Sahachi said this and sighed deeply."
+   ],
+   "adv": [
+    "So saying, Sahachi heaved a sigh."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "took a deep breath",
+      "t": "take a deep breath",
+      "n": "深く息をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sighed",
+      "t": "sigh",
+      "n": "ため息をつく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "heaved a sigh",
+      "t": "heave a sigh",
+      "n": "ため息をつく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "金杉の店が焼け、親方夫婦は荏原のほうの田舎へひっこんだ。佐八は友達の家に寝泊りをして、半月ばかり焼跡や、お救い小屋をたずね歩いたのち、ようやくおなかは死んだものと諦め、すると急に気落ちがして、そのまま友達の家で寝こんでしまった。",
+   "easy": [
+    "The shop in Kanasugi was gone, and his master and the master's wife went away to the country in Ebara.",
+    "Sahachi slept at a friend's house.",
+    "For about half a month, he walked around the burned streets and visited the huts for people who had no homes.",
+    "At last he gave up hope and thought, \"Onaka is dead.\"",
+    "Then suddenly all his strength left him, and he became sick in bed at his friend's house."
+   ],
+   "mid": [
+    "The shop in Kanasugi had burned down, and his master and the master's wife withdrew to the countryside in the direction of Ebara.",
+    "Sahachi stayed at a friend's house, and for about half a month he went around searching the burnt ruins and the relief shelters, until at last he resigned himself to the thought that Onaka was dead; then all at once his spirits collapsed, and he fell ill just like that at his friend's house."
+   ],
+   "adv": [
+    "The shop at Kanasugi being burned, his master and mistress retired to the country, over toward Ebara.",
+    "Sahachi slept at a friend's, and for a fortnight or so went inquiring among the ruins and the relief sheds, till at last he gave Onaka up for dead; and with that the heart went suddenly out of him, and there at his friend's he took to his bed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "gave up hope",
+      "t": "give up hope",
+      "n": "望みを捨てる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "relief shelters",
+      "t": "relief shelter",
+      "n": "救護所。原文の「お救い小屋」。"
+     },
+     {
+      "m": "resigned himself to",
+      "t": "resign oneself to ~",
+      "n": "あきらめて〜を受け入れる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a fortnight",
+      "t": "fortnight",
+      "n": "二週間。"
+     },
+     {
+      "m": "gave Onaka up for dead",
+      "t": "give ~ up for dead",
+      "n": "〜を死んだものと諦める。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「このむじな長屋へ越して来たのは、その年の七月のことでした」佐八は遠いなにかを追い求めるような眼つきで云った、「やっぱり友達なかまの世話で、長屋の端に仕事場をくっつけ、注文を取るのも、仕上げた物を届けるのも自分でやり、めしもたいていは飯屋でかたづけるというぐあいで。どうやら暢気にくらすようになりました」",
+   "easy": [
+    "\"I moved to this Badger Row in July of that year,\" said Sahachi.",
+    "His eyes seemed to be following something far away.",
+    "\"A friend helped me again.",
+    "I built a workroom on the end of the row house.",
+    "I found the work and carried the finished things to people by myself, and I usually ate at a cheap eating house.",
+    "So after some time I could live an easy life.\""
+   ],
+   "mid": [
+    "\"It was in July of that year that I moved to this Badger Row,\" said Sahachi, with the look in his eyes of a man pursuing something far away.",
+    "\"Again it was through the help of a friend; I attached a workshop to the end of the row house, I took the orders and delivered the finished goods myself, and as for meals, I mostly got by at eating houses.",
+    "And so, one way or another, I came to live a carefree life.\""
+   ],
+   "adv": [
+    "\"It was in the seventh month of that year I moved here to Badger Row,\" said Sahachi, and his eyes were like those of one in pursuit of something far off.",
+    "\"It was the good offices of a friend again; I tacked a workshop on to the end of the row, and I took the orders myself, and took the goods round myself when they were done, and my meals I mostly had at a cookshop.",
+    "And so, after a fashion, I came to jog along easily enough.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "following",
+      "t": "follow",
+      "n": "追う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "pursuing",
+      "t": "pursue",
+      "n": "追い求める。"
+     },
+     {
+      "m": "carefree",
+      "t": "carefree",
+      "n": "気楽な。原文の「暢気に」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "good offices",
+      "t": "good offices",
+      "n": "世話、尽力。"
+     },
+     {
+      "m": "cookshop",
+      "t": "cookshop",
+      "n": "飯屋。"
+     },
+     {
+      "m": "jog along",
+      "t": "jog along",
+      "n": "どうにか無事にやっていく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "嫁を貰えと、うるさくすすめられたが、いつもあいまいに話をそらして、彼は独りぐらしを続けていた。二年経って二十八の年の夏、佐八は浅草寺の境内でおなかと出会った。四万六千日の日で、境内は参詣の人たちでいっぱいだったが、念仏堂の脇の人混みの中で、二人は真正面から出会い、お互いを認めて立竦んだ。",
+   "easy": [
+    "People often told him strongly to marry again.",
+    "But he never gave a clear answer, and he went on living alone.",
+    "Two years passed, and in the summer when he was twenty-eight, he met Onaka in the grounds of the Sensoji temple in Asakusa.",
+    "It was a special day in July.",
+    "People said that one visit on that day was as good as forty-six thousand visits, so the place was full.",
+    "In the crowd beside a small hall, the two of them came face to face.",
+    "They knew each other, and they could not move."
+   ],
+   "mid": [
+    "He was pestered to take a wife, but he always changed the subject with some vague answer and went on living alone.",
+    "Two years passed, and in the summer of his twenty-eighth year Sahachi came across Onaka in the precincts of Sensoji temple.",
+    "It was the festival day on which one visit is said to be worth forty-six thousand, and the grounds were full of worshippers; in the crowd beside the Nembutsu Hall the two met head-on, recognized each other, and stood rooted to the spot."
+   ],
+   "adv": [
+    "They were for ever at him to take a wife, but he always put them off with some evasion, and kept to his solitary life.",
+    "Two years went by, and in the summer when he was twenty-eight, in the precincts of the Sensoji, Sahachi met with Onaka.",
+    "It was the day when a single visit is held to be worth forty-six thousand, and the precincts were thronged with worshippers; in the press beside the Nembutsu Hall the two of them came face to face, and knew each other, and stood transfixed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "came face to face",
+      "t": "come face to face",
+      "n": "真正面から出会う。"
+     },
+     {
+      "m": "as good as",
+      "t": "as good as ~",
+      "n": "〜と同じ値打ちの。原文の「四万六千日」。七月十日のお参りは四万六千日分の功徳があるとされる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "pestered",
+      "t": "pester",
+      "n": "うるさくせがむ。"
+     },
+     {
+      "m": "precincts",
+      "t": "precincts",
+      "n": "（寺社の）境内。"
+     },
+     {
+      "m": "rooted to the spot",
+      "t": "rooted to the spot",
+      "n": "その場に立ちすくんで。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "evasion",
+      "t": "evasion",
+      "n": "言いのがれ。"
+     },
+     {
+      "m": "thronged with",
+      "t": "be thronged with ~",
+      "n": "〜でいっぱいである。"
+     },
+     {
+      "m": "transfixed",
+      "t": "transfixed",
+      "n": "立ちすくんで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "おなかは赤児を背負っていた。少し肥えたうえに髪の形も違って、おも変りがしていたのに、佐八は一と眼でおなかだと気づき、彼女のほうでもすぐに彼だということを認めた。",
+   "easy": [
+    "Onaka was carrying a baby on her back.",
+    "She was a little fatter, and her hair was different, so she did not look the same.",
+    "But Sahachi knew at once that it was Onaka, and she, too, knew him at once."
+   ],
+   "mid": [
+    "Onaka had a baby on her back.",
+    "She had put on a little weight, and with her hair done differently, too, her looks had changed, and yet Sahachi knew at a glance that it was Onaka, and she, for her part, recognized him immediately."
+   ],
+   "adv": [
+    "Onaka had an infant on her back.",
+    "She was somewhat stouter, and what with her hair being dressed in another style she was altered to look at; yet at the first glance Sahachi had known it for Onaka, and she on her side had instantly known him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at once",
+      "t": "at once",
+      "n": "すぐに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "put on a little weight",
+      "t": "put on weight",
+      "n": "太る。"
+     },
+     {
+      "m": "at a glance",
+      "t": "at a glance",
+      "n": "一と眼で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "stouter",
+      "t": "stout",
+      "n": "太った。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――しばらくだったね、と佐八が云った。",
+   "easy": [
+    "\"It has been a long time,\" said Sahachi."
+   ],
+   "mid": [
+    "\"It's been a while,\" said Sahachi."
+   ],
+   "adv": [
+    "\"It's been some time,\" said Sahachi."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "a long time",
+      "t": "a long time",
+      "n": "長い時間。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "It's been a while",
+      "t": "It's been a while.",
+      "n": "しばらくだったね。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "It's been some time",
+      "t": "It's been some time.",
+      "n": "しばらくだったね。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――しばらくでした、とおなかが答えた。",
+   "easy": [
+    "\"Yes, it has been a long time,\" answered Onaka."
+   ],
+   "mid": [
+    "\"Yes, it's been a while,\" answered Onaka."
+   ],
+   "adv": [
+    "\"Yes, it's been some time,\" answered Onaka."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "answered",
+      "t": "answer",
+      "n": "答える。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "answered",
+      "t": "answer",
+      "n": "答える。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "answered",
+      "t": "answer",
+      "n": "答える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "混みあう人のために押されて、二人は奥山のほうへと歩いていった。",
+   "easy": [
+    "The crowd pushed them, and the two of them walked toward Okuyama, behind the temple."
+   ],
+   "mid": [
+    "Pushed along by the jostling crowd, the two walked off toward Okuyama."
+   ],
+   "adv": [
+    "Borne along in the crush of people, the pair of them walked on in the direction of Okuyama."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Okuyama",
+      "t": "Okuyama",
+      "n": "奥山。浅草寺の裏手のにぎやかな場所。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "jostling",
+      "t": "jostle",
+      "n": "押しあう。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "crush",
+      "t": "crush",
+      "n": "混雑、人ごみ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}

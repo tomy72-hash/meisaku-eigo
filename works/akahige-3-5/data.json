@@ -1,0 +1,2918 @@
+{
+ "id": "akahige-3-5",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (五)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "保本登は黄昏がたまで佐八の側にいた。",
+   "easy": [
+    "Yasumoto Noboru stayed beside Sahachi until evening."
+   ],
+   "mid": [
+    "Yasumoto Noboru stayed at Sahachi's side until near dusk."
+   ],
+   "adv": [
+    "Until toward nightfall Yasumoto Noboru remained at Sahachi's side."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "beside",
+      "t": "beside ~",
+      "n": "〜のそばに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "dusk",
+      "t": "dusk",
+      "n": "夕暮れ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "nightfall",
+      "t": "nightfall",
+      "n": "夕暮れ、日暮れ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "差配の治兵衛は裏の騒ぎを聞いて、ちょっと見て来る、と云って出ていったまま、一刻ちかくも戻って来なかった。病人はすっかりおちついたようすで、半ば口をあけたままよく眠っているし、登はひどく腹がへってきたので、帰るためにそっと立ちあがった。すると、そこへ治兵衛が戻って来た。",
+   "easy": [
+    "The caretaker, Jihei, had heard the noise at the back.",
+    "\"I will go and see,\" he said and went out, but he did not come back for almost two hours.",
+    "The sick man was quite calm now, and he slept well with his mouth half open.",
+    "Noboru became very hungry, so he quietly stood up to go home.",
+    "Just then Jihei came back."
+   ],
+   "mid": [
+    "Jihei, the caretaker, had heard the commotion at the back and gone out, saying that he would just take a look, and he hadn't come back for nearly two hours.",
+    "The patient seemed to have calmed down completely and was sleeping well with his mouth half open, and as Noboru had grown terribly hungry, he quietly stood up to leave.",
+    "Just then Jihei returned."
+   ],
+   "adv": [
+    "Jihei, the agent, had gone out on hearing the hubbub to the rear, saying he would just have a look, and for the better part of two hours had not come back.",
+    "The patient, to all appearance wholly at ease, was sleeping soundly with his mouth half open; and Noboru, by now ravenously hungry, rose softly to take his leave.",
+    "It was at this juncture that Jihei returned."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "calm",
+      "t": "calm",
+      "n": "落ちついた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "commotion",
+      "t": "commotion",
+      "n": "騒ぎ。"
+     },
+     {
+      "m": "calmed down",
+      "t": "calm down",
+      "n": "落ちつく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hubbub",
+      "t": "hubbub",
+      "n": "騒ぎ。"
+     },
+     {
+      "m": "the better part of",
+      "t": "the better part of ~",
+      "n": "〜の大部分。"
+     },
+     {
+      "m": "ravenously",
+      "t": "ravenously",
+      "n": "がつがつするほど。"
+     },
+     {
+      "m": "juncture",
+      "t": "juncture",
+      "n": "時点。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「どうも済みません」と治兵衛は手拭で額を拭きながらあがって来た、「裏の地均しをしているところで、人足たちがいやな物を掘り出したもんですから」",
+   "easy": [
+    "\"I'm very sorry,\" said Jihei, and he came in, wiping his forehead with a cloth.",
+    "\"The workers were making the ground flat at the back, and they dug up something bad.\""
+   ],
+   "mid": [
+    "\"I'm so sorry,\" said Jihei as he came in, wiping his forehead with a hand towel.",
+    "\"At the place where they're leveling the ground out back, the laborers dug up something nasty.\""
+   ],
+   "adv": [
+    "\"I do beg your pardon,\" said Jihei, stepping up into the room and mopping his brow with a towel.",
+    "\"They're grading the ground out behind, and the laborers have gone and dug up something ugly.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "dug up",
+      "t": "dig up",
+      "n": "掘り出す（過去形 dug）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nasty",
+      "t": "nasty",
+      "n": "いやな。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mopping",
+      "t": "mop",
+      "n": "（汗を）ふく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「私は帰る」と登が声をひそめて云った、「病人はよく眠っているし、急変のおそれもないようだ、眼をさましたら薬をのませて、重湯の濃いのをやってくれ」",
+   "easy": [
+    "\"I am going home,\" said Noboru in a low voice.",
+    "\"He is sleeping well, and I don't think he will suddenly get worse.",
+    "When he wakes up, give him his medicine and some thick rice water.\""
+   ],
+   "mid": [
+    "\"I'm going home,\" said Noboru, keeping his voice down.",
+    "\"The patient is sleeping soundly, and there seems to be no danger of a sudden change; when he wakes up, make him take his medicine and give him some thick rice water.\""
+   ],
+   "adv": [
+    "\"I am leaving now,\" said Noboru in a low voice.",
+    "\"The patient is sleeping well, and there appears to be no fear of a sudden turn; when he wakes, see that he takes his medicine, and give him some rice water, on the thick side.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "get worse",
+      "t": "get worse",
+      "n": "悪くなる。"
+     },
+     {
+      "m": "rice water",
+      "t": "rice water",
+      "n": "重湯（おもゆ）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "keeping his voice down",
+      "t": "keep one's voice down",
+      "n": "声をひそめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "turn",
+      "t": "turn",
+      "n": "（病状の）変化。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「夕飯をいかがですか」と治兵衛が云った、「ろくなものはありませんが、いまばあさんが支度をしていますから、よろしかったらめしあがって下さい」",
+   "easy": [
+    "\"Won't you eat supper with us?\" asked Jihei.",
+    "\"We don't have anything special, but my wife is making it now.",
+    "If you like, please eat before you go.\""
+   ],
+   "mid": [
+    "\"Won't you have supper?\" said Jihei.",
+    "\"It's nothing much, but my old woman is getting it ready now, so please have some if you'd like.\""
+   ],
+   "adv": [
+    "\"You'll take a bite of supper?\" said Jihei.",
+    "\"There's nothing worth speaking of, but the old woman's getting it ready this minute, and you'd be welcome, if you'd care to.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "supper",
+      "t": "supper",
+      "n": "夕食。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nothing much",
+      "t": "nothing much",
+      "n": "たいしたものではない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "worth speaking of",
+      "t": "worth speaking of",
+      "n": "言うに足る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は礼を云って断わり、その長屋を出た。",
+   "easy": [
+    "Noboru thanked him but said no, and he left the row house."
+   ],
+   "mid": [
+    "Noboru thanked him, declined, and left the row house."
+   ],
+   "adv": [
+    "Noboru thanked him, excused himself, and left the row house."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "thanked",
+      "t": "thank",
+      "n": "礼を言う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "declined",
+      "t": "decline",
+      "n": "断わる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "excused himself",
+      "t": "excuse oneself",
+      "n": "辞退する、断わる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "養生所へ帰ると、ちょうど食堂の終ったときで、森半太夫だけが残ってい、登はその隣りに坐った。板敷に板張りの、がらんとした食堂はすっかり片づいており、もう行燈も二つしかないため、あたりはひっそりと暗かった。当番の給仕はお初という中年の女で、汁は温めてくれたが、焼魚と菜の煮浸しは冷えていた。",
+   "easy": [
+    "When he got back to the clinic, supper in the dining hall was just over, and only Mori Hantayu was still there.",
+    "Noboru sat down next to him.",
+    "The dining hall was big and empty, with a wooden floor and wooden walls.",
+    "Everything was already put away, and only two paper lamps were left, so it was quiet and dark.",
+    "The person on duty was a middle-aged woman named Ohatsu.",
+    "She warmed the soup for him, but the grilled fish and the boiled greens were cold."
+   ],
+   "mid": [
+    "When he got back to the clinic, the meal in the dining hall had just finished and only Mori Hantayu remained, and Noboru sat down next to him.",
+    "The bare dining hall, with its wooden floor and wooden walls, had been completely cleared, and since there were now only two lamps burning, the place was hushed and dim.",
+    "The server on duty was a middle-aged woman named Ohatsu, who warmed up the soup for him, but the grilled fish and the simmered greens were cold."
+   ],
+   "adv": [
+    "When he reached the Yojosho the meal in the refectory was just over, and only Mori Hantayu was left; Noboru sat down beside him.",
+    "The refectory, a great bare place of boarded floor and boarded walls, had been cleared from end to end, and with no more than two lamps still alight it lay hushed and dusky.",
+    "The woman on duty was one Ohatsu, of middle years, and she heated the soup for him, but the broiled fish and the stewed greens were stone cold."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "on duty",
+      "t": "on duty",
+      "n": "当番の。"
+     },
+     {
+      "m": "middle-aged",
+      "t": "middle-aged",
+      "n": "中年の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hushed",
+      "t": "hushed",
+      "n": "ひっそりした。"
+     },
+     {
+      "m": "dim",
+      "t": "dim",
+      "n": "薄暗い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "refectory",
+      "t": "refectory",
+      "n": "（施設などの）食堂。"
+     },
+     {
+      "m": "stone cold",
+      "t": "stone cold",
+      "n": "冷えきった。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "半太夫は茶を飲み終って、そこを立ちながら云った。",
+   "easy": [
+    "Hantayu finished his tea, and as he stood up he spoke."
+   ],
+   "mid": [
+    "Hantayu finished drinking his tea and spoke as he got up."
+   ],
+   "adv": [
+    "Hantayu drained his tea, and spoke as he was getting up to go."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "finished",
+      "t": "finish",
+      "n": "終える。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "got up",
+      "t": "get up",
+      "n": "立ちあがる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "drained",
+      "t": "drain",
+      "n": "飲みほす。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「あとで私の部屋へ来てくれないか、こっちからいってもいいが、――ちょっと話したいことがあるんだ」",
+   "easy": [
+    "\"Will you come to my room later?",
+    "Or I can go to yours.",
+    "I want to talk with you about something.\""
+   ],
+   "mid": [
+    "\"Won't you come to my room later? Or I could go to yours; there's something I'd like to talk to you about.\""
+   ],
+   "adv": [
+    "\"Will you come round to my room afterward? Or I will come to yours, if you prefer; there is something I wish to speak of.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "later",
+      "t": "later",
+      "n": "あとで。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "later",
+      "t": "later",
+      "n": "あとで。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "afterward",
+      "t": "afterward",
+      "n": "あとで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「今日は疲れてるんだ、いそぐのか」",
+   "easy": [
+    "\"I'm tired today.",
+    "Do we have to do it now?\""
+   ],
+   "mid": [
+    "\"I'm tired today; is it urgent?\""
+   ],
+   "adv": [
+    "\"I am tired today; is it pressing?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "have to",
+      "t": "have to ~",
+      "n": "〜しなければならない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "urgent",
+      "t": "urgent",
+      "n": "急ぎの。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "pressing",
+      "t": "pressing",
+      "n": "急を要する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「留守に天野というお嬢さんが訪ねて来たんだ」",
+   "easy": [
+    "\"While you were out, a young lady named Amano came to see you.\""
+   ],
+   "mid": [
+    "\"While you were out, a young lady named Amano came to visit you.\""
+   ],
+   "adv": [
+    "\"While you were out, a young lady by the name of Amano came asking for you.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "While you were out",
+      "t": "out",
+      "n": "外出して。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "While you were out",
+      "t": "out",
+      "n": "外出して。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "asking for",
+      "t": "ask for ~",
+      "n": "〜に面会を求める。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は足をすくわれでもしたような顔で、箸を止めながら半太夫を見た。",
+   "easy": [
+    "Noboru looked as if someone had knocked his feet from under him.",
+    "His chopsticks stopped, and he looked at Hantayu."
+   ],
+   "mid": [
+    "With the face of a man whose legs have been swept out from under him, Noboru stopped his chopsticks and looked at Hantayu."
+   ],
+   "adv": [
+    "Like one whose feet have been cut from under him, Noboru stopped with his chopsticks in the air and stared at Hantayu."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "chopsticks",
+      "t": "chopsticks",
+      "n": "箸。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "swept out from under",
+      "t": "sweep ~ out from under ...",
+      "n": "（足を）すくう。原文の「足をすくわれ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "stared at",
+      "t": "stare at ~",
+      "n": "〜をじっと見る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「天野のまさをさんという人だ」",
+   "easy": [
+    "\"Her name was Amano Masao.\""
+   ],
+   "mid": [
+    "\"It was a person called Amano Masao.\""
+   ],
+   "adv": [
+    "\"Miss Amano Masao was the name.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Amano Masao",
+      "t": "Masao",
+      "n": "まさを。ここでは女性の名前。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Amano Masao",
+      "t": "Masao",
+      "n": "まさを。ここでは女性の名前。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Amano Masao",
+      "t": "Masao",
+      "n": "まさを。ここでは女性の名前。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "半太夫はそう云って、食堂から出ていった。",
+   "easy": [
+    "Hantayu said this and went out of the dining hall."
+   ],
+   "mid": [
+    "With that, Hantayu left the dining hall."
+   ],
+   "adv": [
+    "And with that Hantayu went out of the refectory."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "went out of",
+      "t": "go out of ~",
+      "n": "〜から出ていく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "With that",
+      "t": "with that",
+      "n": "そう言って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "with that",
+      "t": "with that",
+      "n": "そう言って。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「またお残しなすったのね」お初が半太夫の膳を片づけに来て云った、「お雪ちゃんのお給仕じゃなければ気にいらないのかしら、あたしが番のときに森先生がきれいに喰べたっていうためしがないんですから」",
+   "easy": [
+    "\"He has left his food again,\" said Ohatsu, who came to take away Hantayu's tray.",
+    "\"Doesn't he like it when Oyuki isn't here to serve him?",
+    "When it's my turn, Dr. Mori never eats everything.\""
+   ],
+   "mid": [
+    "\"He's left some again,\" said Ohatsu, coming to clear away Hantayu's tray.",
+    "\"I wonder if nothing pleases him unless it's Oyuki who serves him; when it's my turn, Dr. Mori has never once eaten everything up.\""
+   ],
+   "adv": [
+    "\"Left some again, he has,\" said Ohatsu, who had come to take away Hantayu's tray.",
+    "\"Won't anything do for him, I wonder, but to have Oyuki wait on him? The day has yet to come that Dr. Mori cleaned his plate when it was my turn.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "turn",
+      "t": "turn",
+      "n": "順番、番。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "clear away",
+      "t": "clear away",
+      "n": "片づける。"
+     },
+     {
+      "m": "pleases",
+      "t": "please",
+      "n": "気にいる、喜ばせる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wait on him",
+      "t": "wait on ~",
+      "n": "〜の給仕をする。"
+     },
+     {
+      "m": "cleaned his plate",
+      "t": "clean one's plate",
+      "n": "きれいに食べる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は黙って喰べていた。",
+   "easy": [
+    "Noboru went on eating and said nothing."
+   ],
+   "mid": [
+    "Noboru ate in silence."
+   ],
+   "adv": [
+    "Noboru ate without speaking."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "went on eating",
+      "t": "go on ~ing",
+      "n": "〜し続ける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in silence",
+      "t": "in silence",
+      "n": "黙って。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "without speaking",
+      "t": "without ~ing",
+      "n": "〜せずに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "給仕のせいではない、半太夫は春さきから食欲がおとろえていた。お雪の当番のときは、お雪の哀願するような表情に負けて、むりにも喰べるようであるが、そうでないときや、おかずの気にいらないときなどは、箸を取るのが苦痛だというふうにさえ、みえることが少なくなかった。",
+   "easy": [
+    "It was not because of who served him.",
+    "Hantayu had not wanted to eat much since early spring.",
+    "When it was Oyuki's turn, she looked at him with begging eyes, and he could not say no.",
+    "So he seemed to make himself eat.",
+    "But on other days, or when he did not like the dishes, it often looked as if it hurt him even to pick up his chopsticks."
+   ],
+   "mid": [
+    "It wasn't because of the server; Hantayu's appetite had been failing since early spring.",
+    "On Oyuki's days he seemed to give in to the pleading look on her face and force himself to eat, but on other days, or when he didn't care for the dishes, it not infrequently looked as if it were painful for him even to pick up his chopsticks."
+   ],
+   "adv": [
+    "The fault did not lie with the serving: Hantayu's appetite had been declining since the first of the spring.",
+    "On the days when Oyuki was on duty, he appeared to be vanquished by the entreaty in her face, and to eat by main force; but on others, or when the dishes were not to his liking, there were times and to spare when the very taking up of his chopsticks seemed a torment to him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "make himself eat",
+      "t": "make oneself ~",
+      "n": "むりに〜する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "appetite",
+      "t": "appetite",
+      "n": "食欲。"
+     },
+     {
+      "m": "give in to",
+      "t": "give in to ~",
+      "n": "〜に負ける。"
+     },
+     {
+      "m": "pleading",
+      "t": "plead",
+      "n": "懇願する。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "vanquished",
+      "t": "vanquish",
+      "n": "打ち負かす。"
+     },
+     {
+      "m": "entreaty",
+      "t": "entreaty",
+      "n": "哀願。"
+     },
+     {
+      "m": "by main force",
+      "t": "by main force",
+      "n": "力ずくで。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "病気があるんだ、食欲のないのは病気があるからだ。",
+   "easy": [
+    "\"He is sick.",
+    "He can't eat because he is sick.\""
+   ],
+   "mid": [
+    "He's ill; he has no appetite because he's ill."
+   ],
+   "adv": [
+    "He is ill; it is because he is ill that he cannot eat."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sick",
+      "t": "sick",
+      "n": "病気の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ill",
+      "t": "ill",
+      "n": "病気の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "ill",
+      "t": "ill",
+      "n": "病気の。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "それもおそらく労咳であろうと、登はまえから推察していた。自分では気がつかずにいるのか、それとも、多くの病人がそうであるように、気づいていながら事実に眼をそむけているのか、どちらともはっきりとはわからない。去定は半太夫を愛しており、治療には必ず彼を伴うし、外診で留守にするときは、あとのことを彼にすっかり任せている。自分の後継者にと思っているようにみえるが、彼の健康についてはなにも云わないようである。去定の眼に、半太夫の躯のむしばまれていることがわからない筈はない。医者の不養生ということもあるし、身近な者には却って注意が届かないということもあるが、去定ほどの人にそんなことは考えられない。",
+   "easy": [
+    "Noboru had thought for some time that it was probably tuberculosis.",
+    "Did Hantayu not know it himself?",
+    "Or did he know it but close his eyes to the truth, as many sick people do?",
+    "Noboru could not tell.",
+    "Kyojo loved Hantayu.",
+    "He always took him along when he treated patients, and when he went out, he left everything in his hands.",
+    "It looked as if he wanted Hantayu to follow him as the head doctor, but he never seemed to say anything about his health.",
+    "Kyojo's eyes could not miss it.",
+    "He must see that something was eating Hantayu's body from inside.",
+    "People say that doctors do not take care of their own health.",
+    "And sometimes we do not see what is wrong with the people closest to us.",
+    "But Noboru could not think so about a man like Kyojo."
+   ],
+   "mid": [
+    "And it was probably tuberculosis, Noboru had suspected for some time.",
+    "Whether Hantayu wasn't aware of it himself, or whether, like many patients, he was aware of it but turned his eyes away from the fact, Noboru couldn't tell for sure.",
+    "Kyojo was fond of Hantayu, always had him with him when he gave treatment, and, when he was away on outside calls, left everything entirely to him.",
+    "It looked as if he had him in mind as his successor, and yet he seemed to say nothing about his health.",
+    "It was impossible that Kyojo's eyes should fail to see that Hantayu's body was being eaten away.",
+    "They say that doctors neglect their own health, and it also happens that we pay less attention to those closest to us, but with a man like Kyojo such a thing was unthinkable."
+   ],
+   "adv": [
+    "And consumption in all likelihood, Noboru had for some while surmised.",
+    "Whether the man was himself unaware of it, or whether, as is the way with so many of the sick, he was aware and averted his eyes from the fact, there was no telling for certain.",
+    "Kyojo was attached to Hantayu; he never gave treatment without him, and when called away to patients outside, left all in his charge.",
+    "To judge by appearances he meant him for his successor; and yet of his health he seemed to say nothing.",
+    "That Hantayu's frame was being undermined could not possibly have escaped Kyojo's eye.",
+    "Physicians, it is said, are careless of their own health, and it is true, too, that those nearest to us are the very ones we are apt to overlook; but of a man of Kyojo's stature such a thing was not to be conceived."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "tell",
+      "t": "can tell",
+      "n": "わかる、見分けがつく。"
+     },
+     {
+      "m": "left everything in his hands",
+      "t": "leave ~ in one's hands",
+      "n": "〜を任せる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "suspected",
+      "t": "suspect",
+      "n": "（〜ではないかと）思う。"
+     },
+     {
+      "m": "successor",
+      "t": "successor",
+      "n": "後継者。"
+     },
+     {
+      "m": "eaten away",
+      "t": "eat away",
+      "n": "むしばむ。"
+     },
+     {
+      "m": "neglect",
+      "t": "neglect",
+      "n": "おろそかにする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "surmised",
+      "t": "surmise",
+      "n": "推察する。"
+     },
+     {
+      "m": "attached to",
+      "t": "be attached to ~",
+      "n": "〜に愛情を持つ。"
+     },
+     {
+      "m": "undermined",
+      "t": "undermine",
+      "n": "（健康を）むしばむ。"
+     },
+     {
+      "m": "stature",
+      "t": "stature",
+      "n": "（人物の）器量。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "――たぶん知っているのだろう。",
+   "easy": [
+    "\"He probably knows.\""
+   ],
+   "mid": [
+    "He probably knows."
+   ],
+   "adv": [
+    "He knows, most likely."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "probably",
+      "t": "probably",
+      "n": "たぶん。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "probably",
+      "t": "probably",
+      "n": "たぶん。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "most likely",
+      "t": "most likely",
+      "n": "たぶん。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そして、「そうだ」と登は思った。いつか、去定は生命力と医術について、こういう意味のことを云った。或る個躰は病気を克服するが、他の個躰は負けて倒れる。医者はその症状と経過を認めることができるし、生命力の強い個躰には多少の助力をすることもできる、だがそれ以上の能力はない。また、医術がもっと進歩すれば変ってくるかもしれないが、それでも個躰のもっている生命力を凌ぐことはできないだろう、というのであった。",
+   "easy": [
+    "Then Noboru thought, \"Oh, yes.\"",
+    "Once Kyojo had talked about the power of life and the work of doctors.",
+    "It was something like this.",
+    "One body wins against a sickness, but another body loses and falls.",
+    "A doctor can see the signs and watch how the sickness goes.",
+    "If the body has a strong power of life, he can help it a little.",
+    "But he can do no more than that.",
+    "If medicine becomes better, this may change.",
+    "But even then, it will probably never be stronger than the power of life that each body has."
+   ],
+   "mid": [
+    "And then Noboru thought, \"Yes, that's it.\"",
+    "Once Kyojo had said something to this effect about vital force and the art of medicine.",
+    "One individual body overcomes an illness, while another is defeated and falls.",
+    "A doctor can recognize the symptoms and the course of the illness, and he can also give a certain amount of help to a body with strong vital force, but he has no power beyond that.",
+    "If medicine made further progress, things might change, but even so it would probably never be able to surpass the vital force that each individual body possesses."
+   ],
+   "adv": [
+    "And then: Ah, yes, thought Noboru.",
+    "On the subject of vital force and the healing art, Kyojo had once spoken to some such effect as this.",
+    "One organism will master a disease, where another succumbs and goes under.",
+    "The physician can recognize the symptoms and their progress, and to an organism of strong vitality he can lend some measure of assistance; but more than that is not in his power.",
+    "Were medicine to advance further it might be otherwise, yet even then it would hardly be able to outdo the vital force with which the individual organism is endowed."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "signs",
+      "t": "sign",
+      "n": "（病気の）しるし、症状。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "vital force",
+      "t": "vital force",
+      "n": "生命力。"
+     },
+     {
+      "m": "symptoms",
+      "t": "symptom",
+      "n": "症状。"
+     },
+     {
+      "m": "surpass",
+      "t": "surpass",
+      "n": "超える、しのぐ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "organism",
+      "t": "organism",
+      "n": "生き物の体。原文の「個躰」。"
+     },
+     {
+      "m": "succumbs",
+      "t": "succumb",
+      "n": "負ける、屈する。"
+     },
+     {
+      "m": "endowed",
+      "t": "be endowed with ~",
+      "n": "〜を生まれつき備えている。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "「医術ほどなさけないものはない、と云ったな」登は茶を啜りながら呟いた、「――医者をながくやっていればいるほど、医術というものがどんなに無力かということがわかる、そんなふうに云っていた」",
+   "easy": [
+    "\"He said, 'Nothing is so sad and weak as medicine,'\" Noboru said to himself as he drank his tea.",
+    "\"And he said something like this: 'The longer you work as a doctor, the better you understand how little medicine can do.'\""
+   ],
+   "mid": [
+    "\"'There's nothing so pitiful as medicine,' he said,\" Noboru murmured, sipping his tea.",
+    "\"'The longer you work as a doctor, the more you understand how powerless medicine is': that's the sort of thing he said.\""
+   ],
+   "adv": [
+    "\"There is nothing so wretched as the healing art, he said,\" murmured Noboru, as he sipped his tea.",
+    "\"The longer one is a physician, the better one knows how impotent medicine is — that was the way he put it.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "The longer",
+      "t": "the 比較級, the 比較級",
+      "n": "〜すればするほど…。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "pitiful",
+      "t": "pitiful",
+      "n": "なさけない、みじめな。"
+     },
+     {
+      "m": "sipping",
+      "t": "sip",
+      "n": "すする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "impotent",
+      "t": "impotent",
+      "n": "無力な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そう呟きながら、登は急に眼をあげた。彼は頭の中で、同時に幾つかのことを考えていたのである。佐八のことと、半太夫のことと、それから、留守にまさをが訪ねて来たということを。そのまさをのことが、とつぜんはっきりと意識の表面にうかびあがって来、彼はひどく鬱陶しい気分におそわれた。",
+   "easy": [
+    "As he said this, Noboru suddenly looked up.",
+    "He had been thinking about several things at the same time.",
+    "He thought about Sahachi, about Hantayu, and about Masao, who had come while he was out.",
+    "Now Masao came clearly to the front of his mind, and a dark, heavy feeling fell on him."
+   ],
+   "mid": [
+    "As he murmured this, Noboru suddenly raised his eyes.",
+    "In his head he had been thinking of several things at the same time: of Sahachi, of Hantayu, and of the fact that Masao had come to visit in his absence.",
+    "Now the matter of Masao suddenly rose clearly to the surface of his consciousness, and he was overcome by a terribly gloomy feeling."
+   ],
+   "adv": [
+    "Even as he murmured this, Noboru abruptly raised his eyes.",
+    "His mind had been running on several things at once: on Sahachi, and on Hantayu, and then on Masao's having come to see him in his absence.",
+    "This last now rose of a sudden, sharp and clear, to the surface of his consciousness, and he was assailed by a mood of deep oppression."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at the same time",
+      "t": "at the same time",
+      "n": "同時に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "consciousness",
+      "t": "consciousness",
+      "n": "意識。"
+     },
+     {
+      "m": "gloomy",
+      "t": "gloomy",
+      "n": "憂鬱な。原文の「鬱陶しい」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "assailed",
+      "t": "assail",
+      "n": "襲う。"
+     },
+     {
+      "m": "oppression",
+      "t": "oppression",
+      "n": "重苦しさ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "食堂を出た登は、そのまま自分の部屋へはいった。するとまもなく半太夫が来て障子の向うから声をかけた。登は気乗りのしない声で、どうぞと答えた。",
+   "easy": [
+    "Noboru left the dining hall and went straight into his own room.",
+    "Soon Hantayu came and called to him from behind the paper door.",
+    "\"Come in,\" Noboru answered, but his voice was not warm."
+   ],
+   "mid": [
+    "Leaving the dining hall, Noboru went straight to his own room.",
+    "Before long Hantayu came and called to him from the other side of the paper door.",
+    "In an unenthusiastic voice Noboru answered, \"Come in.\""
+   ],
+   "adv": [
+    "From the refectory Noboru went directly to his own room.",
+    "Before long Hantayu came, and spoke to him from beyond the paper door.",
+    "Without enthusiasm, Noboru bade him enter."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "straight",
+      "t": "straight",
+      "n": "まっすぐ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "unenthusiastic",
+      "t": "unenthusiastic",
+      "n": "気乗りのしない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bade him enter",
+      "t": "bid ~ ...",
+      "n": "〜に…するように言う（過去形 bade）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「少し蒸すようだな」と半太夫が云った、「ここをあけておこう」",
+   "easy": [
+    "\"It's a little hot and wet tonight,\" said Hantayu.",
+    "\"I will leave this open.\""
+   ],
+   "mid": [
+    "\"It seems a bit muggy,\" said Hantayu.",
+    "\"I'll leave this open.\""
+   ],
+   "adv": [
+    "\"It is a trifle close,\" said Hantayu.",
+    "\"I'll leave this open.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "leave this open",
+      "t": "leave ~ open",
+      "n": "〜を開けておく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "muggy",
+      "t": "muggy",
+      "n": "蒸し暑い。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "close",
+      "t": "close",
+      "n": "蒸し暑い、うっとうしい。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "窓の障子をあけてから、彼は坐った。",
+   "easy": [
+    "He opened the paper window and sat down."
+   ],
+   "mid": [
+    "He opened the paper window and then sat down."
+   ],
+   "adv": [
+    "He slid back the paper window, and sat down."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sat down",
+      "t": "sit down",
+      "n": "坐る。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sat down",
+      "t": "sit down",
+      "n": "坐る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "slid back",
+      "t": "slide back",
+      "n": "（障子などを）引いてあける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「今日はまったく疲れているんだ」",
+   "easy": [
+    "\"I'm really tired today.\""
+   ],
+   "mid": [
+    "\"I'm really tired today.\""
+   ],
+   "adv": [
+    "\"I am thoroughly tired today.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "really",
+      "t": "really",
+      "n": "まったく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "really",
+      "t": "really",
+      "n": "まったく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "thoroughly",
+      "t": "thoroughly",
+      "n": "まったく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「避けるのはむだだよ」と半太夫が云った、「はっきり事実にぶっつかって、さっぱりするほうがいいんじゃあないか」",
+   "easy": [
+    "\"It is no use running away from it,\" said Hantayu.",
+    "\"Isn't it better to look at the facts and feel clean again?\""
+   ],
+   "mid": [
+    "\"It's useless to avoid it,\" said Hantayu.",
+    "\"Wouldn't it be better to face the facts squarely and get it off your chest?\""
+   ],
+   "adv": [
+    "\"It is no good shirking it,\" said Hantayu.",
+    "\"Wouldn't you do better to run your head straight against the facts, and have done with it?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "It is no use",
+      "t": "it is no use ~ing",
+      "n": "〜してもむだだ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "avoid",
+      "t": "avoid",
+      "n": "避ける。"
+     },
+     {
+      "m": "get it off your chest",
+      "t": "get ~ off one's chest",
+      "n": "〜を吐き出してさっぱりする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "shirking",
+      "t": "shirk",
+      "n": "避ける、逃げる。"
+     },
+     {
+      "m": "have done with it",
+      "t": "have done with ~",
+      "n": "〜にけりをつける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「ちぐさのことなら聞くまでもないよ」",
+   "easy": [
+    "\"If it is about Chigusa, I don't need to hear it.\""
+   ],
+   "mid": [
+    "\"If it's about Chigusa, there's no need for me to hear it.\""
+   ],
+   "adv": [
+    "\"If it concerns Chigusa, I have no need to be told.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Chigusa",
+      "t": "Chigusa",
+      "n": "ちぐさ。登のもとの婚約者。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "no need for me to",
+      "t": "there is no need for ~ to ...",
+      "n": "〜が…する必要はない。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "concerns",
+      "t": "concern",
+      "n": "〜に関係する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「じゃあなぜまさをさんに会わないんだ」",
+   "easy": [
+    "\"Then why don't you meet Miss Masao?\""
+   ],
+   "mid": [
+    "\"Then why won't you see Miss Masao?\""
+   ],
+   "adv": [
+    "\"Then why will you not see Miss Masao?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "meet",
+      "t": "meet",
+      "n": "会う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "see",
+      "t": "see",
+      "n": "会う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "see",
+      "t": "see",
+      "n": "会う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「おれが、会わないって」",
+   "easy": [
+    "\"I don't meet her?\""
+   ],
+   "mid": [
+    "\"I won't see her?\""
+   ],
+   "adv": [
+    "\"I, not see her?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "meet",
+      "t": "meet",
+      "n": "会う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "see",
+      "t": "see",
+      "n": "会う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "see",
+      "t": "see",
+      "n": "会う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「ここへ訪ねて来て、一刻以上も待ったことがある」と云った、「いることはわかっていたが、どうしても会ってくれなかった、と云っていたがね」半太夫は軽い咳をして、続けた、「――今日は私が応対に出たんだ、すると、ぜひ話を聞いて、保本さんに伝えてもらいたいことがあるという、たいへん思い詰めているようすなので私の部屋へとおしたんだ」",
+   "easy": [
+    "\"She said that she came here before and waited for more than two hours,\" said Hantayu.",
+    "\"She knew that you were in, but you would not meet her.\"",
+    "He coughed lightly and went on.",
+    "\"Today I talked with her.",
+    "She said she wanted me to listen to her story and tell it to you.",
+    "She looked so serious that I let her come into my room.\""
+   ],
+   "mid": [
+    "\"She says she once came here to visit you and waited for more than two hours; she knew that you were here, but you simply wouldn't see her,\" said Hantayu.",
+    "He gave a light cough and went on: \"Today I went out to receive her, and she said there was something she wanted me by all means to hear and pass on to you; she seemed to be taking things so much to heart that I showed her into my room.\""
+   ],
+   "adv": [
+    "\"She came here once to call, and waited upward of two hours; she knew that you were in, she tells me, but see her you would not,\" said Hantayu.",
+    "He gave a slight cough, and continued: \"Today I went out to speak with her, and she begged that I would hear what she had to say, and convey it to you; she was in such evident distress of mind that I had her come to my room.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "coughed",
+      "t": "cough",
+      "n": "せきをする。"
+     },
+     {
+      "m": "serious",
+      "t": "serious",
+      "n": "真剣な。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "by all means",
+      "t": "by all means",
+      "n": "ぜひとも。"
+     },
+     {
+      "m": "taking things so much to heart",
+      "t": "take ~ to heart",
+      "n": "〜を深刻に思いつめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "upward of",
+      "t": "upward of ~",
+      "n": "〜以上。"
+     },
+     {
+      "m": "convey",
+      "t": "convey",
+      "n": "伝える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「聞きたくないね」と登は首を振った、「ちぐさのことなんか聞きたくない、胸がわるくなるよ」",
+   "easy": [
+    "\"I don't want to hear it,\" said Noboru, and he shook his head.",
+    "\"I don't want to hear about Chigusa.",
+    "It makes me sick.\""
+   ],
+   "mid": [
+    "\"I don't want to hear it,\" said Noboru, shaking his head.",
+    "\"I don't want to hear about Chigusa; it makes me sick.\""
+   ],
+   "adv": [
+    "\"I do not wish to hear it,\" said Noboru, with a shake of the head.",
+    "\"I do not wish to hear of Chigusa; it turns my stomach.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "makes me sick",
+      "t": "make ~ sick",
+      "n": "〜の胸を悪くする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "makes me sick",
+      "t": "make ~ sick",
+      "n": "〜の胸を悪くする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "turns my stomach",
+      "t": "turn one's stomach",
+      "n": "〜の胸を悪くする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「それならなおさら、きれいに吐き出してしまうがいい、問題はほかにもあるんだ」",
+   "easy": [
+    "\"Then that is one more reason to let it all out of your heart.",
+    "And there is another problem, too.\""
+   ],
+   "mid": [
+    "\"In that case, all the more reason to get it completely out of your system; and that's not the only question.\""
+   ],
+   "adv": [
+    "\"Then so much the more should you rid yourself of it once and for all; and there is another matter besides.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "let it all out",
+      "t": "let ~ out",
+      "n": "〜を吐き出す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "all the more reason to",
+      "t": "all the more reason to ~",
+      "n": "〜するなおさらの理由。"
+     },
+     {
+      "m": "get it completely out of your system",
+      "t": "get ~ out of one's system",
+      "n": "〜を吐き出してすっきりする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "rid yourself of",
+      "t": "rid oneself of ~",
+      "n": "〜を取り除く。"
+     },
+     {
+      "m": "once and for all",
+      "t": "once and for all",
+      "n": "きっぱりと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は疑わしそうに半太夫を見た。",
+   "easy": [
+    "Noboru looked at Hantayu with doubt in his eyes."
+   ],
+   "mid": [
+    "Noboru looked at Hantayu doubtfully."
+   ],
+   "adv": [
+    "Noboru looked mistrustfully at Hantayu."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "doubt",
+      "t": "doubt",
+      "n": "疑い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "doubtfully",
+      "t": "doubtfully",
+      "n": "疑わしそうに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mistrustfully",
+      "t": "mistrustfully",
+      "n": "疑わしそうに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「天野さんは保本をここから出して、御目見医にする手配をしているそうだ」",
+   "easy": [
+    "\"They say that Dr. Amano is making plans to take you out of here.",
+    "He wants to make you a doctor who can see the shogun.\""
+   ],
+   "mid": [
+    "\"It seems that Dr. Amano is making arrangements to get you out of here and have you made a shogunate physician.\""
+   ],
+   "adv": [
+    "\"Dr. Amano, it appears, is taking steps to have you out of here, and appointed a physician to the shogunate.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "making plans",
+      "t": "make plans",
+      "n": "計画を立てる、手配する。"
+     },
+     {
+      "m": "a doctor who can see the shogun",
+      "t": "doctor",
+      "n": "医者。原文の「御目見医」。将軍に会うことを許された医者。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "making arrangements",
+      "t": "make arrangements",
+      "n": "手配する。"
+     },
+     {
+      "m": "shogunate physician",
+      "t": "physician",
+      "n": "医者。原文の「御目見医（おめみえい）」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "taking steps",
+      "t": "take steps",
+      "n": "手を打つ。"
+     },
+     {
+      "m": "appointed",
+      "t": "appoint",
+      "n": "任命する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登の唇がきっと一文字になった。",
+   "easy": [
+    "Noboru pressed his lips together into one hard line."
+   ],
+   "mid": [
+    "Noboru's lips closed tightly into a straight line."
+   ],
+   "adv": [
+    "Noboru's lips set in a hard, straight line."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "pressed his lips together",
+      "t": "press one's lips together",
+      "n": "口を固く結ぶ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tightly",
+      "t": "tightly",
+      "n": "固く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "set",
+      "t": "set",
+      "n": "固くなる、引きしまる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "半太夫は話しだした。",
+   "easy": [
+    "Hantayu began to tell the story."
+   ],
+   "mid": [
+    "Hantayu began his account."
+   ],
+   "adv": [
+    "Hantayu began to tell him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "began to tell",
+      "t": "begin to ~",
+      "n": "〜し始める。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "account",
+      "t": "account",
+      "n": "話、説明。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "began to tell",
+      "t": "begin to ~",
+      "n": "〜し始める。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "天野源伯が法印で、幕府の表御番医を勤めていることはまえに書いた。源伯と登の父の保本良庵とは、古くから親しい友人であり、お互いの家族もしげしげ往来していた。天野には祐二郎という男子と、二人の娘があった。登は保本の一人っ子だったが、どういうわけか、源伯は自分の子の祐二郎よりも登が贔屓で、登の顔さえ見ればにこにこし、おまえはひとかどの人間になるぞ、と繰り返し云うのであった。",
+   "easy": [
+    "As we have said before, Amano Genpaku was a doctor of high rank who worked for the shogun's government.",
+    "Genpaku and Noboru's father, Yasumoto Ryoan, were old and close friends, and the two families often visited each other.",
+    "Dr. Amano had a son named Yujiro and two daughters.",
+    "Noboru was the only child of the Yasumoto family.",
+    "But for some reason, Genpaku liked Noboru better than his own son, Yujiro.",
+    "Whenever he saw Noboru, he smiled and said again and again, \"You will be a fine man.\""
+   ],
+   "mid": [
+    "It has already been written that Amano Genpaku held the rank of hoin and served as a shogunate physician.",
+    "Genpaku and Noboru's father, Yasumoto Ryoan, had been close friends for many years, and their families, too, visited each other frequently.",
+    "The Amanos had a boy named Yujiro and two daughters.",
+    "Noboru was the Yasumotos' only child, but for some reason Genpaku favored him over his own son Yujiro; the mere sight of Noboru's face would make him beam, and he would tell him over and over, \"You're going to be somebody.\""
+   ],
+   "adv": [
+    "That Amano Genpaku bore the title of hoin, and served as a physician in ordinary to the shogunate, has been set down already.",
+    "Genpaku and Noboru's father, Yasumoto Ryoan, were friends of long and intimate standing, and there was constant coming and going between the two households.",
+    "The Amanos had one son, Yujiro, and two daughters.",
+    "Noboru was an only child; yet for whatever reason Genpaku was more partial to him than to his own Yujiro, and had but to see Noboru's face to be all smiles, and to tell him time and again, \"You are going to be a man of mark.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rank",
+      "t": "rank",
+      "n": "位。"
+     },
+     {
+      "m": "Whenever",
+      "t": "whenever ~",
+      "n": "〜するときはいつでも。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hoin",
+      "t": "hoin",
+      "n": "法印。医者などに与えられた高い位。"
+     },
+     {
+      "m": "favored",
+      "t": "favor",
+      "n": "ひいきにする。"
+     },
+     {
+      "m": "beam",
+      "t": "beam",
+      "n": "にこにこする。"
+     },
+     {
+      "m": "be somebody",
+      "t": "be somebody",
+      "n": "ひとかどの人物になる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "of long and intimate standing",
+      "t": "of long standing",
+      "n": "長年の。"
+     },
+     {
+      "m": "partial to",
+      "t": "be partial to ~",
+      "n": "〜をひいきにする。"
+     },
+     {
+      "m": "a man of mark",
+      "t": "a man of mark",
+      "n": "ひとかどの人物。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "――残念ながら祐二郎はだめだ、あいつは遊芸人にでもなるつもりらしい、しようのないやつだ。",
+   "easy": [
+    "\"I'm sorry to say that Yujiro is no good.",
+    "It seems that he wants to live by singing and dancing.",
+    "He is a hopeless boy.\""
+   ],
+   "mid": [
+    "\"Yujiro, I'm sorry to say, is no good; he seems to be planning to become an entertainer or something; he's a hopeless fellow.\""
+   ],
+   "adv": [
+    "\"Yujiro, I regret to say, will never do; he has a mind to turn entertainer, or some such thing; the boy is past all help.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hopeless",
+      "t": "hopeless",
+      "n": "どうしようもない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "entertainer",
+      "t": "entertainer",
+      "n": "芸人。原文の「遊芸人」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "has a mind to",
+      "t": "have a mind to ~",
+      "n": "〜するつもりである。"
+     },
+     {
+      "m": "past all help",
+      "t": "past help",
+      "n": "手のほどこしようがない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "舌打ちをして、だがおれにも責任があるようだ、深酒ばかりやっていたときの子だから、などとも云っていた。こうして登が十九ちぐさが十四のときに婚約ができ、やがて、登は長崎へ遊学することになった。そのときちぐさは十八になっていた。顔だちも躯つきもゆったりとして、もの云いもごくのびやかに、ひと言ずつゆっくりと、まをおいて話す調子が舌でも重いように感じられ、それがときには少女のようでもあり、またひどくおとなびた印象を与えるときもあった。",
+   "easy": [
+    "He clicked his tongue, but then he said, \"Maybe it is partly my fault.",
+    "That child came at a time when I was always drinking too much.\"",
+    "Then, when Noboru was nineteen and Chigusa was fourteen, their families agreed that they would marry.",
+    "Some years later, Noboru was going to go to Nagasaki to study.",
+    "At that time Chigusa was eighteen.",
+    "Her face and her body were soft and full, and she talked very slowly.",
+    "She said her words one by one and stopped between them, as if her tongue were heavy.",
+    "Sometimes this made her look like a little girl, and sometimes it made her look very grown up."
+   ],
+   "mid": [
+    "Clicking his tongue, he would add that he himself seemed to be partly responsible, for Yujiro had been conceived at a time when he did nothing but drink heavily.",
+    "And so, when Noboru was nineteen and Chigusa fourteen, they became engaged, and in time it was settled that Noboru would go to Nagasaki to study.",
+    "Chigusa was then eighteen.",
+    "Her features and her figure were generous and relaxed, and her way of speaking was very leisurely, too; she spoke each word slowly, with pauses in between, so that it seemed as if her tongue were heavy, and this sometimes made her appear girlish and at other times gave the impression that she was very mature."
+   ],
+   "adv": [
+    "He would click his tongue, and then allow that he was perhaps to blame in the matter himself, the boy having been got at a time when he did nothing but drink deep.",
+    "So it was that when Noboru was nineteen and Chigusa fourteen they were betrothed; and in due course it was arranged that Noboru should go to Nagasaki for his studies.",
+    "Chigusa by then was eighteen.",
+    "In face and form alike she was ample and serene, and her speech, too, was of the most unhurried; she brought out her words slowly, one at a time, with a space between, as though her tongue were heavy; and there were times when this made her seem a little girl, and others when it lent her an air of being very much a woman."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "my fault",
+      "t": "fault",
+      "n": "責任、落ち度。"
+     },
+     {
+      "m": "one by one",
+      "t": "one by one",
+      "n": "一つずつ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "responsible",
+      "t": "responsible",
+      "n": "責任のある。"
+     },
+     {
+      "m": "engaged",
+      "t": "be engaged",
+      "n": "婚約している。"
+     },
+     {
+      "m": "leisurely",
+      "t": "leisurely",
+      "n": "ゆったりした。"
+     },
+     {
+      "m": "mature",
+      "t": "mature",
+      "n": "おとなびた。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "betrothed",
+      "t": "betrothed",
+      "n": "婚約した。"
+     },
+     {
+      "m": "in due course",
+      "t": "in due course",
+      "n": "やがて。"
+     },
+     {
+      "m": "serene",
+      "t": "serene",
+      "n": "穏やかな。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「長崎へ立つまえに結婚したいと、ちぐさという人は云ったそうだ」と半太夫は云っていた、「天野さんもそう望んだが、保本は断わったという」",
+   "easy": [
+    "\"They say that Miss Chigusa wanted to marry you before you left for Nagasaki,\" said Hantayu.",
+    "\"Dr. Amano wanted that, too.",
+    "But you said no.\""
+   ],
+   "mid": [
+    "\"They say that this Chigusa said she wanted to get married before you left for Nagasaki,\" said Hantayu.",
+    "\"Dr. Amano hoped for it, too, but you refused.\""
+   ],
+   "adv": [
+    "\"Miss Chigusa, I am told, said that she wished to be married before you set out for Nagasaki,\" Hantayu was saying.",
+    "\"Dr. Amano desired it as well; but you declined.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "left for",
+      "t": "leave for ~",
+      "n": "〜へ出発する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "refused",
+      "t": "refuse",
+      "n": "断わる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "set out for",
+      "t": "set out for ~",
+      "n": "〜へ出発する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「遊学のまえに結婚することなどできるか、婚約してから四年にもなるし、遊学の期間は三年だった」",
+   "easy": [
+    "\"How could I marry just before I went away to study?",
+    "We had already waited for four years, and I would be away for only three years.\""
+   ],
+   "mid": [
+    "\"How could I marry just before going off to study? It had already been four years since our engagement, and my studies were to last three years.\""
+   ],
+   "adv": [
+    "\"Who marries on the eve of going away to study? We had been four years betrothed as it was, and the term of my studies was three.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "went away",
+      "t": "go away",
+      "n": "よそへ行く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "engagement",
+      "t": "engagement",
+      "n": "婚約。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "on the eve of",
+      "t": "on the eve of ~",
+      "n": "〜の直前に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「相手は十八歳だ」と半太夫が静かに遮った、「女のほうから祝言を望むのは、それだけの理由があったのだろう、保本にとっては遊学ということが第一だったが、十八歳になる女にとっては」",
+   "easy": [
+    "\"But she was eighteen,\" said Hantayu quietly, and he stopped Noboru.",
+    "\"If a woman asks for the wedding herself, she must have a strong reason.",
+    "For you, your studies came first.",
+    "But for a woman who is eighteen...\""
+   ],
+   "mid": [
+    "\"But she was eighteen,\" Hantayu interrupted quietly.",
+    "\"If the woman herself wished for the wedding, there must have been reason enough for it; for you, your studies came first, but for a woman of eighteen...\""
+   ],
+   "adv": [
+    "\"She was eighteen,\" Hantayu quietly interposed.",
+    "\"When it is the woman who asks for the wedding, there is reason for it, we may suppose; to you the first thing was your studies, but to a woman who is turned eighteen...\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "wedding",
+      "t": "wedding",
+      "n": "結婚式、祝言。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "interrupted",
+      "t": "interrupt",
+      "n": "さえぎる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "interposed",
+      "t": "interpose",
+      "n": "口をはさむ。"
+     },
+     {
+      "m": "turned eighteen",
+      "t": "be turned ~",
+      "n": "〜歳になっている。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は激しく首を振り、「よしてくれ」と乱暴に云った、「書生と密通して出奔した女のことなんぞ、聞くだけでも耳のけがれだ」",
+   "easy": [
+    "Noboru shook his head hard.",
+    "\"Stop it!\" he said roughly.",
+    "\"She loved a student in secret and ran away with him.",
+    "It makes my ears dirty just to hear about her.\""
+   ],
+   "mid": [
+    "Noboru shook his head violently: \"Stop it,\" he said roughly, \"it soils my ears just to hear about a woman who had a secret affair with a student and ran off with him.\""
+   ],
+   "adv": [
+    "Noboru shook his head violently: \"Enough,\" he said with roughness; \"a woman who intrigues with a student and absconds — it is a defilement to the ears only to hear of her.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ran away",
+      "t": "run away",
+      "n": "駆け落ちする、逃げる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "soils",
+      "t": "soil",
+      "n": "けがす。"
+     },
+     {
+      "m": "ran off with",
+      "t": "run off with ~",
+      "n": "〜と駆け落ちする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "intrigues",
+      "t": "intrigue with ~",
+      "n": "〜と密通する。"
+     },
+     {
+      "m": "absconds",
+      "t": "abscond",
+      "n": "出奔する。"
+     },
+     {
+      "m": "defilement",
+      "t": "defilement",
+      "n": "けがれ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「つまり」と半太夫が少し皮肉な調子でやり返した、「つまりそれは、みれんがあるということか」",
+   "easy": [
+    "\"So,\" Hantayu answered in a slightly mean voice, \"that means you still love her?\""
+   ],
+   "mid": [
+    "\"In other words,\" Hantayu shot back in a slightly sarcastic tone, \"in other words, you still have feelings for her, is that it?\""
+   ],
+   "adv": [
+    "\"By which you mean,\" returned Hantayu, with a touch of irony, \"by which you mean, I take it, that you are not over her?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "mean",
+      "t": "mean",
+      "n": "意地の悪い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "shot back",
+      "t": "shoot back",
+      "n": "言い返す。"
+     },
+     {
+      "m": "sarcastic",
+      "t": "sarcastic",
+      "n": "皮肉な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "irony",
+      "t": "irony",
+      "n": "皮肉。"
+     },
+     {
+      "m": "over her",
+      "t": "be over ~",
+      "n": "〜への未練がなくなっている。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登の唇がまた一文字にひき緊った。",
+   "easy": [
+    "Again Noboru's lips became one hard line."
+   ],
+   "mid": [
+    "Again Noboru's lips tightened into a straight line."
+   ],
+   "adv": [
+    "Once more Noboru's lips tightened to a line."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hard line",
+      "t": "line",
+      "n": "線。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tightened",
+      "t": "tighten",
+      "n": "ひきしまる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tightened",
+      "t": "tighten",
+      "n": "ひきしまる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「怒らずに聞いてくれ」と半太夫は云った、「もしみれんがないのなら、もう相手をゆるしてやってもいい筈だ、その夫婦は天野さん一族と義絶のままで、いま子供が生れようとしているそうだ、天野さんにとっては初孫だし、ちぐささんのほうでも母親の手を求めている、ここで保本が怒りを解き、天野さんにとりなせば、親子は元どおりになれるんだ、そうしてやる気持になれないか」",
+   "easy": [
+    "\"Please listen, and don't be angry,\" said Hantayu.",
+    "\"If you don't love her any more, you should be able to forgive her now.",
+    "She and her husband are still cut off from the Amano family, and now they are going to have a baby.",
+    "It will be Dr. Amano's first grandchild, and Miss Chigusa wants her mother's help, too.",
+    "If you stop being angry and speak to Dr. Amano for them, they can be parents and child again.",
+    "Can't you feel like doing that?\""
+   ],
+   "mid": [
+    "\"Listen to me without getting angry,\" said Hantayu.",
+    "\"If you have no lingering feelings, you ought to be able to forgive her by now; the couple are still cut off from the Amano family, and now a child is about to be born; for Dr. Amano it will be his first grandchild, and Miss Chigusa, for her part, wants her mother's helping hand; if you let go of your anger here and put in a word with Dr. Amano, parents and child can be as they were before; can't you bring yourself to do that?\""
+   ],
+   "adv": [
+    "\"Hear me out, and do not be angry,\" said Hantayu.",
+    "\"If you are in truth over her, then you might surely forgive her by this time; the couple are to this day disowned by the Amanos, and now, it seems, there is a child on the way; for Dr. Amano it is a first grandchild, and Miss Chigusa on her side longs for her mother's hand; were you to put away your anger, and intercede with Dr. Amano, parents and child might be to each other what they used to be; can you not find it in your heart to do so?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "forgive",
+      "t": "forgive",
+      "n": "ゆるす。"
+     },
+     {
+      "m": "cut off from",
+      "t": "be cut off from ~",
+      "n": "〜と縁を切られている。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "lingering",
+      "t": "lingering",
+      "n": "いつまでも残る。lingering feelings＝未練。"
+     },
+     {
+      "m": "put in a word with",
+      "t": "put in a word with ~",
+      "n": "〜に口添えする。"
+     },
+     {
+      "m": "bring yourself to",
+      "t": "bring oneself to ~",
+      "n": "〜する気になる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "disowned",
+      "t": "disown",
+      "n": "縁を切る。"
+     },
+     {
+      "m": "intercede with",
+      "t": "intercede with ~",
+      "n": "〜にとりなす。"
+     },
+     {
+      "m": "find it in your heart",
+      "t": "find it in one's heart to ~",
+      "n": "〜する気になる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「まさをはそれを頼みに来たのか」",
+   "easy": [
+    "\"Did Masao come here to ask for that?\""
+   ],
+   "mid": [
+    "\"Did Masao come to ask for that?\""
+   ],
+   "adv": [
+    "\"And that was what Masao came to ask?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ask for",
+      "t": "ask for ~",
+      "n": "〜を頼む。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ask for",
+      "t": "ask for ~",
+      "n": "〜を頼む。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "came to ask",
+      "t": "come to ~",
+      "n": "〜しに来る。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「もう一つは、保本をここから出そうという話だ」と半太夫が云った、「ここへ入れるように奔走したのは天野さんではなく、保本のお父上だったそうだ、ちぐささんの事で保本にまちがいがあってはいけない、気持のおちつくまで預かってもらう、という約束で入れたのだということだ」",
+   "easy": [
+    "\"The other thing was about taking you out of here,\" said Hantayu.",
+    "\"She says that it was not Dr. Amano who worked to put you in this place.",
+    "It was your own father.",
+    "After what happened with Miss Chigusa, he was afraid that you might do something wrong.",
+    "So you were put here on a promise that they would keep you until your heart became calm.\""
+   ],
+   "mid": [
+    "\"The other matter was about getting you out of here,\" said Hantayu.",
+    "\"It wasn't Dr. Amano, she says, who went to such trouble to have you put in here, but your own father; he didn't want you to go wrong because of what had happened with Miss Chigusa, and you were put in here on the understanding that you'd be looked after until your feelings settled down.\""
+   ],
+   "adv": [
+    "\"The other was this talk of having you out of here,\" said Hantayu.",
+    "\"It was not Dr. Amano, it appears, who exerted himself to have you taken in, but your own father; he feared that on account of Miss Chigusa you might come to some harm, and you were placed here on the understanding that you should be kept until your mind was at rest.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "calm",
+      "t": "calm",
+      "n": "落ちついた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "go wrong",
+      "t": "go wrong",
+      "n": "道をふみはずす。"
+     },
+     {
+      "m": "on the understanding that",
+      "t": "on the understanding that ~",
+      "n": "〜という約束で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "exerted himself",
+      "t": "exert oneself",
+      "n": "力をつくす、奔走する。"
+     },
+     {
+      "m": "on account of",
+      "t": "on account of ~",
+      "n": "〜のことで、〜のために。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "だが、天野源伯は初めから反対しており、長く養生所などに置いては却って本人のためにならない、かねて約束したとおり、自分が御目見医の席を手配するから、なるべく早くここを出すようにと、話をすすめているそうだ、と半太夫は云った。",
+   "easy": [
+    "But Amano Genpaku had been against it from the beginning.",
+    "\"It is not good for Noboru to stay in a place like that clinic for a long time,\" he said.",
+    "\"I promised him before, and I will get him a post as a doctor for the shogun.",
+    "So he should come out as soon as possible.\"",
+    "He was now talking with people about this, Hantayu said."
+   ],
+   "mid": [
+    "But Amano Genpaku, said Hantayu, had been against it from the first.",
+    "To leave him for long in a place like the clinic, he maintained, would on the contrary do Noboru no good; as he had promised before, he himself would arrange a post for him as a shogunate physician, so he should leave this place as soon as possible, and he was going ahead with talks to that end."
+   ],
+   "adv": [
+    "Amano Genpaku, however, had been opposed to it from the outset, Hantayu went on.",
+    "To be kept for any length of time in a place like the Yojosho was, he held, the reverse of good for the young man; he would himself, in accordance with his old promise, procure him a place as physician to the shogunate, and he was pressing the matter forward, that Noboru might quit this place at the earliest possible date."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "been against",
+      "t": "be against ~",
+      "n": "〜に反対である。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on the contrary",
+      "t": "on the contrary",
+      "n": "かえって、逆に。"
+     },
+     {
+      "m": "to that end",
+      "t": "to that end",
+      "n": "その目的で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "from the outset",
+      "t": "from the outset",
+      "n": "初めから。"
+     },
+     {
+      "m": "the reverse of",
+      "t": "the reverse of ~",
+      "n": "〜の逆。"
+     },
+     {
+      "m": "procure",
+      "t": "procure",
+      "n": "手に入れてやる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「それから、もし保本がその気持になってくれたら、じかに会って話したいことがある、とも云っていた」半太夫はそこでやわらかに微笑した、「――十七になられるそうだが、まさをさんはこまかく気のまわる、きれいで賢いお嬢さんじゃないか、保本のことが心配で気もそぞろという感じだったよ」",
+   "easy": [
+    "\"And she said one more thing.",
+    "If you come to feel that way, there is something she wants to tell you herself.\"",
+    "Here Hantayu smiled softly.",
+    "\"She says that she is seventeen.",
+    "Miss Masao is a pretty and clever young lady, and she thinks about every little thing, doesn't she?",
+    "She was so worried about you that she could think of nothing else.\""
+   ],
+   "mid": [
+    "\"And she also said that if you came to feel that way, there was something she wanted to talk to you about in person.\"",
+    "Here Hantayu smiled gently.",
+    "\"She's seventeen, she tells me, but Miss Masao is a pretty, intelligent young lady who is thoughtful about every little thing, isn't she? She seemed so worried about you that she couldn't settle down.\""
+   ],
+   "adv": [
+    "\"And she told me besides that, should you be so minded, there was something she would like to see you and speak of herself.\"",
+    "Here Hantayu's face softened into a smile.",
+    "\"She is seventeen, I understand; but what a considerate, pretty, clever young lady Miss Masao is! One felt that in her anxiety for you she hardly knew what she was about.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "herself",
+      "t": "herself",
+      "n": "自分で、じかに。"
+     },
+     {
+      "m": "clever",
+      "t": "clever",
+      "n": "賢い。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in person",
+      "t": "in person",
+      "n": "じかに会って。"
+     },
+     {
+      "m": "thoughtful",
+      "t": "thoughtful",
+      "n": "よく気のつく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "so minded",
+      "t": "be so minded",
+      "n": "その気になっている。"
+     },
+     {
+      "m": "considerate",
+      "t": "considerate",
+      "n": "思いやりのある。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  }
+ ]
+}

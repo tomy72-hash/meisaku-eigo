@@ -1,0 +1,2157 @@
+{
+ "id": "akahige-3-4",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (四)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "中富坂の長屋へ着くちょっとまえに、すっかり雲に掩われて雷が鳴りだし、差配の住居へはいるとたんに、激しい夕立が降りだした。――治兵衛は草鞋を作っていたが、登を見ると、それを抛りだすようにして立ちあがったなり、養生所へ迎いをやったところだと云った。",
+   "easy": [
+    "A little before Noboru reached the row house in Nakatomizaka, clouds covered the whole sky and it began to thunder.",
+    "Just as he went into the caretaker's house, a hard evening rain began to fall.",
+    "Jihei was making straw sandals.",
+    "But when he saw Noboru, he almost threw them down and stood up.",
+    "\"I have just sent someone to the clinic to call you,\" he said."
+   ],
+   "mid": [
+    "Shortly before he reached the row house in Nakatomizaka, the sky was completely covered with clouds and it began to thunder, and at the very moment he entered the caretaker's house a violent evening shower came pouring down.",
+    "Jihei had been making straw sandals, but when he saw Noboru he practically threw them aside, stood up, and said that he had just sent someone to the clinic to fetch him."
+   ],
+   "adv": [
+    "A little before he reached the row house in Nakatomizaka the sky had clouded over entirely and thunder had begun to growl, and on the very instant of his entering the agent's dwelling a furious evening shower broke.",
+    "Jihei had been plaiting straw sandals, but at sight of Noboru he all but flung them from him, and starting to his feet, said that he had that moment sent to the Yojosho to fetch someone."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "thunder",
+      "t": "thunder",
+      "n": "雷が鳴る。"
+     },
+     {
+      "m": "straw sandals",
+      "t": "straw sandal",
+      "n": "草鞋（わらじ）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "evening shower",
+      "t": "evening shower",
+      "n": "夕立。"
+     },
+     {
+      "m": "fetch",
+      "t": "fetch",
+      "n": "呼んでくる、連れてくる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "growl",
+      "t": "growl",
+      "n": "（雷が）ごろごろ鳴る。"
+     },
+     {
+      "m": "plaiting",
+      "t": "plait",
+      "n": "編む。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「佐八が吐血したものですから」と治兵衛は傘を出しながら云った、「――使いの者にお会いでしたか」",
+   "easy": [
+    "\"Sahachi has coughed up blood,\" said Jihei, and he took out an umbrella.",
+    "\"Did you meet the man I sent?\""
+   ],
+   "mid": [
+    "\"It's because Sahachi has vomited blood,\" said Jihei, taking out an umbrella.",
+    "\"Did you meet the messenger?\""
+   ],
+   "adv": [
+    "\"It's Sahachi — he's been bringing up blood,\" said Jihei, getting out an umbrella.",
+    "\"You'll have met my messenger?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "coughed up blood",
+      "t": "cough up blood",
+      "n": "血を吐く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "vomited",
+      "t": "vomit",
+      "n": "吐く。"
+     },
+     {
+      "m": "messenger",
+      "t": "messenger",
+      "n": "使いの者。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bringing up",
+      "t": "bring up",
+      "n": "吐く。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「いや、よそへ廻っていたのだ」と云って登は紙包みを治兵衛に渡した、「これを新出さんから頼まれて来た」",
+   "easy": [
+    "\"No, I was at another place,\" said Noboru, and he gave the little packet to Jihei.",
+    "\"Dr. Niide asked me to give you this.\""
+   ],
+   "mid": [
+    "\"No, I was visiting another place,\" said Noboru, and handed the packet to Jihei.",
+    "\"Dr. Niide asked me to bring you this.\""
+   ],
+   "adv": [
+    "\"No, I had been to call elsewhere,\" said Noboru, and handed Jihei the packet.",
+    "\"I was charged by Dr. Niide to give you this.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "packet",
+      "t": "packet",
+      "n": "小さな包み。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "handed",
+      "t": "hand",
+      "n": "手渡す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "charged",
+      "t": "charge ~ to ...",
+      "n": "〜に…するよう頼む、命じる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "治兵衛は傘を下に置き、黙ったまま、両手で押し戴いて受取り、仏壇の中へしまった。それからもあい傘で路地へはいり、どぶ板を踏みながら佐八の家へいった。その一帯は土地が急に低くなっているため、強い降りになるとたちまち水が溢れる。小石川堀へ通ずる大溝への排けが悪いから、――そのときも、僅かなあいだにどぶ板が浮きかかっており、長屋の女房たちがどしゃ降りの中で、いさましく排け口の塵芥をさらっていた。",
+   "easy": [
+    "Jihei put the umbrella down.",
+    "Without a word, he took the packet in both hands, lifted it to his forehead in thanks, and put it away in the family altar.",
+    "Then they went into the alley under one umbrella and walked on the boards over the drain to Sahachi's house.",
+    "The ground there suddenly became low, so when it rained hard, water soon ran over.",
+    "It could not run away well into the big ditch that led to the Koishikawa canal.",
+    "This time, too, the boards were already beginning to float after only a short time.",
+    "The wives of the row house were out in the heavy rain, bravely pulling the dirt out of the drain."
+   ],
+   "mid": [
+    "Jihei put the umbrella down, silently received the packet with both hands, raised it respectfully to his forehead, and put it away in the Buddhist altar.",
+    "Then, sharing one umbrella, they entered the alley and, stepping on the boards that covered the drain, went to Sahachi's house.",
+    "Because the land suddenly became lower in that area, the water overflowed at once whenever it rained hard.",
+    "This was because it drained badly into the big ditch leading to the Koishikawa canal; this time, too, the boards had begun to float in just a short while, and the wives of the row house were out in the downpour, valiantly clearing the rubbish from the outlet."
+   ],
+   "adv": [
+    "Jihei set down the umbrella, and in silence took the packet in both hands, raised it reverently to his brow, and laid it away in the household shrine.",
+    "Then, under the one umbrella, they turned into the alley, and treading the planks that covered the gutter made their way to Sahachi's.",
+    "The whole of that quarter lay in a sudden dip of the ground, and a heavy fall of rain would flood it in no time.",
+    "The fault lay in the poor outflow to the main ditch that ran to the Koishikawa canal; now, too, the gutter planks were all but afloat after these few minutes, and the wives of the row house, out in the thick of the downpour, were gallantly raking the refuse from the outlet."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "altar",
+      "t": "altar",
+      "n": "仏壇。原文は「仏壇」。"
+     },
+     {
+      "m": "the drain",
+      "t": "drain",
+      "n": "どぶ、排水みぞ。"
+     },
+     {
+      "m": "float",
+      "t": "float",
+      "n": "浮く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "respectfully",
+      "t": "respectfully",
+      "n": "うやうやしく。"
+     },
+     {
+      "m": "overflowed",
+      "t": "overflow",
+      "n": "あふれる。"
+     },
+     {
+      "m": "downpour",
+      "t": "downpour",
+      "n": "どしゃ降り。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "reverently",
+      "t": "reverently",
+      "n": "うやうやしく。"
+     },
+     {
+      "m": "gutter",
+      "t": "gutter",
+      "n": "どぶ。"
+     },
+     {
+      "m": "gallantly",
+      "t": "gallantly",
+      "n": "いさましく。"
+     },
+     {
+      "m": "refuse",
+      "t": "refuse",
+      "n": "ごみ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "佐八の住居は長屋とはなれていた。もとはそこも長屋だったが、七年ほどまえに崖崩れがあって潰され、端にあった一軒だけが残った。崩れた土が多量なので、家主は建て直すことを断念したが、佐八は自分で手を加え、その残った一軒だけを切りはなして、住めるようにしたのだという。――七年のあいだに、崩れた土の多くは水で洗われ、いまでは殆んど平らな空地になっているため、家主はまた長屋を建てる気になったそうで、そこへは古材木が運びこまれているし、地均しも始めている、ということであった。",
+   "easy": [
+    "Sahachi's house stood away from the row house.",
+    "It had once been part of a row house, too.",
+    "But about seven years before, the cliff had fallen and crushed it, and only the last house at the end was left.",
+    "There was so much earth that the owner gave up the idea of building it again.",
+    "But Sahachi worked with his own hands.",
+    "He cut that one house free from the rest and made it into a place to live.",
+    "In seven years, rain washed away most of the fallen earth, and now it was almost flat, empty ground.",
+    "So the owner decided to build a row house there again.",
+    "Old wood had already been brought there, and men had begun to make the ground flat."
+   ],
+   "mid": [
+    "Sahachi's house stood apart from the row house.",
+    "It, too, had originally been part of a row house, but about seven years earlier the cliff had collapsed and crushed it, and only the single unit at the end had been left.",
+    "There was such a large amount of fallen earth that the owner had given up the idea of rebuilding, but Sahachi, it was said, had worked on it himself, cut the one remaining unit away from the rest, and made it fit to live in.",
+    "In the course of seven years much of the fallen earth had been washed away by rain, and now that it was almost level, empty ground, the owner had apparently decided to put up a row house again; old timber had been carried in, and the leveling of the ground had already begun."
+   ],
+   "adv": [
+    "Sahachi's dwelling stood by itself, apart from the row.",
+    "It had formerly been part of a row in its own right, but some seven years back there had been a landslide which had crushed it, all but the one unit at the end.",
+    "So great was the mass of fallen earth that the landlord had abandoned all thought of rebuilding; but Sahachi had set to work on it with his own hands, had cut the surviving unit loose from the rest, and had made it habitable.",
+    "In those seven years the rains had carried off the greater part of the slide, and as it was now little but a level vacant lot, the landlord, it was said, had come round to the notion of putting up a row there once more; second-hand timbers had been hauled in, and they had already begun to grade the ground."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the cliff",
+      "t": "cliff",
+      "n": "崖。"
+     },
+     {
+      "m": "crushed",
+      "t": "crush",
+      "n": "押しつぶす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "collapsed",
+      "t": "collapse",
+      "n": "崩れる。"
+     },
+     {
+      "m": "fit to live in",
+      "t": "fit to ~",
+      "n": "〜するのに適した。"
+     },
+     {
+      "m": "leveling",
+      "t": "level",
+      "n": "平らにする。原文の「地均し」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "landslide",
+      "t": "landslide",
+      "n": "地すべり、崖崩れ。"
+     },
+     {
+      "m": "habitable",
+      "t": "habitable",
+      "n": "住むことのできる。"
+     },
+     {
+      "m": "grade the ground",
+      "t": "grade",
+      "n": "（土地を）ならす。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "佐八の住居には治兵衛の妻のおことがいた。",
+   "easy": [
+    "In Sahachi's house was Jihei's wife, Okoto."
+   ],
+   "mid": [
+    "At Sahachi's house was Okoto, Jihei's wife."
+   ],
+   "adv": [
+    "Jihei's wife, Okoto, was in the house."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "wife",
+      "t": "wife",
+      "n": "妻。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "wife",
+      "t": "wife",
+      "n": "妻。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wife",
+      "t": "wife",
+      "n": "妻。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「よく眠ってますよ」おことは登に挨拶してから、亭主にそう囁いた、「ときどきおかしなことを云うけれど、きっと熱のために云ううわごとでしょう、苦しいのはおさまったようですよ」",
+   "easy": [
+    "\"He is sleeping well,\" Okoto said softly to her husband, after she had greeted Noboru.",
+    "\"He sometimes says strange things, but I'm sure it's only because of the fever.",
+    "The pain seems to have stopped.\""
+   ],
+   "mid": [
+    "\"He's sleeping soundly,\" Okoto whispered to her husband after greeting Noboru.",
+    "\"Now and then he says odd things, but I expect he's just raving because of the fever; the pain seems to have eased.\""
+   ],
+   "adv": [
+    "\"He's sound asleep,\" Okoto whispered to her husband, when she had made her bow to Noboru.",
+    "\"He says queer things now and again, but that'll be the fever talking, I'm sure; the worst of the pain looks to be over.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fever",
+      "t": "fever",
+      "n": "熱。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "raving",
+      "t": "rave",
+      "n": "うわごとを言う。"
+     },
+     {
+      "m": "eased",
+      "t": "ease",
+      "n": "（痛みが）やわらぐ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sound asleep",
+      "t": "sound asleep",
+      "n": "ぐっすり眠って。"
+     },
+     {
+      "m": "queer",
+      "t": "queer",
+      "n": "奇妙な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「先生はよそへ廻っていらっしったんだ」と治兵衛は坐りながら云った、「使いが戻ったら先生はいらしったと云ってくれ、その傘をさしていったら、すぐに一本届けといてくんな」",
+   "easy": [
+    "\"The doctor was at another place,\" said Jihei, and he sat down.",
+    "\"When our man comes back, tell him that the doctor is here.",
+    "If you take that umbrella with you, bring us another one right away.\""
+   ],
+   "mid": [
+    "\"The doctor had been visiting somewhere else,\" said Jihei as he sat down.",
+    "\"When the messenger gets back, tell him the doctor has come; and if you take that umbrella, send us another one right away.\""
+   ],
+   "adv": [
+    "\"The doctor had been on another call,\" said Jihei, seating himself.",
+    "\"When the lad gets back, you tell him the doctor's here; and if you go off with that umbrella, see that there's one sent round to us directly.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "right away",
+      "t": "right away",
+      "n": "すぐに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gets back",
+      "t": "get back",
+      "n": "戻る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "directly",
+      "t": "directly",
+      "n": "すぐに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "おことが出ていったとたんに、真上の空で劈くような雷が鳴り、おことの悲鳴が聞えた。家ぜんたいが震動したような感じで、治兵衛は戸口へとびだしていき、路地の向うを覗いてみた。なにごともなかったのだろう、「子供みてえなやつだ」と呟きながら、戻って来て坐った。登は病人を眺めていた。",
+   "easy": [
+    "Just as Okoto went out, there was a terrible crash of thunder right over their heads, and they heard her scream.",
+    "The whole house seemed to shake.",
+    "Jihei ran to the door and looked down the alley.",
+    "It seemed that nothing had happened.",
+    "\"She's like a child,\" he said to himself, and he came back and sat down.",
+    "Noboru was looking at the sick man."
+   ],
+   "mid": [
+    "The instant Okoto went out, there was an ear-splitting clap of thunder directly overhead, and her scream was heard.",
+    "It felt as if the whole house had shaken, and Jihei rushed to the door and peered down the alley.",
+    "Apparently nothing had happened, for he came back and sat down, muttering, \"She's just like a child.\"",
+    "Noboru was watching the patient."
+   ],
+   "adv": [
+    "Okoto was hardly out of the door when a peal of thunder rent the air directly overhead, and they heard her shriek.",
+    "The entire house seemed to quake, and Jihei sprang to the doorway and peered along the alley.",
+    "It must have been nothing, for he came back and sat down again, grumbling, \"No better than a child, she is.\"",
+    "Noboru was observing the patient."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "scream",
+      "t": "scream",
+      "n": "悲鳴をあげる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "ear-splitting",
+      "t": "ear-splitting",
+      "n": "耳をつんざくような。"
+     },
+     {
+      "m": "peered",
+      "t": "peer",
+      "n": "じっとのぞく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "peal of thunder",
+      "t": "peal of thunder",
+      "n": "雷鳴。"
+     },
+     {
+      "m": "rent the air",
+      "t": "rend the air",
+      "n": "空気をつんざく（過去形 rent）。"
+     },
+     {
+      "m": "shriek",
+      "t": "shriek",
+      "n": "悲鳴をあげる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「一刻ばかりまえですが」と治兵衛が話しだした、「うちの嬶に粥を持たせてよこすと、ええ、昨日の午から寝ていたんで、粥を拵えて持って来させると、そこの仕事場で倒れていたんだそうです」",
+   "easy": [
+    "\"It was about two hours ago,\" Jihei began.",
+    "\"I sent my wife here with some rice porridge.",
+    "Yes, he had been in bed since noon yesterday, so we made it for him.",
+    "And she found him lying on the floor of his workroom there.\""
+   ],
+   "mid": [
+    "\"It was about two hours ago,\" Jihei began to explain.",
+    "\"I sent my wife over with some rice gruel; yes, he'd been in bed since noon yesterday, so I had her make some gruel and bring it, and she found him collapsed in the workshop there.\""
+   ],
+   "adv": [
+    "\"It'd be some two hours back,\" Jihei began.",
+    "\"I sent the old woman round with a bit of gruel — he'd been lying down since noon yesterday, you see, so I had her make him some and take it to him — and there he was, she says, fallen in a heap in the workshop.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "porridge",
+      "t": "porridge",
+      "n": "かゆ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gruel",
+      "t": "gruel",
+      "n": "薄いかゆ。"
+     },
+     {
+      "m": "collapsed",
+      "t": "collapse",
+      "n": "倒れる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in a heap",
+      "t": "in a heap",
+      "n": "くずおれて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "六帖と二帖の住居にくっつけて、三坪ばかりの板敷の仕事場がある。佐八が自分で造ったのだろう、天床もない板壁の、掘立て小屋のようなもので、車の輻を作る材料や道具類が、一枚敷いた薄縁のまわりにちらばっていた。――おことが来たとき、佐八はそこに倒れたまま呻いており、板敷に血が流れていた。おことの知らせで治兵衛が駆けつけ、寝床へ入れるとまた吐血した。",
+   "easy": [
+    "The house had one room of six mats and one of two mats, and beside them was a small workroom with a wooden floor.",
+    "Sahachi had probably built it himself.",
+    "It was like a hut, with board walls and no ceiling.",
+    "There was one thin mat on the floor, and around it lay his tools and the wood for making spokes.",
+    "When Okoto came, Sahachi was lying there and groaning, and there was blood on the floor.",
+    "Okoto told Jihei, and he came running.",
+    "When Jihei put him in bed, he coughed up blood again."
+   ],
+   "mid": [
+    "Attached to the living quarters, of six mats and two mats, was a workshop with a wooden floor, about ten square meters in size.",
+    "Sahachi had probably built it himself; it was a shack-like thing with board walls and no ceiling, and the materials for making wheel spokes and his tools lay scattered around the single thin mat that was spread there.",
+    "When Okoto came, Sahachi was lying collapsed there, groaning, and blood had run over the floorboards.",
+    "At Okoto's report Jihei had come running, and when he put him to bed Sahachi vomited blood again."
+   ],
+   "adv": [
+    "Tacked on to the living quarters, which were of six mats and of two, was a board-floored workshop some three tsubo in extent.",
+    "Sahachi had no doubt built it himself, a mere shanty with walls of plank and no ceiling; and about the one thin mat spread on its floor lay strewn his tools and the stuff of which he made his spokes.",
+    "When Okoto came in, Sahachi was lying where he had fallen, moaning, and there was blood on the boards.",
+    "Jihei, on hearing of it from her, had come at a run; and when he had got him to bed, he brought up blood a second time."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "ceiling",
+      "t": "ceiling",
+      "n": "天井。"
+     },
+     {
+      "m": "groaning",
+      "t": "groan",
+      "n": "うめく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "shack-like",
+      "t": "shack",
+      "n": "掘っ立て小屋。"
+     },
+     {
+      "m": "scattered",
+      "t": "scatter",
+      "n": "散らばる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tsubo",
+      "t": "tsubo",
+      "n": "坪。約3.3平方メートル。"
+     },
+     {
+      "m": "Tacked on to",
+      "t": "tack ~ on to ...",
+      "n": "〜を…にくっつける。"
+     },
+     {
+      "m": "shanty",
+      "t": "shanty",
+      "n": "掘っ立て小屋。"
+     },
+     {
+      "m": "strewn",
+      "t": "strew",
+      "n": "まき散らす（過去分詞 strewn）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「金盥へ半分も吐きましたよ」と治兵衛は声をひそめて云った、「抱いているこっちも吐きそうになりました、私はてっきりこれでいっちまうもんだと思いましたよ」",
+   "easy": [
+    "\"It filled half a washbasin,\" said Jihei in a low voice.",
+    "\"I was holding him, and I almost threw up, too.",
+    "I was sure that he would die right there.\""
+   ],
+   "mid": [
+    "\"He threw up half a basinful,\" said Jihei, lowering his voice.",
+    "\"I was holding him in my arms, and I felt like throwing up myself; I thought for certain that this was the end of him.\""
+   ],
+   "adv": [
+    "\"Half a basinful, he brought up,\" said Jihei in a hushed voice.",
+    "\"I had him in my arms, and it was all I could do not to be sick myself; I made sure he was going, there and then.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "washbasin",
+      "t": "washbasin",
+      "n": "洗面器、金だらい。"
+     },
+     {
+      "m": "threw up",
+      "t": "throw up",
+      "n": "吐く。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "the end of",
+      "t": "the end of ~",
+      "n": "〜の最期。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hushed",
+      "t": "hushed",
+      "n": "ひそめた。"
+     },
+     {
+      "m": "it was all I could do not to",
+      "t": "it is all one can do not to ~",
+      "n": "〜しないでいるのがやっとだ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "佐八がふっと眼をあいた。",
+   "easy": [
+    "Sahachi suddenly opened his eyes."
+   ],
+   "mid": [
+    "Sahachi suddenly opened his eyes."
+   ],
+   "adv": [
+    "All at once Sahachi's eyes came open."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "suddenly",
+      "t": "suddenly",
+      "n": "ふいに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "suddenly",
+      "t": "suddenly",
+      "n": "ふいに。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "All at once",
+      "t": "all at once",
+      "n": "ふいに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「おなか」と云って、佐八はあたりを見まわした、「おなかどうして来たんだ」",
+   "easy": [
+    "\"Onaka,\" said Sahachi, and he looked around.",
+    "\"Onaka, why did you come here?\""
+   ],
+   "mid": [
+    "\"Onaka,\" said Sahachi, looking around. \"Onaka, how is it that you've come?\""
+   ],
+   "adv": [
+    "\"Onaka,\" said Sahachi, and looked about him. \"Onaka, what brings you here?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Onaka",
+      "t": "Onaka",
+      "n": "おなか。ここでは女性の名前。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "how is it that",
+      "t": "How is it that ~?",
+      "n": "どうして〜なのか。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "what brings you here",
+      "t": "What brings you here?",
+      "n": "どうしてここへ来たのか。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "静かな、はっきりした声であった。",
+   "easy": [
+    "His voice was quiet and clear."
+   ],
+   "mid": [
+    "It was a quiet, clear voice."
+   ],
+   "adv": [
+    "The voice was quiet and distinct."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "quiet",
+      "t": "quiet",
+      "n": "静かな。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "clear",
+      "t": "clear",
+      "n": "はっきりした。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "distinct",
+      "t": "distinct",
+      "n": "はっきりした。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「別れたかみさんです」と治兵衛が登に囁いた、「十七八年もまえに別れたんですがねえ、ええ、おなかという名前でしたよ」",
+   "easy": [
+    "\"That's his wife. They parted,\" Jihei said softly to Noboru.",
+    "\"It was seventeen or eighteen years ago.",
+    "Yes, her name was Onaka.\""
+   ],
+   "mid": [
+    "\"That's his former wife,\" Jihei whispered to Noboru.",
+    "\"They separated a good seventeen or eighteen years ago; yes, Onaka was her name.\""
+   ],
+   "adv": [
+    "\"That's the wife he parted from,\" Jihei whispered to Noboru.",
+    "\"Seventeen or eighteen years ago, it was, they parted; yes, that was the name, Onaka.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "parted",
+      "t": "part",
+      "n": "別れる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "former",
+      "t": "former",
+      "n": "以前の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "parted from",
+      "t": "part from ~",
+      "n": "〜と別れる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "佐八の眼は一点で停った。",
+   "easy": [
+    "Sahachi's eyes stopped at one point."
+   ],
+   "mid": [
+    "Sahachi's eyes came to rest on one spot."
+   ],
+   "adv": [
+    "Sahachi's gaze came to rest upon a single point."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "point",
+      "t": "point",
+      "n": "点。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "came to rest",
+      "t": "come to rest",
+      "n": "止まる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "gaze",
+      "t": "gaze",
+      "n": "視線。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「来なくってもいい」と佐八はまたはっきりした声で云った、「もうすぐにおれもいく、もうまもなくだからな、ああ、そうだとも、もうそんなに待たせやあしないよ」",
+   "easy": [
+    "\"You didn't have to come,\" Sahachi said, again in a clear voice.",
+    "\"I'll go there soon, too.",
+    "It will be very soon.",
+    "Yes, that's right.",
+    "I won't make you wait much longer.\""
+   ],
+   "mid": [
+    "\"You didn't need to come,\" said Sahachi, again in a clear voice.",
+    "\"I'll be going there soon, too; it won't be long now; yes, that's right, I won't keep you waiting much longer.\""
+   ],
+   "adv": [
+    "\"You'd no need to come,\" said Sahachi, distinctly as before.",
+    "\"I'll be going there myself soon, very soon now; ah, yes, that's so, I shan't keep you waiting much longer.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "make you wait",
+      "t": "make ~ wait",
+      "n": "〜を待たせる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "keep you waiting",
+      "t": "keep ~ waiting",
+      "n": "〜を待たせる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "shan't",
+      "t": "shan't",
+      "n": "shall not の短縮形。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "彼は微笑しながら、そこにその人がいるかのように、やさしく頷いて、そしてまた眼をつむった。治兵衛は登の顔を見た。",
+   "easy": [
+    "He smiled and nodded kindly, as if she were really there.",
+    "Then he closed his eyes again.",
+    "Jihei looked at Noboru's face."
+   ],
+   "mid": [
+    "Smiling, he nodded tenderly as though the person were really there, and then closed his eyes again.",
+    "Jihei looked at Noboru's face."
+   ],
+   "adv": [
+    "He smiled, and gave a tender nod, as though she had been there in the flesh, and then his eyes closed again.",
+    "Jihei looked at Noboru."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "as if she were",
+      "t": "as if ~",
+      "n": "まるで〜かのように。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "tenderly",
+      "t": "tenderly",
+      "n": "やさしく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "in the flesh",
+      "t": "in the flesh",
+      "n": "本人が目の前に。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「うわごとだ」と登は云った。",
+   "easy": [
+    "\"It's the fever talking,\" said Noboru."
+   ],
+   "mid": [
+    "\"He's delirious,\" said Noboru."
+   ],
+   "adv": [
+    "\"He is wandering,\" said Noboru."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the fever talking",
+      "t": "It's the fever talking.",
+      "n": "熱が言わせているのだ。原文の「うわごとだ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "delirious",
+      "t": "delirious",
+      "n": "うわごとを言っている。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "wandering",
+      "t": "wander",
+      "n": "うわごとを言う。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「死ぬ病人はよくこんなふうなうわごとを云うもんです」と治兵衛が囁いた、「だが私はこれをいま死なせたくない、どんなことをしてももういちど丈夫にしてやりたい、この佐八は、まるで神か仏の生れ変りのような男だったんですよ」",
+   "easy": [
+    "\"Dying people often say things like that,\" said Jihei softly.",
+    "\"But I don't want him to die now.",
+    "I will do anything to make him well once more.",
+    "This man Sahachi was like a god or a Buddha born again.\""
+   ],
+   "mid": [
+    "\"Dying patients often talk deliriously like that,\" whispered Jihei.",
+    "\"But I don't want to let him die now; I want to make him healthy once more, whatever it takes, because this Sahachi was a man like a god or a Buddha come back to life.\""
+   ],
+   "adv": [
+    "\"They do often wander like that, when they're dying,\" whispered Jihei.",
+    "\"But I don't want him to die on us now; I'd do anything to see him sound and well once more; for this Sahachi, sir, was a man you'd have said was some god or Buddha born over again.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "born again",
+      "t": "be born again",
+      "n": "生まれ変わる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "whatever it takes",
+      "t": "whatever it takes",
+      "n": "どんなことをしても。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sound",
+      "t": "sound",
+      "n": "健康な。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "私もつい四五日まえに知ったのだが、と治兵衛は腕組みをし、声をひそめて語った。",
+   "easy": [
+    "\"I learned this only four or five days ago,\" said Jihei.",
+    "He folded his arms and told the story in a low voice."
+   ],
+   "mid": [
+    "He himself had learned of it only four or five days before, said Jihei, and folding his arms, he told the story in a lowered voice."
+   ],
+   "adv": [
+    "He had come to know of it himself but four or five days since, said Jihei; and folding his arms, he told his tale in an undertone."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "folded his arms",
+      "t": "fold one's arms",
+      "n": "腕組みをする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "lowered",
+      "t": "lower",
+      "n": "（声を）低くする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "undertone",
+      "t": "undertone",
+      "n": "小声。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八が長屋の人たちのために、稼いだものを惜しげもなく遣っている、ということはまえにも聞いた。自分はまるで着る物も着ない、酒はもちろん煙草も吸わず、食う物さえ詰められるだけ詰め、そうして余しただけを全部、隣り近所の困っている家族に貢いだ。――この事実は長いことわからずにいた。このむじな長屋のような、極貧者の集まるところでは、長く定住する者は稀で、三年も経つとすっかり顔ぶれが変ってしまうくらいである。佐八のしたことが長いあいだ知れなかったのも、佐八が固く口止めをしたのと、貢がれた相手が次つぎに去ってしまったからだろう。五年まえに佐八が病んで倒れたとき、初めてそれが治兵衛の耳にはいった。",
+   "easy": [
+    "Noboru had already heard that Sahachi freely spent the money he earned on the people of the row house.",
+    "Sahachi bought almost no clothes for himself.",
+    "Of course he did not drink sake, and he did not smoke.",
+    "He ate as little as he could.",
+    "And he gave all the money he saved in this way to poor families near him.",
+    "For a long time, nobody knew this.",
+    "In a place like Badger Row, where the poorest people come together, few people live for a long time.",
+    "After three years, almost all the faces are different.",
+    "Nobody knew what Sahachi did for such a long time because he strongly told the people not to talk about it.",
+    "Another reason was probably that the people he helped went away one after another.",
+    "Five years before, Sahachi became sick and could not get up.",
+    "That was the first time Jihei heard about it."
+   ],
+   "mid": [
+    "That Sahachi unsparingly spent what he earned on the people of the row house, Noboru had heard before.",
+    "He himself hardly ever bought clothes, he neither drank, of course, nor smoked, and he cut down as far as he possibly could even on food; and everything that he saved in this way he gave to families in the neighborhood who were in need.",
+    "For a long time this fact had gone unknown.",
+    "In a place like Badger Row, where the very poorest gather, few people settle for long, and in three years the faces have almost completely changed.",
+    "That what Sahachi did remained unknown for so long was probably because he strictly forbade people to speak of it and because those he helped moved away one after another.",
+    "It first came to Jihei's ears five years earlier, when Sahachi fell ill and was laid up."
+   ],
+   "adv": [
+    "That Sahachi lavished his earnings without stint upon the people of the row house, Noboru had been told before.",
+    "He went practically without clothes to his back; sake he never touched, needless to say, nor tobacco; even in his food he pinched wherever a pinch could be made; and the whole of what he thus contrived to save he made over to such of the neighboring families as were in want.",
+    "For a long time no one had been aware of it.",
+    "In a place like Badger Row, where the poorest of the poor collect, it is a rare thing for anyone to stay long, and three years suffice to change the faces almost to the last one.",
+    "If Sahachi's doings went so long unknown, it was doubtless because he bound people strictly to silence, and because those he had helped moved on one after another.",
+    "Not till five years ago, when Sahachi was struck down by illness, did it first reach the ears of Jihei."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "freely",
+      "t": "freely",
+      "n": "惜しみなく。"
+     },
+     {
+      "m": "one after another",
+      "t": "one after another",
+      "n": "次々に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "unsparingly",
+      "t": "unsparingly",
+      "n": "惜しげもなく。"
+     },
+     {
+      "m": "in need",
+      "t": "in need",
+      "n": "困っている。"
+     },
+     {
+      "m": "settle",
+      "t": "settle",
+      "n": "定住する。"
+     },
+     {
+      "m": "laid up",
+      "t": "be laid up",
+      "n": "病気で寝こむ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "lavished",
+      "t": "lavish",
+      "n": "惜しみなく与える。"
+     },
+     {
+      "m": "without stint",
+      "t": "without stint",
+      "n": "惜しみなく。"
+     },
+     {
+      "m": "pinched",
+      "t": "pinch",
+      "n": "切りつめる。"
+     },
+     {
+      "m": "contrived to",
+      "t": "contrive to ~",
+      "n": "どうにか〜する。"
+     },
+     {
+      "m": "suffice",
+      "t": "suffice",
+      "n": "十分である。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "「私はそのときほどほどにしろと云ってやりました」と治兵衛は云った、「自分が病んで倒れるまで人にしてやるばかがあるか、ほどということを考えろ、ってどなりつけました」",
+   "easy": [
+    "\"I told him then not to do too much,\" said Jihei.",
+    "\"I shouted at him, 'What fool helps other people until he gets sick himself?",
+    "There is a limit to everything!'\""
+   ],
+   "mid": [
+    "\"At that time I told him to do it in moderation,\" said Jihei.",
+    "\"I shouted at him, 'What kind of fool does things for others until he falls ill himself? Think about where to draw the line!'\""
+   ],
+   "adv": [
+    "\"I told him then he must keep it within reason,\" said Jihei.",
+    "\"'What sort of a fool,' I roared at him, 'goes on doing for others till he's laid low himself? There's a measure in all things, and you'd better think of it!'\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "limit",
+      "t": "limit",
+      "n": "限度。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "in moderation",
+      "t": "in moderation",
+      "n": "ほどほどに。"
+     },
+     {
+      "m": "draw the line",
+      "t": "draw the line",
+      "n": "線を引く、限度を決める。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "within reason",
+      "t": "within reason",
+      "n": "ほどほどに、道理の範囲で。"
+     },
+     {
+      "m": "a measure in all things",
+      "t": "measure",
+      "n": "ほど、限度。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "佐八は済まないとあやまったそうである。彼を倒したのは労咳であったが、医者にかかろうともせず、十日ばかり寝ると、起きて仕事をはじめた。彼は治兵衛に向かって、これからは迷惑をかけないように気をつける、自分の身のことを考えるから、と約束したが、実際にはその約束を少しも守らなかった。――病状が思わしくないので、治兵衛がむりに去定の診察を求めたところ、去定から厳重な養生を命じられた。",
+   "easy": [
+    "Sahachi said that he was sorry.",
+    "The sickness was tuberculosis, but he did not try to see a doctor.",
+    "He slept for about ten days, and then he got up and began to work.",
+    "He promised Jihei, \"From now on, I will not trouble you.",
+    "I will think about my own body.\"",
+    "But in fact he did not keep this promise at all.",
+    "He did not get better, so Jihei made Kyojo look at him.",
+    "And Kyojo told him strictly that he must rest and take care of himself."
+   ],
+   "mid": [
+    "Sahachi, he said, had apologized.",
+    "It was tuberculosis that had laid him low, but he made no attempt to see a doctor, and after about ten days in bed he got up and started working.",
+    "He promised Jihei that from now on he would be careful not to cause him trouble and would think of his own health, but in fact he didn't keep this promise in the least.",
+    "As his condition was not good, Jihei had insisted on having Kyojo examine him, and Kyojo had ordered him to take strict care of himself."
+   ],
+   "adv": [
+    "Sahachi, it seemed, had begged his pardon.",
+    "It was consumption that had felled him, but he would not hear of going to a doctor, and after some ten days in bed he got up and set to work.",
+    "He would take care to be no trouble to Jihei in future, he promised, and would consider his own health; but in point of fact he kept not one jot of the promise.",
+    "As his condition gave no cause for comfort, Jihei had overborne him and applied to Kyojo for an examination, and Kyojo had prescribed a rigorous course of rest."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "keep this promise",
+      "t": "keep a promise",
+      "n": "約束を守る。"
+     },
+     {
+      "m": "strictly",
+      "t": "strictly",
+      "n": "きびしく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "apologized",
+      "t": "apologize",
+      "n": "あやまる。"
+     },
+     {
+      "m": "insisted on",
+      "t": "insist on ~",
+      "n": "〜すると言いはる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "felled",
+      "t": "fell",
+      "n": "倒す。"
+     },
+     {
+      "m": "not one jot",
+      "t": "not one jot",
+      "n": "少しも〜ない。"
+     },
+     {
+      "m": "overborne",
+      "t": "overbear",
+      "n": "押さえつける、むりに従わせる。"
+     },
+     {
+      "m": "rigorous",
+      "t": "rigorous",
+      "n": "厳しい。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "ja": "「ところがです」と治兵衛は組んだ腕をとき、両手を膝へ突き立てながら云った、「つい四五日まえにわかったんですが、相変らず人に貢いでいる、滋養になる物をこれこれと、新出先生から金をいただいているので、薬といっしょにきちんきちんと嬶に届けさせました、いちどにやっては安心ができないので、一日分ずつ届けさせたんです、これなら大丈夫だろうと思ったんですが、――聞いてみるとそれも人にやっていたんです、米も、魚や鳥や卵など、おまけに薬まで人にやっていたんだそうです、薬までも、ですよ先生」治兵衛のひそめた声が、怒りのためにふるえた、「――なんと云いようがありますか、私はのぼせあがるほどはらが立って、いきなりここへどなりこみました」",
+   "easy": [
+    "\"But listen,\" said Jihei.",
+    "He unfolded his arms and pushed his hands down hard on his knees.",
+    "\"I learned this only four or five days ago.",
+    "He was still giving things to other people.",
+    "Dr. Niide gave us money to buy him food that would make him strong.",
+    "So I had my wife bring the food to him every day, together with the medicine.",
+    "I was afraid to give him a lot at one time, so she brought only enough for one day.",
+    "I thought that this would be safe.",
+    "But I asked, and I heard that he gave that away, too.",
+    "He gave away the rice, and the fish and birds and eggs.",
+    "He even gave his medicine away.",
+    "Even his medicine, Doctor!\"",
+    "Jihei's low voice shook with anger.",
+    "\"What can I say to such a man?",
+    "The blood went to my head, and I ran in here and shouted at him.\""
+   ],
+   "mid": [
+    "\"But that's just it,\" said Jihei, unfolding his arms and thrusting both hands down on his knees.",
+    "\"It was only four or five days ago that I found out: he's been helping people just the same as ever.",
+    "Dr. Niide gives us money and tells us to buy this and that nourishing food, so I had my wife deliver it to him regularly along with his medicine; I couldn't feel easy giving it to him all at once, so I had it delivered one day's portion at a time.",
+    "I thought that would surely be safe, but when I asked around, it turned out he was giving that to other people, too: the rice, the fish and fowl and eggs, and on top of that even his medicine; even his medicine, Doctor!\"",
+    "Jihei's lowered voice trembled with anger.",
+    "\"What can you say to that? I was so angry that the blood rushed to my head, and I burst in here and shouted at him.\""
+   ],
+   "adv": [
+    "\"But there you are,\" said Jihei; and unfolding his arms he planted both hands upon his knees.",
+    "\"It was just four or five days ago I found it out: he's been giving things away the same as ever.",
+    "Dr. Niide lets us have money for such-and-such things to build him up, so I've had the old woman take them to him, regular as clockwork, with his medicine; and I couldn't be easy giving it him all in a lump, so I had it taken a day's worth at a time.",
+    "Now that's safe enough, thinks I — and then I ask about, and he's been giving that to people as well; the rice, the fish and the fowl and the eggs, and his very medicine into the bargain; his medicine, Doctor, if you please!\"",
+    "Jihei's hushed voice shook with rage.",
+    "\"What is there to be said to it? My blood was up so, I came charging straight in here and bawled at him.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "gave that away",
+      "t": "give ~ away",
+      "n": "〜を人にやってしまう。"
+     },
+     {
+      "m": "shook with anger",
+      "t": "shake with ~",
+      "n": "〜で震える（過去形 shook）。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nourishing",
+      "t": "nourishing",
+      "n": "滋養になる。"
+     },
+     {
+      "m": "portion",
+      "t": "portion",
+      "n": "一人分、一回分。"
+     },
+     {
+      "m": "burst in",
+      "t": "burst in",
+      "n": "どなりこむ、飛びこむ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "regular as clockwork",
+      "t": "regular as clockwork",
+      "n": "きちんきちんと。"
+     },
+     {
+      "m": "into the bargain",
+      "t": "into the bargain",
+      "n": "おまけに。"
+     },
+     {
+      "m": "My blood was up",
+      "t": "one's blood is up",
+      "n": "かっとなっている。"
+     },
+     {
+      "m": "bawled",
+      "t": "bawl",
+      "n": "どなる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     5,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "登は病人の顔を眺めていた。",
+   "easy": [
+    "Noboru was looking at the sick man's face."
+   ],
+   "mid": [
+    "Noboru was gazing at the patient's face."
+   ],
+   "adv": [
+    "Noboru was gazing at the sick man's face."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sick man's",
+      "t": "sick",
+      "n": "病気の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "patient's",
+      "t": "patient",
+      "n": "病人、患者。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "gazing at",
+      "t": "gaze at ~",
+      "n": "〜をじっと見つめる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――いったいなんのためだろう。",
+   "easy": [
+    "\"Why in the world does he do this?\""
+   ],
+   "mid": [
+    "What on earth was it for?"
+   ],
+   "adv": [
+    "To what end, in heaven's name?"
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in the world",
+      "t": "in the world",
+      "n": "（疑問詞を強めて）いったい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on earth",
+      "t": "on earth",
+      "n": "（疑問詞を強めて）いったい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "To what end",
+      "t": "to what end",
+      "n": "なんのために。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "佐八のげっそりと骨立った顔を眺めながら、登は心の中でそう呟いた。佐八のしたことは常軌に外れている。思い遣りが深い、などという性分だけでは、そこまで人に尽せるものではない。治兵衛は「神か仏の生れ変りのような」と云ったが、登にはそうは思えなかった。もっと現実的な、むしろ、人間臭いなにかの理由があるのではないか、というふうなものが感じられたのであった。",
+   "easy": [
+    "Noboru asked himself this as he looked at Sahachi's thin, bony face.",
+    "What Sahachi did was not normal.",
+    "A man cannot do so much for others only because he has a kind heart.",
+    "Jihei said that he was \"like a god or a Buddha born again,\" but Noboru could not think so.",
+    "He felt that there must be some other reason, something more real, something that smelled more of human life."
+   ],
+   "mid": [
+    "So Noboru murmured in his heart, gazing at Sahachi's gaunt and bony face.",
+    "What Sahachi had done went beyond ordinary common sense.",
+    "A person can't go so far for others merely because he has a considerate nature.",
+    "Jihei had said \"like a god or a Buddha come back to life,\" but it didn't seem so to Noboru.",
+    "He felt that there might be some more realistic reason, or rather some reason that smelled of humanity."
+   ],
+   "adv": [
+    "So Noboru murmured to himself, his eyes on Sahachi's wasted, fleshless face.",
+    "What Sahachi had done was out of all common measure.",
+    "No mere kindliness of disposition will take a man to such lengths for his fellows.",
+    "Jihei spoke of \"some god or Buddha born over again,\" but to Noboru it did not appear so.",
+    "There was, he could not help feeling, some reason in it more actual than that — some reason, rather, with the reek of humanity about it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "bony",
+      "t": "bony",
+      "n": "骨ばった。"
+     },
+     {
+      "m": "normal",
+      "t": "normal",
+      "n": "普通の。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gaunt",
+      "t": "gaunt",
+      "n": "やせこけた。"
+     },
+     {
+      "m": "considerate",
+      "t": "considerate",
+      "n": "思いやりのある。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "disposition",
+      "t": "disposition",
+      "n": "性分。"
+     },
+     {
+      "m": "to such lengths",
+      "t": "go to such lengths",
+      "n": "そこまでする。"
+     },
+     {
+      "m": "reek",
+      "t": "reek",
+      "n": "におい、臭気。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "ja": "佐八が深い太息をつき、また眼をあいた。血のけを失った白い唇に微笑がうかび、誰かに向かって頷いた、「きれいだ、うん」佐八はこんどもはっきりした声で云った、「おまえはきれいだ、そのえくぼがなんともいえないよ、おなか、こっちへおいで」",
+   "easy": [
+    "Sahachi took a deep breath and opened his eyes again.",
+    "There was no blood in his white lips, but a smile came to them, and he nodded to someone.",
+    "\"You are beautiful, yes,\" he said, again in a clear voice.",
+    "\"You are so beautiful.",
+    "I love the little hollows in your cheeks when you smile.",
+    "Onaka, come here to me.\""
+   ],
+   "mid": [
+    "Sahachi gave a deep sigh and opened his eyes again.",
+    "A smile rose to his white, bloodless lips, and he nodded toward someone. \"You're beautiful, yes,\" he said, clearly this time, too.",
+    "\"You're beautiful; those dimples of yours are lovely beyond words; Onaka, come over here.\""
+   ],
+   "adv": [
+    "Sahachi heaved a deep sigh, and again his eyes opened.",
+    "A smile came to the white lips from which the blood had gone, and he nodded to someone. \"You're beautiful, yes,\" he said, as distinctly as before.",
+    "\"You're beautiful; there's no words for those dimples of yours; Onaka, come here to me.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "hollows",
+      "t": "hollow",
+      "n": "くぼみ。hollows in your cheeks＝えくぼ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "sigh",
+      "t": "sigh",
+      "n": "ため息。"
+     },
+     {
+      "m": "dimples",
+      "t": "dimple",
+      "n": "えくぼ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "heaved a deep sigh",
+      "t": "heave a sigh",
+      "n": "ため息をつく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "そして突然、佐八の顔に恐怖の表情があらわれた。骨立った頬が硬ばり、大きく眼をみひらき、白く乾いた唇がふるえて、歯があらわれた。",
+   "easy": [
+    "Then suddenly fear came into Sahachi's face.",
+    "His bony cheeks became hard, and his eyes opened wide.",
+    "His dry, white lips shook, and his teeth showed."
+   ],
+   "mid": [
+    "And suddenly an expression of terror appeared on Sahachi's face.",
+    "His bony cheeks stiffened, his eyes opened wide, and his dry, white lips trembled and bared his teeth."
+   ],
+   "adv": [
+    "And then, of a sudden, a look of terror came over Sahachi's face.",
+    "The fleshless cheeks went rigid, the eyes started wide, and the parched, white lips quivered back from the teeth."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "fear",
+      "t": "fear",
+      "n": "恐怖。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "stiffened",
+      "t": "stiffen",
+      "n": "こわばる。"
+     },
+     {
+      "m": "bared",
+      "t": "bare",
+      "n": "むき出しにする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "parched",
+      "t": "parched",
+      "n": "乾ききった。"
+     },
+     {
+      "m": "quivered",
+      "t": "quiver",
+      "n": "ふるえる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「その子、――」と佐八はしゃがれた声で呻いた、「いけない、その子はいけない、この子を見せないでくれ、その子をそっちへやってくれ、そっちへ」",
+   "easy": [
+    "\"That child...!\" Sahachi groaned in a rough voice.",
+    "\"No, not that child.",
+    "Don't show me this child.",
+    "Take that child away, away from here!\""
+   ],
+   "mid": [
+    "\"That child...!\" groaned Sahachi in a hoarse voice.",
+    "\"No, not that child; don't let me see this child; take that child away, over there!\""
+   ],
+   "adv": [
+    "\"That child...!\" groaned Sahachi hoarsely.",
+    "\"No — not that child; don't let me see this child; take that child away, take it away!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "rough",
+      "t": "rough",
+      "n": "（声が）しゃがれた。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "hoarse",
+      "t": "hoarse",
+      "n": "しゃがれた。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "hoarsely",
+      "t": "hoarsely",
+      "n": "しゃがれた声で。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "佐八は固く眼をつむって喘いだ。",
+   "easy": [
+    "Sahachi shut his eyes hard and breathed with difficulty."
+   ],
+   "mid": [
+    "Sahachi shut his eyes tightly and gasped for breath."
+   ],
+   "adv": [
+    "Sahachi screwed his eyes shut and lay panting."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "with difficulty",
+      "t": "with difficulty",
+      "n": "やっと、苦しそうに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "gasped",
+      "t": "gasp",
+      "n": "あえぐ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "panting",
+      "t": "pant",
+      "n": "あえぐ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "そのとき裏の空地のほうで、けたたましい叫び声と、狂ったように犬の吠えたてるのが聞えた。このあいだに雷は去り、雨もあがっていて、裏の叫び声の中に「骸骨だ」と云う言葉が、はっきりと聞えた。",
+   "easy": [
+    "Just then, from the empty ground behind the house, they heard loud cries, and a dog barking as if it had gone mad.",
+    "The thunder had gone by this time, and the rain had stopped.",
+    "Among the voices behind the house, they clearly heard the word \"skeleton.\""
+   ],
+   "mid": [
+    "At that moment there came from the vacant lot at the back a piercing shout and the sound of a dog barking madly.",
+    "Meanwhile the thunder had passed and the rain, too, had let up, and amid the shouting at the back the words \"It's a skeleton!\" could be clearly heard."
+   ],
+   "adv": [
+    "Just then, from the vacant lot to the rear, there broke out a clamor of shouts, and the frenzied barking of a dog.",
+    "The thunder by now had moved off and the rain was over, and in the outcry behind the house the words \"A skeleton!\" were plainly to be heard."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "barking",
+      "t": "bark",
+      "n": "ほえる。"
+     },
+     {
+      "m": "skeleton",
+      "t": "skeleton",
+      "n": "骸骨。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "vacant lot",
+      "t": "vacant lot",
+      "n": "空地。"
+     },
+     {
+      "m": "let up",
+      "t": "let up",
+      "n": "（雨が）やむ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "clamor",
+      "t": "clamor",
+      "n": "騒がしい声。"
+     },
+     {
+      "m": "frenzied",
+      "t": "frenzied",
+      "n": "狂ったような。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "治兵衛はそっと立ちあがった。",
+   "easy": [
+    "Jihei quietly stood up."
+   ],
+   "mid": [
+    "Jihei quietly stood up."
+   ],
+   "adv": [
+    "Jihei softly got to his feet."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "quietly",
+      "t": "quietly",
+      "n": "そっと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "quietly",
+      "t": "quietly",
+      "n": "そっと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "got to his feet",
+      "t": "get to one's feet",
+      "n": "立ちあがる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}

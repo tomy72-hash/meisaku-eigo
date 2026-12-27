@@ -1,0 +1,2444 @@
+{
+ "id": "akahige-3-2",
+ "title": "赤ひげ診療譚 — 第三話 むじな長屋 (二)",
+ "author": "山本周五郎",
+ "source": "青空文庫（底本「山本周五郎全集第十一巻　赤ひげ診療譚・五瓣の椿」新潮社）／英訳は学習用オリジナル訳",
+ "paragraphs": [
+  {
+   "ja": "佐八は登から眼をそむけながら、独り言のように呟いた。",
+   "easy": [
+    "Sahachi looked away from Noboru and spoke quietly, as if to himself."
+   ],
+   "mid": [
+    "Sahachi turned his eyes away from Noboru and murmured as if talking to himself."
+   ],
+   "adv": [
+    "Sahachi, averting his eyes from Noboru, murmured as though to himself."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "as if to himself",
+      "t": "as if ~",
+      "n": "まるで〜のように。原文の「独り言のように」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "murmured",
+      "t": "murmur",
+      "n": "つぶやく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "averting",
+      "t": "avert",
+      "n": "（眼を）そむける。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――あの上衣は人助けですがね。",
+   "easy": [
+    "\"That uniform helps people, you know.\""
+   ],
+   "mid": [
+    "\"That uniform is a help to people, you know.\""
+   ],
+   "adv": [
+    "\"It does folk a kindness, though, that coat.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "helps people",
+      "t": "help",
+      "n": "助ける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "a help to",
+      "t": "a help to ~",
+      "n": "〜の助け。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "does folk a kindness",
+      "t": "do ~ a kindness",
+      "n": "〜に親切をする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "彼はそう云った。",
+   "easy": [
+    "That was what he said."
+   ],
+   "mid": [
+    "That was what he said."
+   ],
+   "adv": [
+    "Such were his words."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "what he said",
+      "t": "what ~",
+      "n": "〜すること。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "what he said",
+      "t": "what ~",
+      "n": "〜すること。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Such were",
+      "t": "such",
+      "n": "そのようなもの。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "――あれを見れば養生所の先生だということがすぐにわかります、私どものような貧乏人は、養生所へはいきたがらないものですが、通りかかった先生を見れば、治療に寄っていただきたい人間がたくさんいます、私なんぞはなにより有難い上衣だと思いますがな。",
+   "easy": [
+    "\"When people see it, they know at once that you are a doctor from the clinic.",
+    "Poor people like us don't like to go to the clinic.",
+    "But when they see a doctor passing by, there are many who want him to stop and treat them.",
+    "To me, no other coat is so welcome.\""
+   ],
+   "mid": [
+    "\"When people see it, they know right away that it's a doctor from the clinic.",
+    "Poor people like us don't care to go into the clinic, but if they see a doctor passing by, there are plenty who would like him to drop in and treat them.",
+    "As for me, I think there's no uniform I'm more grateful for.\""
+   ],
+   "adv": [
+    "\"One look at it, and folk know it's a doctor from the Yojosho.",
+    "Poor people the like of us aren't fond of going to the Yojosho; but when they see one of the doctors going by, there's many a one would be glad to have him step in and see to them.",
+    "For my part, I can't think of a coat to be more thankful for.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "passing by",
+      "t": "pass by",
+      "n": "通りかかる。"
+     },
+     {
+      "m": "welcome",
+      "t": "welcome",
+      "n": "ありがたい、歓迎される。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "drop in",
+      "t": "drop in",
+      "n": "立ち寄る。"
+     },
+     {
+      "m": "grateful for",
+      "t": "be grateful for ~",
+      "n": "〜をありがたく思う。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "the like of us",
+      "t": "the like of ~",
+      "n": "〜のような者。"
+     },
+     {
+      "m": "see to",
+      "t": "see to ~",
+      "n": "〜の手当てをする、世話をする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "その上衣はべつの意味をもっていた。動作に便利なのと、清潔さを保つこと、患者の汚物でよごれたりすれば、すぐに取換えられることなどで、仮によごれなくとも、夏は毎日、冬は隔日に着替えるきまりになっている。去定はそういう点でもちい始めたのであろうが、佐八の言葉を聞いて、そこにも意味のあることを、登はひそかに承認したのだ。",
+   "easy": [
+    "The uniform had other meanings, too.",
+    "It was easy to move in, and it could be kept clean.",
+    "If it became dirty when they treated the sick, they could change it at once.",
+    "And even if it was not dirty, the rule was to change it every day in summer and every second day in winter.",
+    "Kyojo had probably started to use it for these reasons.",
+    "But when Noboru heard Sahachi's words, he agreed in secret that there was a meaning in that, too."
+   ],
+   "mid": [
+    "The uniform had a different purpose.",
+    "It was convenient for moving about, it kept things clean, and if it was soiled by a patient's filth it could be changed at once; and even if it wasn't dirty, the rule was to change it every day in summer and every other day in winter.",
+    "No doubt Kyojo had begun to use it for such reasons, but on hearing Sahachi's words, Noboru had privately admitted that there was a meaning in this as well."
+   ],
+   "adv": [
+    "The uniform had been designed with other ends in view.",
+    "It was easy to move about in; it made for cleanliness; when it was fouled by a patient it could be changed on the spot; and, soiled or not, the rule was that it be changed daily in summer and in winter every other day.",
+    "It was no doubt with such points in mind that Kyojo had introduced it; but Noboru, hearing what Sahachi said, had inwardly granted that here, too, was a significance."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "every second day",
+      "t": "every second day",
+      "n": "一日おきに。原文の「隔日」。"
+     },
+     {
+      "m": "in secret",
+      "t": "in secret",
+      "n": "ひそかに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "convenient",
+      "t": "convenient",
+      "n": "便利な。"
+     },
+     {
+      "m": "soiled",
+      "t": "soil",
+      "n": "よごす。"
+     },
+     {
+      "m": "privately",
+      "t": "privately",
+      "n": "ひそかに、心の中で。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "with other ends in view",
+      "t": "with ~ in view",
+      "n": "〜を目的として。"
+     },
+     {
+      "m": "fouled",
+      "t": "foul",
+      "n": "よごす。"
+     },
+     {
+      "m": "granted",
+      "t": "grant",
+      "n": "認める。"
+     },
+     {
+      "m": "significance",
+      "t": "significance",
+      "n": "意味、意義。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「いい気なもんだ」",
+   "easy": [
+    "\"How pleased with myself I am!\""
+   ],
+   "mid": [
+    "\"How smug I am!\""
+   ],
+   "adv": [
+    "\"What a self-satisfied fellow!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "pleased with myself",
+      "t": "be pleased with oneself",
+      "n": "自分に満足している、いい気になっている。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "smug",
+      "t": "smug",
+      "n": "うぬぼれた。原文の「いい気なもんだ」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "self-satisfied",
+      "t": "self-satisfied",
+      "n": "ひとりよがりの。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "お雪と別れて自分の部屋へ帰りながら、彼は自分を嘲るように首を振った。",
+   "easy": [
+    "He left Oyuki and went back toward his room, and he shook his head as if he were laughing at himself."
+   ],
+   "mid": [
+    "As he went back to his room after leaving Oyuki, he shook his head as if to mock himself."
+   ],
+   "adv": [
+    "Making his way back to his room after leaving Oyuki, he shook his head in self-derision."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "laughing at himself",
+      "t": "laugh at ~",
+      "n": "〜をあざ笑う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "mock",
+      "t": "mock",
+      "n": "あざける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "self-derision",
+      "t": "derision",
+      "n": "あざけり。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「人間本来のもっとも強い正当な欲望か」と云って彼は唇を歪めた、「――おまけにこの、立派な上衣を着ていながらさ」",
+   "easy": [
+    "\"The strongest wish that people have, and a right and natural one?\" he said, and his mouth twisted.",
+    "\"And I said it while I was wearing this fine uniform!\""
+   ],
+   "mid": [
+    "\"'The strongest and most legitimate desire that human beings have by nature,' is it?\" he said, twisting his lips.",
+    "\"And on top of that, while wearing this splendid uniform!\""
+   ],
+   "adv": [
+    "\"The most powerful, the most legitimate of human desires, eh?\" he said, and his lip curled.",
+    "\"And that while standing there in this magnificent uniform!\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "twisted",
+      "t": "twist",
+      "n": "ゆがむ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "on top of that",
+      "t": "on top of that",
+      "n": "おまけに。"
+     },
+     {
+      "m": "splendid",
+      "t": "splendid",
+      "n": "立派な。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "his lip curled",
+      "t": "one's lip curls",
+      "n": "（軽蔑して）唇をゆがめる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "去定の部屋の前まで来たとき、障子の向うで呻くような去定の声が聞えた。呻くというより咆えるというほうに近く、短い一と声だったが、登はふいに水でも浴びせられたように感じ、いそいでそこを通りすぎた。そして廊下を曲ると、森半太夫が自分の部屋の障子をあけ、はいれという手まねをした。",
+   "easy": [
+    "When he came to the front of Kyojo's room, he heard Kyojo's voice behind the paper door.",
+    "It was like a groan.",
+    "No, it was more like the roar of an animal, and it was only one short cry.",
+    "But Noboru felt as if someone had suddenly thrown cold water over him, and he hurried past.",
+    "Then he turned the corner of the corridor.",
+    "Mori Hantayu opened the door of his own room and made a sign with his hand to come in."
+   ],
+   "mid": [
+    "When he came to the front of Kyojo's room, he heard from beyond the paper door Kyojo's voice, which sounded like a groan.",
+    "It was closer to a howl than a groan, a single short cry, but Noboru felt as though cold water had suddenly been thrown over him and hurried past.",
+    "Then, when he had turned the corner of the corridor, Mori Hantayu slid open the door of his own room and gestured to him to come in."
+   ],
+   "adv": [
+    "As he came abreast of Kyojo's room, there reached him from behind the paper door the sound of Kyojo's voice, groaning.",
+    "It was nearer a bellow than a groan, a single brief utterance, but Noboru felt as if he had been suddenly doused with water, and he made haste to get by.",
+    "And as he rounded the corner of the corridor, Mori Hantayu slid back the door of his room and beckoned him in."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "groan",
+      "t": "groan",
+      "n": "うめき声。"
+     },
+     {
+      "m": "roar",
+      "t": "roar",
+      "n": "ほえ声。"
+     },
+     {
+      "m": "made a sign",
+      "t": "make a sign",
+      "n": "合図する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "howl",
+      "t": "howl",
+      "n": "ほえ声。"
+     },
+     {
+      "m": "gestured",
+      "t": "gesture",
+      "n": "身ぶりで示す。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "came abreast of",
+      "t": "come abreast of ~",
+      "n": "〜の横に来る。"
+     },
+     {
+      "m": "doused",
+      "t": "douse",
+      "n": "（水を）浴びせる。"
+     },
+     {
+      "m": "beckoned",
+      "t": "beckon",
+      "n": "手まねきする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "「なにか用か」",
+   "easy": [
+    "\"Do you want something?\""
+   ],
+   "mid": [
+    "\"Do you want something?\""
+   ],
+   "adv": [
+    "\"What is it?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "want",
+      "t": "want",
+      "n": "用がある、欲しい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "want",
+      "t": "want",
+      "n": "用がある、欲しい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "What is it",
+      "t": "What is it?",
+      "n": "なんの用だ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「話があるんだ」と半太夫は云った。",
+   "easy": [
+    "\"I have something to tell you,\" said Hantayu."
+   ],
+   "mid": [
+    "\"I have something to tell you,\" said Hantayu."
+   ],
+   "adv": [
+    "\"I want a word with you,\" said Hantayu."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "something to tell",
+      "t": "something to ~",
+      "n": "〜すべきこと。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "something to tell",
+      "t": "something to ~",
+      "n": "〜すべきこと。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "a word with",
+      "t": "have a word with ~",
+      "n": "〜とちょっと話をする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「まだ朝飯まえなんだ」",
+   "easy": [
+    "\"I haven't had breakfast yet.\""
+   ],
+   "mid": [
+    "\"I haven't had breakfast yet.\""
+   ],
+   "adv": [
+    "\"I have not breakfasted yet.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "breakfast",
+      "t": "breakfast",
+      "n": "朝食。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "had breakfast",
+      "t": "have breakfast",
+      "n": "朝食をとる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "breakfasted",
+      "t": "breakfast",
+      "n": "朝食をとる（動詞）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「御同様だ、はいってくれ」",
+   "easy": [
+    "\"Neither have I.",
+    "Come in.\""
+   ],
+   "mid": [
+    "\"Neither have I. Come in.\""
+   ],
+   "adv": [
+    "\"No more have I. Come in.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Neither have I",
+      "t": "Neither have I.",
+      "n": "私もまだだ。原文の「御同様だ」。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Neither have I",
+      "t": "Neither have I.",
+      "n": "私もまだだ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "No more have I",
+      "t": "No more have I.",
+      "n": "私もまだだ（古風）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登はしぶしぶ森の部屋へはいった。",
+   "easy": [
+    "Noboru did not want to, but he went into Mori's room."
+   ],
+   "mid": [
+    "Noboru reluctantly went into Mori's room."
+   ],
+   "adv": [
+    "With an ill grace, Noboru went into Mori's room."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "did not want to",
+      "t": "want to ~",
+      "n": "〜したい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "reluctantly",
+      "t": "reluctantly",
+      "n": "しぶしぶ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "With an ill grace",
+      "t": "with an ill grace",
+      "n": "いやいやながら。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「どこへいっていたんだ」",
+   "easy": [
+    "\"Where were you?\""
+   ],
+   "mid": [
+    "\"Where had you gone?\""
+   ],
+   "adv": [
+    "\"Where have you been?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Where were you",
+      "t": "where",
+      "n": "どこに。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "had you gone",
+      "t": "go",
+      "n": "行く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Where have you been",
+      "t": "Where have you been?",
+      "n": "どこへ行っていたのか。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「どこにも」と登は肩をすくめた、「飯まえにちょっと歩いて来ただけさ、それがどうかしたのか」",
+   "easy": [
+    "\"Nowhere,\" said Noboru, and he raised his shoulders.",
+    "\"I just took a little walk before breakfast.",
+    "Is anything wrong with that?\""
+   ],
+   "mid": [
+    "\"Nowhere,\" said Noboru, shrugging his shoulders.",
+    "\"I just went for a little walk before breakfast; is there something wrong with that?\""
+   ],
+   "adv": [
+    "\"Nowhere,\" said Noboru with a shrug.",
+    "\"I took a turn before breakfast, that is all; what of it?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "took a little walk",
+      "t": "take a walk",
+      "n": "散歩する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "shrugging",
+      "t": "shrug",
+      "n": "（肩を）すくめる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "took a turn",
+      "t": "take a turn",
+      "n": "ひとまわり散歩する。"
+     },
+     {
+      "m": "what of it",
+      "t": "What of it?",
+      "n": "それがどうした。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「おれは、――」と半太夫はどなりかけたが、じっとこらえて、静かに云った、「新出さんがひどく気を昂ぶらせているから、そのつもりでいてくれといいたかったんだ」",
+   "easy": [
+    "\"I...!\"",
+    "Hantayu almost shouted, but he held himself back and spoke quietly.",
+    "\"Dr. Niide is very upset.",
+    "I wanted to tell you to keep that in mind.\""
+   ],
+   "mid": [
+    "\"I...!\" Hantayu began to shout, but he controlled himself and went on quietly.",
+    "\"Dr. Niide is extremely worked up, and I wanted to tell you to bear that in mind.\""
+   ],
+   "adv": [
+    "\"I...!\" Hantayu had all but shouted; but he mastered himself, and went on quietly.",
+    "\"Dr. Niide is in a state of great agitation, and what I wanted was to tell you to be prepared for it.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "held himself back",
+      "t": "hold oneself back",
+      "n": "自分をおさえる。"
+     },
+     {
+      "m": "keep that in mind",
+      "t": "keep ~ in mind",
+      "n": "〜を心にとめておく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "worked up",
+      "t": "worked up",
+      "n": "気が高ぶった。"
+     },
+     {
+      "m": "bear that in mind",
+      "t": "bear ~ in mind",
+      "n": "〜を心にとめておく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "mastered himself",
+      "t": "master oneself",
+      "n": "自分をおさえる。"
+     },
+     {
+      "m": "agitation",
+      "t": "agitation",
+      "n": "興奮、動揺。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は黙った。",
+   "easy": [
+    "Noboru said nothing."
+   ],
+   "mid": [
+    "Noboru fell silent."
+   ],
+   "adv": [
+    "Noboru was silent."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "said nothing",
+      "t": "say nothing",
+      "n": "黙っている。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "fell silent",
+      "t": "fall silent",
+      "n": "黙る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "silent",
+      "t": "silent",
+      "n": "黙った。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「さっき与力から呼び出しがあって、新出さんは詰所へいった、いっしょに来いと云われておれもいったんだ」と半太夫はややひそめた声で云った、「呼んだのは松本三左衛門どの、肝煎の小川氏（所長）も同席で、かよい療治の停止と、経費三分の一を削減すると云われた」",
+   "easy": [
+    "\"A little while ago, there was a call from the yoriki, and Dr. Niide went to the office.",
+    "They told me to come too, so I went with him,\" said Hantayu in a low voice.",
+    "\"The officer who called us was Matsumoto Saburozaemon.",
+    "The head of the clinic, Mr. Ogawa, was there, too.",
+    "They told us two things.",
+    "We must stop treating patients who come from outside, and our money will be cut by one third.\""
+   ],
+   "mid": [
+    "\"A while ago there was a summons from the yoriki, and Dr. Niide went to their office; I was told to come along, so I went, too,\" said Hantayu, lowering his voice a little.",
+    "\"It was Matsumoto Saburozaemon who had called us, and Mr. Ogawa, the superintendent, was present as well; we were told that outpatient treatment is to be stopped, and that our expenses are to be cut by a third.\""
+   ],
+   "adv": [
+    "\"A little while ago the yoriki sent for him, and Dr. Niide went to the office; I was bidden to come with him, and so I was there, too,\" said Hantayu, somewhat dropping his voice.",
+    "\"It was Matsumoto Saburozaemon who had sent for us, and Ogawa, the superintendent, was sitting with him; we were informed that the treatment of outpatients is to cease, and that our expenditure is to be reduced by one third.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the yoriki",
+      "t": "yoriki",
+      "n": "与力。奉行などの下で働いた役人。"
+     },
+     {
+      "m": "cut by one third",
+      "t": "cut by ~",
+      "n": "〜だけ減らす。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "summons",
+      "t": "summons",
+      "n": "呼び出し。"
+     },
+     {
+      "m": "outpatient",
+      "t": "outpatient",
+      "n": "通院患者（の）。原文の「かよい療治」。"
+     },
+     {
+      "m": "expenses",
+      "t": "expense",
+      "n": "費用。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "bidden",
+      "t": "bid",
+      "n": "命じる（過去分詞 bidden）。"
+     },
+     {
+      "m": "superintendent",
+      "t": "superintendent",
+      "n": "所長。原文の「肝煎（きもいり）」。"
+     },
+     {
+      "m": "expenditure",
+      "t": "expenditure",
+      "n": "支出。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "かよい療治はずっと以前に停止されていたのだ、と半太夫は説明した。養生所の増築をし、入所患者の数をふやすと同時に、正式にはかよい療治は許されなくなった。しかし実際には不可能なことであった。入所する患者を七十余人から百五十人に増しても、かよい療治に来る者は年間に少なくて三百五十人、多いときには七百人を越すこともある。その大部分が貧困のため町医にはかかれないのだから、泣きつかれれば治療してやらないわけにはいかない。しぜん一人ふえ二人ふえして、いつか元どおりになってしまった。",
+   "easy": [
+    "Hantayu explained that this treatment had been stopped once before, a long time ago.",
+    "The clinic had built new rooms and taken in more patients.",
+    "At the same time, by rule, they could no longer treat people who came from outside.",
+    "But in fact this was impossible.",
+    "The number of patients who lived in the clinic was raised from about seventy to one hundred and fifty.",
+    "But the people who came from outside were at least three hundred and fifty a year, and in some years more than seven hundred.",
+    "Most of them were too poor to go to a town doctor.",
+    "So when they cried and begged, the doctors had to treat them.",
+    "One more came, and then two more, and before anyone knew it, things were the same as before."
+   ],
+   "mid": [
+    "Outpatient treatment had actually been stopped long ago, Hantayu explained.",
+    "When the clinic was enlarged and the number of resident patients was increased, outpatient treatment was at the same time officially forbidden.",
+    "But in practice that was impossible.",
+    "Even though the number of resident patients was raised from seventy-odd to a hundred and fifty, those who came for outpatient treatment numbered at least three hundred and fifty a year, and in a busy year more than seven hundred.",
+    "Since most of them were too poor to go to a town doctor, the clinic could hardly refuse to treat them when they came begging in tears.",
+    "Naturally the number grew by one, and then by two, until before they knew it things had gone back to what they had been."
+   ],
+   "adv": [
+    "Outpatient treatment had in fact been abolished long since, Hantayu explained.",
+    "When the Yojosho was extended and the number of inmates increased, leave to treat outpatients was at the same time formally withdrawn.",
+    "In practice, however, the thing could not be done.",
+    "The inmates might be increased from some seventy to a hundred and fifty, but those who came in for treatment were never fewer than three hundred and fifty in the year, and at times passed seven hundred.",
+    "As poverty put the town physicians beyond the reach of most of them, one could not very well turn them away when they came imploring with tears.",
+    "And so, one by one and two by two, the number had crept up, until matters stood once more where they had stood before."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "at least",
+      "t": "at least",
+      "n": "少なくとも。"
+     },
+     {
+      "m": "begged",
+      "t": "beg",
+      "n": "たのみこむ。"
+     },
+     {
+      "m": "before anyone knew it",
+      "t": "before one knows it",
+      "n": "いつのまにか。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "enlarged",
+      "t": "enlarge",
+      "n": "広げる、増築する。"
+     },
+     {
+      "m": "officially forbidden",
+      "t": "forbid",
+      "n": "禁じる（過去分詞 forbidden）。"
+     },
+     {
+      "m": "in practice",
+      "t": "in practice",
+      "n": "実際には。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "abolished",
+      "t": "abolish",
+      "n": "廃止する。"
+     },
+     {
+      "m": "inmates",
+      "t": "inmate",
+      "n": "（施設の）入所者。"
+     },
+     {
+      "m": "beyond the reach of",
+      "t": "beyond the reach of ~",
+      "n": "〜の手のとどかない。"
+     },
+     {
+      "m": "imploring",
+      "t": "implore",
+      "n": "泣きつく、懇願する。"
+     },
+     {
+      "m": "crept up",
+      "t": "creep up",
+      "n": "じわじわ増える。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5
+    ],
+    "mid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "ja": "「そうして、新出さんが医長になってからまもなく、黙許というかたちで、半ば公然と治療できるようになった」と半太夫は云った、「ところが、いまになっていきなりまた停止されたうえに、養生所ぜんたいの経費を三分の一も削るというのだ」",
+   "easy": [
+    "\"Then Dr. Niide became the head doctor.",
+    "Soon after that, the officers agreed to look the other way, and we could treat those people almost openly,\" said Hantayu.",
+    "\"But now, suddenly, they are stopping it again.",
+    "And they are going to cut one third of all the clinic's money, too.\""
+   ],
+   "mid": [
+    "\"Then, soon after Dr. Niide became chief physician, it was given a sort of silent approval, and we were able to treat them half openly,\" said Hantayu.",
+    "\"And now, all of a sudden, not only is it stopped again, but they say they'll cut the expenses of the whole clinic by as much as a third.\""
+   ],
+   "adv": [
+    "\"And then, not long after Dr. Niide became chief physician, there was a tacit understanding, and it became possible to treat them more or less openly,\" said Hantayu.",
+    "\"And now, without warning, not only is it stopped again, but a full third is to be lopped off the expenses of the entire establishment.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "look the other way",
+      "t": "look the other way",
+      "n": "見て見ぬふりをする。"
+     },
+     {
+      "m": "openly",
+      "t": "openly",
+      "n": "公然と。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "silent approval",
+      "t": "approval",
+      "n": "許可。原文の「黙許」。"
+     },
+     {
+      "m": "all of a sudden",
+      "t": "all of a sudden",
+      "n": "いきなり。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "tacit",
+      "t": "tacit",
+      "n": "暗黙の。"
+     },
+     {
+      "m": "lopped off",
+      "t": "lop off",
+      "n": "切り落とす。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「それは、――」と登が反問した、「それにはなにかわけがあるのか」",
+   "easy": [
+    "\"But why...?\" asked Noboru.",
+    "\"Is there some reason for that?\""
+   ],
+   "mid": [
+    "\"But that...,\" Noboru asked in return.",
+    "\"Is there some reason for it?\""
+   ],
+   "adv": [
+    "\"But that...,\" Noboru broke in.",
+    "\"Is there any reason given for it?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "reason",
+      "t": "reason",
+      "n": "理由、わけ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "asked in return",
+      "t": "in return",
+      "n": "お返しに。原文の「反問した」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "broke in",
+      "t": "break in",
+      "n": "口をはさむ。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「将軍家に御慶事があって、諸入用が嵩むからという理由らしい」",
+   "easy": [
+    "\"It seems that something happy has happened in the shogun's family, and they need a lot of money for many things.\""
+   ],
+   "mid": [
+    "\"The reason seems to be that there's been a happy event in the shogun's family, and their various expenses are piling up.\""
+   ],
+   "adv": [
+    "\"There has been an auspicious event in the shogun's household, it seems, and the calls upon the purse are heavy.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "the shogun's family",
+      "t": "shogun",
+      "n": "将軍。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "piling up",
+      "t": "pile up",
+      "n": "かさむ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "auspicious",
+      "t": "auspicious",
+      "n": "めでたい。原文の「御慶事」。"
+     },
+     {
+      "m": "the calls upon the purse",
+      "t": "call upon the purse",
+      "n": "出費。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「御慶事だって」",
+   "easy": [
+    "\"Something happy?\""
+   ],
+   "mid": [
+    "\"A happy event?\""
+   ],
+   "adv": [
+    "\"An auspicious event?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "happy",
+      "t": "happy",
+      "n": "めでたい、うれしい。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "event",
+      "t": "event",
+      "n": "出来事。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "event",
+      "t": "event",
+      "n": "出来事。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「なんでも御寵愛の局が姫を産んだので、将軍家はひじょうによろこばれ、それを祝うためにいろいろな催しがあるそうだ、はっきりとは云わなかったが、与力はくちうらでそう匂わせていた、それで新出さんは怒った」",
+   "easy": [
+    "\"The shogun has a favorite lady, and she gave birth to a princess.",
+    "They say that the shogun is very, very happy, and that there will be many parties and events to celebrate it.",
+    "The yoriki did not say so clearly, but he let us guess it from the way he talked.",
+    "That made Dr. Niide angry.\""
+   ],
+   "mid": [
+    "\"It seems that one of his favorite ladies has given birth to a princess; the shogun is overjoyed, and they say that all sorts of festivities are to be held to celebrate it.",
+    "The yoriki didn't say so clearly, but he hinted at it by the way he spoke, and that's what made Dr. Niide angry.\""
+   ],
+   "adv": [
+    "\"One of the favorite ladies has been delivered of a princess, by all accounts; the shogun is beside himself with joy, and there are to be entertainments of every sort to mark it.",
+    "The yoriki did not say so outright, but let as much be gathered from his manner of speaking; and that was what roused Dr. Niide's anger.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "gave birth to",
+      "t": "give birth to ~",
+      "n": "〜を産む。"
+     },
+     {
+      "m": "celebrate",
+      "t": "celebrate",
+      "n": "祝う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "overjoyed",
+      "t": "overjoyed",
+      "n": "大喜びの。"
+     },
+     {
+      "m": "hinted at",
+      "t": "hint at ~",
+      "n": "〜をにおわせる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "been delivered of",
+      "t": "be delivered of ~",
+      "n": "〜を出産する。"
+     },
+     {
+      "m": "beside himself with joy",
+      "t": "beside oneself with ~",
+      "n": "〜で我を忘れて。"
+     },
+     {
+      "m": "outright",
+      "t": "outright",
+      "n": "はっきりと。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "将軍家に慶事があったのなら、罪人を放ち金穀を施与するのが当然ではないか、去定はそう云いたかったのだ。怒った理由はその点であるが、そんなことを云える立場でもなし、云えば上を謗ることになる。",
+   "easy": [
+    "If something happy has happened in the shogun's family, they should let prisoners go free and give money and rice to the poor.",
+    "That was what Kyojo wanted to say.",
+    "That was why he was angry.",
+    "But he was not in a position to say such a thing.",
+    "If he said it, he would be speaking ill of the shogun."
+   ],
+   "mid": [
+    "If there had been a happy event in the shogun's family, wasn't it only proper to release prisoners and give out money and grain? That was what Kyojo had wanted to say.",
+    "This was the reason for his anger, but he was in no position to say such a thing, and if he did, it would amount to criticizing those above him."
+   ],
+   "adv": [
+    "If the shogun's house had been so blessed, was it not the fitting thing to set prisoners free, and to distribute alms of money and grain? This was what Kyojo would have liked to say.",
+    "Therein lay the cause of his anger; but it was not for one in his position to say it, and to say it would have been to speak ill of his superiors."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "prisoners",
+      "t": "prisoner",
+      "n": "囚人、罪人。"
+     },
+     {
+      "m": "speaking ill of",
+      "t": "speak ill of ~",
+      "n": "〜を悪く言う。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "only proper",
+      "t": "proper",
+      "n": "当然の、ふさわしい。"
+     },
+     {
+      "m": "amount to",
+      "t": "amount to ~",
+      "n": "〜ということになる。"
+     },
+     {
+      "m": "criticizing",
+      "t": "criticize",
+      "n": "批判する。原文の「謗（そし）る」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "alms",
+      "t": "alms",
+      "n": "施し。"
+     },
+     {
+      "m": "Therein lay",
+      "t": "therein lies ~",
+      "n": "そこに〜がある。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「経費削減のことは承知しました、と新出さんは云われた、しかし、かよい療治を停止することはできません」半太夫はそこでちょっと言葉を切り、まるで怒号するように声をひそめて続けた、「――かれらは貧窮し病んでいるのです、施療の停止は、そのままかれらを死へ追いおとすことです、私にはお受けできません、もういちど御詮議を願います、――そう云うなり立って、出て来てしまわれたんだ」",
+   "easy": [
+    "\"Dr. Niide said, 'I agree about the money.",
+    "But I cannot stop treating the people who come from outside.'\"",
+    "Hantayu stopped for a moment.",
+    "Then he went on in a very low voice, but it sounded as if he were shouting with anger.",
+    "\"'These people are poor, and they are sick.",
+    "If we stop treating them, we push them to their death.",
+    "I cannot agree to this.",
+    "Please talk about it once more.'",
+    "As soon as he said that, he stood up and walked out.\""
+   ],
+   "mid": [
+    "\"'I accept the cut in expenses,' said Dr. Niide. 'However, I cannot stop outpatient treatment.'\" Here Hantayu paused for a moment.",
+    "Then he went on, his voice lowered, and yet just as if he were roaring in anger: \"'These people are poverty-stricken, and they are ill; to stop treating them is simply to drive them to their deaths. I cannot accept it. I ask you to consider the matter once more.'",
+    "No sooner had he said this than he stood up and walked out.\""
+   ],
+   "adv": [
+    "\"'As to the reduction of expenses, I am at your orders,' said Dr. Niide. 'But stop the treatment of outpatients I cannot.'\" Here Hantayu broke off for an instant.",
+    "Then he resumed, in a voice sunk low, yet for all the world as if he were thundering: \"'They are destitute, and they are sick; to withhold treatment is nothing other than to thrust them down to death. I cannot undertake it. I beg that the question be deliberated afresh.'",
+    "And with that he got up, and came straight out of the room.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "agree to",
+      "t": "agree to ~",
+      "n": "〜を承知する。"
+     },
+     {
+      "m": "walked out",
+      "t": "walk out",
+      "n": "出ていく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "paused",
+      "t": "pause",
+      "n": "間をおく。"
+     },
+     {
+      "m": "poverty-stricken",
+      "t": "poverty-stricken",
+      "n": "ひどく貧しい。"
+     },
+     {
+      "m": "drive them to",
+      "t": "drive ~ to ...",
+      "n": "〜を…に追いやる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "for all the world as if",
+      "t": "for all the world as if ~",
+      "n": "まるで〜のように。"
+     },
+     {
+      "m": "destitute",
+      "t": "destitute",
+      "n": "貧窮した。"
+     },
+     {
+      "m": "withhold",
+      "t": "withhold",
+      "n": "与えずにおく。"
+     },
+     {
+      "m": "deliberated",
+      "t": "deliberate",
+      "n": "審議する。原文の「詮議」。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "話しているあいだに、朝食を知らせる板が鳴った。二人はその音を聞きながら、どちらも立とうとはしなかったし、半太夫の話が終ってからも、暫くじっと坐っていた。",
+   "easy": [
+    "While they were talking, the wooden board that called people to breakfast sounded.",
+    "They both heard it, but neither of them tried to stand up.",
+    "Even after Hantayu finished his story, they sat still for a while."
+   ],
+   "mid": [
+    "While they were talking, the wooden board announcing breakfast was struck.",
+    "Though they heard the sound, neither of them made a move to stand up, and even after Hantayu had finished his story they sat still for some time."
+   ],
+   "adv": [
+    "In the course of their talk the wooden clapper sounded for breakfast.",
+    "Though both of them heard it, neither made any move to rise, and even when Hantayu had come to the end they sat on for some while without stirring."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "neither of them",
+      "t": "neither of ~",
+      "n": "〜のどちらも…ない。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "announcing",
+      "t": "announce",
+      "n": "知らせる。"
+     },
+     {
+      "m": "made a move to",
+      "t": "make a move to ~",
+      "n": "〜しようと動く。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "clapper",
+      "t": "clapper",
+      "n": "たたいて鳴らす板。原文の「板（ばん）」。"
+     },
+     {
+      "m": "without stirring",
+      "t": "stir",
+      "n": "身動きする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「小川氏はどうなんだ」やがて登が眼をあげて訊いた、「あの人はどっちの側に立っているんだ」",
+   "easy": [
+    "\"What about Mr. Ogawa?\" Noboru asked at last, and he looked up.",
+    "\"Which side is he on?\""
+   ],
+   "mid": [
+    "\"What about Mr. Ogawa?\" Noboru raised his eyes at last and asked.",
+    "\"Which side is he on?\""
+   ],
+   "adv": [
+    "\"And Ogawa?\" asked Noboru at length, raising his eyes.",
+    "\"On which side does he stand?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Which side is he on",
+      "t": "be on ~'s side",
+      "n": "〜の側に立つ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "raised his eyes",
+      "t": "raise one's eyes",
+      "n": "眼をあげる。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "at length",
+      "t": "at length",
+      "n": "やがて。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「どっちでもないだろう、本当なら彼がその折衝に当るべきだ、養生所の責任者なんだからな」と半太夫が云った、「しかし彼はその席に坐っていただけだし、一と言もものを云わなかった、――おそらくどっちの側の人でもないだろうな」",
+   "easy": [
+    "\"I think he is on neither side.",
+    "He is the head of the clinic, so really it is his job to talk with the officers,\" said Hantayu.",
+    "\"But he only sat there, and he did not say one word.",
+    "He is probably not on anyone's side.\""
+   ],
+   "mid": [
+    "\"Neither, I'd say; by rights he's the one who should handle such negotiations, since he's responsible for the clinic,\" said Hantayu.",
+    "\"But he just sat there and didn't say a single word; most likely he isn't on anybody's side.\""
+   ],
+   "adv": [
+    "\"On neither, I should think; properly speaking, the negotiation falls to him, seeing that it is he who is answerable for the Yojosho,\" said Hantayu.",
+    "\"But he did no more than sit there, and never uttered a word; I doubt that he is on the side of anyone.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "job",
+      "t": "job",
+      "n": "役目、仕事。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "by rights",
+      "t": "by rights",
+      "n": "本来なら。"
+     },
+     {
+      "m": "negotiations",
+      "t": "negotiation",
+      "n": "交渉。原文の「折衝」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "falls to",
+      "t": "fall to ~",
+      "n": "〜の役目になる。"
+     },
+     {
+      "m": "answerable for",
+      "t": "answerable for ~",
+      "n": "〜に責任がある。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "そして半太夫は立ちあがり、「飯にしよう」と云って登を見た、「新出さんを怒らせないように気をつけてくれ」",
+   "easy": [
+    "Then Hantayu stood up and said, \"Let's eat.\"",
+    "He looked at Noboru.",
+    "\"Please be careful not to make Dr. Niide angry.\""
+   ],
+   "mid": [
+    "Then Hantayu stood up and said, \"Let's go and eat,\" and looked at Noboru.",
+    "\"Be careful not to make Dr. Niide angry.\""
+   ],
+   "adv": [
+    "Hantayu then stood up. \"Let us have our breakfast,\" he said, and looked at Noboru.",
+    "\"And take care, please, not to provoke Dr. Niide.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "be careful not to",
+      "t": "be careful not to ~",
+      "n": "〜しないように気をつける。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "careful not to",
+      "t": "be careful not to ~",
+      "n": "〜しないように気をつける。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "provoke",
+      "t": "provoke",
+      "n": "怒らせる。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "登は自信がなさそうに黙っていた。",
+   "easy": [
+    "Noboru said nothing, but he did not look sure."
+   ],
+   "mid": [
+    "Noboru said nothing, looking as if he had no confidence."
+   ],
+   "adv": [
+    "Noboru made no reply, and looked none too sure of himself."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "sure",
+      "t": "sure",
+      "n": "自信のある。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "confidence",
+      "t": "confidence",
+      "n": "自信。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "none too",
+      "t": "none too ~",
+      "n": "あまり〜でない。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "去定は午前ちゅう不機嫌だった。むろん怒っているようなそぶりはみせないし、荒い声をあげるわけでもないが、不機嫌で苛いらしていることはようすでわかった。入所患者の診察から、調剤書を書き終るまで、半太夫と登はずっと去定に付いていたが、なにかあるたびに、二人は互いに眼で警戒しあった。",
+   "easy": [
+    "Kyojo was in a bad mood all morning.",
+    "Of course, he did not act angry, and he did not raise his voice.",
+    "But they could see from the way he looked that he was unhappy and easily upset.",
+    "From the time Kyojo looked at the patients until he finished writing the papers for the medicines, Hantayu and Noboru were always with him.",
+    "Whenever something happened, the two of them warned each other with their eyes."
+   ],
+   "mid": [
+    "Kyojo was in a bad mood all morning.",
+    "Of course he gave no sign of being angry, nor did he raise his voice, but it was clear from his manner that he was displeased and irritated.",
+    "From the examination of the resident patients until he finished writing the prescriptions, Hantayu and Noboru were at Kyojo's side the whole time, and whenever anything happened the two of them warned each other with their eyes."
+   ],
+   "adv": [
+    "All that morning Kyojo was out of humor.",
+    "He betrayed no sign of anger, to be sure, nor was his voice once raised; but it could be told from his bearing that he was displeased and on edge.",
+    "From the examination of the inmates to the writing of the last prescription, Hantayu and Noboru did not leave his side, and at every least incident the pair of them exchanged glances of warning."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "in a bad mood",
+      "t": "in a bad mood",
+      "n": "不機嫌な。"
+     },
+     {
+      "m": "warned",
+      "t": "warn",
+      "n": "警告する。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "irritated",
+      "t": "irritated",
+      "n": "いらいらした。"
+     },
+     {
+      "m": "prescriptions",
+      "t": "prescription",
+      "n": "処方箋。原文の「調剤書」。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "out of humor",
+      "t": "out of humor",
+      "n": "不機嫌な。"
+     },
+     {
+      "m": "bearing",
+      "t": "bearing",
+      "n": "ようす、態度。"
+     },
+     {
+      "m": "on edge",
+      "t": "on edge",
+      "n": "いらいらして。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "ja": "――なかなかいいようじゃないか。",
+   "easy": [
+    "\"This is quite good, isn't it?\""
+   ],
+   "mid": [
+    "This is really rather nice, isn't it?"
+   ],
+   "adv": [
+    "Why, we get along rather well."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "quite good",
+      "t": "quite ~",
+      "n": "なかなか〜。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "rather nice",
+      "t": "rather",
+      "n": "なかなか、かなり。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "get along",
+      "t": "get along",
+      "n": "うまくやっていく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は心の中でそう呟いた。森半太夫という人間が急にちかしく、また好ましく感じられだしたこと、しかもそれが少しも不自然でないことにおどろきを感じた。",
+   "easy": [
+    "Noboru said this in his heart.",
+    "Mori Hantayu had suddenly begun to feel close to him, and he had begun to like him.",
+    "And this did not feel strange at all.",
+    "That surprised him."
+   ],
+   "mid": [
+    "So Noboru murmured in his heart.",
+    "He felt surprised that the man called Mori Hantayu had suddenly begun to seem close and likable to him, and, moreover, that this wasn't in the least unnatural."
+   ],
+   "adv": [
+    "So Noboru murmured within himself.",
+    "It astonished him that Mori Hantayu should all at once have begun to seem near to him, and sympathetic, and, what was more, that there should be nothing in the least forced about it."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "feel close to",
+      "t": "feel close to ~",
+      "n": "〜に親しみを感じる、〜に近く感じられる。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "likable",
+      "t": "likable",
+      "n": "好ましい。"
+     },
+     {
+      "m": "moreover",
+      "t": "moreover",
+      "n": "しかも。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "sympathetic",
+      "t": "sympathetic",
+      "n": "好感のもてる。"
+     },
+     {
+      "m": "forced",
+      "t": "forced",
+      "n": "不自然な、むりな。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "――少なくとも津川より人間らしい。",
+   "easy": [
+    "\"At least he has more heart than Tsugawa.\""
+   ],
+   "mid": [
+    "At least he's more human than Tsugawa."
+   ],
+   "adv": [
+    "He is more of a human being than Tsugawa, at any rate."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "has more heart",
+      "t": "have heart",
+      "n": "人間味がある。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "human",
+      "t": "human",
+      "n": "人間らしい。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "at any rate",
+      "t": "at any rate",
+      "n": "少なくとも、とにかく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "津川玄三が「田舎者ですよ」と軽侮したことを思いだし、自分も同じような眼で見ていたことは忘れて、森にはまなぶところさえありそうだ、などと思うのであった。",
+   "easy": [
+    "He remembered how Tsugawa Genzo had looked down on Hantayu and said, \"He's just a man from the country.\"",
+    "Noboru had seen Hantayu in the same way, but he forgot that now.",
+    "He even thought, \"Maybe there is something I can learn from Mori.\""
+   ],
+   "mid": [
+    "He remembered that Tsugawa Genzo had said scornfully, \"He's a country bumpkin,\" and, forgetting that he himself had looked on Mori in just the same way, he even thought that there seemed to be something to learn from him."
+   ],
+   "adv": [
+    "He recalled Tsugawa Genzo's contemptuous \"He's a rustic, that one,\" and, oblivious that he had himself regarded the man with the very same eyes, went so far as to reflect that Mori might even have something to teach him."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "looked down on",
+      "t": "look down on ~",
+      "n": "〜を見下す。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "scornfully",
+      "t": "scornfully",
+      "n": "軽蔑して。"
+     },
+     {
+      "m": "country bumpkin",
+      "t": "country bumpkin",
+      "n": "田舎者。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "contemptuous",
+      "t": "contemptuous",
+      "n": "軽蔑した。"
+     },
+     {
+      "m": "rustic",
+      "t": "rustic",
+      "n": "田舎者。"
+     },
+     {
+      "m": "oblivious",
+      "t": "oblivious",
+      "n": "忘れて、気づかずに。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "調剤書が終ると、去定は外出の支度をしながら登を見た。",
+   "easy": [
+    "When the papers for the medicines were finished, Kyojo got ready to go out, and he looked at Noboru."
+   ],
+   "mid": [
+    "When the prescriptions were finished, Kyojo looked at Noboru while getting ready to go out."
+   ],
+   "adv": [
+    "The prescriptions done, Kyojo, as he made ready to go out, looked across at Noboru."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "got ready to",
+      "t": "get ready to ~",
+      "n": "〜する支度をする。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "getting ready to",
+      "t": "get ready to ~",
+      "n": "〜する支度をする。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "made ready to",
+      "t": "make ready to ~",
+      "n": "〜する支度をする。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「むじな長屋の佐八のぐあいはどうだ」",
+   "easy": [
+    "\"How is Sahachi of Badger Row?\""
+   ],
+   "mid": [
+    "\"How is Sahachi of Badger Row getting along?\""
+   ],
+   "adv": [
+    "\"How does Sahachi do, at Badger Row?\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "How is",
+      "t": "How is ~?",
+      "n": "〜のぐあいはどうか。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "getting along",
+      "t": "get along",
+      "n": "（病状などが）〜のぐあいである。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "How does Sahachi do",
+      "t": "How does ~ do?",
+      "n": "〜のぐあいはどうか（古風）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「べつに変りはないようです」",
+   "easy": [
+    "\"I don't think there is any change.\""
+   ],
+   "mid": [
+    "\"There doesn't seem to be any particular change.\""
+   ],
+   "adv": [
+    "\"There appears to be no particular change.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "change",
+      "t": "change",
+      "n": "変化。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "particular",
+      "t": "particular",
+      "n": "特別の。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "particular",
+      "t": "particular",
+      "n": "特別の。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "「では先に廻るところがあるからいっしょに来てくれ」",
+   "easy": [
+    "\"Then come with me.",
+    "There is another place I have to visit first.\""
+   ],
+   "mid": [
+    "\"Then come with me; there's a place I have to call at first.\""
+   ],
+   "adv": [
+    "\"Then come with me; I have another call to make first.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "first",
+      "t": "first",
+      "n": "先に。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "call at",
+      "t": "call at ~",
+      "n": "（場所に）立ち寄る。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "have another call to make",
+      "t": "make a call",
+      "n": "訪問する。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "半太夫と登は廊下へ出た。半太夫は調剤所へはいろうとして、登に振返りながら云った。",
+   "easy": [
+    "Hantayu and Noboru went out to the corridor.",
+    "Hantayu was going into the medicine room, but he looked back at Noboru and spoke."
+   ],
+   "mid": [
+    "Hantayu and Noboru went out into the corridor.",
+    "As he was about to enter the dispensary, Hantayu turned back to Noboru and spoke."
+   ],
+   "adv": [
+    "Hantayu and Noboru went out into the corridor.",
+    "On the point of entering the dispensary, Hantayu turned round to Noboru."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "corridor",
+      "t": "corridor",
+      "n": "廊下。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "dispensary",
+      "t": "dispensary",
+      "n": "調剤所。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "On the point of",
+      "t": "on the point of ~ing",
+      "n": "まさに〜しようとして。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "ja": "「気をつけろよ」",
+   "easy": [
+    "\"Be careful.\""
+   ],
+   "mid": [
+    "\"Watch yourself.\""
+   ],
+   "adv": [
+    "\"Have a care, now.\""
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "Be careful",
+      "t": "Be careful.",
+      "n": "気をつけろ。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "Watch yourself",
+      "t": "Watch yourself.",
+      "n": "気をつけろ。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "Have a care",
+      "t": "Have a care.",
+      "n": "気をつけろ（古風）。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  },
+  {
+   "ja": "登は微笑しながら頷いた。",
+   "easy": [
+    "Noboru smiled and nodded."
+   ],
+   "mid": [
+    "Noboru nodded, smiling."
+   ],
+   "adv": [
+    "Noboru, with a smile, nodded."
+   ],
+   "glossary": {
+    "easy": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ],
+    "mid": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ],
+    "adv": [
+     {
+      "m": "nodded",
+      "t": "nod",
+      "n": "うなずく。"
+     }
+    ]
+   },
+   "align": {
+    "easy": [
+     0
+    ],
+    "mid": [
+     0
+    ]
+   }
+  }
+ ]
+}
