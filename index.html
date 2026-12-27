@@ -390,7 +390,7 @@
 
   <main class="wrap">
     <h1 class="rtitle" id="rTitle"></h1>
-    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、その文が選択されます。下の<b>再生</b>でも始められます（文を選んでいないときは、しおりの文から）。<b>連続</b>をオフにすると1文ずつ止まり、<b>聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。文を選択している間は、上に<b>前の文／次の文・しおりを置く・理解できない・速さ</b>などのボタンが出ます（<b>✕ 閉じる</b>で隠れます）。左上の<b>‹</b>で章えらび、<b>家のボタン</b>でホームに戻ります。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かすか、上の<b>しおりを置く</b>で選択中の文に置きます。しおりの文や聞いている文がわからないときは<b>🤔 理解できない</b>を押すと、翌日からその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。語数は、音声で聞いた文は「聞いた語数」と「読んだ語数」の両方に、しおりを送った文は「読んだ語数」に、くり返すたびに数えて、レベルごとに<b>📊 学習記録</b>に記録します（復習で解いた問題の数も入ります）。しおりはレベルごとに記憶され、レベルを切り替えるとそのレベルのしおりの文に移ります（まだ読んでいないレベルでは最初の文）。文字の大きさは上の <b>A− / A+</b> で変えられます。<span class="wakenote" id="wakeNote"></span></p>
+    <p class="intro"><b>英文をタップ</b>するとその文から読み上げ、その文が選択されます。下の<b>再生</b>でも始められます（音声が止まっているときにしおりを動かすか<b>しおり</b>を押すと、しおりの文から）。<b>連続</b>をオフにすると1文ずつ止まり、<b>聞く</b>を押すと、画面を消して音声だけ聞けるモードになります。文を選択している間は、上に<b>前の文／次の文・しおりを置く・理解できない・速さ</b>などのボタンが出ます（<b>✕ 閉じる</b>で隠れます）。左上の<b>‹</b>で章えらび、<b>家のボタン</b>でホームに戻ります。<b>しおり🔖</b>は下の<b>◀ 戻す／送る ▶</b>で1文ずつ動かすか、上の<b>しおりを置く</b>で選択中の文に置きます。しおりの文や聞いている文がわからないときは<b>🤔 理解できない</b>を押すと、翌日からその文の問題が<b>🧩 復習</b>に出ます（全問正解で解除）。語数は、音声で聞いた文は「聞いた語数」と「読んだ語数」の両方に、しおりを送った文は「読んだ語数」に、くり返すたびに数えて、レベルごとに<b>📊 学習記録</b>に記録します（復習で解いた問題の数も入ります）。しおりはレベルごとに記憶され、レベルを切り替えるとそのレベルのしおりの文に移ります（まだ読んでいないレベルでは最初の文）。文字の大きさは上の <b>A− / A+</b> で変えられます。<span class="wakenote" id="wakeNote"></span></p>
     <div id="paras"></div>
     <div class="nextpart" id="nextPart" hidden></div>
     <footer id="src"></footer>
@@ -534,11 +534,17 @@ function bmMove(d) {
     else if (k > 0) setBm(k - 1, false);
     else return;
   }
+  selectBm();
   const nb = bmOf(story.id, level), [p, s] = map[bmIndex()] || [0, 0], note = $('#notice');
   note.innerHTML = `<span class="grow">🔖 ${nb.done ? '最後まで読みました。「読んだ本」に記録しました' : `しおり：段落${p + 1}・${s + 1}文目`}${n ? `（読んだ語数 +${n}語）` : ''}</span>`;
   note.hidden = false; clearTimeout(bmNoteTimer); bmNoteTimer = setTimeout(() => note.hidden = true, 2500);
   const e = sentEls[bmIndex()];
   if (e) { const r = e.getBoundingClientRect(); if (r.top < barBottom() + 8 || r.bottom > innerHeight - 90) { userScrollAt = Date.now(); scrollToSent(e, 40, true); } }
+}
+// While the audio is stopped, moving the bookmark or pressing しおり also selects its sentence, so 再生 reads it.
+function selectBm() {
+  const k = bmIndex(); if (k < 0 || !audio.paused || k === cur) return;
+  stopAt = null; countedIdx = -1; setCur(k, false); seekTo(T[k][0]);
 }
 // しおりを置く: put the bookmark on the selected sentence (counts no words).
 function bmHere() {
@@ -917,8 +923,8 @@ function playFrom(i) {
 function togglePlay() {
   if (!audio.paused) { pauseAudio(); return; }
   // Nothing selected: start from the bookmark, the sentence that is highlighted.
-  if (!listening && !speaking() && cur !== bmIndex()) { playFrom(bmIndex()); return; }
-  const t = audio.currentTime;
+  const t = audio.currentTime, k = bmIndex();
+  if (!listening && !speaking() && (cur !== k || t >= T[k][1])) { playFrom(k); return; }
   const inside = T[cur] && t >= T[cur][0] - 0.05 && t < T[cur][1];
   if (inside) { armStop(); audio.play().catch(() => {}); }
   else playFrom(t >= (T[cur]?.[1] ?? 0) && cur < T.length - 1 && !(cont || listening) ? cur + 1 : cur);
@@ -1088,7 +1094,7 @@ document.addEventListener('click', e => {
   if (t.closest('#bmFwd')) { bmMove(1); return; }
   if (t.closest('#bmBack')) { bmMove(-1); return; }
   if (t.closest('#unsel')) { pauseAudio('quiet'); setSpeaking(false); return; }
-  if (t.closest('#jBm')) { const k = bmIndex(); if (k >= 0) { userScrollAt = Date.now(); scrollToSent(sentEls[k], 40, true); } return; }
+  if (t.closest('#jBm')) { const k = bmIndex(); if (k >= 0) { selectBm(); userScrollAt = Date.now(); scrollToSent(sentEls[k], 40, true); } return; }
   const tab = t.closest('.tabs button[data-lv]');
   if (tab && tab.dataset.lv !== level) {
     // Go to the new level's own bookmark (its first sentence when that level is not started yet).
