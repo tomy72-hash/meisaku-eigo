@@ -383,5 +383,170 @@
     ]
    }
   ]
+ },
+ "adv/39": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"It was thoroughly dilapidated: the eaves ... sagged, the roof tiles had slipped, and the ridges ... rose and fell in uneven waves.\" What does the part after the colon (:) do?",
+    "c": [
+     "It gives the reason why the building got old.",
+     "It gives examples of how bad the building looked.",
+     "It tells us what Tsugawa said about the building.",
+     "It tells us what happened to the building that day."
+    ],
+    "a": 1,
+    "why": [
+     "No. It does not say why. Broken tiles are not the cause. They are what we can see.",
+     "Yes. First comes the main idea, \"thoroughly dilapidated\". Then three details show it: the eaves, the tiles and the ridges.",
+     "No. Nobody is speaking here. The writer is describing what they saw.",
+     "No. These things happened slowly, over many years. They did not happen on that day."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"dilapidated\" mean?",
+    "c": [
+     "Very large and made of dark stone",
+     "Old, but clean and full of beauty",
+     "Old and in very bad condition",
+     "Empty, with nobody living in it"
+    ],
+    "a": 2,
+    "why": [
+     "No. The word is not about size or stone. The details after it are all about damage.",
+     "No. The building is old, but the roof is out of shape. This is not a beautiful picture.",
+     "Yes. You can guess it from the details: the eaves hang down, the tiles are out of place, and the roof line is not straight.",
+     "No. Soon they find a room full of people inside. The word is about the state of the building."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"The ridges of the two wings rose and fell in uneven waves.\" What is this a picture of?",
+    "c": [
+     "A roof line that goes up and down",
+     "A big bird that is moving its wings",
+     "Water that is running off the roof",
+     "A roof that is shaking in the wind"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. A \"ridge\" is the top line of a roof, and \"wings\" are the two sides of the building. The line should be straight, but it is not.",
+     "No. \"Wings\" here are parts of a building, to the left and right. There is no bird.",
+     "No. \"Waves\" only describes a shape here. Nothing is said about water on the roof.",
+     "No. \"Rose and fell\" describes the shape of the line. The roof is not moving."
+    ]
+   }
+  ]
+ },
+ "adv/44": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "\"We examine them all and dose them for nothing.\" What does this mean?",
+    "c": [
+     "We check them and give them medicine, but it does not help.",
+     "We check them, but we do not give them any medicine at all.",
+     "We check them and give them medicine that costs very little.",
+     "We check them and give them medicine, and they do not pay."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"For nothing\" can mean \"without any result\". But this is a free clinic, so here it is about money.",
+     "No. \"Dose\" is a verb here. It means \"give medicine to\". So they do give medicine.",
+     "No. \"For nothing\" is not \"for a little\". The patients do not pay at all.",
+     "Yes. \"Dose them\" means \"give them medicine\", and \"for nothing\" here means \"free\"."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"... people who'd be better off dead than alive.\" What does \"'d\" stand for, and what does the phrase say?",
+    "c": [
+     "\"Would\": death would be better for them than life.",
+     "\"Had\": they had a better life before they were ill.",
+     "\"Would\": they would get better if they stayed alive.",
+     "\"Had\": they had died, but the doctors saved them."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Would be better off\" means \"would be in a better state\". He is comparing two states, dead and alive.",
+     "No. \"Had\" does not go with \"be\". And he is not talking about their life in the past.",
+     "No. \"Better off\" does not mean \"healthy again\". And \"dead\" comes first, as the better choice.",
+     "No. These people are alive and waiting to be seen. \"Dead\" is only an idea in his words."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What do these words show about Tsugawa?",
+    "c": [
+     "He feels deep pity and wants to help them more.",
+     "He is proud that the clinic helps so many people.",
+     "He looks down on the patients and has no pity for them.",
+     "He is afraid that all of the patients will soon die."
+    ],
+    "a": 2,
+    "why": [
+     "No. If he felt pity, he would not make such a sour face. He is only complaining about them.",
+     "No. He does say that everything is free, but he says it as if it were a waste.",
+     "Yes. He says that they would be better dead, and he brushes the smell away from his nose. These are cruel words for a doctor.",
+     "No. He does not worry about their lives. He says that it would even be better if they were dead."
+    ]
+   }
+  ]
+ },
+ "adv/53": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"... an old man who sat with his back to them.\" Who are \"them\"?",
+    "c": [
+     "The window and the drawers",
+     "Noboru and Tsugawa",
+     "The patients in the waiting area",
+     "His broad back and his grey hair"
+    ],
+    "a": 1,
+    "why": [
+     "No. We could say this about things, but he is turned away from the people who have come in.",
+     "Yes. The two men have just opened the door. They see the old man from behind, because he is facing the other way.",
+     "No. The patients are in another part of the building. Only two men have come to this room.",
+     "No. These are parts of the old man himself. He cannot sit with his back to his own back."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"that light picked out\" the man's back and hair mean?",
+    "c": [
+     "The light chose the man because he was important.",
+     "The light made the man's back and hair feel warm.",
+     "The light was so strong that they could not see him.",
+     "The light made them stand out clearly to the eye."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Pick out\" can mean \"choose\", but light cannot choose. Here it is about what we can see.",
+     "No. It is a \"cold light\" from the north. The sentence is about seeing, not about feeling warm.",
+     "No. It is the opposite. The light helps them to see his back and hair.",
+     "Yes. When light \"picks out\" something, it falls on it and makes it easy to see against the rest."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer show us only the old man's back and hair at first?",
+    "c": [
+     "To make us wonder what kind of man he is",
+     "To tell us that he is ill and too weak to move",
+     "To tell us that he is hiding his face in fear",
+     "To make us think that he is not a real person"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. We feel that he is strong, but we cannot see his face yet. When he turns around later, we look at him with more interest.",
+     "No. His back is \"broad\" and \"powerful\". This does not look like a weak man.",
+     "No. He is not afraid. He is writing something at his desk and does not stop for them.",
+     "No. Tsugawa has already whispered, \"That's Red Beard.\" We know that a real man is there."
+    ]
+   }
+  ]
  }
 }

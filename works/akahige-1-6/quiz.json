@@ -1,0 +1,112 @@
+{
+ "easy/37": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"... even the late trees and plants had long new shoots, and the early ones had flowers.\" What does \"the early ones\" mean?",
+    "c": [
+     "The flowers that opened in the morning",
+     "The people who came to the garden first",
+     "The trees and plants that grow early in the year",
+     "The cherry trees that are near the clinic"
+    ],
+    "a": 2,
+    "why": [
+     "No. \"Early\" is not about the time of day here. It is about the time of year.",
+     "No. There are no people in this sentence. \"Ones\" takes the place of a word used just before.",
+     "Yes. \"Ones\" stands for \"trees and plants\". Some start to grow early in spring, and some start late.",
+     "No. The cherry trees were in the sentence before. This one is about the trees and plants in the medicine garden."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does the writer say \"even the late trees\"?",
+    "c": [
+     "Because we would not expect them to have shoots yet",
+     "Because they are taller than all the other trees",
+     "Because they are the only trees with new shoots",
+     "Because they are dead and will not grow again"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Late plants are slow to start. If \"even\" they have long shoots, then everything in the garden is growing.",
+     "No. The sentence does not compare how tall they are. \"Late\" is about when they begin to grow.",
+     "No. \"Even\" does not mean \"only\". It means that the others are growing, and these are growing, too.",
+     "No. They have \"long new shoots\", so they are alive. \"Late\" here does not mean \"dead\"."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What are \"shoots\" here?",
+    "c": [
+     "Small holes that insects make in the leaves",
+     "Pictures that someone takes of the garden",
+     "Old branches that workers have cut off",
+     "Young stems that have just begun to grow"
+    ],
+    "a": 3,
+    "why": [
+     "No. The writer is showing a garden full of life, not a garden with damage.",
+     "No. A \"photo shoot\" is a modern use of the word. Here plants \"have\" shoots, so they are parts of plants.",
+     "No. They are \"new\", not old. And they are still growing on the plants.",
+     "Yes. In spring, new parts come out of trees and plants. These are called \"shoots\"."
+    ]
+   }
+  ]
+ },
+ "easy/43": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"But as she said this, she coughed a little.\" What is \"this\"?",
+    "c": [
+     "That she had caught a cold some days before",
+     "That she was better and had planned to come",
+     "That he should not come to see her at night",
+     "That Dr. Kyojo was giving her some medicine"
+    ],
+    "a": 1,
+    "why": [
+     "No. She did say so, but that was a little earlier. \"This\" goes back to her last words.",
+     "Yes. These are the words just before \"But\". While she was saying them, she coughed.",
+     "No. She does not say this. Noboru is the one who asks why she did not come.",
+     "No. She says that later, after Noboru asks if she is taking medicine."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What is a \"hoarse\" voice?",
+    "c": [
+     "A rough voice that is hard to hear clearly",
+     "A loud voice, like the voice of a big animal",
+     "A sweet voice that makes people feel happy",
+     "An angry voice that makes people afraid"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. People often have a voice like this when they have a cold. A little later Noboru says, \"I can't hear you well.\"",
+     "No. \"Hoarse\" sounds the same as \"horse\", but it is a different word. It is about a rough, weak voice.",
+     "No. She has a cold and she is coughing. The writer is showing that she is not well.",
+     "No. She is not angry. She soon smiles at Noboru."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer start this sentence with \"But\"?",
+    "c": [
+     "Because Noboru does not want her to come at all",
+     "Because Osugi has changed her mind about coming",
+     "Because her cough and voice do not match her words",
+     "Because she coughs only to make him feel sorry"
+    ],
+    "a": 2,
+    "why": [
+     "No. He does want to see her. He asked her why she did not come. He only worries about her cold.",
+     "No. She has not changed her mind. Soon she says again, \"I'll come tonight.\"",
+     "Yes. She says she is better, but her body shows that she is still ill. \"But\" joins these two opposite things.",
+     "No. Nothing says that the cough is not real. She even tries to tell him that she is well."
+    ]
+   }
+  ]
+ }
+}

@@ -53,5 +53,280 @@
     ]
    }
   ]
+ },
+ "easy/67": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"To a man from the country, Noboru thought, a clinic ... probably looked shining and great.\" Who is the \"man from the country\"?",
+    "c": [
+     "Noboru",
+     "Hantayu",
+     "Tsugawa",
+     "Kyojo"
+    ],
+    "a": 1,
+    "why": [
+     "No. Noboru is the one who has this thought. His father is a doctor in the city of Edo.",
+     "Yes. The sentence before says that Hantayu is the son of a farmer in the Sagami area. Noboru is thinking about him.",
+     "No. Tsugawa only told Noboru about Hantayu's family. He is not the man in this thought.",
+     "No. Kyojo is the head doctor. He is one of the things that \"looked shining and great\"."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Which two things \"looked shining and great\"?",
+    "c": [
+     "The shogun and the country",
+     "The clinic and the government",
+     "Noboru and the head doctor",
+     "The clinic and its head doctor"
+    ],
+    "a": 3,
+    "why": [
+     "No. \"The shogun's government\" only tells us who runs the clinic. \"The country\" is where the man comes from.",
+     "No. The government is only part of the words that explain the clinic. Look for what comes after \"and\".",
+     "No. \"Noboru thought\" is put into the middle of the sentence. He is not one of the two things.",
+     "Yes. Take away the extra words and you get: \"A clinic and its head doctor probably looked shining and great.\""
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does this thought show about Noboru?",
+    "c": [
+     "He looks down on Hantayu for admiring Kyojo.",
+     "He wishes that he had grown up in the country.",
+     "He also feels that the clinic is a great place.",
+     "He wants to know more about Hantayu's family."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He thinks that only a man from the country would find this place great. Next he thinks, \"How silly.\"",
+     "No. He does not want to be like Hantayu. He thinks that Hantayu's way of seeing things is silly.",
+     "No. \"To a man from the country\" means that it looks great to Hantayu, not to Noboru.",
+     "No. He does not ask anything. In fact, he hardly speaks to Hantayu."
+    ]
+   }
+  ]
+ },
+ "easy/71": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"He did not tell even Osugi about that time.\" What does \"that time\" mean?",
+    "c": [
+     "The night when he first talked with Osugi",
+     "The day when Tsugawa left the clinic",
+     "The time when Hantayu said bitter things to him",
+     "The time when he hit Hantayu in the hallway"
+    ],
+    "a": 2,
+    "why": [
+     "No. Osugi was there that night, so he would not need to tell her about it.",
+     "No. That was a little earlier, and it is not a secret. \"That time\" is the thing the writer has just told us about.",
+     "Yes. Just before this, Hantayu spoke to him sharply in the hallway, and Noboru wanted to hit him.",
+     "No. He wanted to hit him, but he did not. \"It was all Noboru could do not to hit him.\""
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does the word \"even\" tell us here?",
+    "c": [
+     "Osugi is the person he would usually tell.",
+     "Osugi is the last person he would talk to.",
+     "He told other people, but he did not tell Osugi.",
+     "He told Osugi about it, but only a small part."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He tells Osugi his complaints and his secrets. If he did not tell her, then he told nobody.",
+     "No. It is the other way around. They are close, and he often talks to her. That is why this is a surprise.",
+     "No. \"Not even Osugi\" means nobody at all, not \"everybody but Osugi\".",
+     "No. \"Did not tell\" means that he said nothing about it to her."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why did Noboru probably keep this to himself?",
+    "c": [
+     "He had already forgotten what was said.",
+     "He had promised Hantayu to say nothing.",
+     "He thought that Osugi did not know Hantayu.",
+     "He was hurt and did not like to say so."
+    ],
+    "a": 3,
+    "why": [
+     "No. He was so angry that he wanted to hit Hantayu. People do not soon forget something like that.",
+     "No. There is no promise in the story. Hantayu only told him to think about it well.",
+     "No. She does know him. She sometimes says good things about him.",
+     "Yes. The words were sharp, and he could not answer them. It is hard to talk about such a time, even with someone close."
+    ]
+   }
+  ]
+ },
+ "easy/73": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"... and Osugi sometimes said good things about him, too.\" Who is \"him\"?",
+    "c": [
+     "Noboru",
+     "Hantayu",
+     "Kyojo",
+     "Tsugawa"
+    ],
+    "a": 1,
+    "why": [
+     "No. Noboru is the one who hears these good things. The writer is describing another man here.",
+     "Yes. The sentence before says, \"Hantayu was honest and serious.\" This sentence goes on about the same man.",
+     "No. Many patients disliked Kyojo because he was rough. And his name is not in the lines just before this.",
+     "No. Osugi does not like Tsugawa. Later she says that he was \"the worst\"."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What does \"too\" add in this sentence?",
+    "c": [
+     "Osugi said good things about other men as well.",
+     "Osugi said good things too many times.",
+     "Osugi, like the others, thought well of him.",
+     "Osugi was one of the patients at the clinic."
+    ],
+    "a": 2,
+    "why": [
+     "No. The sentence is about one man only. \"Too\" is not about other men.",
+     "No. \"Too many\" has a different \"too\". Also, the writer says \"sometimes\", not \"often\".",
+     "Yes. First we hear that the people at the clinic and the patients liked him. Osugi is added to this group.",
+     "No. Osugi is not a patient. She takes care of Yumi."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Noboru does not like Hantayu. Why does the writer tell us this about Hantayu here?",
+    "c": [
+     "To show that Noboru's view of him is not the only one",
+     "To show that Hantayu lies to everybody but Noboru",
+     "To show that Noboru and Hantayu are now good friends",
+     "To show that Osugi is in love with Hantayu"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Noboru is angry with him, but other people like him. So the reader can see that Hantayu may be a good man.",
+     "No. The writer calls him \"honest and serious\". Nothing here says that he lies.",
+     "No. They are not friends. Later, when Osugi talks about Hantayu, Noboru tells her to stop.",
+     "No. She only \"sometimes said good things\". The girl who loves him is Oyuki, who works in the kitchen."
+    ]
+   }
+  ]
+ },
+ "easy/79": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Dr. Mori is serious and proper, and that's fine.\" What does \"that\" mean?",
+    "c": [
+     "That Oyuki is in love with him",
+     "That Dr. Mori works at the clinic",
+     "That Osugi feels sorry for Oyuki",
+     "That he is serious and proper"
+    ],
+    "a": 3,
+    "why": [
+     "No. Oyuki's love is what makes Osugi feel sorry. \"That\" goes back to the words just before it.",
+     "No. This sentence does not talk about his work. Look at the first half of the sentence.",
+     "No. She does feel sorry, but she would not call that \"fine\". \"That\" is about Dr. Mori.",
+     "Yes. \"That\" means the whole idea in the first half. Osugi says that being this kind of man is a good thing."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"proper\" say about Dr. Mori here?",
+    "c": [
+     "He wears fine clothes and looks rich.",
+     "He follows the rules and behaves correctly.",
+     "He is the real doctor, and the others are not.",
+     "He is cold to everyone because he is proud."
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Proper\" is about how he acts. Also, the doctors at the clinic all wear the same simple clothes.",
+     "Yes. A \"proper\" man does what people think is right. With women, too, he is careful.",
+     "No. \"Proper\" can sometimes mean \"real\", but here it is next to \"serious\" and tells us about his character.",
+     "No. The people at the clinic and the patients like him. Osugi is saying something good here."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "The next sentence starts with \"But\". Why does Osugi first say \"that's fine\"?",
+    "c": [
+     "She wants to end the talk about Dr. Mori there.",
+     "She thinks that Oyuki is wrong to love him.",
+     "She sees his good side before she complains about him.",
+     "She wants Noboru to become more like Dr. Mori."
+    ],
+    "a": 2,
+    "why": [
+     "No. She does not stop. Right after this she says how she feels when she thinks of Oyuki.",
+     "No. She feels sorry for Oyuki. She does not say that Oyuki is wrong.",
+     "Yes. She is being fair. He is a good man, but he keeps away from Oyuki, and so she begins to hate him.",
+     "No. She is talking about Oyuki and Dr. Mori, not about how Noboru should be."
+    ]
+   }
+  ]
+ },
+ "easy/91": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"In a trash heap like this?\" This is not a full sentence. What is the full idea?",
+    "c": [
+     "Should I use my skills in a trash heap like this?",
+     "Did you find my notes in a trash heap like this?",
+     "Do you and Yumi live in a trash heap like this?",
+     "Did Red Beard learn in a trash heap like this?"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Osugi has just asked, \"Then why don't you really use them?\" \"Them\" is his ways to examine and treat people. He answers her with a question.",
+     "No. Nobody is talking about his notes. His words answer Osugi's question about why he does not use what he knows.",
+     "No. He is not asking about Osugi's house. He is explaining why he does not work as a doctor here.",
+     "No. He did talk about Red Beard, but Osugi's question is about Noboru himself."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does he call \"a trash heap\"?",
+    "c": [
+     "The place where the kitchen throws old food",
+     "The bench where he and Osugi are sitting",
+     "The clinic and everything about it",
+     "The old medicine that Red Beard uses"
+    ],
+    "a": 2,
+    "why": [
+     "No. They are on their usual bench. He is not talking about a real pile of trash.",
+     "No. \"Like this\" is about the whole place where he would have to work, not about the bench.",
+     "Yes. He uses the words to insult the clinic. Next he calls it \"a charity hospital\" and \"a place like this\".",
+     "No. He does think he knows more than Red Beard. But \"in\" shows that he is talking about a place."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does he answer with a question and wave his hand?",
+    "c": [
+     "He does not know the answer and wants her to tell him.",
+     "He is saying goodbye to her and is going to leave.",
+     "He wants her to look at some trash on the ground.",
+     "He thinks that the idea is too silly to think about."
+    ],
+    "a": 3,
+    "why": [
+     "No. He knows his own answer very well. He gives it in the next lines.",
+     "No. He does not leave. He goes on talking about why he will not work there.",
+     "No. There is no real trash here. The words are about the clinic.",
+     "Yes. It is not a real question. It means \"Of course not!\" The wave of the hand pushes the idea away."
+    ]
+   }
+  ]
  }
 }
