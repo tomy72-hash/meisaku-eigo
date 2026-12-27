@@ -1,0 +1,57 @@
+{
+ "easy/13": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"They shared the work of internal medicine, surgery, and women's medicine.\" Who are \"they\"?",
+    "c": [
+     "The regular doctors of the clinic",
+     "Only the two doctors named Ida",
+     "Noboru and the other student doctor",
+     "The Ogawa family and the yoriki"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The two sentences before this give their names: Niide Kyojo, and under him Yoshioka, the two Idas, Hashimoto and others.",
+     "No. The two Idas are part of the group, but there are more names. The writer talks about only the Idas in the next sentence.",
+     "No. The student doctors come later in this part. The names just before \"they\" are regular doctors.",
+     "No. They did the money work and other office work. They were not doing medicine."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"shared the work\" mean here?",
+    "c": [
+     "All of them did the same work together.",
+     "They told each other about their work.",
+     "They divided the work among themselves.",
+     "They gave their work to the students."
+    ],
+    "a": 2,
+    "why": [
+     "No. There are three kinds of medicine in the list. \"Share\" here means that the work was cut into parts.",
+     "No. You can \"share\" news or ideas by talking. But here they share work, so it is about who does what.",
+     "Yes. Each doctor took a part: internal medicine, surgery, or women's medicine. Together they did all of it.",
+     "No. This sentence does not say so. It tells us how the regular doctors divided the fields."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What is the difference between \"internal medicine\" and \"surgery\"?",
+    "c": [
+     "Internal medicine is for people who live in the clinic, and surgery is for visitors.",
+     "Internal medicine treats illness inside the body, and surgery treats by cutting or by hand.",
+     "Internal medicine is only for men, and surgery is for both men and women.",
+     "Internal medicine is medicine from Japan, and surgery is medicine from other countries."
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Internal\" means inside the body, not inside the clinic.",
+     "Yes. A doctor of internal medicine often uses drugs. A surgeon treats things like injuries, and may cut the body.",
+     "No. Only \"women's medicine\" in the list is for one group. The other two are for everyone.",
+     "No. \"Internal\" is not about a country. It is about the inside of the body."
+    ]
+   }
+  ]
+ }
+}

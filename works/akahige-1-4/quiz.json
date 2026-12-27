@@ -1,0 +1,222 @@
+{
+ "easy/25": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"If that happened with the young lady, then Dr. Amano should try to make up for it.\" What is \"that\"?",
+    "c": [
+     "Noboru and Osugi began to meet in secret.",
+     "Yumi became ill and attacked some men.",
+     "Chigusa did not wait for Noboru to come back.",
+     "Dr. Amano's daughter was put in the clinic."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"The young lady\" is not Osugi. Osugi is the one who is speaking here.",
+     "No. Yumi is a different young woman. Dr. Amano has nothing to do with her illness.",
+     "Yes. Noboru has told Osugi about Chigusa. She is Dr. Amano's daughter, and she did not wait while he was in Nagasaki.",
+     "No. Noboru is the one who was put in the clinic, not Dr. Amano's daughter."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"make up for it\" mean here?",
+    "c": [
+     "Do good because a wrong was done",
+     "Make a story that is not true",
+     "Become friends again after a fight",
+     "Decide what to do about it later"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Noboru was hurt by Dr. Amano's family. So Osugi thinks Dr. Amano should do something good for him in return.",
+     "No. \"Make up a story\" has that meaning. But \"make up for\" something is different: it means to put a wrong right.",
+     "No. That is \"make up with\" a person. Here the word is \"for\", and \"it\" is the thing that happened.",
+     "No. That is \"make up your mind\". This phrase is about putting a wrong right."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Noboru thinks that he was sent to the clinic by a dirty plan. Why does Osugi say this to him?",
+    "c": [
+     "To agree that Dr. Amano made the plan to hurt him",
+     "To tell him to go and marry the young lady",
+     "To say that Noboru did something wrong to Dr. Amano",
+     "To show him that his idea does not make sense to her"
+    ],
+    "a": 3,
+    "why": [
+     "No. She does not agree with Noboru. She has just said that the two matters are not connected.",
+     "No. She says nothing about marrying. She talks about what Dr. Amano should do for Noboru.",
+     "No. It is the other way around. She thinks Dr. Amano should do something for Noboru.",
+     "Yes. If Dr. Amano's family hurt Noboru, he should be kind to him, not send him to a place he hates. So she thinks there is another reason."
+    ]
+   }
+  ]
+ },
+ "easy/39": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"She said that she had cleaned up after Yumi's rice porridge.\" Which happened first?",
+    "c": [
+     "She came to the bench.",
+     "She cleaned up.",
+     "She spoke to Noboru.",
+     "She saw Noboru drinking."
+    ],
+    "a": 1,
+    "why": [
+     "No. She came to the bench after her work. \"Had cleaned up\" goes back to an earlier time.",
+     "Yes. \"Had cleaned up\" is earlier than \"said\". She finished the work, came to the bench, and then told Noboru about it.",
+     "No. \"Said\" is the later action. \"Had cleaned up\" shows something that was already finished then.",
+     "No. She did the cleaning at the house, before she came out and found him."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"cleaned up after Yumi's rice porridge\" mean?",
+    "c": [
+     "She washed herself after she ate porridge.",
+     "She cooked rice porridge for Yumi to eat.",
+     "She cleaned the house and then ate porridge.",
+     "She put away the things from Yumi's meal."
+    ],
+    "a": 3,
+    "why": [
+     "No. It was Yumi's porridge, not Osugi's. And \"clean up\" here is about the dishes and the food.",
+     "No. Cooking comes before the meal. \"Cleaned up after\" is about the work when the meal is over.",
+     "No. The porridge came first and the cleaning came second. The sentence does not say that Osugi ate.",
+     "Yes. \"Clean up after\" something means to make things clean when it is finished. Osugi takes care of Yumi, so this is her job."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Osugi tells Noboru about her work and about Yumi's sleep. What does Noboru think it means?",
+    "c": [
+     "That she has time to stay with him for a while",
+     "That she is too tired to talk with him that night",
+     "That she wants him to come and help with Yumi",
+     "That she is angry because he does no work at all"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Her work is done, Yumi is in a deep sleep, and the door is locked. So Noboru thinks she does not have to hurry back.",
+     "No. She never says she is tired. They go on to have a long talk.",
+     "No. She does not ask for help. Yumi has taken her medicine and is asleep.",
+     "No. She is not angry here. She came because she felt that he might be there."
+    ]
+   }
+  ]
+ },
+ "easy/52": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Noboru drank from the gourd again.\" What does he drink?",
+    "c": [
+     "Water from the well",
+     "The sake he brought with him",
+     "The medicine Yumi takes",
+     "The juice of a fresh gourd"
+    ],
+    "a": 1,
+    "why": [
+     "No. The story has already told us what is in the gourd, and it is not water.",
+     "Yes. Earlier we read that he \"drank the sake he had brought in a gourd bottle\". A dried gourd can be used as a bottle.",
+     "No. Yumi took her medicine at the house. It is not in Noboru's gourd.",
+     "No. A gourd is a plant, but here it is a dry, empty one used as a bottle."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "After this sentence, someone says, \"For a long time, the doctor has said that he wants better doctors here.\" Who is speaking?",
+    "c": [
+     "Noboru, because his name comes just before the words",
+     "Kyojo, because he is the one who wants better doctors",
+     "Osugi, because she is still talking about Dr. Kyojo",
+     "Yumi, because she has been at the clinic a long time"
+    ],
+    "a": 2,
+    "why": [
+     "No. His name is there, but he is drinking. In the next lines, he answers these words.",
+     "No. Kyojo is not there. \"The doctor\" is Kyojo, and someone else is talking about him.",
+     "Yes. Just before, she said that Dr. Kyojo called Noboru here. Noboru only drinks and says nothing, so she goes on.",
+     "No. Yumi is asleep in the locked house. Only two people are at the bench."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Osugi has just said, \"But I think it was Dr. Kyojo who called you here.\" Why does the writer put Noboru's drinking here?",
+    "c": [
+     "To show that he does not answer her right away",
+     "To show that he is happy with what she said",
+     "To show that he did not hear what she said",
+     "To show that he wants her to drink with him"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He gives no \"yes\" or \"no\". He only drinks, and this makes a short silence before Osugi goes on.",
+     "No. He is full of complaints that night. When he speaks again, he does not agree with her.",
+     "No. He did hear her. Soon he answers, \"Then he would not call me.\"",
+     "No. He does not offer her any. He drinks alone."
+    ]
+   }
+  ]
+ },
+ "easy/96": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Osugi tried to take the gourd.\" Did she get it at this moment?",
+    "c": [
+     "Yes, and she drank from it.",
+     "Yes, and she gave it back.",
+     "No, because she changed her mind.",
+     "No, because Noboru stopped her."
+    ],
+    "a": 3,
+    "why": [
+     "No. She does not drink at all. She wants Noboru to stop drinking.",
+     "No. She takes it later and says she will give it back the next day. But at this moment she does not have it yet.",
+     "No. She did not give up. A little later she asks for the gourd again.",
+     "Yes. \"Tried to take\" means she wanted to, but it does not say she did. In the next lines, Noboru takes hold of her hand."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "How is \"tried to take\" different from \"tried taking\"?",
+    "c": [
+     "There is no difference in meaning here.",
+     "\"Tried to take\" means she made an effort to get it.",
+     "\"Tried to take\" means she took it as a test.",
+     "\"Tried to take\" means she took it many times."
+    ],
+    "a": 1,
+    "why": [
+     "No. They are close, but not the same. One is about a goal, and the other is about a test.",
+     "Yes. \"Try to do\" is about a goal that may be hard to reach. \"Try doing\" means to do something to see what happens.",
+     "No. That is closer to \"tried taking\". Osugi is not testing anything. She really wants the gourd.",
+     "No. \"Tried\" does not tell us how many times. It tells us that she made an effort."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does Osugi reach for the gourd?",
+    "c": [
+     "She wants to drink some of the sake herself.",
+     "She needs it to give Yumi her medicine.",
+     "She wants to stop him from drinking more.",
+     "She wants him to take hold of her hand."
+    ],
+    "a": 2,
+    "why": [
+     "No. She never asks for a drink. She has just said, \"Please stop now.\"",
+     "No. Yumi has already taken her medicine and is asleep.",
+     "Yes. She says \"Please stop now\" as she does it. She does not like it when he is drunk and says such things.",
+     "No. He does take her hand, but that was his action. Her words are about his drinking."
+    ]
+   }
+  ]
+ }
+}
