@@ -210,10 +210,13 @@
   .nextpart { display: flex; justify-content: center; margin: 8px 0 18px; }
   .nextpart .btn { min-height: 52px; font-size: 16px; padding: 0 20px; }
   .jumpbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; display: flex; justify-content: center; gap: 8px;
-    background: var(--card); border-top: 1px solid var(--line); box-shadow: 0 -2px 10px rgba(0,0,0,.06);
+    background: var(--bg); border-top: 2px solid var(--line);
     padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); }
+  /* the text fades out above the bar instead of being cut in the middle of a line */
+  .jumpbar::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(100% + 2px); height: 32px;
+    background: linear-gradient(to top, var(--bg), transparent); pointer-events: none; }
   .jumpbar button { flex: 1; max-width: 190px; min-height: 48px; border-radius: 12px; border: 1px solid var(--line);
-    background: var(--bg); color: var(--ink); font-size: 15px; cursor: pointer; padding: 0 6px; }
+    background: var(--card); color: var(--ink); font-size: 15px; cursor: pointer; padding: 0 6px; }
   .jumpbar button { display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
   .jumpbar .ic { font-size: 1.1em; line-height: 1; }
   .jumpbar button:disabled { opacity: .4; cursor: default; }
@@ -222,7 +225,7 @@
     .jumpbar button { flex-direction: column; gap: 2px; font-size: 12.5px; padding: 4px 2px; min-height: 52px; }
     .jumpbar .ic { font-size: 18px; }
   }
-  #reader main { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  #reader main { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
   /* Speech controls only while a sentence is selected */
   #reader:not(.speaking) .ctrls, #reader:not(.speaking) .speeds, #reader:not(.speaking) .posrow, #reader:not(.speaking) #fold { display: none; }
   #reader:not(.speaking) .s.cur { background: none; }
@@ -235,7 +238,9 @@
   .ls-hard[aria-pressed="true"] { border-color: #d9822b; color: #f0b070; }
   .jumpbar .bmb { color: var(--accent); }
   .lbl-s { display: none; }
-  @media (max-width: 520px) { .lbl-l { display: none; } .lbl-s { display: inline; } .jumpbar button { font-size: 12px; } .jumpbar .sep { margin: 4px 0; } }
+  @media (max-width: 820px) { .lbl-l { display: none; } .lbl-s { display: inline; } }   /* the long labels do not fit the buttons */
+  @media (max-width: 520px) { .jumpbar button { font-size: 12px; } .jumpbar .sep { margin: 4px 0; } }
+  @media (min-width: 521px) and (max-height: 760px) { .jumpbar button { min-height: 40px; } }   /* low windows: leave more room for the text */
   /* ---------- 学習記録 ---------- */
   .statbtn { margin-top: 14px; background: var(--card); }
   .st-head { display: flex; align-items: center; gap: 12px; margin: 16px 0 8px; }
@@ -575,7 +580,7 @@ function bmMove(d) {
   note.innerHTML = `<span class="grow">🔖 ${nb.done ? finishedText() : `しおり：段落${p + 1}・${s + 1}文目`}${n ? `（読んだ語数 +${n}語）` : ''}</span>`;
   note.hidden = false; clearTimeout(bmNoteTimer); bmNoteTimer = setTimeout(() => note.hidden = true, 2500);
   const e = sentEls[bmIndex()];
-  if (e) { const r = e.getBoundingClientRect(); if (r.top < barBottom() + 8 || r.bottom > innerHeight - 90) { userScrollAt = Date.now(); scrollToSent(e, 40, true); } }
+  if (e) { const r = e.getBoundingClientRect(); if (r.top < barBottom() + 8 || r.bottom > readBottom()) { userScrollAt = Date.now(); scrollToSent(e, 40, true); } }
 }
 // While the audio is stopped, moving the bookmark or pressing しおり also selects its sentence, so 再生 reads it.
 function selectBm() {
@@ -942,7 +947,7 @@ function scrollToSent(el, gap, smooth) {
 function autoScroll(el) {
   if (Date.now() - userScrollAt < 2500) return;   // the reader just scrolled: give them a moment
   const r = el.getBoundingClientRect(), top = $('#pbar').getBoundingClientRect().bottom;
-  if (r.top < top + 8 || r.bottom > innerHeight - 90) scrollToSent(el, 80, true);
+  if (r.top < top + 8 || r.bottom > readBottom()) scrollToSent(el, 80, true);
 }
 function seekTo(t) {
   const go = () => { try { audio.currentTime = t; } catch {} };
@@ -1101,6 +1106,7 @@ for (const ev of ['wheel', 'touchmove']) addEventListener(ev, () => {
 }, { passive: true });
 
 const barBottom = () => $('#pbar').getBoundingClientRect().bottom;
+const readBottom = () => $('.jumpbar').getBoundingClientRect().top - 32;   // text below this is faded out or behind the bottom bar
 
 document.addEventListener('click', e => {
   if (!wakeLock && !listening && !$('#reader').hidden) updateWake();   // some browsers allow it only after a tap
