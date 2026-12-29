@@ -299,6 +299,10 @@
   .revbtn { margin-left: 8px; }
   .revbtn .badge { display: inline-block; min-width: 1.6em; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: #d9822b; color: #fff; font-size: 13px; text-align: center; }
   .rv-list { display: grid; gap: 8px; }
+  .rv-ch summary .badge { margin-left: auto; min-width: 1.9em; padding: 2px 8px; border-radius: 999px; background: #d9822b; color: #fff; font-size: 14px; font-weight: 700; text-align: center; }
+  .rv-ch summary:has(.badge)::after { margin-left: 0; }
+  .rv-in { padding: 4px 12px 14px; border-top: 1px solid var(--line); }
+  .rv-h3 { font-size: 15px; margin: 12px 2px 6px; }
   .rv-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; display: grid; gap: 6px; }
   .rv-meta { font-size: 13px; color: var(--muted); }
   .rv-meta b { color: var(--ink); }
@@ -1241,34 +1245,49 @@ function showReview() {
   pauseAudio('quiet');
   $('#library').hidden = true; $('#reader').hidden = true; $('#stats').hidden = true; $('#review').hidden = false;
   document.title = '復習 — 名作で英語';
-  qz = null; renderReview(); scrollTo(0, 0); updateWake();
+  qz = null; rvOpen.clear(); renderReview(); scrollTo(0, 0); updateWake();
 }
 const workName = id => { const w = works.find(x => x.id === id); return w ? `${w.title} ${w.part || ''}` : id; };
 let qz = null;   // the quiz being answered
+// The review list shows chapters only; a chapter's sentences appear when it is tapped.
+const rvOpen = new Set();   // ids of the chapters opened, kept while answering and re-rendering
 async function renderReview() {
   const { list, cleared } = await hardItems();
   if (qz) return;
   const ready = list.filter(h => h.ready), later = list.filter(h => h.quiz && !h.ready), wait = list.filter(h => !h.quiz);
-  const item = (h, acts) => `<div class="rv-item"><div class="rv-meta"><b>${esc(workName(h.id))}</b>　${esc(LV_NAME[h.lv] || '')}${h.tries ? `　${h.tries}回目の復習` : ''}</div>
+  const item = (h, acts) => `<div class="rv-item"><div class="rv-meta"><b>${esc(LV_NAME[h.lv] || '')}</b>${h.tries ? `　${h.tries}回目の復習` : ''}</div>
     <div class="rv-en">${esc(h.text)}</div><div class="rv-acts">${acts}<button class="linkbtn" data-unhard="${esc(h.key)}">印を外す</button></div></div>`;
   const ws = store.json('quizStats') || {};
   const weak = Object.keys(KIND).map(k => { const v = ws[k] || { ok: 0, ng: 0 }, n = v.ok + v.ng;
     return `<div>${{ structure: '構文', nuance: 'ニュアンス', intent: '意図' }[k]}<b>${n ? Math.round(v.ok * 100 / n) + '%' : '—'}</b>${n ? `${v.ok}/${n}問正解` : 'まだありません'}</div>`; }).join('');
+  const sect = (name, hs, acts) => hs.length ? `<h3 class="rv-h3">${name} <span class="st-sub">${hs.length}文</span></h3><div class="rv-list">${hs.map(h => item(h, acts(h))).join('')}</div>` : '';
+  const chapter = id => {
+    const of = a => a.filter(h => h.id === id), r = of(ready), w = of(wait), l = of(later), k = works.find(x => x.id === id);
+    const counts = [r.length && `今日の問題 ${r.length}文`, w.length && `問題待ち ${w.length}文`, l.length && `これから ${l.length}文`].filter(Boolean).join('・');
+    return `<details class="ep rv-ch" data-rvch="${esc(id)}"${rvOpen.has(id) ? ' open' : ''}>
+      <summary><span class="ep-t"><small>${esc(k?.title || '')}</small><b>${esc(k?.part || k?.title || id)}</b><small>${counts}</small></span>${r.length ? `<span class="badge" aria-hidden="true">${r.length}</span>` : ''}</summary>
+      <div class="rv-in">
+        ${sect('今日の問題', r, h => `<button class="btn primary" data-quiz="${esc(h.key)}">問題を解く（${h.quiz.qs.length}問）</button>`)}
+        ${sect('問題待ち', w, h => `<span class="rv-meta">${h.due <= dkey() ? '出題日になっています（問題待ち）' : `${mdLabel(h.due)}から出題予定`}</span>`)}
+        ${sect('これから出題', l, h => `<span class="rv-meta">${mdLabel(h.due)}から出題</span>`)}
+      </div></details>`;
+  };
+  const order = id => { const n = works.findIndex(w => w.id === id); return n < 0 ? 1e9 : n; };
+  const ids = [...new Set(list.map(h => h.id))].sort((a, b) => order(a) - order(b));
   $('#rvBody').innerHTML = `
-    <h2 class="st-h2">今日の問題 <span class="st-sub">${ready.length}文</span></h2>
-    ${ready.length ? `<div class="rv-list">${ready.map(h => item(h, `<button class="btn primary" data-quiz="${esc(h.key)}">問題を解く（${h.quiz.qs.length}問）</button>`)).join('')}</div>`
-      : '<p class="st-note" style="margin:6px 2px 0">今日出題する文はありません。</p>'}
-    <h2 class="st-h2">問題待ち <span class="st-sub">${wait.length}文</span></h2>
-    ${wait.length ? `<div class="rv-copy"><div>この文の問題はまだありません。下のボタンでコピーして、Claude Code のチャットに貼り付け、「問題を作って」と送ってください。問題ができると、アプリを開き直したときにここへ届きます。</div>
-      <div><button class="btn primary" id="copyReq">📋 問題作成用にコピー（${wait.length}文）</button> <span id="copyMsg" class="rv-meta"></span></div></div>
-      <div class="rv-list" style="margin-top:8px">${wait.map(h => item(h, `<span class="rv-meta">${h.due <= dkey() ? '出題日になっています（問題待ち）' : `${mdLabel(h.due)}から出題予定`}</span>`)).join('')}</div>`
-      : '<p class="st-note" style="margin:6px 2px 0">ありません。</p>'}
-    <h2 class="st-h2">これから出題 <span class="st-sub">${later.length}文</span></h2>
-    ${later.length ? `<div class="rv-list">${later.map(h => item(h, `<span class="rv-meta">${mdLabel(h.due)}から出題</span>`)).join('')}</div>` : '<p class="st-note" style="margin:6px 2px 0">ありません。</p>'}
+    <h2 class="st-h2">章ごとの復習 <span class="st-sub">今日の問題 ${ready.length}文</span></h2>
+    ${ids.length ? `<p class="st-note" style="margin:0 2px 8px">章をタップすると、その章の問題が表示されます。</p><div class="rv-list">${ids.map(chapter).join('')}</div>`
+      : '<p class="st-note" style="margin:6px 2px 0">「理解できない」の印を付けた文はありません。</p>'}
+    ${wait.length ? `<h2 class="st-h2">問題の作成を頼む <span class="st-sub">問題待ち ${wait.length}文</span></h2>
+    <div class="rv-copy"><div>問題待ちの文には、まだ問題がありません。下のボタンで全部の章の分をまとめてコピーして、Claude Code のチャットに貼り付け、「問題を作って」と送ってください。問題ができると、アプリを開き直したときにここへ届きます。</div>
+      <div><button class="btn primary" id="copyReq">📋 問題作成用にコピー（${wait.length}文）</button> <span id="copyMsg" class="rv-meta"></span></div></div>` : ''}
     <h2 class="st-h2">切り口ごとの正答率</h2>
     <div class="weak">${weak}</div>
     <p class="st-note">読書中はしおりの文の後ろ、音声を聞いているときは画面上（聞くモードでは下）の「🤔 理解できない」を押すと、翌日からここに問題が出ます。1つの英文を、構文（誰が何をしたか）・ニュアンス（言い換え）・意図（気持ちや次に起こること）の切り口で、やさしい英語の選択肢から選びます。全問正解で「理解できない」が外れ、間違えると翌日にもう一度出題します。これまでに解除した文：${cleared}文。記録はこの端末に保存されます。</p>`;
 }
+document.addEventListener('toggle', e => {   // 'toggle' does not bubble: listen in the capture phase
+  const id = e.target.dataset?.rvch; if (id) rvOpen[e.target.open ? 'add' : 'delete'](id);
+}, true);
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 async function startQuiz(key) {
   const { list } = await hardItems(), h = list.find(x => x.key === key);
@@ -1303,7 +1322,7 @@ function finishQuiz() {
   $('#rvBody').innerHTML = `<div class="qz-res">${okAll ? `🎉 <b>全問正解！</b>「理解できない」を解除しました。`
       : `${res.filter(Boolean).length} / ${qs.length}問正解。<b>${esc(miss.join('・'))}</b>の問題で間違えました。${mdLabel(addDays(HARD_DAYS))}にもう一度出題します。`}
     <div class="qz-target" style="margin-top:10px">${esc(h.text)}</div></div>
-    <div class="qz-foot"><a class="btn" href="#${esc(h.id)}">本文を開く</a><button class="btn primary" data-qback>復習の一覧へ</button></div>`;
+    <div class="qz-foot"><a class="btn" href="#${esc(h.id)}">本文を開く</a><button class="btn primary" data-qback="${esc(h.id)}">復習の一覧へ</button></div>`;
   qz = null; paintRevBtn();
 }
 let qAudio = null, qStop = 0;
@@ -1334,7 +1353,11 @@ document.addEventListener('click', async e => {
     paintQuiz(); return; }
   if (t.closest('[data-qnext]') && qz) { if (qz.n < qz.qs.length - 1) { qz.n++; qz.picked = null; paintQuiz(); scrollTo(0, 0); } else finishQuiz(); return; }
   if (t.closest('[data-qsay]')) { sayTarget(); return; }
-  if (t.closest('[data-qquit]') || t.closest('[data-qback]')) { qz = null; renderReview(); scrollTo(0, 0); return; }
+  const back = t.closest('[data-qquit]') || t.closest('[data-qback]');
+  if (back) {   // back to the list, at the chapter just worked on
+    const id = qz?.h.id || back.dataset.qback; qz = null; await renderReview();
+    const c = document.querySelector(`[data-rvch="${id}"]`); scrollTo(0, c ? Math.max(0, c.getBoundingClientRect().top + scrollY - 12) : 0); return;
+  }
   const un = t.closest('[data-unhard]');
   if (un) { const all = hardAll(); delete all[un.dataset.unhard]; store.set('hard', JSON.stringify(all)); renderReview(); return; }
   if (t.closest('#copyReq')) {
