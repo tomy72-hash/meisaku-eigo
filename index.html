@@ -288,6 +288,7 @@
   .bk { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
   .bk-t { font-size: 16px; } .bk-t b { font-size: 17px; }
   .bk-m { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .bk-going { font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
   .bk-lv { color: var(--accent); font-weight: 700; }
   @media (max-width: 600px) { .st-sum { grid-template-columns: minmax(0, 1fr); } .st-card { display: grid; grid-template-columns: 4em 1fr 1fr; gap: 0 10px; align-items: baseline; } .st-card h2 { margin: 0; } .st-card > :nth-child(4) { grid-column: 2 / -1; } .st th, .st td { padding: 8px 8px; } }
   @media (max-width: 600px) { .long { display: none; } }
@@ -507,7 +508,7 @@ function setBm(i, done) {
   store.set('bm-last', story.id);
   paintBm();
 }
-// 読んだ本: one record per chapter read to the end (the bookmark sent past its last sentence).
+// Chapters read to the end (the bookmark sent past the last sentence). 読んだ本 shows them by story: see booksRead.
 // finished = [{ id, title, part, author, level, words, at, day }]
 const finAll = () => store.json('finished') || [];
 function addFinished() {
@@ -520,6 +521,37 @@ function removeFinished() {   // 戻す right after finishing takes the record b
   const all = finAll();
   for (let i = all.length - 1; i >= 0; i--) if (all[i].id === story.id && all[i].level === level) { all.splice(i, 1); break; }
   store.set('finished', JSON.stringify(all));
+}
+// 読んだ本: one book per story (話), once every chapter of it has been read. A set of chapters all read at one
+// level makes a book of that level; otherwise chapters read at different levels together make one. Chapters
+// used for a book are not used again, so reading the story again makes another book.
+// Returns { books: [{ title, name, author, levels, words, at, day }], going: [{ title, name, read, total }] }
+function booksRead() {
+  const recs = finAll().slice().sort((a, b) => a.at - b.at), books = [], going = [];
+  for (const g of groups()) for (const e of episodes(g)) {
+    const ids = e.chapters.map(c => c.w.id);
+    let open = [];
+    const full = rs => ids.every(id => rs.some(x => x.id === id));
+    for (const x of recs) {
+      if (!ids.includes(x.id)) continue;
+      open.push(x);
+      const same = open.filter(y => y.level === x.level), set = full(same) ? same : full(open) ? open : null;
+      if (!set) continue;
+      const used = ids.map(id => set.findLast(y => y.id === id));
+      books.push({ title: g.title, name: e.name, author: g.author, levels: LEVELS.filter(lv => used.some(y => y.level === lv)),
+        words: used.reduce((n, y) => n + (y.words || 0), 0), at: x.at, day: x.day });
+      open = open.filter(y => !set.includes(y));
+    }
+    const read = ids.filter(id => open.some(y => y.id === id)).length;
+    if (read) going.push({ title: g.title, name: e.name, read, total: ids.length, at: open[open.length - 1].at });
+  }
+  return { books: books.sort((a, b) => a.at - b.at), going: going.sort((a, b) => b.at - a.at) };
+}
+const lvNames = b => b.levels.map(lv => LV_NAME[lv]).join('・');
+function finishedText() {   // the note after sending the bookmark past a chapter's last sentence
+  const { books, going } = booksRead(), last = finAll().at(-1), b = books.at(-1);
+  if (b && b.at === last?.at) return `「${esc(b.title)} ${esc(b.name)}」を読み終えました。「読んだ本」に記録しました`;
+  return `この章を読み終えました${going[0] ? `（${esc(going[0].name)}：${going[0].read}/${going[0].total}章）` : ''}`;
 }
 let bmNoteTimer = 0;
 function bmMove(d) {
@@ -540,7 +572,7 @@ function bmMove(d) {
   }
   selectBm();
   const nb = bmOf(story.id, level), [p, s] = map[bmIndex()] || [0, 0], note = $('#notice');
-  note.innerHTML = `<span class="grow">🔖 ${nb.done ? '最後まで読みました。「読んだ本」に記録しました' : `しおり：段落${p + 1}・${s + 1}文目`}${n ? `（読んだ語数 +${n}語）` : ''}</span>`;
+  note.innerHTML = `<span class="grow">🔖 ${nb.done ? finishedText() : `しおり：段落${p + 1}・${s + 1}文目`}${n ? `（読んだ語数 +${n}語）` : ''}</span>`;
   note.hidden = false; clearTimeout(bmNoteTimer); bmNoteTimer = setTimeout(() => note.hidden = true, 2500);
   const e = sentEls[bmIndex()];
   if (e) { const r = e.getBoundingClientRect(); if (r.top < barBottom() + 8 || r.bottom > innerHeight - 90) { userScrollAt = Date.now(); scrollToSent(e, 40, true); } }
@@ -1170,13 +1202,13 @@ function renderStats() {
       <td><b>${num(tot(b, 'l'))}</b><small>${byLv(b, 'l')}</small></td></tr>`).join('')}
     </tbody></table>
     ${renderBooks()}
-    <p class="st-note">聞いた語数：選択して音声を流した文の語数（連続再生で進んだ文も含む）。読んだ語数：聞いた文と、しおりを「送る」で進めた文の語数（直前に聞いた文を送ったときは二重に数えません）。同じ文でも、もう一度選択したり送ったりすると、そのたびに数えます。解いた問題（🧩）：復習で答えた問題の数。読んだ本：章の最後の文で「送る」を押した章（直後に「戻す」を押すと取り消し）。簡＝簡単、中＝中級、上＝上級。記録はこの端末に保存されます。</p>`;
+    <p class="st-note">聞いた語数：選択して音声を流した文の語数（連続再生で進んだ文も含む）。読んだ語数：聞いた文と、しおりを「送る」で進めた文の語数（直前に聞いた文を送ったときは二重に数えません）。同じ文でも、もう一度選択したり送ったりすると、そのたびに数えます。解いた問題（🧩）：復習で答えた問題の数。読んだ本：全部の章を読み終えた話。章は、最後の文で「送る」を押すと読み終えたことになります（直後に「戻す」を押すと取り消し）。簡＝簡単、中＝中級、上＝上級。記録はこの端末に保存されます。</p>`;
 }
 // Calendar: days with any reading, listening or review questions are marked; tap a day for its numbers.
 let calYM = null, calSel = null;
 const dayLabel = k => { const [y, m, d] = k.split('-').map(Number); return `${y}年${m}月${d}日（${DOW[new Date(y, m - 1, d).getDay()]}）`; };
 function renderCal() {
-  const all = store.json('stats') || {}, today = dkey(), fin = finAll();
+  const all = store.json('stats') || {}, today = dkey(), fin = booksRead().books;
   if (!calYM) { const n = new Date(); calYM = [n.getFullYear(), n.getMonth()]; }
   if (!calSel) calSel = today;
   const [y, m] = calYM, lead = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate();
@@ -1195,24 +1227,25 @@ function renderCal() {
     <div class="cal">
       <div class="cal-head"><button class="btn" data-calnav="-1" aria-label="前の月">‹</button><b>${y}年${m + 1}月</b><span class="cal-n">学習した日 ${active}日</span><button class="btn" data-calnav="1" aria-label="次の月">›</button></div>
       <div class="cal-grid">${[...'月火水木金土日'].map(w => `<span class="cw">${w}</span>`).join('')}${cells}</div>
-      <div class="cal-legend"><span><i class="mr"></i>読んだ</span><span><i class="ml"></i>聞いた</span><span><i class="mq"></i>問題を解いた</span><span><i class="mf">★</i>章を読了</span></div>
+      <div class="cal-legend"><span><i class="mr"></i>読んだ</span><span><i class="ml"></i>聞いた</span><span><i class="mq"></i>問題を解いた</span><span><i class="mf">★</i>話を読了</span></div>
     </div>
     <div class="st-day">
       <h3>${esc(dayLabel(calSel))}</h3>
       <div class="st-day-row"><div><div class="k">読んだ語数</div><div class="v">${num(tot(b, 'r'))}</div><div class="lv">${byLv(b, 'r')}</div></div>
       <div><div class="k">聞いた語数</div><div class="v">${num(tot(b, 'l'))}</div><div class="lv">${byLv(b, 'l')}</div></div>
       <div><div class="k">解いた問題</div><div class="v">${num(tot(b, 'q'))}<small>問</small></div><div class="lv">${qLine(b)}</div></div></div>
-      ${doneThat.length ? `<div class="lv" style="margin-top:6px">読み終えた章：${doneThat.map(x => `${esc(x.title)} ${esc(x.part)}（${esc(LV_NAME[x.level] || '')}・${num(x.words)}語）`).join('、')}</div>` : ''}
+      ${doneThat.length ? `<div class="lv" style="margin-top:6px">読み終えた話：${doneThat.map(x => `${esc(x.title)} ${esc(x.name)}（${esc(lvNames(x))}・${num(x.words)}語）`).join('、')}</div>` : ''}
     </div>`;
 }
 function renderBooks() {
-  const fin = finAll().slice().sort((a, b) => b.at - a.at), words = fin.reduce((n, x) => n + (x.words || 0), 0);
+  const { books, going } = booksRead(), fin = books.reverse(), words = fin.reduce((n, x) => n + (x.words || 0), 0);
   const day = t => { const d = new Date(t); return `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`; };
-  return `<h2 class="st-h2">読んだ本 <span class="st-sub">${fin.length}章・合計 ${num(words)}語</span></h2>
+  return `<h2 class="st-h2">読んだ本 <span class="st-sub">${fin.length}話・合計 ${num(words)}語</span></h2>
     ${fin.length ? `<div class="books">${fin.map(x => `<div class="bk">
-      <div class="bk-t"><b>${esc(x.title)}</b> ${esc(x.part)}</div>
-      <div class="bk-m">${esc(x.author)}　<span class="bk-lv">${esc(LV_NAME[x.level] || '')}</span>　${num(x.words)}語　${day(x.at)} 読了</div></div>`).join('')}</div>`
-      : '<p class="st-note" style="margin:6px 2px 0">章の最後の文で「送る ▶」を押すと、ここに記録されます。</p>'}`;
+      <div class="bk-t"><b>${esc(x.title)}</b> ${esc(x.name)}</div>
+      <div class="bk-m">${esc(x.author)}　<span class="bk-lv">${esc(lvNames(x))}</span>　${num(x.words)}語　${day(x.at)} 読了</div></div>`).join('')}</div>`
+      : '<p class="st-note" style="margin:6px 2px 0">話の全部の章を最後まで読むと、ここに記録されます。</p>'}
+    ${going.length ? `<div class="bk-going">読んでいる途中：${going.map(x => `${esc(x.title)} ${esc(x.name)}（${x.read}/${x.total}章）`).join('、')}</div>` : ''}`;
 }
 document.addEventListener('click', e => {
   const m = e.target.closest('[data-smode]');
