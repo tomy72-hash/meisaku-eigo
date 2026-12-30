@@ -218,5 +218,521 @@
     ]
    }
   ]
+ },
+ "easy/98": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"At that moment, they say, she stabs him hard with her hairpin.\" Which moment is it?",
+    "c": [
+     "When the man first comes to her room",
+     "When she begins to act as if she loves him",
+     "When he cannot think clearly or fight back",
+     "When he finds out what she wants to do"
+    ],
+    "a": 2,
+    "why": [
+     "No. That is an earlier step. More things happen before the attack.",
+     "No. That is the very first step. She waits for a better time to attack.",
+     "Yes. The sentence just before says that he \"loses his head completely and can't fight back\". \"That moment\" goes back to this.",
+     "No. The man does not know her plan. That is why she can attack him."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does Tsugawa add \"they say\"?",
+    "c": [
+     "He heard this from others and did not see it.",
+     "He thinks that the whole story is a lie.",
+     "He wants to tell us what Yumi and Osugi said.",
+     "He wants Noboru to say the same thing."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The story comes from the man who was saved. \"They say\" shows that Tsugawa is only passing it on.",
+     "No. \"They say\" does not mean that it is false. It only means that he heard it from other people.",
+     "No. \"They\" is not Yumi and Osugi. \"They say\" means \"people say\".",
+     "No. He is not asking Noboru to say anything. He is telling him a story."
+    ]
+   }
+  ]
+ },
+ "easy/144": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"When a wooden statue is carved badly, it is ugly.\" What does \"it\" mean, and who did the bad work?",
+    "c": [
+     "\"It\" is the wood, and the wood was bad from the start.",
+     "\"It\" is the knife, and the statue was cut by mistake.",
+     "\"It\" is the statue, and the statue did the bad work.",
+     "\"It\" is the statue, and the person who made it did."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Carved badly\" is about the work, not about the wood. \"It\" is the statue.",
+     "No. There is no knife in the sentence. \"It\" goes back to \"a wooden statue\".",
+     "No. A statue cannot carve itself. \"Is carved\" means that someone else did it.",
+     "Yes. \"Is carved\" hides the person who carves. The statue became ugly because of that person's work."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Noboru is thinking about Yumi. Why does he think of a statue?",
+    "c": [
+     "Yumi is as beautiful and as quiet as a statue.",
+     "Yumi did not choose to be made the way she is.",
+     "Yumi does not feel anything, just like wood.",
+     "Yumi can be fixed, just like a broken statue."
+    ],
+    "a": 1,
+    "why": [
+     "No. The statue in his thought is ugly, not beautiful. He is not thinking about her looks.",
+     "Yes. A statue does not choose its shape. In the same way, Yumi was born with her illness, so he thinks it is not her fault.",
+     "No. He is not thinking about feelings. He is thinking about whose fault it is.",
+     "No. The statue is not broken, and nobody fixes it. The idea is about fault, not about treatment."
+    ]
+   }
+  ]
+ },
+ "mid/19": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"monotonous\" mean here?",
+    "c": [
+     "Quiet and full of peace",
+     "Wide and open to the sky",
+     "Dull because all looks the same",
+     "Dirty because nobody works there"
+    ],
+    "a": 2,
+    "why": [
+     "No. The gardens may be quiet, but the word is not about sound or peace.",
+     "No. The gardens are big, but this word is not about size.",
+     "Yes. \"Mono-\" means \"one\". There is only one kind of view, with nothing to catch the eye.",
+     "No. Several gardeners are working there. The word is not about being dirty."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "How does the next sentence (\"Since it was winter, ...\") connect to this one?",
+    "c": [
+     "It explains why the gardens looked that way.",
+     "It gives an example of a more beautiful garden.",
+     "It says that the gardens were not really dull.",
+     "It tells us what the two men did next."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. It was winter and the plants were withered. So there were no colors or flowers to see.",
+     "No. It is about the same gardens. Withered plants do not make them more beautiful.",
+     "No. There is no \"but\". The withered plants make the picture even more dull.",
+     "No. The men start walking on the path a little later. The next sentence only describes the plants."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Just before this, the writer talks about a \"wide, open view to the west\". What is the effect of this short sentence?",
+    "c": [
+     "It makes us want to see more of that view.",
+     "It tells us that the view was monotonous, too.",
+     "It shows that Noboru does not like walking.",
+     "It brings us from a fine view to a plain place."
+    ],
+    "a": 3,
+    "why": [
+     "No. The writer leaves the view here. We now look at the gardens themselves.",
+     "No. The writer says that you could \"enjoy\" the view. Only the gardens are called monotonous.",
+     "No. The sentence is about the gardens. It says nothing about walking.",
+     "Yes. After a long sentence about a fine view, four words are enough to change the feeling."
+    ]
+   }
+  ]
+ },
+ "mid/20": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"... beside each straw frost cover stood a small sign with the name of the plant.\" What \"stood\" there?",
+    "c": [
+     "Each straw frost cover",
+     "A small sign",
+     "The name of the plant",
+     "One of the gardeners"
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Beside each straw frost cover\" only tells us where. It is not the subject.",
+     "Yes. The usual order is \"A small sign stood beside each cover\". Here the place comes first, and the subject comes after the verb.",
+     "No. The name is written on the sign. \"With the name of the plant\" only explains \"a small sign\".",
+     "No. The gardeners come in the next sentence. There is no person in this one."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"withered\" tell us about the plants?",
+    "c": [
+     "They were covered with white snow.",
+     "They had just begun to grow again.",
+     "They had been cut and taken away.",
+     "They had become dry and lost their life."
+    ],
+    "a": 3,
+    "why": [
+     "No. There is no snow in this scene. \"Withered\" is about the plants themselves.",
+     "No. It is winter, so they are not growing yet. \"Withered\" is the opposite idea.",
+     "No. The plants are still in the garden, and they have covers and signs.",
+     "Yes. Plants wither when it is too cold or too dry. They lose their color and look dead."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What are the \"straw frost covers\" for?",
+    "c": [
+     "To protect the plants from the cold",
+     "To keep the plants cold all winter",
+     "To hide the names of the plants",
+     "To stop people from walking there"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Frost can kill plants. Straw keeps the frost away, so the workers put it over them.",
+     "No. It is the other way around. The straw is there to keep the cold away.",
+     "No. The names are on signs that anyone can see beside the covers.",
+     "No. People walk on a path between the fields. The covers are for the plants."
+    ]
+   }
+  ]
+ },
+ "mid/33": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"I'll drop by your hut sometime soon.\" Who says this, and to whom?",
+    "c": [
+     "Gohei says it to Tsugawa.",
+     "Tsugawa says it to Noboru.",
+     "Tsugawa says it to Gohei.",
+     "Noboru says it to Gohei."
+    ],
+    "a": 2,
+    "why": [
+     "No. Gohei was speaking just before, but the speaker changes here. The hut is Gohei's.",
+     "No. Noboru has a room at the clinic, not a hut. Tsugawa is still talking with the old man.",
+     "Yes. The next line says, \"With these words, Tsugawa left the place.\" Gohei, the old gardener, has the hut.",
+     "No. Noboru has only learned the workers' names. He does not join this talk."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"drop by\" mean?",
+    "c": [
+     "Let something fall from the hand",
+     "Make a short and easy visit",
+     "Move into a place and live there",
+     "Walk past a place and not go in"
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Drop\" alone can mean this. But \"drop by\" a place has a different meaning.",
+     "Yes. You \"drop by\" a place in an easy, friendly way. \"Sometime soon\" also shows that no day is fixed.",
+     "No. He is going to leave the clinic at the end of the month. He only means a short visit.",
+     "No. \"Walk by\" can mean this. \"Drop by\" means that you do stop there."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does Tsugawa really want when he says this?",
+    "c": [
+     "To taste the wine that Gohei is making",
+     "To check whether Gohei is working hard",
+     "To see if the old man is in good health",
+     "To show Noboru how the gardeners live"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He has just said that he would \"like to have a taste\" before he leaves. The hut is where he can get it.",
+     "No. He does not ask about the garden work. All his questions are about the wine.",
+     "No. \"How is the 'Gohei' coming along?\" was about the wine, not about the old man's health.",
+     "No. He is thinking about the wine. He tells Noboru about it as soon as they walk away."
+    ]
+   }
+  ]
+ },
+ "mid/49": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"her looks were striking\" mean?",
+    "c": [
+     "She often looked at people in anger.",
+     "She looked as if she would hit someone.",
+     "She looked strange because of her illness.",
+     "She was so pretty that people noticed her."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Looks\" is not about looking at someone here. \"Her looks\" means her face and appearance.",
+     "No. \"Strike\" can mean \"hit\", but \"striking\" here means \"easy to notice\".",
+     "No. \"Striking\" is usually a good word for a person's looks. It does not mean that she looked ill.",
+     "Yes. \"Striking\" means that something catches your eye at once. Here it says that she was very pretty."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"... and her looks were striking, too.\" What does \"too\" add to?",
+    "c": [
+     "The other things we have learned about her",
+     "The looks of another girl in the story",
+     "The looks of the man she would marry",
+     "The idea that her name was also pretty"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. She is from a very rich family, and she is young. Her fine looks are one more thing.",
+     "No. No other girl is described here. \"Too\" adds one more fact about Yumi herself.",
+     "No. He comes later in the story, and we never hear about his looks here.",
+     "No. The writer only gives her name. Nobody says that the name is pretty."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does this sentence come just before \"She became ill at sixteen\"?",
+    "c": [
+     "To show that she became ill because she was pretty",
+     "To show that she was not really ill at all",
+     "To make her illness feel sadder and more shocking",
+     "To show that Tsugawa wants to marry her"
+    ],
+    "a": 2,
+    "why": [
+     "No. The writer does not say that. Her looks are not given as a cause.",
+     "No. She was really ill. The next lines tell us that it was madness.",
+     "Yes. She had money, youth and beauty. After that, the news of her illness hits us harder.",
+     "No. Nothing here says so. He is only telling Noboru what he knows about her."
+    ]
+   }
+  ]
+ },
+ "mid/54": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"And it's not just that she kills them; she seduces them ... before she does it.\" What is the speaker saying?",
+    "c": [
+     "She does not kill them; she only seduces them.",
+     "She kills them, and she also does something first.",
+     "It is not fair that she kills them in this way.",
+     "She has just killed them, a very short time ago."
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Not just\" does not mean \"not\". She does kill them, and there is more.",
+     "Yes. \"It's not just that A\" means \"A is true, but there is more to say\". The extra part is what she does before.",
+     "No. \"Just\" can mean \"fair\", but here \"not just\" means \"not only\".",
+     "No. \"Just\" can be about time, but not here. The men were killed some years ago."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"takes away their freedom to act\" mean here?",
+    "c": [
+     "She locks them in a room with a key.",
+     "She tells them that they must obey her.",
+     "She makes them unable to protect themselves.",
+     "She stops them from working at the shop."
+    ],
+    "a": 2,
+    "why": [
+     "No. Yumi is the one who lives in a locked house now. The men came to her room by themselves.",
+     "No. She does not give orders. She uses love to make them weak.",
+     "Yes. The men are so lost in love that they cannot resist. The next sentence explains this.",
+     "No. The words are not about their jobs. They are about what happens just before the attack."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "The writer adds that Tsugawa was \"licking his lips\". What does this suggest about him?",
+    "c": [
+     "He is enjoying the story in an ugly way.",
+     "He is thirsty after a long walk outside.",
+     "He is so afraid that his mouth is dry.",
+     "He is sad about the men who were killed."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. It is a terrible story, but he tells it as if it were something tasty. This makes him look bad.",
+     "No. He does not ask for a drink. The writer puts this action together with his words for a reason.",
+     "No. Nothing shows that he is afraid. He goes on and gives even more details.",
+     "No. He shows no pity for them. A sad person would not act like this."
+    ]
+   }
+  ]
+ },
+ "mid/64": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"dead men tell no tales\" mean here?",
+    "c": [
+     "The dead men were quiet people when they lived.",
+     "People should not say bad things about the dead.",
+     "Nobody knew that the two men had been killed.",
+     "The men who died could not say what really happened."
+    ],
+    "a": 3,
+    "why": [
+     "No. It is not about their character. It is about what they cannot do now.",
+     "No. That is a different idea. This saying is about what the dead cannot say.",
+     "No. People knew about the deaths. They did not know what had really happened.",
+     "Yes. Only they knew the truth, and they were dead. So nobody could say that the girl's side of it was wrong."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"On the surface, that was what had happened.\" What is \"that\"?",
+    "c": [
+     "The girl had called the men to her room to kill them.",
+     "The men had gone into her room to attack her.",
+     "The third man had run away with his life.",
+     "Her parents had built a new house for her."
+    ],
+    "a": 1,
+    "why": [
+     "No. This is the truth, and people learned it only later. \"On the surface\" means how it looked at first.",
+     "Yes. This is the story in the sentence before. It looked true from the outside, so people believed it.",
+     "No. That comes in the next sentence, after \"However\".",
+     "No. They did that later, after the truth was known."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does \"on the surface\" tell the reader to expect?",
+    "c": [
+     "The truth is different from how it looks.",
+     "The matter is small and not important.",
+     "The matter is finished and nothing follows.",
+     "The truth was seen by many of the workers."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The \"surface\" is only the outside. The next sentence starts with \"However\" and says that \"the truth became known\".",
+     "No. Two men were killed, so it is not a small matter.",
+     "No. It \"ended there\" for a time, but \"on the surface\" makes us feel that there is more under it.",
+     "No. Nobody saw what happened. That is why people believed the wrong story."
+    ]
+   }
+  ]
+ },
+ "mid/78": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"... Red Beard gives her a medicine he mixes specially for them.\" What does \"them\" mean?",
+    "c": [
+     "Osugi and the girl",
+     "The patients in the wards",
+     "The attacks she has",
+     "Her father and mother"
+    ],
+    "a": 2,
+    "why": [
+     "No. The medicine is for the girl only. Osugi just comes to get it.",
+     "No. Tsugawa is not talking about the other patients. The medicine is for this girl.",
+     "Yes. \"Them\" goes back to \"the attacks she has from time to time\". The medicine is made for those times.",
+     "No. Her parents are not in this part of the talk. They do not take the medicine."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What are \"attacks\" in this sentence?",
+    "c": [
+     "Times when her illness suddenly gets bad",
+     "Times when people come to hurt her",
+     "Times when she hurts Red Beard",
+     "Times when people speak badly of her"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. An \"attack\" of an illness comes suddenly and then passes. \"From time to time\" fits this meaning.",
+     "No. Nobody comes to hurt her. Osugi has the key and lets nobody in.",
+     "No. The story does not say that she hurts him. The word here is about her illness.",
+     "No. \"Attack\" can be about words, but medicine would not help with that."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Noboru asked, \"Is there any treatment for it?\" What does Tsugawa say is the bigger problem?",
+    "c": [
+     "How to pay for the treatment",
+     "How to make the medicine well",
+     "How to find a better doctor",
+     "What to do when the attacks come"
+    ],
+    "a": 3,
+    "why": [
+     "No. Her rich parents pay for everything. Tsugawa does not talk about money.",
+     "No. The medicine seems to work very well. It is not the problem.",
+     "No. He says nothing about another doctor. Red Beard takes care of her himself.",
+     "Yes. \"A rather than B\" puts A first. So the problem is the attacks (A) more than the treatment (B)."
+    ]
+   }
+  ]
+ },
+ "mid/90": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"No, I don't think she will.\" What are the missing words after \"will\"?",
+    "c": [
+     "get well",
+     "quit",
+     "come back",
+     "like it"
+    ],
+    "a": 1,
+    "why": [
+     "No. They are talking about Osugi, the servant, not about the ill girl.",
+     "Yes. Noboru has just said, \"She could quit, couldn't she?\" Tsugawa answers, \"I don't think she will (quit).\"",
+     "No. Osugi has not gone anywhere. She still works for the girl.",
+     "No. Nobody asked if she would like it. The question was about leaving the job."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "\"... perhaps I should call it affection rather than sympathy.\" What is he saying?",
+    "c": [
+     "Osugi feels sorry for her but does not like her.",
+     "Osugi feels nothing for her and only does her job.",
+     "Osugi has the same illness as her mistress.",
+     "Osugi does not just pity her; she truly loves her."
+    ],
+    "a": 3,
+    "why": [
+     "No. It is the other way around. He says that her feeling is warmer than only being sorry.",
+     "No. He says she feels it \"from the bottom of her heart\". So it is not only a job.",
+     "No. \"Sympathy\" does not mean having the same illness. He is talking about her feelings.",
+     "Yes. \"Sympathy\" is feeling sorry for someone. \"Affection\" is warm love. \"A rather than B\" means that A is the better word."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does Tsugawa talk about Osugi's feelings here?",
+    "c": [
+     "To explain why the girl is dangerous to her",
+     "To explain why Noboru should not meet her",
+     "To explain why she stays in such a hard job",
+     "To explain why he himself is going to leave"
+    ],
+    "a": 2,
+    "why": [
+     "No. He is not talking about danger in this answer. He is talking about why Osugi stays.",
+     "No. He does not tell Noboru to stay away from her.",
+     "Yes. Noboru thinks that a servant can just leave. Tsugawa says that she cares about the girl too much to do that.",
+     "No. He does talk about leaving a little later, but this sentence is about why Osugi will not leave."
+    ]
+   }
+  ]
  }
 }

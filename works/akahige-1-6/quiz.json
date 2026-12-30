@@ -108,5 +108,60 @@
     ]
    }
   ]
+ },
+ "easy/86": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"You do this so often that someone will find out soon, and I'll be in trouble.\" Who are \"you\" and \"I\"?",
+    "c": [
+     "\"You\" is Kichitaro, and \"I\" is Noboru.",
+     "\"You\" is Noboru, and \"I\" is Kichitaro.",
+     "\"You\" is Noboru, and \"I\" is Hantayu.",
+     "\"You\" is Osugi, and \"I\" is Kichitaro."
+    ],
+    "a": 1,
+    "why": [
+     "No. It is the other way around. These are the words that Kichitaro wanted to say.",
+     "Yes. Noboru sends Kichitaro to buy sake again and again. Kichitaro wants to say this to Noboru.",
+     "No. Hantayu was in the dining hall before this. He has nothing to do with buying the sake.",
+     "No. Osugi is not here now. Noboru is the one who gives the order."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Did Kichitaro really say these words to Noboru?",
+    "c": [
+     "Yes, he said them, but in a very quiet voice.",
+     "Yes, he said them, and so Noboru shouted.",
+     "No, he said them later to another worker.",
+     "No, the writer is guessing what he wanted to say."
+    ],
+    "a": 3,
+    "why": [
+     "No. The story does not talk about a quiet voice. It says that the words would not come out.",
+     "No. Noboru did shout, but not at these words. Kichitaro could not say them.",
+     "No. There is no other worker here. After this, he goes out to buy the sake.",
+     "Yes. \"He seemed to want to say\" is a guess. The next sentence says, \"But the words would not come out as he wished.\""
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "\"You do this so often that someone will find out soon.\" How do the two parts connect?",
+    "c": [
+     "The first part is the cause, and the second is the result.",
+     "The first part is the goal, and the second is the way to it.",
+     "The first part is the past, and the second is the present.",
+     "The first part is good news, and the second is bad news."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"So ... that\" shows a result. He does it very often, and because of that, someone will find out.",
+     "No. Nobody wants to be found out. \"So that\" can show a goal, but here \"often\" is between \"so\" and \"that\".",
+     "No. \"You do this\" is about what happens again and again now. \"Will find out\" is about the future.",
+     "No. Kichitaro does not think that either part is good. He is worried about all of it."
+    ]
+   }
+  ]
  }
 }

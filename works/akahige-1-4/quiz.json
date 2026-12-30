@@ -218,5 +218,60 @@
     ]
    }
   ]
+ },
+ "easy/22": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"I don't think the matter of that young lady has anything to do with your coming here.\" Which two things does Osugi talk about?",
+    "c": [
+     "Yumi's illness and Osugi's work",
+     "Osugi's visit and Yumi's sleep",
+     "Chigusa and Noboru's life at the clinic",
+     "Chigusa and Noboru's trip to Nagasaki"
+    ],
+    "a": 2,
+    "why": [
+     "No. \"That young lady\" is not Yumi here. Noboru has been talking about his own troubles.",
+     "No. \"Your coming here\" is about Noboru, not about Osugi.",
+     "Yes. \"That young lady\" is Chigusa, who did not wait for him. \"Your coming here\" means that he was put in the clinic.",
+     "No. \"Here\" is the clinic. Nagasaki is where he studied before."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"A has nothing to do with B\" mean?",
+    "c": [
+     "A and B are not connected.",
+     "A has no work, but B does.",
+     "A cannot do anything for B.",
+     "A and B are both not important."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Osugi says \"I don't think ... has anything to do with\", and this is the same idea. She thinks that one did not cause the other.",
+     "No. \"To do\" makes us think of work, but this phrase is about a connection.",
+     "No. It is not about helping. It is about whether two things are connected.",
+     "No. Two things can be important and still have no connection."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Noboru has just said that he was put here by \"a clever, dirty plan\". What is Osugi doing when she says this?",
+    "c": [
+     "She is making him angrier at the people who did it.",
+     "She is telling him to forget the young lady soon.",
+     "She is asking him to tell her more about the plan.",
+     "She is saying, in a soft way, that he may be wrong."
+    ],
+    "a": 3,
+    "why": [
+     "No. She does the opposite. She doubts that there was such a plan.",
+     "No. She gives no advice about love. She only talks about why he came to the clinic.",
+     "No. This is not a question. She is giving her own opinion.",
+     "Yes. \"I don't think\" is a gentle way to disagree. She has also put her head to one side, as if she did not agree."
+    ]
+   }
+  ]
  }
 }

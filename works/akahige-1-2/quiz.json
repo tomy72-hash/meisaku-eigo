@@ -273,5 +273,318 @@
     ]
    }
   ]
+ },
+ "mid/5": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"strong backing\" mean here?",
+    "c": [
+     "Help from a person with power",
+     "A strong body from hard training",
+     "A lot of money from his father",
+     "Good notes from his years of study"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Noboru has just told him about Amano Genpaku, a high doctor of the shogunate who helped him and made him a promise.",
+     "No. \"Back\" is a part of the body, but \"backing\" here means support from other people.",
+     "No. His father is only a town doctor. Noboru has been talking about his father's friend.",
+     "No. His notes are not in this talk. \"Backing\" is about people who stand behind you."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"If this happened even though you had such strong backing...\" What is \"this\"?",
+    "c": [
+     "Noboru was sent to Nagasaki to study.",
+     "Noboru was allowed to see the shogun.",
+     "Noboru was put in this poor clinic.",
+     "Noboru became friends with Tsugawa."
+    ],
+    "a": 2,
+    "why": [
+     "No. That was a good thing, and it came from the backing. \"Even though\" shows that \"this\" does not fit with the backing.",
+     "No. This was only a promise. It did not happen.",
+     "Yes. He was supposed to get a high position, but he is a trainee here. This is strange for a man with a strong friend.",
+     "No. They have only just met. Tsugawa is talking about Noboru's bad luck."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Tsugawa stops and laughs \"as if hinting at something\". What does he seem to think?",
+    "c": [
+     "Noboru has told him a very funny joke.",
+     "Noboru will soon get the high position.",
+     "Noboru is lying about his father's friend.",
+     "There is some hidden reason why Noboru is here."
+    ],
+    "a": 3,
+    "why": [
+     "No. Noboru is not joking. He is unhappy about being here.",
+     "No. Next he says, \"Well, you'd better give up.\" So he does not expect that.",
+     "No. He says \"even though you had such strong backing\", so he takes the story as true.",
+     "Yes. \"Hint\" means to show an idea without saying it. With such help, this should not happen, so he thinks something is behind it."
+    ]
+   }
+  ]
+ },
+ "mid/19": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"let it go in one ear and out the other\" mean?",
+    "c": [
+     "He could not hear the words well.",
+     "He heard it but paid no attention to it.",
+     "He listened with both ears, very carefully.",
+     "He told another person what he had heard."
+    ],
+    "a": 1,
+    "why": [
+     "No. He could hear them. The words came in, but he did not keep them in his mind.",
+     "Yes. The words go in one ear and leave by the other. Nothing stays in his head.",
+     "No. It is the opposite. If he listened carefully, the words would stay.",
+     "No. The words go out of the other ear, not out of his mouth. He tells nobody."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What is \"it\" that he let go?",
+    "c": [
+     "What Tsugawa whispered about Hantayu",
+     "What Hantayu said about the hard work",
+     "What Red Beard said about his things",
+     "What the patients said about their clothes"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Just before this, Tsugawa told him about Hantayu's family and said that he was brilliant.",
+     "No. Hantayu said that earlier, inside his room. Now they are in the hallway, and Tsugawa has just spoken.",
+     "No. That was in another scene. \"It\" goes back to the words just before this sentence.",
+     "No. Noboru hears about this later. It has not come up yet."
+    ]
+   }
+  ]
+ },
+ "mid/35": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What is a \"reform\"?",
+    "c": [
+     "A rule that has been there for a very long time",
+     "A set of clothes that everyone has to wear",
+     "A change that is made to improve something",
+     "A paper that you must fill in and hand to a doctor"
+    ],
+    "a": 2,
+    "why": [
+     "No. Noboru asked if it was an old rule. Tsugawa's answer means \"No, it is new.\"",
+     "No. That is a \"uniform\". The word here is \"reform\".",
+     "Yes. \"Reform\" means to change a system and make it better. Red Beard brought in this new rule about clothes.",
+     "No. That is a \"form\". \"Reform\" is a different word."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Noboru asked, \"Is that an old rule?\" What is Tsugawa's answer?",
+    "c": [
+     "Yes, and Red Beard has kept it.",
+     "No, Red Beard started it.",
+     "No, and Red Beard wants to stop it.",
+     "He does not know who made it."
+    ],
+    "a": 1,
+    "why": [
+     "No. If Red Beard started it, then it cannot be an old rule.",
+     "Yes. He does not say \"no\", but \"one of Red Beard's reforms\" tells us that it is Red Beard's own new idea.",
+     "No. The rule is Red Beard's own idea. He is not trying to stop it.",
+     "No. He does know. He gives the name at once."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Tsugawa says \"Master Red Beard\" and shrugs. How does he feel about the reform?",
+    "c": [
+     "He is proud of it and wants to praise it.",
+     "He is so afraid that he cannot talk about it.",
+     "He is sorry that he did not think of it first.",
+     "He is making fun of it and does not agree with it."
+    ],
+    "a": 3,
+    "why": [
+     "No. A man who is proud does not shrug. And next he calls Red Beard \"the dictator here\".",
+     "No. He is not afraid to talk. He goes on to say many bad things about Red Beard.",
+     "No. Nothing shows this. He does not seem to like the rule at all.",
+     "Yes. \"Master\" is a polite word, but \"Red Beard\" is only a nickname. Together with the shrug, it is not real respect."
+    ]
+   }
+  ]
+ },
+ "mid/36": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "This long sentence has good points and bad points about Red Beard. Which one is a good point?",
+    "c": [
+     "He works hard to cure people and is skilled.",
+     "He is the dictator of the whole clinic.",
+     "He does whatever he wants at the clinic.",
+     "He is far too bossy with the people there."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Enthusiastic and very skilled\" is praise. It is only about his treatment.",
+     "No. A dictator is a ruler who listens to nobody. This is not praise.",
+     "No. This comes after \"but here\", where the bad points begin.",
+     "No. \"Far too\" shows that it is more than is good. This is a bad point."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"... but here he's far too bossy.\" What two places does the speaker compare?",
+    "c": [
+     "Edo and Nagasaki",
+     "The north and south wards",
+     "This room and the kitchen",
+     "Rich homes and the clinic"
+    ],
+    "a": 3,
+    "why": [
+     "No. Nagasaki is where Noboru studied. Tsugawa is not talking about it here.",
+     "No. He does not compare the buildings. He is talking about how people see Red Beard.",
+     "No. \"Here\" means the whole clinic, not one room.",
+     "Yes. Among lords and rich people, he has many admirers. \"But here\", in the clinic, many people dislike him."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"when it comes to treatment\" mean?",
+    "c": [
+     "When the time for treatment arrives",
+     "When patients come to him for treatment",
+     "If we talk about how he treats patients",
+     "Because he once had treatment himself"
+    ],
+    "a": 2,
+    "why": [
+     "No. \"Comes\" is not about time here. The phrase brings up a topic.",
+     "No. \"It\" is not the patients. The whole phrase means \"about this topic\".",
+     "Yes. \"When it comes to X\" means \"on the subject of X\". So the praise is only about his work as a doctor.",
+     "No. The sentence does not say that he was ill. And the phrase does not give a reason."
+    ]
+   }
+  ]
+ },
+ "mid/39": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "Tsugawa gives two reasons why there are no braziers outside the wards. What are they?",
+    "c": [
+     "Cold is healthy, and patients do not like charcoal.",
+     "Cold is healthy, and there is no money for charcoal.",
+     "Charcoal is dangerous, and Edo is not very cold.",
+     "Charcoal is dirty, and the rooms are too small."
+    ],
+    "a": 1,
+    "why": [
+     "No. The first is right. But he says nothing about patients who do not like charcoal.",
+     "Yes. \"Besides\" adds a second reason to the first one. \"No budget\" means that there is no money for it.",
+     "No. He does not say that charcoal is dangerous. He says that a little cold is good for you.",
+     "No. Neither of these is in the sentence. He talks about health and money."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"... no budget to use charcoal anywhere but the wards.\" Where can they use charcoal?",
+    "c": [
+     "Only in the wards",
+     "Everywhere except the wards",
+     "Nowhere in the clinic",
+     "In the doctors' rooms and the wards"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"But\" here means \"except\". So \"anywhere but the wards\" is every place except the wards.",
+     "No. It is the other way around. The places without charcoal are the ones outside the wards.",
+     "No. There is some charcoal. Just before this he said, \"Except in the wards.\"",
+     "No. The doctors' rooms are not wards, so there is no charcoal for them."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What do \"He says\" and \"apparently\" tell us about Tsugawa?",
+    "c": [
+     "He has checked the facts by himself.",
+     "He made these rules with Red Beard.",
+     "He is passing on what he was told.",
+     "He wants to hide the reasons from Noboru."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"Apparently\" means \"this is what I have heard\". He has not checked it.",
+     "No. The rules are Red Beard's. Tsugawa talks as if they have nothing to do with him.",
+     "Yes. These words show that the ideas are not his own. He does not say that he agrees with them.",
+     "No. He is telling Noboru the reasons, so he is not hiding them."
+    ]
+   }
+  ]
+ },
+ "mid/42": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "This sentence is very long. What are its two main actions?",
+    "c": [
+     "The doctors stayed, and the inpatients were served.",
+     "They examined outpatients, and they prepared medicines.",
+     "They started work, and they ate in the dining room.",
+     "They looked at the rooms, and Tsugawa went outside."
+    ],
+    "a": 3,
+    "why": [
+     "No. These are only details that explain the rooms. They are not the main actions.",
+     "No. The rooms are for these things. The two men did not do them.",
+     "No. \"Starting with\" only shows the first room they saw. They did not work or eat.",
+     "Yes. Take away the list and you get: \"They looked at ..., and then Tsugawa put on clogs and went outside.\""
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What does \"Starting with the room where the doctors on duty stayed\" tell us?",
+    "c": [
+     "Which room they saw first",
+     "Where the two men began to work",
+     "Where the tour came to an end",
+     "Why they had to visit the rooms"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Starting with\" gives the first thing in a list. After that, they saw the front room and the others.",
+     "No. They are not working. They are only walking around and looking.",
+     "No. It is the beginning. The tour of the rooms ended at the south door.",
+     "No. It gives the order, not a reason."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What is the difference between \"outpatients\" and \"inpatients\"?",
+    "c": [
+     "Outpatients have been cured, and inpatients are still ill.",
+     "Outpatients come and go home, and inpatients stay there.",
+     "Outpatients wait outdoors, and inpatients wait in a room.",
+     "Outpatients are from other towns, and inpatients are from Edo."
+    ],
+    "a": 1,
+    "why": [
+     "No. Both are people who need treatment. The words are about where they stay.",
+     "Yes. \"Out\" patients live outside and visit the clinic. \"In\" patients sleep there, so they need meals.",
+     "No. Outpatients are seen inside, too, in the front room. It is not about where they wait.",
+     "No. The words do not tell us which town they come from."
+    ]
+   }
+  ]
  }
 }
