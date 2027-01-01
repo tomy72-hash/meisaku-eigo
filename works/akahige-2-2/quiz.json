@@ -1,0 +1,332 @@
+{
+ "easy/6": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"If we could only do something about poverty and ignorance, most illnesses would never happen.\" What does this tell us about now?",
+    "c": [
+     "Poverty and ignorance are almost gone, so few people get ill.",
+     "They have done something, and most illnesses have stopped.",
+     "They cannot do much about these things, so many people get ill.",
+     "They do not know if poverty and ignorance are real problems."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"If we could\" and \"would\" show that this is not true now. It is only a hope.",
+     "No. It has not happened. For a real result he would say \"we did ..., and illnesses stopped\".",
+     "Yes. \"If we could ..., ... would ...\" is about something that is not real. So the truth now is the opposite.",
+     "No. Kyojo is sure that they are real. He has just called them \"the real problem\"."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What feeling does \"only\" add in \"If we could only do something\"?",
+    "c": [
+     "A strong wish that is hard to make real",
+     "The idea that a small amount is enough",
+     "The idea that nobody but doctors can do it",
+     "A feeling that the work is easy and quick"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"If we could only ...\" shows that he wants this very much and feels sad that it is so hard.",
+     "No. \"Only\" can mean \"just a little\", but here it goes with \"if\" and shows a wish.",
+     "No. \"Only\" does not go with \"we\" here. He does not say that other people cannot help.",
+     "No. It is the other way around. He has just called poverty and ignorance something they must \"fight\"."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Just before this he says, \"the real problem comes before that.\" How does this sentence explain \"before\"?",
+    "c": [
+     "The clinic should open earlier in the morning.",
+     "The patients should pay before they get medicine.",
+     "The old clinic was better than the one they have now.",
+     "People are poor and lack knowledge, and then they get ill."
+    ],
+    "a": 3,
+    "why": [
+     "No. He is not talking about the time of day. \"Before\" is about cause and result.",
+     "No. The care is free, and he thinks that this is better than nothing.",
+     "No. He does not talk about an older clinic.",
+     "Yes. Poverty and ignorance come first, and illness comes after. The clinic only helps at the end, when people are already ill."
+    ]
+   }
+  ]
+ },
+ "easy/13": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does a \"surgeon\" do?",
+    "c": [
+     "He makes medicine from plants and powders.",
+     "He treats wounds and cuts or sews the body.",
+     "He takes care of mothers and small babies.",
+     "He keeps the money and papers of the clinic."
+    ],
+    "a": 1,
+    "why": [
+     "No. That is not the special work of a surgeon.",
+     "Yes. The woman has big injuries, and her wound must be sewn up. This is the work of a surgeon.",
+     "No. The woman is going to have a baby, but she is here because of her injuries.",
+     "No. The Ogawa family and the yoriki do that work. A surgeon is a doctor."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer tell us this just here?",
+    "c": [
+     "To explain why Makino is not at the clinic today",
+     "To explain why Noboru has to do the work alone",
+     "To show that Makino is a better doctor than Kyojo",
+     "To show that the woman's injuries are very serious"
+    ],
+    "a": 3,
+    "why": [
+     "No. He is at the clinic. He has already looked at the woman.",
+     "No. Nobody asks Noboru to do it alone. Makino wants Kyojo to come.",
+     "No. Makino asks for Kyojo's help. So the writer does not show him as better.",
+     "Yes. Injuries are his special work, but even he \"can't do it alone\". So we understand how bad they are."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Kyojo's face \"looked tired\" when he heard the message. What can we guess from this sentence about Makino?",
+    "c": [
+     "Kyojo feels that a surgeon should be able to do this.",
+     "Kyojo did not know that the clinic had a surgeon.",
+     "Kyojo is ill and wants Makino to look at him.",
+     "Kyojo wants Noboru to become the new surgeon."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. It is Makino's own field, but he still calls Kyojo. So one more heavy job comes to Kyojo.",
+     "No. He is the head doctor, so he knows all the doctors there.",
+     "No. Nothing says that Kyojo is ill. The message is about the woman.",
+     "No. He says nothing like this. He only says that he is coming."
+    ]
+   }
+  ]
+ },
+ "easy/23": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"He put gold pictures on black lacquer, and he was quite famous for it, it seems.\" What does each \"it\" do?",
+    "c": [
+     "Both of them mean the black lacquer.",
+     "Both of them mean the gold pictures.",
+     "The first means his art, and the second means nothing by itself.",
+     "The first means his fame, and the second means his art."
+    ],
+    "a": 2,
+    "why": [
+     "No. The lacquer is only the thing he painted on. He was famous for his art.",
+     "No. \"Pictures\" is plural, so we would say \"them\". And the last \"it\" does not mean a thing.",
+     "Yes. He was famous for making these pictures. \"It seems\" is a set phrase, and it shows that the speaker is not fully sure.",
+     "No. He was \"famous for it\", so \"it\" is the reason for his fame, not the fame."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does Kyojo add \"it seems\" at the end?",
+    "c": [
+     "He thinks that the man was not very good.",
+     "He has heard this but did not hear it from the man.",
+     "He can see the gold pictures in the room now.",
+     "He wants Noboru to say if it is true or not."
+    ],
+    "a": 1,
+    "why": [
+     "No. He goes on to say that great lords bought his work. He does not doubt the man's skill.",
+     "Yes. Rokusuke has never spoken, even once. So Kyojo learned this in some other way and cannot be quite sure.",
+     "No. There are no such pictures in the sickroom. And if he could see them, he would not need \"it seems\".",
+     "No. He is not asking Noboru. He is telling him what he knows."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does Kyojo tell Noboru about the man's past?",
+    "c": [
+     "To ask Noboru to buy one of the man's boxes",
+     "To show that the man can pay a lot of money",
+     "To explain how the man became so ill",
+     "To show how different his life once was"
+    ],
+    "a": 3,
+    "why": [
+     "No. He is not selling anything. He is talking about a man who is dying.",
+     "No. The man came from a cheap inn, and the clinic is free. Money is not the point.",
+     "No. He does not say that the work made him ill.",
+     "Yes. He was famous, and great lords bought his work. Now he is dying with no family or friends beside him."
+    ]
+   }
+  ]
+ },
+ "easy/36": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"In a person's life, nothing is as solemn as the last moments.\" Which sentence has the same meaning?",
+    "c": [
+     "The last moments are the most solemn part of a life.",
+     "The last moments of a life are not solemn at all.",
+     "Every part of a life is as solemn as the last moments.",
+     "A life is solemn only if nothing happens at the end."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Nothing is as ... as X\" means that X is number one.",
+     "No. \"Nothing\" does not go with \"the last moments\". It means \"no other thing\".",
+     "No. It is the opposite. No other part is equal to the last moments.",
+     "No. \"Nothing\" here does not mean that no event happens. It is used to compare things."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"solemn\" mean here?",
+    "c": [
+     "Painful and hard to look at",
+     "Lonely, with no friends near",
+     "Quick, so that it is easy to miss",
+     "Serious and worthy of deep respect"
+    ],
+    "a": 3,
+    "why": [
+     "No. The illness is painful, but \"solemn\" is not about pain. Kyojo says it with respect.",
+     "No. The man is alone, but this word is about something else.",
+     "No. Kyojo says \"Watch them well\", but \"solemn\" does not mean \"quick\".",
+     "Yes. We use \"solemn\" for very serious times, when people become quiet. Kyojo feels this way about death."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "After he watches the man's face, does Noboru agree with these words?",
+    "c": [
+     "Yes, he says that he has never seen a more solemn thing.",
+     "No, he says to himself that death is only ugly.",
+     "Yes, but he does not want Kyojo to know it.",
+     "No, he says that the man is not going to die."
+    ],
+    "a": 1,
+    "why": [
+     "No. He says something very different to himself when he looks at the man.",
+     "Yes. He thinks, \"Is this solemn? No, death is ugly.\" So Kyojo and Noboru see the same thing in different ways.",
+     "No. He is not hiding that he agrees. When he is alone, he says that Kyojo is wrong.",
+     "No. He knows that the man is dying. He told Kyojo that he had about an hour."
+    ]
+   }
+  ]
+ },
+ "easy/60": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "The man is dying and cannot eat. What are the bowl and the chopstick with cotton probably for?",
+    "c": [
+     "To give the man his last meal of rice",
+     "To clean the man's wound with medicine",
+     "To put a little water on the man's lips",
+     "To let Hantayu eat while he is waiting"
+    ],
+    "a": 2,
+    "why": [
+     "No. He is not conscious, so he cannot eat. And nobody can eat rice with cotton on one chopstick.",
+     "No. He has no wound. The woman in the other room has one.",
+     "Yes. In Japan, people wet the lips of a dying person. The bowl can hold water, and the cotton can take it to his mouth.",
+     "No. The next sentence says that they were probably the old man's own things. And the cotton shows that they are not for a meal."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"... one chopstick with cotton around its end.\" What does \"its\" mean?",
+    "c": [
+     "The chopstick's",
+     "The rice bowl's",
+     "The cotton's",
+     "Hantayu's"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The cotton is around the end of the chopstick. \"Its\" goes back to this one thing.",
+     "No. A bowl is round and does not have an \"end\" like this. The nearest word is \"chopstick\".",
+     "No. The cotton is put around something else. It is not around its own end.",
+     "No. For a person, we would say \"his\", not \"its\"."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What do these things tell us about Hantayu?",
+    "c": [
+     "He did not know that the man was so ill.",
+     "He came because he wanted to talk to Noboru.",
+     "He thought that Noboru had not eaten yet.",
+     "He is ready to care for the man to the end."
+    ],
+    "a": 3,
+    "why": [
+     "No. He brought things for a dying man. So he knew it very well.",
+     "No. He does not even look at Noboru. He came for the patient.",
+     "No. The bowl is not for Noboru. He tells Noboru to go to Kyojo.",
+     "Yes. He has thought about what a dying man needs. This is different from Noboru, who only thinks that death is ugly."
+    ]
+   }
+  ]
+ },
+ "easy/101": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What is the \"bowel\"?",
+    "c": [
+     "A round dish for rice or soup",
+     "The long tube in the belly that food goes through",
+     "The thick fat that is just under the skin",
+     "The baby that had started to grow in her"
+    ],
+    "a": 1,
+    "why": [
+     "No. That is a \"bowl\". The two words look alike, but the sound and the meaning are different.",
+     "Yes. It is a part inside the body, below the stomach. The wound in her belly is so deep that it came out.",
+     "No. The fat was in an earlier sentence. The bowel is deeper inside the body.",
+     "No. She is going to have a baby, but \"bowel\" does not mean that."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What happened just before \"then\"?",
+    "c": [
+     "The cloth was taken away, and her belly shook.",
+     "Kyojo put the needle through her skin.",
+     "Noboru fainted and fell down on the floor.",
+     "Makino moved a folding screen around her."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The sentence before gives the order: the cloth came off, blood came out, the belly shook, and she cried out. \"Then\" comes after this.",
+     "No. He has the needle in his hand, but he has not started to sew yet.",
+     "No. That comes after this. He fainted because of what he saw.",
+     "No. That was much earlier, when Noboru came into the room."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer describe this so clearly?",
+    "c": [
+     "To teach the reader how to sew up a wound",
+     "To show that Kyojo has made a bad mistake",
+     "To make us feel the shock that Noboru feels",
+     "To tell us that the woman is already dead"
+    ],
+    "a": 2,
+    "why": [
+     "No. The writer does not explain the work here. He shows what Noboru sees.",
+     "No. Kyojo only took the cloth away. The wound was already deep and open.",
+     "Yes. We see it through Noboru's eyes, step by step. A few lines later he faints, and we can understand why.",
+     "No. She has just cried out in pain, so she is alive."
+    ]
+   }
+  ]
+ }
+}
