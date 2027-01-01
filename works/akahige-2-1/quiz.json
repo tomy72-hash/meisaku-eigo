@@ -1,0 +1,408 @@
+{
+ "easy/22": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"It has nothing to do with me.\" What is \"it\"?",
+    "c": [
+     "The letter that he wrote to his father",
+     "The shameful thing with the mad girl",
+     "The death of the old man that day",
+     "The peace that he felt in his heart"
+    ],
+    "a": 1,
+    "why": [
+     "No. He wrote the letters himself. He would not say that they have nothing to do with him.",
+     "Yes. The sentence before talks about \"such a shameful thing\". He says that it is not his fault.",
+     "No. That happened later. Here he is thinking about what happened with Oyumi.",
+     "No. He understood that feeling only later. It is not in his mind here."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does he really mean by these words?",
+    "c": [
+     "I was not there when it happened.",
+     "I have never met the mad girl.",
+     "I do not remember what happened.",
+     "I do not have to feel responsible."
+    ],
+    "a": 3,
+    "why": [
+     "No. He was there, and he was almost killed. He is not talking about where he was.",
+     "No. He has met her. She came to him at the bench.",
+     "No. He remembers it and feels ashamed. That is why he calls it \"shameful\".",
+     "Yes. He thinks, \"They put me here, so it is their fault.\" He uses this idea to feel free of blame."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Does the writer want us to agree with Noboru here?",
+    "c": [
+     "No, he shows that Noboru is making an excuse.",
+     "Yes, he shows that Noboru did nothing wrong.",
+     "No, he shows that Noboru wanted to kill her.",
+     "Yes, he shows that Red Beard made the plan."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. Noboru was drunk and went to the bench by himself. And the writer has just said that he understood things \"only later\".",
+     "No. Kyojo called him a fool and told him to learn from it. So the story does not say that he did nothing wrong.",
+     "No. Noboru never wanted to hurt her. He was the one in danger.",
+     "No. Red Beard saved him. Nothing says that he planned what happened with the girl."
+    ]
+   }
+  ]
+ },
+ "easy/23": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"he took a hard line\" mean?",
+    "c": [
+     "He stood in a long line of people.",
+     "He worked very hard at his job.",
+     "He decided not to give in to them.",
+     "He felt very sad and wanted to cry."
+    ],
+    "a": 2,
+    "why": [
+     "No. \"Line\" can mean people who are waiting, but this happens \"in his heart\".",
+     "No. He does not want to work here at all. \"Hard\" means \"strong and not soft\" in this phrase.",
+     "Yes. \"Take a hard line\" means to be firm and not change your position. He thinks that they are wrong and he is right.",
+     "No. The phrase is not about being sad. He is being stubborn."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What does the part after the colon (:) tell us?",
+    "c": [
+     "What his hard line was",
+     "Why he was put in the clinic",
+     "What the others said to him",
+     "What happened after he left"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The colon means \"and this is what it was\". His position is: \"Just let me out of here.\"",
+     "No. It does not give the reason. It tells us what he wants now.",
+     "No. These are his own thoughts. The sentence starts with \"In his heart\".",
+     "No. He has not left the clinic. He only wants to."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "\"They only had to let him out of here.\" What does this mean?",
+    "c": [
+     "They were the only people who could leave.",
+     "They were told that they must let him out.",
+     "They let him out, but only for a short time.",
+     "That was all he wanted them to do."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Only\" goes with \"had to\", not with \"they\". And he is the one who wants to leave.",
+     "No. Nobody gave them such an order. This is only what Noboru thinks.",
+     "No. They have not let him out. He is still in the clinic.",
+     "Yes. \"You only have to do X\" means \"X is enough\". If they let him go, he will ask for nothing more."
+    ]
+   }
+  ]
+ },
+ "easy/29": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Mori Hantayu came to get him.\" Who sent Hantayu, and who is \"him\"?",
+    "c": [
+     "Noboru sent him to get Kyojo.",
+     "Kyojo sent him to get Noboru.",
+     "Kyojo sent him to get the patient.",
+     "A patient sent him to get Kyojo."
+    ],
+    "a": 1,
+    "why": [
+     "No. Kyojo is the one who called. Noboru is sitting and does not even want to go.",
+     "Yes. The sentence before says, \"Kyojo called him to the north building.\" Hantayu brings this message to Noboru.",
+     "No. The patient is already in Room One. Hantayu speaks to Noboru.",
+     "No. Kyojo is already in the north building, beside the patient."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer say that Noboru \"did not stand up at once\"?",
+    "c": [
+     "He was ill and could not move his legs well.",
+     "He did not hear what Hantayu had said.",
+     "He did not want to work as a student doctor.",
+     "He wanted to put on his work coat first."
+    ],
+    "a": 2,
+    "why": [
+     "No. That was after the night with the girl. Now he can walk, and he soon goes to the room.",
+     "No. He heard it. He then asks, \"Is that an order?\"",
+     "Yes. He still plans to leave the clinic. By moving slowly, he shows that he does not like being called.",
+     "No. It is the opposite. Hantayu tells him to put it on, but he goes out without it."
+    ]
+   }
+  ]
+ },
+ "easy/68": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What is \"the swelling\"?",
+    "c": [
+     "A part of the body that has become bigger",
+     "A cut that someone has made in the skin",
+     "A dark color that comes out on the skin",
+     "A strong pain that comes and then goes"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Swell\" means to get bigger. Here it is the hard place in the middle of the man's body.",
+     "No. That is a \"wound\". Nobody has cut this patient.",
+     "No. The man has dark skin and purple spots, but a swelling is about size and shape, not color.",
+     "No. You cannot touch a pain with your hand. Noboru touches the swelling."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does Noboru touch it?",
+    "c": [
+     "To make the man feel less pain",
+     "To see if the man is still alive",
+     "To push it back into the body",
+     "To find out what illness it is"
+    ],
+    "a": 3,
+    "why": [
+     "No. He thinks that the man feels no pain now. He is not trying to help him in this way.",
+     "No. He has already checked the pulse, the breathing and the eyes. He knows that the man is alive.",
+     "No. He is not treating the man. He only wants to learn something.",
+     "Yes. Kyojo told him to say what illness it was. By touch, he learns that it is as hard as a stone and does not move."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "The record said, \"There was a swelling in the middle of his body.\" Now the writer says \"the swelling\". Why \"the\"?",
+    "c": [
+     "Because every patient has one",
+     "Because we already know about it",
+     "Because it is now much bigger",
+     "Because there are two or more"
+    ],
+    "a": 1,
+    "why": [
+     "No. Most patients do not have this. \"The\" points to one special swelling.",
+     "Yes. The first time, it was new to us, so the writer used \"a\". Now we know which one it is, so he uses \"the\".",
+     "No. \"The\" does not tell us about size.",
+     "No. For two or more, we would say \"swellings\". There is only one."
+    ]
+   }
+  ]
+ },
+ "easy/77": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"This is a cancer that began in the pancreas.\" What does \"that began in the pancreas\" tell us?",
+    "c": [
+     "When the cancer began",
+     "Why the cancer began",
+     "Which kind of cancer it is",
+     "How long the cancer will last"
+    ],
+    "a": 2,
+    "why": [
+     "No. The pancreas is a part of the body, not a time.",
+     "No. The sentence gives no cause. It only gives a place.",
+     "Yes. There are many cancers. These words tell us that it is the one which started in this part of the body.",
+     "No. Kyojo says later that death comes soon, but these words are not about that."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Just before this, Noboru \"said the name of a different illness\". Was his second answer right?",
+    "c": [
+     "Yes, and Kyojo is praising him for it.",
+     "No, so Kyojo gives him the right name.",
+     "Yes, but Kyojo did not hear his answer.",
+     "No, and Kyojo does not know it, either."
+    ],
+    "a": 1,
+    "why": [
+     "No. There is no praise in Kyojo's words. He explains the illness as if Noboru did not know it.",
+     "Yes. Kyojo does not say \"No\" this time. But he tells him what it is and teaches him about it, so the answer was wrong.",
+     "No. Nothing says that Kyojo did not hear. He answers at once.",
+     "No. Kyojo does know it. He explains it very clearly."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does Kyojo say \"began in\", not just \"is in\"?",
+    "c": [
+     "The cancer may be in other parts of the body by now.",
+     "The cancer is not in the pancreas any longer.",
+     "The cancer started only a few days ago.",
+     "The cancer will soon stop growing by itself."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He says later that such a cancer \"has often already spread to other parts\". \"Began\" is only about the first place.",
+     "No. He does not say that it has left. It started there and can spread from there.",
+     "No. The man has been at the clinic for fifty-two days. It is not new.",
+     "No. The man is dying. Nothing says that it will stop."
+    ]
+   }
+  ]
+ },
+ "easy/88": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"If medicine makes more progress, that may change.\" What is \"that\"?",
+    "c": [
+     "That the patient is going to die",
+     "That Noboru looked at Kyojo",
+     "That the power of life is strong",
+     "That no illness can be cured"
+    ],
+    "a": 3,
+    "why": [
+     "No. This patient has about an hour. Progress in the future will not help him.",
+     "No. This is only an action between the two speeches. \"That\" goes back to Kyojo's own words.",
+     "No. This idea comes in the next sentence. It has not been said yet.",
+     "Yes. Kyojo has just said, \"There is no cure for any illness.\" He now says that this may be different one day."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"medicine\" mean in this sentence?",
+    "c": [
+     "The knowledge and skill of doctors",
+     "A drink or powder that a sick person takes",
+     "A new drug that Kyojo is making for the man",
+     "The plants that they grow in the garden"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Medicine\" can be something you drink, but here it \"makes progress\". So it is the whole field that doctors study.",
+     "No. A drink cannot \"make progress\". Here the word has a wider meaning.",
+     "No. Kyojo says that there is no cure. He is not making a new drug for this patient.",
+     "No. These are used to make drugs. But Kyojo is talking about what doctors can do in general."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "How sure is Kyojo that things will get better?",
+    "c": [
+     "Very sure, because he says \"makes more progress\"",
+     "Not at all, because he says that nothing will change",
+     "A little hopeful, because he says \"if\" and \"may\"",
+     "He has no idea, because he has never thought about it"
+    ],
+    "a": 2,
+    "why": [
+     "No. \"If\" comes before these words. So the progress is not certain, either.",
+     "No. He does not close the door. He says that it \"may change\".",
+     "Yes. \"May\" means that it is possible, not certain. And his next sentence starts with \"But\", so his hope has a limit.",
+     "No. He has done this work for many years and has thought about it a lot."
+    ]
+   }
+  ]
+ },
+ "easy/99": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Of the things we can do now, the first is to fight against poverty and ignorance.\" What does \"the first\" mean here?",
+    "c": [
+     "The thing that doctors did a long time ago",
+     "The thing that we must do before the others",
+     "The thing that is the easiest to do",
+     "The thing that only one person can do"
+    ],
+    "a": 1,
+    "why": [
+     "No. He says \"now\". He is not talking about the past.",
+     "Yes. There are several things that they can do. This one is the most important, so it comes first.",
+     "No. He does not say that it is easy. He calls it a \"fight\".",
+     "No. He says \"we\". \"The first\" is about order, not about how many people."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"ignorance\" mean?",
+    "c": [
+     "Not having money for food",
+     "Not listening to other people",
+     "Not being kind to the poor",
+     "Not knowing important things"
+    ],
+    "a": 3,
+    "why": [
+     "No. That is \"poverty\", the other word in the sentence.",
+     "No. This is close to the verb \"ignore\". But \"ignorance\" is about not knowing.",
+     "No. The word is not about kindness. It is about knowledge.",
+     "Yes. People who do not know how to stay healthy get sick more easily. So Kyojo puts it together with poverty."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Kyojo is a doctor. Why does he talk about poverty here?",
+    "c": [
+     "He thinks that it makes people ill, and medicine is weak.",
+     "He thinks that doctors should be paid more for their work.",
+     "He thinks that poor people should not come to the clinic.",
+     "He thinks that he should leave medicine and join the government."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He has just said how little medicine can do. So he wants to fight the things behind illness. He calls this \"the only way to make up for what medicine cannot do\".",
+     "No. He does not talk about the pay of doctors. He is thinking about poor people.",
+     "No. The clinic is for poor people, and he works hard for them.",
+     "No. He does not want to leave. Next he says that the government has done nothing about poverty."
+    ]
+   }
+  ]
+ },
+ "easy/107": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"Think only about poverty.\" Why does he say \"only\"?",
+    "c": [
+     "Because poverty is the only problem that people have",
+     "Because Noboru should stop thinking about his patients",
+     "Because one of the two problems is enough to make his point",
+     "Because Noboru is poor and should think about himself"
+    ],
+    "a": 2,
+    "why": [
+     "No. He has just named two problems: poverty and ignorance. So it is not the only one.",
+     "No. He is not telling Noboru to forget the patients. He is choosing one topic.",
+     "Yes. He asked about \"poverty or ignorance\". Now he puts ignorance to one side and gives an example about poverty.",
+     "No. Noboru is not poor. Kyojo is talking about the people of the country."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does he want to show with this example?",
+    "c": [
+     "That the shoguns made many good laws for poor people",
+     "That the government has never tried to end poverty",
+     "That there were no poor people before the shoguns came",
+     "That Noboru should study the old laws of Edo"
+    ],
+    "a": 1,
+    "why": [
+     "No. He asks if there was \"ever\" a law that said, \"We must not leave people poor.\" He means that there was not.",
+     "Yes. There have been \"hundreds and thousands of laws\", but he knows of none that says people must not be left poor.",
+     "No. He does not talk about the time before the shoguns.",
+     "No. He is not giving Noboru something to study. He is angry at the government."
+    ]
+   }
+  ]
+ }
+}

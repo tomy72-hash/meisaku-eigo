@@ -1,0 +1,57 @@
+{
+ "easy/28": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"There was no other way to stop her.\" No other way than what?",
+    "c": [
+     "Giving her more of the wine",
+     "Calling Osugi to help him",
+     "Using force, so that her head was hurt",
+     "Putting white cotton in her mouth"
+    ],
+    "a": 2,
+    "why": [
+     "No. The girl is the one who gave the wine to Osugi and Noboru. Kyojo did not stop her with wine.",
+     "No. Osugi was asleep in the house because of the wine. She could not help.",
+     "Yes. He does not say it clearly. But she has cotton around her head now, and this tells us that he had to be rough.",
+     "No. The cotton is \"around her head\". It is there because she was hurt."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "Why does she have \"white cotton around her head\"?",
+    "c": [
+     "It covers a wound on her head.",
+     "It is the cap that patients wear.",
+     "It keeps her from hearing voices.",
+     "It keeps her warm while she sleeps."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The cotton is used like a bandage. Kyojo has the same kind of cotton on his arm, where she bit him.",
+     "No. The patients wear white clothes, but the story does not talk about caps. And the word \"now\" shows that this is new.",
+     "No. The story does not say this. She was wild, and Kyojo had to stop her.",
+     "No. It is not about the cold. Kyojo says it together with how hard it was to stop her."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "How does Kyojo feel when he says \"but there was no other way\"?",
+    "c": [
+     "He is proud that he is so strong.",
+     "He is angry that nobody helped him.",
+     "He is happy that the girl was hurt.",
+     "He is sorry that he had to hurt her."
+    ],
+    "a": 3,
+    "why": [
+     "No. He does not boast. He says only what he had to do.",
+     "No. He does not complain about others here. He came to the bench alone.",
+     "No. Nothing shows that he is happy. He is her doctor and made a special medicine for her.",
+     "Yes. \"No other way\" shows that it was not his choice. She was \"as wild as an animal\", and Noboru was in danger."
+    ]
+   }
+  ]
+ }
+}

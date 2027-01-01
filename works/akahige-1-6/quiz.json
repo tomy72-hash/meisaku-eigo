@@ -163,5 +163,98 @@
     ]
    }
   ]
+ },
+ "easy/19": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"That has nothing to do with this.\" What are \"that\" and \"this\"?",
+    "c": [
+     "\"That\" is trying to take her hand, and \"this\" is telling him about Oyumi.",
+     "\"That\" is his work as a doctor, and \"this\" is his drinking at night.",
+     "\"That\" is Oyumi's illness, and \"this\" is Red Beard's special medicine.",
+     "\"That\" is the bench by the bamboo, and \"this\" is the house behind it."
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He asked her to talk now, and then he tried to take her hand. He says that the two things are separate.",
+     "No. Osugi did talk about his drinking earlier. But she has just said, \"It's because you do things like that,\" about his hand.",
+     "No. They are not talking about the medicine at this moment. Look at what Noboru has just done.",
+     "No. These words do not point to places here. They point to two matters in their talk."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What is Noboru doing when he says this?",
+    "c": [
+     "He is saying sorry to her for what he did.",
+     "He is agreeing that she should not speak now.",
+     "He is saying that her reason is not a good one.",
+     "He is telling her that he is not interested in Oyumi."
+    ],
+    "a": 2,
+    "why": [
+     "No. There is no \"sorry\" in his words. Right after this he holds her in his arms.",
+     "No. He wants her to speak now. He has just asked, \"Why don't you tell me now?\"",
+     "Yes. She says that she will not talk because of what he does. He answers that this is no reason to keep quiet.",
+     "No. He is very interested in her illness. That is why he keeps asking."
+    ]
+   }
+  ]
+ },
+ "easy/84": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"timid\" mean?",
+    "c": [
+     "Strong and quick to get angry",
+     "Lazy and slow to start work",
+     "Clever and good with words",
+     "Shy and easily frightened"
+    ],
+    "a": 3,
+    "why": [
+     "No. It is almost the opposite. When Noboru shouts at him, he does not know what to do.",
+     "No. He does not want to go, but this is because he is afraid of trouble. \"Timid\" is not about being lazy.",
+     "No. The sentence says that it was hard for him to speak smoothly.",
+     "Yes. A timid person is not brave. Kichitaro is afraid, and he cannot say \"no\" to Noboru."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "\"It was hard for him to speak smoothly.\" What was hard?",
+    "c": [
+     "His voice",
+     "Speaking smoothly",
+     "The sake that he had to buy",
+     "His life as a garden worker"
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Hard\" here means \"difficult\". It does not describe the sound of his voice.",
+     "Yes. \"It\" has no meaning by itself. It stands for \"to speak smoothly\", which comes later in the sentence.",
+     "No. The sake is in the sentence before this, but nothing says that it was hard to buy.",
+     "No. The sentence does not talk about his work. Look at the words after \"for him\"."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer tell us this about Kichitaro just here?",
+    "c": [
+     "To show why he cannot easily say no to Noboru",
+     "To show why Noboru likes to drink with him",
+     "To show why he was given work in the garden",
+     "To show why Hantayu was listening to them"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. He does not want to buy the sake. But he is shy and the words do not come, so Noboru gets his way.",
+     "No. Noboru drinks alone. He only sends Kichitaro to buy the sake.",
+     "No. The writer does not explain how he got his job.",
+     "No. Hantayu was listening in the dining hall. That was before this, and it was about another matter."
+    ]
+   }
+  ]
  }
 }

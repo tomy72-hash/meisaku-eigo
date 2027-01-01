@@ -273,5 +273,60 @@
     ]
    }
   ]
+ },
+ "easy/47": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"If I were free out in the world, there would be trouble for them.\" Is Noboru free now?",
+    "c": [
+     "Yes, and so they are in trouble now.",
+     "No, he is only thinking about what would happen.",
+     "Yes, he was free when he said this.",
+     "No, but he is sure that he will be free tomorrow."
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Were\" and \"would\" show that this is not real. It is only an idea.",
+     "Yes. \"If I were ..., there would be ...\" is about something that is not true now. He is in the clinic, so he is not free.",
+     "No. \"Were\" is not about the past here. He is talking about now, and he feels shut in.",
+     "No. He says nothing about tomorrow. For a real future he would say \"If I am free, there will be ...\"."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "Who are \"them\" in this sentence?",
+    "c": [
+     "The patients at the clinic",
+     "Osugi and her mistress",
+     "The people who put him here",
+     "The doctors in Nagasaki"
+    ],
+    "a": 2,
+    "why": [
+     "No. The patients did not put him here. They have nothing to do with his anger.",
+     "No. He has just called Osugi \"a kind person\". He is not angry with her.",
+     "Yes. Osugi has just talked about Dr. Amano and his promise. Noboru thinks that he and others made a plan to send him here.",
+     "No. He studied there, but he is not talking about his teachers."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does Noboru want to explain to Osugi with this sentence?",
+    "c": [
+     "Why he likes to live away from the world",
+     "Why he wants to help them with their trouble",
+     "Why he is afraid to leave the clinic",
+     "Why they wanted to shut him up in the clinic"
+    ],
+    "a": 3,
+    "why": [
+     "No. He does not like it here at all. He wants to get out.",
+     "No. He does not want to help them. He thinks that they tricked him.",
+     "No. He is not afraid to leave. He wants them to beg him to go.",
+     "Yes. He thinks that he could make trouble for them outside. So, in his mind, they put him here to keep him away."
+    ]
+   }
+  ]
  }
 }

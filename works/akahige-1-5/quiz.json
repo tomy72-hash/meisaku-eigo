@@ -328,5 +328,208 @@
     ]
    }
   ]
+ },
+ "easy/45": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"That was all right while the regular doctors and the part-time doctors were there.\" What is \"that\"?",
+    "c": [
+     "Kyojo's rough way of treating patients",
+     "The patients' complaints about the rules",
+     "Leaving the two student doctors in charge",
+     "Kyojo's visits to lords and rich families"
+    ],
+    "a": 2,
+    "why": [
+     "No. This was talked about earlier. \"That\" goes back to the sentence just before.",
+     "No. The complaints came up much earlier. They are not what was \"all right\" here.",
+     "Yes. The sentence before says, \"the two student doctors were left in charge\". This was fine if other doctors were near.",
+     "No. His visits are the reason he was away. \"All right\" is about who took care of the clinic then."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"while\" mean in this sentence?",
+    "c": [
+     "As long as",
+     "Although",
+     "Because",
+     "Until"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. It was all right only during the time when the other doctors were there. When they went home, things changed.",
+     "No. \"While\" can mean \"although\", but here it is about time. The next sentence says that the doctors \"went home at the end of the day\".",
+     "No. \"While\" does not give a reason. It tells us when it was all right.",
+     "No. \"Until they were there\" would mean before they came. The writer means the time when they were present."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "What does this sentence make the reader expect next?",
+    "c": [
+     "The student doctors were better than the others.",
+     "Kyojo soon stopped going out of the clinic.",
+     "The other doctors stayed there every night.",
+     "There were times when it was not all right."
+    ],
+    "a": 3,
+    "why": [
+     "No. Student doctors are still learning. The sentence says that they needed the others nearby.",
+     "No. The story says that he often went out. Nothing tells us that he stopped.",
+     "No. The next sentence says the opposite. They went home.",
+     "Yes. \"All right while ...\" has a limit. Next we learn that at night there were things the students could not handle."
+    ]
+   }
+  ]
+ },
+ "easy/5": {
+  "qs": [
+   {
+    "k": "nuance",
+    "q": "What does \"it passed from father to son\" mean?",
+    "c": [
+     "The father taught the son how to walk past it.",
+     "When the father stopped, his son took the job.",
+     "The father and the son did the job together.",
+     "The father passed a test, and then the son did."
+    ],
+    "a": 1,
+    "why": [
+     "No. \"Pass\" is not about walking here. It is about who has the job.",
+     "Yes. The job stayed in the family. Each son did it after his father.",
+     "No. \"From ... to ...\" shows a change from one person to the next, not two people at one time.",
+     "No. \"Pass a test\" is another meaning. There is no test in this sentence."
+    ]
+   },
+   {
+    "k": "structure",
+    "q": "What does \"this job\" mean?",
+    "c": [
+     "The work of a doctor at the clinic",
+     "The work of the officers called \"yoriki\"",
+     "The work of the shogun in Edo",
+     "The work of the \"kimoiri\""
+    ],
+    "a": 3,
+    "why": [
+     "No. The Ogawas did office work, not medicine. Look at the sentence before this one.",
+     "No. The yoriki come in the next sentence. They were sent by the government.",
+     "No. The Ogawas were not shoguns. They were in charge of one clinic.",
+     "Yes. The sentence before says that the person in charge was called the \"kimoiri\". The Ogawa family did this work."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"held\" mean in \"held this job\"?",
+    "c": [
+     "Had it as their own work",
+     "Stopped it for a short time",
+     "Carried it in their hands",
+     "Gave it to another family"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. \"Hold a job\" means to have a job or a position. It is often used for important work.",
+     "No. \"Hold\" can mean \"wait\" or \"stop\", but not with \"job\" like this.",
+     "No. A job is not a thing that you can carry. The word is used in a different way here.",
+     "No. It is the opposite. The job stayed in the Ogawa family."
+    ]
+   }
+  ]
+ },
+ "easy/8": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"There they did the money work and other office work together with the yoriki.\" Who are \"they\", and where is \"there\"?",
+    "c": [
+     "The Ogawas, in their own house",
+     "The yoriki, in the patients' rooms",
+     "The Ogawas, in the front building",
+     "The regular doctors, in the office"
+    ],
+    "a": 2,
+    "why": [
+     "No. They had a house \"somewhere else\", but the sentence before ends with their office. \"There\" is the office.",
+     "No. The yoriki are the people they worked \"together with\". So \"they\" are different people.",
+     "Yes. The sentence before says that the Ogawas \"had an office in the front building\". Both words go back to it.",
+     "No. The doctors come in the next sentence. They have not been named yet."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What is \"the money work\"?",
+    "c": [
+     "Keeping a record of what comes in and goes out",
+     "Making new coins for the shogun's government",
+     "Asking the patients to pay for their medicine",
+     "Working only because they want to get rich"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. A clinic has to pay for food, medicine and workers. Someone must count the money and write it down.",
+     "No. This is an office in a clinic. Nobody makes coins there.",
+     "No. It is a free clinic, so the patients do not pay.",
+     "No. \"Money work\" is a kind of work here. It does not say why they work."
+    ]
+   }
+  ]
+ },
+ "easy/19": {
+  "qs": [
+   {
+    "k": "structure",
+    "q": "\"They often seemed to treat them carelessly.\" Who are \"they\" and \"them\"?",
+    "c": [
+     "\"They\" are the patients, and \"them\" are the doctors.",
+     "\"They\" are the other doctors, and \"them\" are patients from outside.",
+     "\"They\" are the student doctors, and \"them\" are patients living there.",
+     "\"They\" are Kyojo and the students, and \"them\" are the other doctors."
+    ],
+    "a": 1,
+    "why": [
+     "No. Doctors treat patients, so it must be the other way around.",
+     "Yes. The sentence before is about \"the other doctors\" and \"the patients who came from outside\". The order is the same here.",
+     "No. The students and Dr. Niide took care of those patients. This sentence is about the other doctors.",
+     "No. \"Treat\" here means to give medical care. Kyojo does not treat the other doctors."
+    ]
+   },
+   {
+    "k": "nuance",
+    "q": "What does \"just because they had to\" tell us?",
+    "c": [
+     "They had only a few minutes for each patient.",
+     "They had to hurry because people were dying.",
+     "They had no medicine, so they could do no more.",
+     "They did it as a duty, not from a wish to help."
+    ],
+    "a": 3,
+    "why": [
+     "No. \"Just\" is not about time here. It means \"only\".",
+     "No. The writer does not say this. The problem is that they did not care enough.",
+     "No. Medicine is not in this sentence. It is about why they did the work.",
+     "Yes. \"Just because\" means \"only because\". It was their job, so they did it, but their hearts were not in it."
+    ]
+   },
+   {
+    "k": "intent",
+    "q": "Why does the writer tell us this about the other doctors?",
+    "c": [
+     "To show how much depends on Kyojo and the students",
+     "To show that the patients were not really very ill",
+     "To show that Noboru was the best doctor in the clinic",
+     "To show that the clinic had too many doctors"
+    ],
+    "a": 0,
+    "why": [
+     "Yes. The others do not care very much. So the real work is left to only three people.",
+     "No. Nothing here says that the patients were well. Many of them needed care.",
+     "No. Noboru is not doing any work at this time. The writer does not praise him here.",
+     "No. There were many names, but few who really worked. The clinic needed more good doctors, not fewer."
+    ]
+   }
+  ]
  }
 }
